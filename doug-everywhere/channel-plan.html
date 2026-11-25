@@ -1,0 +1,313 @@
+<title>Doug Everywhere</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one narrow reading column; the pilot "screen" is the single loud element, everything else is quiet sections */
+:root {
+  --bg: #f2f3f7;
+  --surface: #ffffff;
+  --ink: #1d1a2b;
+  --muted: #5d5a70;
+  --line: #dcdce6;
+  --mustard: #c98f00;
+  --mustard-soft: #f6e3ae;
+  --screen: #1d1a2b;
+  --screen-fg: #fff7df;
+  --display: "Bricolage Grotesque", "Arial Black", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15131d; --surface: #1f1c2a; --ink: #f1eff7; --muted: #a9a5bb; --line: #34304a;
+  --mustard: #f0b62a; --mustard-soft: #3d3317; --screen: #0b0a10; --screen-fg: #fff3cc; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #15131d; --surface: #1f1c2a; --ink: #f1eff7; --muted: #a9a5bb; --line: #34304a;
+  --mustard: #f0b62a; --mustard-soft: #3d3317; --screen: #0b0a10; --screen-fg: #fff3cc; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 16px/1.6 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 4rem; }
+.wrap { max-width: 860px; margin: 0 auto; display: flex; flex-direction: column; gap: 3.5rem; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.05; }
+h1 { font-size: clamp(2.8rem, 9vw, 5.6rem); font-weight: 800; letter-spacing: -0.03em; }
+h2 { font-size: clamp(1.7rem, 4.5vw, 2.4rem); font-weight: 800; letter-spacing: -0.02em; }
+h3 { font-size: 1.2rem; font-weight: 800; }
+p { margin: 0; max-width: 65ch; }
+.eyebrow { font: 600 0.75rem/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--mustard); }
+section { display: flex; flex-direction: column; gap: 1.25rem; }
+.muted { color: var(--muted); }
+
+/* hero */
+header.hero { padding-top: 3.5rem; display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: end; }
+header.hero .lede { font-size: 1.2rem; margin-top: 1rem; }
+.sweater { width: 150px; aspect-ratio: 1; max-width: 100%; }
+@media (max-width: 620px) { header.hero { grid-template-columns: 1fr; } .sweater { width: 110px; } }
+mark { background: var(--mustard-soft); color: var(--ink); padding: 0 .2em; border-radius: 3px; }
+
+/* pitch facts */
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.facts div { background: var(--surface); padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: .35rem; min-width: 0; }
+.facts b { font-family: var(--display); font-size: 1.05rem; }
+
+/* trend table */
+.tablebox { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .95rem; }
+th, td { text-align: left; padding: .75rem 1rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font: 600 .72rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+tr:last-child td { border-bottom: 0; }
+
+/* screen / player */
+.screen { background: var(--screen); color: var(--screen-fg); border-radius: 14px; padding: 1.25rem; display: flex; flex-direction: column; gap: 1rem; }
+.screen-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; font: 600 .78rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
+.rec { display: inline-flex; gap: .5rem; align-items: center; }
+.rec i { width: 9px; height: 9px; border-radius: 50%; background: #ff4d4d; display: inline-block; }
+.frame { aspect-ratio: 16 / 9; max-width: 100%; border-radius: 8px; display: grid; place-items: center; text-align: center; padding: 1.5rem; position: relative; overflow: hidden; transition: background .5s; }
+.frame .era { font: 600 .8rem/1 var(--mono); letter-spacing: .15em; text-transform: uppercase; opacity: .8; position: absolute; top: 1rem; left: 1rem; }
+.frame .cap { font-family: var(--display); font-weight: 800; font-size: clamp(1.15rem, 3.6vw, 2rem); line-height: 1.15; max-width: 26ch; text-shadow: 0 2px 0 rgba(0,0,0,.35); }
+.frame .tc { position: absolute; bottom: 1rem; right: 1rem; font: 600 .8rem/1 var(--mono); opacity: .8; }
+.controls { display: flex; gap: .6rem; flex-wrap: wrap; }
+button { font: 600 .9rem/1 var(--body); padding: .7rem 1rem; border-radius: 8px; border: 1px solid transparent; cursor: pointer; }
+button.primary { background: var(--mustard); color: #1d1a2b; }
+button.ghost { background: transparent; color: var(--screen-fg); border-color: rgba(255,247,223,.3); }
+button:focus-visible { outline: 3px solid var(--mustard); outline-offset: 2px; }
+.bar { height: 4px; background: rgba(255,247,223,.15); border-radius: 2px; overflow: hidden; }
+.bar span { display: block; height: 100%; width: 0; background: var(--mustard); transition: width .3s; }
+
+/* script */
+.script { display: flex; flex-direction: column; gap: 0; border-top: 1px solid var(--line); }
+.scene { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; padding: 1.1rem 0; border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
+.scene.on { background: var(--mustard-soft); margin-inline: -.75rem; padding-inline: .75rem; border-radius: 6px; }
+.scene .t { font: 600 .85rem/1.4 var(--mono); color: var(--mustard); font-variant-numeric: tabular-nums; }
+.scene .t small { display: block; color: var(--muted); font-weight: 400; }
+.scene .body { display: flex; flex-direction: column; gap: .5rem; min-width: 0; }
+.vo { font-size: 1.05rem; }
+.vo::before { content: "DOUG (V.O.)  "; font: 600 .7rem/1 var(--mono); letter-spacing: .1em; color: var(--muted); }
+.prompt { font: .82rem/1.55 var(--mono); color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: .6rem .75rem; overflow-wrap: anywhere; }
+.prompt b { color: var(--ink); font-weight: 600; }
+@media (max-width: 520px) { .scene { grid-template-columns: 1fr; gap: .4rem; } }
+
+/* thumbnail mock */
+.thumb { aspect-ratio: 16/9; max-width: 100%; border-radius: 10px; background: linear-gradient(110deg, #6b3d1f 0 33%, #f2c230 33% 66%, #1b2a4a 66%); position: relative; display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; overflow: hidden; }
+.thumb .who { text-align: center; font: 600 .75rem/1.2 var(--mono); color: #fff; padding-bottom: .8rem; text-transform: uppercase; letter-spacing: .08em; text-shadow: 0 1px 2px #000; }
+.thumb .big { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: clamp(2.2rem, 9vw, 5rem); color: #fff; -webkit-text-stroke: 3px #1d1a2b; paint-order: stroke fill; letter-spacing: -0.02em; transform: rotate(-4deg); }
+
+/* series grid */
+.series { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 1.1rem; display: flex; flex-direction: column; gap: .5rem; min-width: 0; }
+.tag { align-self: flex-start; font: 600 .68rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; padding: .35rem .5rem; border-radius: 4px; background: var(--mustard-soft); color: var(--ink); }
+
+/* calendar */
+.weeks { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.week { display: grid; grid-template-columns: 7rem 1fr 1fr; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--line); }
+.week .w { font: 600 .85rem/1.4 var(--mono); font-variant-numeric: tabular-nums; }
+.week .w small { display: block; color: var(--muted); font-weight: 400; }
+.week div { min-width: 0; }
+.week .lbl { font: 600 .68rem/1 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); display: block; margin-bottom: .3rem; }
+@media (max-width: 620px) { .week { grid-template-columns: 1fr; gap: .4rem; } }
+
+ul.clean { margin: 0; padding-left: 1.2rem; display: flex; flex-direction: column; gap: .4rem; max-width: 65ch; }
+.rules { border-left: 4px solid var(--mustard); padding-left: 1rem; }
+footer { font-size: .85rem; color: var(--muted); }
+footer a { color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+
+<header class="hero">
+  <div>
+    <div class="eyebrow">YouTube channel plan · AI faces</div>
+    <h1>Doug Everywhere</h1>
+    <p class="lede">One AI face. Infinite lives. <mark>The comments pick where he goes next.</mark></p>
+  </div>
+  <svg class="sweater" viewBox="0 0 120 120" role="img" aria-label="Doug's face: mustache, worried eyebrows, mustard sweater">
+    <rect x="18" y="86" width="84" height="34" rx="14" fill="#e0a100"/>
+    <path d="M44 86 L60 100 L76 86" fill="none" stroke="#a87700" stroke-width="4"/>
+    <ellipse cx="60" cy="56" rx="30" ry="34" fill="#f1c7a3"/>
+    <path d="M38 40 L52 44 M82 40 L68 44" stroke="#3b2a1e" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="48" cy="52" r="3.5" fill="#1d1a2b"/><circle cx="72" cy="52" r="3.5" fill="#1d1a2b"/>
+    <path d="M42 70 Q60 62 78 70 Q70 76 60 72 Q50 76 42 70Z" fill="#3b2a1e"/>
+    <path d="M52 80 Q60 76 68 80" fill="none" stroke="#8a4a3a" stroke-width="2.5" stroke-linecap="round"/>
+  </svg>
+</header>
+
+<section>
+  <div class="eyebrow">The idea</div>
+  <h2>A sitcom starring one fake guy who lives every life</h2>
+  <p>Doug is an original AI character: 38, big mustache, permanently worried eyebrows, and the same mustard sweater in every universe. Each video drops him somewhere new: every era in history, every job, every movie genre, a toy box, the year 3000. He narrates it all in a flat, tired voice, like he's seen too much. That's the joke.</p>
+  <p>Why it works: channels that use random AI faces are forgettable. Viewers come back for a <b>character</b>. The sweater makes Doug recognizable in one frame, it keeps the AI consistent from shot to shot, and every trending AI format can be done "as Doug" without using real people's faces.</p>
+  <div class="facts">
+    <div><span class="eyebrow">Hook</span><b>Same face, every universe</b><span class="muted">Recognizable in the first second of a Short.</span></div>
+    <div><span class="eyebrow">Loop</span><b>Top comment = next video</b><span class="muted">Viewers comment to steer the story, and that comment activity helps the algorithm.</span></div>
+    <div><span class="eyebrow">Output</span><b>1 long + 5 Shorts a week</b><span class="muted">Each long video gets cut into Shorts.</span></div>
+    <div><span class="eyebrow">Handle</span><b>@DougEverywhere</b><span class="muted">Check it's free on YouTube, IG and TikTok before you commit.</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">What's trending right now (late Nov 2026)</div>
+  <h2>Trends we steal the format of, and do as Doug</h2>
+  <p class="muted">I can't browse inside Instagram, so this comes from web trend trackers that follow Reels and TikTok. Many of those sites sell AI video tools, so take their view counts loosely.</p>
+  <div class="tablebox"><table>
+    <thead><tr><th>Trend</th><th>What it is</th><th>Doug version</th></tr></thead>
+    <tbody>
+      <tr><td><b>Photo-to-video templates</b></td><td>One photo becomes a clip: AI arrest, hotel-lobby rap duo, freestyle dance</td><td>"Doug Gets Arrested In Every Era" and "Doug &amp; Doug: Lobby Freestyle"</td></tr>
+      <tr><td><b>Christmas AI videos</b></td><td>Santa videos, holiday dance routines, Christmas photobooth</td><td>"Doug Works At The North Pole", out for the first week of December</td></tr>
+      <tr><td><b>Absurd AI skits</b></td><td>Restaurant skit where a guy pays with a kitchen sponge; animal-steals-food clips</td><td>"Doug Tries To Pay With…": a new weird object every Short</td></tr>
+      <tr><td><b>Toyification</b></td><td>People turned into action figures and toy boxes</td><td>"Unboxing Doug": collector figures of every Doug</td></tr>
+      <tr><td><b>"First to react loses"</b></td><td>Top non-AI Reels challenge this week</td><td>Doug vs. robot Doug staring contest. Last frame: "you reacted, you lose"</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="pilot">
+  <div class="eyebrow">Video #1 · the pilot</div>
+  <h2>"I Gave One Face 15 Lives"</h2>
+  <p>About 3 minutes long, plus a 60-second Short cut. Doug wakes up in a cave in 10,000 BC and lives his way to the end of time, one bad decision per era. Press play for a fast preview, then use the script below to make it.</p>
+
+  <div class="screen" aria-label="Pilot storyboard preview">
+    <div class="screen-top"><span class="rec"><i></i> Storyboard preview</span><span id="count">Scene 1 / 16</span></div>
+    <div class="frame" id="frame">
+      <span class="era" id="era">Cold open</span>
+      <div class="cap" id="cap">Hi. I'm Doug. I'm not real. And today I'm living fifteen lives.</div>
+      <span class="tc" id="tc">0:00</span>
+    </div>
+    <div class="bar"><span id="bar"></span></div>
+    <div class="controls">
+      <button class="primary" id="play" type="button">▶ Play pilot</button>
+      <button class="ghost" id="prev" type="button">← Back</button>
+      <button class="ghost" id="next" type="button">Next →</button>
+    </div>
+  </div>
+
+  <h3>Full script and AI prompts</h3>
+  <p class="muted">Every image prompt starts with the <b>Doug base</b> line so the face stays the same. Make one master Doug portrait first and use it as the character reference in every generation.</p>
+  <div class="prompt"><b>Doug base:</b> photorealistic 38-year-old man, thick brown walrus mustache, worried raised eyebrows, slightly sunburnt cheeks, short messy brown hair, wearing a chunky mustard-yellow knit sweater, cinematic lighting, 35mm film look</div>
+  <div class="script" id="script"></div>
+</section>
+
+<section>
+  <div class="eyebrow">Packaging</div>
+  <h2>Thumbnail and title</h2>
+  <div class="thumb" role="img" aria-label="Thumbnail mockup: three Dougs, caveman, today and robot, with the text 15 LIVES">
+    <div class="who">Caveman Doug<br>shocked face</div>
+    <div class="who" style="color:#1d1a2b;text-shadow:none">Today Doug<br>pointing at camera</div>
+    <div class="who">Robot Doug<br>one eye glowing</div>
+    <div class="big">15 LIVES</div>
+  </div>
+  <ul class="clean">
+    <li><b>Title:</b> I Gave One Face 15 Lives (it went badly)</li>
+    <li><b>Backup title:</b> This AI Man Lived Through All Of History</li>
+    <li><b>Short title:</b> POV: you're the same guy in every century 💀</li>
+    <li><b>Pinned comment:</b> "Top comment picks Doug's next universe. Go."</li>
+    <li><b>Description, first line:</b> Doug is an AI-generated character. He's not real, but his problems are.</li>
+  </ul>
+</section>
+
+<section>
+  <div class="eyebrow">Recurring series</div>
+  <h2>Six shows you can rotate forever</h2>
+  <div class="series">
+    <div class="card"><span class="tag">Long-form</span><h3>Doug Through Every ___</h3><p class="muted">Every era, every job, every country, every movie genre. The pilot format, repeated with a new theme each time.</p></div>
+    <div class="card"><span class="tag">Long-form</span><h3>Comment Court</h3><p class="muted">The top comment from last week decides the plot. Read the winning comment on screen, then do it.</p></div>
+    <div class="card"><span class="tag">Shorts</span><h3>Doug Tries To Pay With…</h3><p class="muted">Restaurant skit. A sponge, a live goose, a single grape. The waiter's reaction is the punchline.</p></div>
+    <div class="card"><span class="tag">Shorts</span><h3>Doug Gets Arrested In ___</h3><p class="muted">The AI arrest trend, done on a fictional guy. Ancient Rome, a Lego city, the Moon.</p></div>
+    <div class="card"><span class="tag">Shorts</span><h3>Unboxing Doug</h3><p class="muted">Toyification. Collector figures of each Doug with absurd accessories ("Includes: regret").</p></div>
+    <div class="card"><span class="tag">Event</span><h3>Doug Meets Doug</h3><p class="muted">Every version of Doug in one room. Caveman Doug and Robot Doug argue. Good for a milestone video at 10K subs.</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">The plan</div>
+  <h2>First 12 weeks</h2>
+  <div class="weeks">
+    <div class="week"><div class="w">Week 0<small>setup</small></div><div><span class="lbl">Build</span>Make the master Doug portrait (20 tries, pick the best). Make his voice in a voice tool. Banner, logo (Doug's face), handle on YT, IG, TikTok.</div><div><span class="lbl">Bank</span>Make 3 Shorts in advance so you never miss a day.</div></div>
+    <div class="week"><div class="w">Week 1<small>launch</small></div><div><span class="lbl">Long</span>Pilot: "I Gave One Face 15 Lives"</div><div><span class="lbl">Shorts</span>3 era clips from the pilot, plus 1 "Doug Tries To Pay With a Sponge"</div></div>
+    <div class="week"><div class="w">Week 2<small>holiday</small></div><div><span class="lbl">Long</span>"Doug Works At The North Pole"</div><div><span class="lbl">Shorts</span>Christmas photobooth Doug, Santa arrests Doug, Toy Doug in a stocking</div></div>
+    <div class="week"><div class="w">Week 3</div><div><span class="lbl">Long</span>Comment Court #1, the plot from the pilot's top comment</div><div><span class="lbl">Shorts</span>Arrested series begins (Rome, Wild West, Moon)</div></div>
+    <div class="week"><div class="w">Week 4</div><div><span class="lbl">Long</span>"Doug Tries Every Job" (astronaut, chef, sumo, dentist)</div><div><span class="lbl">Shorts</span>Unboxing Doug #1–2. Check which Shorts got the most views and make more of those.</div></div>
+    <div class="week"><div class="w">Weeks 5–8<small>find the hit</small></div><div><span class="lbl">Long</span>Rotate: Every ___ → Comment Court → Every ___ → Doug in a movie genre</div><div><span class="lbl">Shorts</span>Whatever format won in week 4, done twice as often. Jump on any new trend within 48 hours.</div></div>
+    <div class="week"><div class="w">Weeks 9–12<small>grow the world</small></div><div><span class="lbl">Long</span>Introduce a second character: Doug's rival, Glen (also fake). "Doug Meets Doug" at your first big milestone.</div><div><span class="lbl">Shorts</span>Daily. Start a "Doug answers your comments" Shorts series.</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="eyebrow">Tools</div>
+  <h2>What you need</h2>
+  <ul class="clean">
+    <li><b>Images:</b> an AI image tool with character reference (ChatGPT images, Gemini, or Midjourney). Always upload the master Doug portrait.</li>
+    <li><b>Video:</b> an image-to-video tool (Kling, Veo, Runway, or Hailuo). Animate each still for 3–5 seconds.</li>
+    <li><b>Voice:</b> ElevenLabs or similar. Design one tired, deadpan voice and save it as "Doug".</li>
+    <li><b>Editing:</b> CapCut. Big captions, a whoosh sound on every era change, and the same "ding" sound every time Doug says something sad.</li>
+  </ul>
+  <div class="rules">
+    <h3>Rules that keep the channel safe</h3>
+    <ul class="clean">
+      <li>Turn on YouTube's "altered or synthetic content" label when you upload. It's required for realistic AI video.</li>
+      <li>Never use real people's faces, celebrities included. Doug and Glen are made up, and that's why nobody can get you in trouble.</li>
+      <li>Use music from YouTube's Audio Library, not popular songs. Do the trends' <i>formats</i>, not their copyrighted characters.</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  Trend sources:
+  <a href="https://ovideo.io/resources/ai-video-trends-november-2026" target="_blank" rel="noopener">oVideo</a> ·
+  <a href="https://aitrendclub.com/trends" target="_blank" rel="noopener">AI Trend Club</a> ·
+  <a href="https://virlo.ai/instagram-trends" target="_blank" rel="noopener">Virlo</a> ·
+  <a href="https://socialbee.com/blog/latest-instagram-trends/" target="_blank" rel="noopener">SocialBee</a> ·
+  <a href="https://www.techrepublic.com/article/news-ai-photo-editing-trends-2026/" target="_blank" rel="noopener">TechRepublic</a>
+</footer>
+</div>
+
+<script>
+const S = [
+  { t:"0:00", era:"Cold open", bg:"#2a2540", vo:"Hi. I'm Doug. I'm not real. And today I'm living fifteen lives.", img:"Doug base, sitting on a beige couch in a plain living room, staring straight into camera, deadpan", mov:"slow push-in on his face, he blinks once" },
+  { t:"0:08", era:"10,000 BC", bg:"#6b3d1f", vo:"Life one. I invented fire. I also invented being on fire.", img:"Doug base as a caveman, mustard sweater made of woolly fur, holding a burning stick, sleeve smoking, cave at night", mov:"he looks at the flame on his sleeve, panics, pats it out" },
+  { t:"0:18", era:"Ancient Egypt", bg:"#b5852b", vo:"I was the pharaoh's architect. Notice anything about my pyramid?", img:"Doug base in Egyptian linen with mustard collar, proudly gesturing at a pyramid that is visibly crooked and leaning", mov:"camera pans up the leaning pyramid, a stone falls off" },
+  { t:"0:28", era:"Ancient Rome", bg:"#8a2f25", vo:"Gladiator. I offered the lion a snack. We're friends now.", img:"Doug base as gladiator in mustard tunic, sharing a sandwich with a lion in the Colosseum, crowd confused", mov:"lion gently takes the sandwich, crowd boos" },
+  { t:"0:38", era:"Viking age", bg:"#2f4a5c", vo:"Viking. I got seasick. Every day. For eleven years.", img:"Doug base as viking with horned helmet and mustard sweater, leaning over the side of a longship, green face, stormy sea", mov:"boat rocks hard, other vikings shrug" },
+  { t:"0:48", era:"Medieval", bg:"#4b4f5a", vo:"Knight. They gave me a dragon. It was a goose.", img:"Doug base in shining armor with mustard cape, sword raised at an angry goose in a castle courtyard", mov:"goose charges, Doug runs" },
+  { t:"0:58", era:"Renaissance", bg:"#6e4a2e", vo:"I posed for a famous painter. He painted the horse behind me instead.", img:"Doug base posing stiffly in renaissance clothes with mustard doublet, painter in background painting a horse, oil-painting style", mov:"reveal the canvas: only the horse" },
+  { t:"1:08", era:"1700s pirate", bg:"#1f3b3a", vo:"Pirate. Found the treasure. It was a coupon.", img:"Doug base as pirate captain with mustard coat, opening treasure chest that contains one small paper coupon, beach", mov:"he lifts the coupon slowly, wind blows it away" },
+  { t:"1:18", era:"Wild West", bg:"#a0562a", vo:"Sheriff. Challenged a man to a duel at noon. Overslept.", img:"Doug base as cowboy sheriff with mustard poncho, running out of a saloon in pajama pants at sunset, empty dusty street", mov:"tumbleweed rolls past, he looks around alone" },
+  { t:"1:28", era:"1920s", bg:"#26222e", vo:"Jazz age. Learned the Charleston. Hurt my back. Still hurts. Different body.", img:"Doug base in 1920s suit with mustard vest, mid-dance pose clutching lower back, speakeasy, black and white film grain", mov:"he freezes mid-kick, winces" },
+  { t:"1:38", era:"1950s", bg:"#3f8a8a", vo:"Opened a diner. Only sold one thing. Soup. In a cone.", img:"Doug base in 1950s diner uniform with mustard apron, proudly holding soup in an ice cream cone, retro diner", mov:"soup drips onto his shoe" },
+  { t:"1:48", era:"1985", bg:"#b0307a", vo:"Aerobics instructor. Nobody came. I did the class anyway.", img:"Doug base in neon 80s aerobics outfit with mustard leg warmers and headband, empty gym, VHS look", mov:"he does jumping jacks alone, full energy" },
+  { t:"1:58", era:"2006", bg:"#2c2c3a", vo:"Emo phase. Flip phone. Wrote a song called 'Doug.' It was just me saying 'Doug.'", img:"Doug base with emo side-swept hair over one eye, mustard hoodie, flip phone, bedroom with posters, webcam quality", mov:"he looks up from the phone, dramatic hair flip" },
+  { t:"2:08", era:"Today", bg:"#c98f00", vo:"Now. I'm making a YouTube video about my lives. You're watching it. Hi.", img:"Doug base at a desk with ring light and laptop, recording himself, same living room as the cold open", mov:"he notices the camera and waves awkwardly" },
+  { t:"2:18", era:"Year 2100", bg:"#1b2a4a", vo:"Robot. Finally free of feelings. Except this one. It's called 'Monday.'", img:"Doug base as a chrome humanoid robot with his mustache still on, mustard sweater over metal body, one eye glowing, futuristic city", mov:"eye glow flickers, he sighs, steam comes out" },
+  { t:"2:30", era:"Year 3000 / End", bg:"#0f0e18", vo:"End of the universe. Just me, the sweater, and you. So. Where do I go next? Comment. I'll do it.", img:"Doug base floating alone in deep space wearing his mustard sweater, stars fading, peaceful", mov:"slow zoom out until he's a tiny yellow dot; cut to black, text: WHERE NEXT?" }
+];
+const script = document.getElementById("script");
+S.forEach((s, i) => {
+  const d = document.createElement("div");
+  d.className = "scene"; d.id = "scene-" + i;
+  d.innerHTML = `<div class="t">${s.t}<small>${s.era}</small></div>
+    <div class="body"><div class="vo">${s.vo}</div>
+    <div class="prompt"><b>Image:</b> ${s.img}<br><b>Motion:</b> ${s.mov}</div></div>`;
+  script.appendChild(d);
+});
+let i = 0, timer = null;
+const $ = id => document.getElementById(id);
+function show(n) {
+  i = (n + S.length) % S.length;
+  const s = S[i];
+  $("frame").style.background = s.bg;
+  $("era").textContent = s.era; $("cap").textContent = s.vo; $("tc").textContent = s.t;
+  $("count").textContent = `Scene ${i + 1} / ${S.length}`;
+  $("bar").style.width = ((i + 1) / S.length * 100) + "%";
+  document.querySelectorAll(".scene").forEach((el, k) => el.classList.toggle("on", k === i));
+}
+function stop() { clearInterval(timer); timer = null; $("play").textContent = "▶ Play pilot"; }
+$("play").onclick = () => {
+  if (timer) return stop();
+  if (i === S.length - 1) show(0);
+  $("play").textContent = "❚❚ Pause";
+  timer = setInterval(() => { if (i === S.length - 1) return stop(); show(i + 1); }, 3200);
+};
+$("next").onclick = () => { stop(); show(i + 1); };
+$("prev").onclick = () => { stop(); show(i - 1); };
+show(0);
+</script>

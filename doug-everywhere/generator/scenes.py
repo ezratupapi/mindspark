@@ -1,0 +1,21 @@
+# Script data for "I Gave One Face 15 Lives"
+SCENES = [
+    dict(key="open", era="", line="Hi. I'm Doug. I'm not real. And today, I'm living fifteen lives."),
+    dict(key="title", era="", line=""),
+    dict(key="cave", era="10,000 BC", line="Life one. I invented fire. I also invented... being on fire."),
+    dict(key="egypt", era="ANCIENT EGYPT", line="I was the pharaoh's architect. Notice anything about my pyramid?"),
+    dict(key="rome", era="ANCIENT ROME", line="Gladiator. I offered the lion a snack. We're friends now."),
+    dict(key="viking", era="VIKING AGE", line="Viking. I got seasick. Every day. For eleven years."),
+    dict(key="knight", era="MEDIEVAL TIMES", line="Knight. They gave me a dragon. It was a goose."),
+    dict(key="renaissance", era="THE RENAISSANCE", line="I posed for a famous painter. He painted the horse behind me instead."),
+    dict(key="pirate", era="1700s", line="Pirate. Found the treasure. It was a coupon."),
+    dict(key="west", era="THE WILD WEST", line="Sheriff. Challenged a man to a duel at noon. Overslept."),
+    dict(key="jazz", era="1920s", line="Jazz age. Learned the Charleston. Hurt my back. Still hurts. Different body."),
+    dict(key="diner", era="1950s", line="Opened a diner. Only sold one thing. Soup. In a cone."),
+    dict(key="aerobics", era="1985", line="Aerobics instructor. Nobody came. I did the class anyway."),
+    dict(key="emo", era="2006", line="Emo phase. Flip phone. Wrote a song called Doug. It was just me, saying Doug."),
+    dict(key="today", era="TODAY", line="Now. I'm making a YouTube video about my lives. You're watching it. Hi."),
+    dict(key="robot", era="YEAR 2100", line="Robot. Finally free of feelings. Except this one. It's called Monday."),
+    dict(key="space", era="YEAR 3000", line="The end of the universe. Just me, the sweater, and you. So. Where do I go next? Comment. I'll do it."),
+    dict(key="end", era="", line=""),
+]
