@@ -5,8 +5,8 @@
 | 1. Complete coverage map (187 chapters, 4,626 line items) | COMPLETE | `phase1-coverage-map/` |
 | 2. Character database (casting bible, aging system, chronology, profiles, complete roster) | COMPLETE | `phase2-character-database/` |
 | 3. Season structures and episode list (140 episodes, ~126 h; every item assigned) | COMPLETE | `phase3-seasons-and-episodes/` |
-| 4. Screenplay: Season 1, Episode 1 | NEXT | `screenplays/` |
-| 5. Screenplays: rest of Genesis | Not started | |
+| 4. Screenplay: Season 1, Episode 1 | COMPLETE (S1E01) | `screenplays/season-1-genesis/` |
+| 5. Screenplays: rest of Genesis | NEXT: S1E02 "East of Eden" (Gen 3:1–24) | `screenplays/season-1-genesis/` |
 | 6. Screenplays: Exodus → Deuteronomy | Not started | |
 
-Coverage tracker: 4,626 items NOT STARTED · 0 IN PROGRESS · 0 COMPLETED.
+Coverage tracker: 4,608 NOT STARTED · 0 IN PROGRESS · **18 COMPLETED** (S1E01).

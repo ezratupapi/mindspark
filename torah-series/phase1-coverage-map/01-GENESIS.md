@@ -8,28 +8,28 @@
 ### Genesis 1 (1–31)
 | ID | Vv. | Content (every detail) | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-01-01 | 1–2 | "In the beginning God created the heavens and the earth"; earth *tohu va-vohu* (unformed and void); darkness on the face of the deep (*tehom*); spirit/wind of God hovering over the waters | NARR | S1E01 | NS |
-| G-01-02 | 3–5 | Day 1: "Let there be light"; light is good; light separated from darkness; named Day and Night; evening and morning, one day | NARR, DIAL | S1E01 | NS |
-| G-01-03 | 6–8 | Day 2: the firmament (*raki'a*) separating waters above from waters below; named Heaven | NARR | S1E01 | NS |
-| G-01-04 | 9–13 | Day 3: waters gathered, dry land appears; named Earth and Seas; vegetation: grass, seed-bearing herbs, fruit trees "after their kind" | NARR | S1E01 | NS |
-| G-01-05 | 14–19 | Day 4: luminaries for signs, seasons (*mo'adim*), days and years; the greater light, the lesser light, and the stars | NARR | S1E01 | NS |
-| G-01-06 | 20–23 | Day 5: swarming water creatures; birds; the great sea creatures (*taninim*); first blessing: "be fruitful and multiply" | NARR, BLESS | S1E01 | NS |
-| G-01-07 | 24–25 | Day 6a: land animals: cattle, creeping things, beasts of the earth, after their kind | NARR | S1E01 | NS |
-| G-01-08 | 26–28 | "Let us make man in our image"; male and female created; blessing: be fruitful, fill the earth, subdue it, have dominion over fish, birds and every living thing **[T]** (the meaning of "us" is discussed by Rashi) | NARR, BLESS | S1E01 | NS |
-| G-01-09 | 29–31 | Plants given as food to humans and animals; "very good"; the sixth day | NARR, LAW | S1E01 | NS |
+| G-01-01 | 1–2 | "In the beginning God created the heavens and the earth"; earth *tohu va-vohu* (unformed and void); darkness on the face of the deep (*tehom*); spirit/wind of God hovering over the waters | NARR | S1E01 | C |
+| G-01-02 | 3–5 | Day 1: "Let there be light"; light is good; light separated from darkness; named Day and Night; evening and morning, one day | NARR, DIAL | S1E01 | C |
+| G-01-03 | 6–8 | Day 2: the firmament (*raki'a*) separating waters above from waters below; named Heaven | NARR | S1E01 | C |
+| G-01-04 | 9–13 | Day 3: waters gathered, dry land appears; named Earth and Seas; vegetation: grass, seed-bearing herbs, fruit trees "after their kind" | NARR | S1E01 | C |
+| G-01-05 | 14–19 | Day 4: luminaries for signs, seasons (*mo'adim*), days and years; the greater light, the lesser light, and the stars | NARR | S1E01 | C |
+| G-01-06 | 20–23 | Day 5: swarming water creatures; birds; the great sea creatures (*taninim*); first blessing: "be fruitful and multiply" | NARR, BLESS | S1E01 | C |
+| G-01-07 | 24–25 | Day 6a: land animals: cattle, creeping things, beasts of the earth, after their kind | NARR | S1E01 | C |
+| G-01-08 | 26–28 | "Let us make man in our image"; male and female created; blessing: be fruitful, fill the earth, subdue it, have dominion over fish, birds and every living thing **[T]** (the meaning of "us" is discussed by Rashi) | NARR, BLESS | S1E01 | C |
+| G-01-09 | 29–31 | Plants given as food to humans and animals; "very good"; the sixth day | NARR, LAW | S1E01 | C |
 
 ### Genesis 2 (1–25)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-02-01 | 1–3 | Heaven and earth completed; on the 7th day God ceased, blessed and sanctified the 7th day (the first Shabbat) | NARR | S1E01 | NS |
-| G-02-02 | 4–6 | "These are the generations of the heavens and the earth"; no shrub yet, no rain, no man to till; a mist (*ed*) watered the ground | NARR | S1E01 | NS |
-| G-02-03 | 7 | God forms man (*adam*) from dust of the ground (*adamah*), breathes the breath of life; man becomes a living soul | NARR | S1E01 | NS |
-| G-02-04 | 8–9 | Garden planted in Eden, eastward; every tree pleasant and good for food; the Tree of Life in the midst; the Tree of Knowledge of Good and Evil | NARR | S1E01 | NS |
-| G-02-05 | 10–14 | River out of Eden parts into four heads: **Pishon** (encircles Havilah: gold, bdellium, shoham stone); **Gihon** (encircles Cush); **Hiddekel** (Tigris, east of Assyria); **Perat** (Euphrates) **[U]** | NARR, ITIN | S1E01 | NS |
-| G-02-06 | 15–17 | Man placed in the garden "to work it and to guard it"; first command: eat freely of every tree except the Tree of Knowledge, "on the day you eat of it you shall surely die" | NARR, LAW, DIAL | S1E01 | NS |
-| G-02-07 | 18–20 | "It is not good for man to be alone; I will make him a helper corresponding to him (*ezer kenegdo*)"; animals and birds brought to Adam, who names every one; no helper found | NARR, DIAL | S1E01 | NS |
-| G-02-08 | 21–23 | Deep sleep (*tardemah*); a rib or side (*tzela*) taken **[T]**; woman built and brought to the man: "This at last is bone of my bones and flesh of my flesh… she shall be called Woman (*ishah*), for from Man (*ish*) she was taken" | NARR, DIAL | S1E01 | NS |
-| G-02-09 | 24–25 | "Therefore a man leaves his father and mother and cleaves to his wife, and they become one flesh"; both naked and not ashamed | NARR, LAW | S1E01 | NS |
+| G-02-01 | 1–3 | Heaven and earth completed; on the 7th day God ceased, blessed and sanctified the 7th day (the first Shabbat) | NARR | S1E01 | C |
+| G-02-02 | 4–6 | "These are the generations of the heavens and the earth"; no shrub yet, no rain, no man to till; a mist (*ed*) watered the ground | NARR | S1E01 | C |
+| G-02-03 | 7 | God forms man (*adam*) from dust of the ground (*adamah*), breathes the breath of life; man becomes a living soul | NARR | S1E01 | C |
+| G-02-04 | 8–9 | Garden planted in Eden, eastward; every tree pleasant and good for food; the Tree of Life in the midst; the Tree of Knowledge of Good and Evil | NARR | S1E01 | C |
+| G-02-05 | 10–14 | River out of Eden parts into four heads: **Pishon** (encircles Havilah: gold, bdellium, shoham stone); **Gihon** (encircles Cush); **Hiddekel** (Tigris, east of Assyria); **Perat** (Euphrates) **[U]** | NARR, ITIN | S1E01 | C |
+| G-02-06 | 15–17 | Man placed in the garden "to work it and to guard it"; first command: eat freely of every tree except the Tree of Knowledge, "on the day you eat of it you shall surely die" | NARR, LAW, DIAL | S1E01 | C |
+| G-02-07 | 18–20 | "It is not good for man to be alone; I will make him a helper corresponding to him (*ezer kenegdo*)"; animals and birds brought to Adam, who names every one; no helper found | NARR, DIAL | S1E01 | C |
+| G-02-08 | 21–23 | Deep sleep (*tardemah*); a rib or side (*tzela*) taken **[T]**; woman built and brought to the man: "This at last is bone of my bones and flesh of my flesh… she shall be called Woman (*ishah*), for from Man (*ish*) she was taken" | NARR, DIAL | S1E01 | C |
+| G-02-09 | 24–25 | "Therefore a man leaves his father and mother and cleaves to his wife, and they become one flesh"; both naked and not ashamed | NARR, LAW | S1E01 | C |
 
 ### Genesis 3 (1–24)
 | ID | Vv. | Content | Tags | Ep | St |
