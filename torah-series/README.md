@@ -6,7 +6,7 @@
 | 2. Character database (casting bible, aging system, chronology, profiles, complete roster) | COMPLETE | `phase2-character-database/` |
 | 3. Season structures and episode list (140 episodes, ~126 h; every item assigned) | COMPLETE | `phase3-seasons-and-episodes/` |
 | 4. Screenplay: Season 1, Episode 1 | COMPLETE (S1E01) | `screenplays/season-1-genesis/` |
-| 5. Screenplays: rest of Genesis | NEXT: S1E02 "East of Eden" (Gen 3:1–24) | `screenplays/season-1-genesis/` |
-| 6. Screenplays: Exodus → Deuteronomy | Not started | |
+| 5. Screenplays: rest of Genesis | IN PROGRESS | `screenplays/season-1-genesis/` |
+| 6. Screenplays: Exodus → Deuteronomy | Not started | `screenplays/` |
 
-Coverage tracker: 4,608 NOT STARTED · 0 IN PROGRESS · **18 COMPLETED** (S1E01).
+Coverage tracker: 4,599 NOT STARTED · 0 IN PROGRESS · **27 COMPLETED** (screenplays through S1E02).

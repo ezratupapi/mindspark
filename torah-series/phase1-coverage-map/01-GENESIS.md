@@ -34,15 +34,15 @@
 ### Genesis 3 (1–24)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-03-01 | 1–5 | The serpent, more cunning (*arum*) than every beast: "Did God really say…?"; the woman's reply (adds "nor touch it"); "You will not surely die… you will be like God, knowing good and evil" | DIAL | S1E02 | NS |
-| G-03-02 | 6–7 | She sees the tree is good for food, a delight to the eyes, desirable for wisdom; she eats and gives to her husband; their eyes are opened; they know they are naked; fig-leaf girdles | NARR | S1E02 | NS |
-| G-03-03 | 8–13 | The voice of God walking in the garden at the breeze of the day; they hide among the trees; "Where are you (*Ayekah*)?"; "I was afraid because I was naked"; "Who told you…?"; Adam: "The woman you gave me…"; woman: "The serpent beguiled me" | DIAL | S1E02 | NS |
-| G-03-04 | 14–15 | Curse on the serpent: on its belly, eating dust; enmity between its seed and the woman's; "he shall bruise your head, you shall bruise his heel" | CURSE, DIAL | S1E02 | NS |
-| G-03-05 | 16 | To the woman: pain in childbearing and conception; desire toward the husband; he shall rule over her | CURSE | S1E02 | NS |
-| G-03-06 | 17–19 | To Adam: ground cursed for his sake; toil all his days; thorns and thistles; "by the sweat of your brow"; "dust you are and to dust you shall return" | CURSE | S1E02 | NS |
-| G-03-07 | 20 | Adam names his wife **Chavah** (Eve), "mother of all living" | NARR | S1E02 | NS |
-| G-03-08 | 21 | God makes garments of skin and clothes them | NARR | S1E02 | NS |
-| G-03-09 | 22–24 | "Man has become like one of us… lest he take of the Tree of Life and live forever"; sent out to till the ground; driven out; **cherubim** and the **flaming, turning sword** placed east of Eden to guard the way to the Tree of Life | NARR, DIAL | S1E02 | NS |
+| G-03-01 | 1–5 | The serpent, more cunning (*arum*) than every beast: "Did God really say…?"; the woman's reply (adds "nor touch it"); "You will not surely die… you will be like God, knowing good and evil" | DIAL | S1E02 | C |
+| G-03-02 | 6–7 | She sees the tree is good for food, a delight to the eyes, desirable for wisdom; she eats and gives to her husband; their eyes are opened; they know they are naked; fig-leaf girdles | NARR | S1E02 | C |
+| G-03-03 | 8–13 | The voice of God walking in the garden at the breeze of the day; they hide among the trees; "Where are you (*Ayekah*)?"; "I was afraid because I was naked"; "Who told you…?"; Adam: "The woman you gave me…"; woman: "The serpent beguiled me" | DIAL | S1E02 | C |
+| G-03-04 | 14–15 | Curse on the serpent: on its belly, eating dust; enmity between its seed and the woman's; "he shall bruise your head, you shall bruise his heel" | CURSE, DIAL | S1E02 | C |
+| G-03-05 | 16 | To the woman: pain in childbearing and conception; desire toward the husband; he shall rule over her | CURSE | S1E02 | C |
+| G-03-06 | 17–19 | To Adam: ground cursed for his sake; toil all his days; thorns and thistles; "by the sweat of your brow"; "dust you are and to dust you shall return" | CURSE | S1E02 | C |
+| G-03-07 | 20 | Adam names his wife **Chavah** (Eve), "mother of all living" | NARR | S1E02 | C |
+| G-03-08 | 21 | God makes garments of skin and clothes them | NARR | S1E02 | C |
+| G-03-09 | 22–24 | "Man has become like one of us… lest he take of the Tree of Life and live forever"; sent out to till the ground; driven out; **cherubim** and the **flaming, turning sword** placed east of Eden to guard the way to the Tree of Life | NARR, DIAL | S1E02 | C |
 
 ### Genesis 4 (1–26)
 | ID | Vv. | Content | Tags | Ep | St |
