@@ -322,19 +322,19 @@
 ### Genesis 22 (1–24): the Akedah (Binding of Isaac)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-22-01 | 1–2 | "God tested Abraham": "Abraham!" "Here I am (*Hineni*)"; "Take your son, your only one, whom you love, Isaac; go to the land of **Moriah**; offer him there as a burnt offering on one of the mountains I will tell you" | DIAL | S1E15 | NS |
-| G-22-02 | 3 | Rises early; saddles his donkey; two young men and Isaac; splits the wood; sets out | NARR | S1E15 | NS |
-| G-22-03 | 4–5 | **Third day**: sees the place from afar; "Stay here with the donkey; the lad and I will go yonder, worship, and **return** to you" | DIAL | S1E15 | NS |
-| G-22-04 | 6 | Wood on Isaac; Abraham carries the fire and the knife; "they went both of them together" | NARR | S1E15 | NS |
-| G-22-05 | 7–8 | "My father!" "Here I am, my son"; "Here is the fire and the wood, but where is the lamb?"; "God will provide Himself the lamb, my son"; both of them together | DIAL | S1E15 | NS |
-| G-22-06 | 9–10 | At the place: altar built; wood arranged; Isaac **bound** and laid on the altar on the wood; hand stretched out; the **knife** taken **[S]** | NARR | S1E15 | NS |
-| G-22-07 | 11–12 | Angel from heaven: "Abraham, Abraham!" "Here I am"; "Do not lay your hand on the lad… now I know you fear God; you have not withheld your only son from Me" | DIAL | S1E15 | NS |
-| G-22-08 | 13 | Lifts his eyes: a **ram** caught in the thicket by its horns; offered instead of his son | NARR, OFFR | S1E15 | NS |
-| G-22-09 | 14 | Names the place **Adonai-yireh** ("the LORD will see"); "In the mount of the LORD it shall be seen" | NARR | S1E15 | NS |
-| G-22-10 | 15–18 | Angel calls a second time: "By Myself I have sworn… I will bless you, multiply your seed as the **stars of heaven** and **sand on the seashore**; your seed shall possess the **gate of its enemies**; in your seed all nations blessed, because you obeyed My voice" | DIAL, BLESS | S1E15 | NS |
-| G-22-11 | 19 | Abraham returns to the young men; they go to **Beersheba**; he dwells there **[T]** (Isaac's absence from this verse is discussed in midrash) | NARR | S1E15 | NS |
-| G-22-12 | 20–23 | News: **Milcah** has borne to **Nahor**: **Uz** (firstborn), **Buz**, **Kemuel** (father of Aram), **Chesed, Hazo, Pildash, Jidlaph, Bethuel**; Bethuel begets **Rebekah**; these eight to Nahor | GEN | S1E15 | NS |
-| G-22-13 | 24 | Nahor's concubine **Reumah** bears **Tebah, Gaham, Tahash, Maacah** | GEN | S1E15 | NS |
+| G-22-01 | 1–2 | "God tested Abraham": "Abraham!" "Here I am (*Hineni*)"; "Take your son, your only one, whom you love, Isaac; go to the land of **Moriah**; offer him there as a burnt offering on one of the mountains I will tell you" | DIAL | S1E15 | C |
+| G-22-02 | 3 | Rises early; saddles his donkey; two young men and Isaac; splits the wood; sets out | NARR | S1E15 | C |
+| G-22-03 | 4–5 | **Third day**: sees the place from afar; "Stay here with the donkey; the lad and I will go yonder, worship, and **return** to you" | DIAL | S1E15 | C |
+| G-22-04 | 6 | Wood on Isaac; Abraham carries the fire and the knife; "they went both of them together" | NARR | S1E15 | C |
+| G-22-05 | 7–8 | "My father!" "Here I am, my son"; "Here is the fire and the wood, but where is the lamb?"; "God will provide Himself the lamb, my son"; both of them together | DIAL | S1E15 | C |
+| G-22-06 | 9–10 | At the place: altar built; wood arranged; Isaac **bound** and laid on the altar on the wood; hand stretched out; the **knife** taken **[S]** | NARR | S1E15 | C |
+| G-22-07 | 11–12 | Angel from heaven: "Abraham, Abraham!" "Here I am"; "Do not lay your hand on the lad… now I know you fear God; you have not withheld your only son from Me" | DIAL | S1E15 | C |
+| G-22-08 | 13 | Lifts his eyes: a **ram** caught in the thicket by its horns; offered instead of his son | NARR, OFFR | S1E15 | C |
+| G-22-09 | 14 | Names the place **Adonai-yireh** ("the LORD will see"); "In the mount of the LORD it shall be seen" | NARR | S1E15 | C |
+| G-22-10 | 15–18 | Angel calls a second time: "By Myself I have sworn… I will bless you, multiply your seed as the **stars of heaven** and **sand on the seashore**; your seed shall possess the **gate of its enemies**; in your seed all nations blessed, because you obeyed My voice" | DIAL, BLESS | S1E15 | C |
+| G-22-11 | 19 | Abraham returns to the young men; they go to **Beersheba**; he dwells there **[T]** (Isaac's absence from this verse is discussed in midrash) | NARR | S1E15 | C |
+| G-22-12 | 20–23 | News: **Milcah** has borne to **Nahor**: **Uz** (firstborn), **Buz**, **Kemuel** (father of Aram), **Chesed, Hazo, Pildash, Jidlaph, Bethuel**; Bethuel begets **Rebekah**; these eight to Nahor | GEN | S1E15 | C |
+| G-22-13 | 24 | Nahor's concubine **Reumah** bears **Tebah, Gaham, Tahash, Maacah** | GEN | S1E15 | C |
 
 ## PARASHAT CHAYEI SARAH (23:1–25:18)
 
