@@ -341,32 +341,32 @@
 ### Genesis 23 (1–20): Death of Sarah, Purchase of Machpelah
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-23-01 | 1–2 | Sarah's life **127 years**; dies in **Kiriath-arba** (Hebron), Canaan; Abraham comes to eulogize and weep for her | DEATH | S1E16 | NS |
-| G-23-02 | 3–4 | Abraham rises from before his dead; to the **children of Heth**: "I am a stranger and a sojourner (*ger ve-toshav*) with you; give me a burial holding" | DIAL | S1E16 | NS |
-| G-23-03 | 5–6 | "Hear us, my lord: you are a **prince of God** among us; bury in the choicest of our graves" | DIAL | S1E16 | NS |
-| G-23-04 | 7–9 | Abraham bows to the people of the land; "Entreat for me **Ephron son of Zohar**: the **cave of Machpelah** at the end of his field, for full silver" | DIAL | S1E16 | NS |
-| G-23-05 | 10–11 | Ephron sits among the Hittites at the city gate: "No, my lord… the field I give you and the cave in it" | DIAL | S1E16 | NS |
-| G-23-06 | 12–13 | Abraham bows again: "I will give the price of the field; take it from me" | DIAL | S1E16 | NS |
-| G-23-07 | 14–15 | Ephron: "A land of **400 shekels of silver**, what is that between me and you?" | DIAL, MEAS | S1E16 | NS |
-| G-23-08 | 16 | Abraham weighs out 400 shekels, "current with the merchant" | NARR, MEAS | S1E16 | NS |
-| G-23-09 | 17–18 | The field of Ephron in Machpelah facing Mamre, the field, the cave and **every tree** within its borders, made sure to Abraham before all who enter the city gate | LAW, NARR | S1E16 | NS |
-| G-23-10 | 19–20 | Abraham buries Sarah in the cave of Machpelah before Mamre (Hebron); field and cave confirmed as a burial possession | DEATH | S1E16 | NS |
+| G-23-01 | 1–2 | Sarah's life **127 years**; dies in **Kiriath-arba** (Hebron), Canaan; Abraham comes to eulogize and weep for her | DEATH | S1E16 | C |
+| G-23-02 | 3–4 | Abraham rises from before his dead; to the **children of Heth**: "I am a stranger and a sojourner (*ger ve-toshav*) with you; give me a burial holding" | DIAL | S1E16 | C |
+| G-23-03 | 5–6 | "Hear us, my lord: you are a **prince of God** among us; bury in the choicest of our graves" | DIAL | S1E16 | C |
+| G-23-04 | 7–9 | Abraham bows to the people of the land; "Entreat for me **Ephron son of Zohar**: the **cave of Machpelah** at the end of his field, for full silver" | DIAL | S1E16 | C |
+| G-23-05 | 10–11 | Ephron sits among the Hittites at the city gate: "No, my lord… the field I give you and the cave in it" | DIAL | S1E16 | C |
+| G-23-06 | 12–13 | Abraham bows again: "I will give the price of the field; take it from me" | DIAL | S1E16 | C |
+| G-23-07 | 14–15 | Ephron: "A land of **400 shekels of silver**, what is that between me and you?" | DIAL, MEAS | S1E16 | C |
+| G-23-08 | 16 | Abraham weighs out 400 shekels, "current with the merchant" | NARR, MEAS | S1E16 | C |
+| G-23-09 | 17–18 | The field of Ephron in Machpelah facing Mamre, the field, the cave and **every tree** within its borders, made sure to Abraham before all who enter the city gate | LAW, NARR | S1E16 | C |
+| G-23-10 | 19–20 | Abraham buries Sarah in the cave of Machpelah before Mamre (Hebron); field and cave confirmed as a burial possession | DEATH | S1E16 | C |
 
 ### Genesis 24 (1–67): A Wife for Isaac
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-24-01 | 1 | Abraham old, advanced in days; the LORD blessed him in all (*ba-kol*) | NARR | S1E16 | NS |
-| G-24-02 | 2–4 | To his servant, the eldest of his house, ruling all he has **[T]** (Eliezer): "Put your hand under my thigh; swear by the LORD, God of heaven and earth, not to take a wife for my son from the Canaanites; go to my land and kindred" | DIAL | S1E16 | NS |
-| G-24-03 | 5–8 | "Perhaps the woman will not follow me… shall I bring your son back?"; "Beware, do not bring my son back there… He will send His angel before you… if she is unwilling you are clear of this oath" | DIAL | S1E16 | NS |
-| G-24-04 | 9 | The servant puts his hand under Abraham's thigh and swears | NARR | S1E16 | NS |
-| G-24-05 | 10 | **Ten camels**; all his master's goods in hand; goes to **Aram-naharaim**, to the **city of Nahor** | NARR, ITIN | S1E16 | NS |
-| G-24-06 | 11–14 | Camels kneel by the well at evening, when women go out to draw; prayer: "LORD, God of my master Abraham, make it happen before me today… the maiden to whom I say 'Lower your jar', and she says 'Drink, and I will water your camels too', she is the one You appointed" | DIAL | S1E16 | NS |
-| G-24-07 | 15–16 | Before he finishes speaking, **Rebekah** (daughter of Bethuel son of Milcah, wife of Nahor) comes out with her jar on her shoulder; very beautiful, a virgin; goes down to the spring, fills, comes up | NARR | S1E16 | NS |
-| G-24-08 | 17–20 | "Let me sip a little water"; "Drink, my lord"; quickly lowers the jar; "I will draw for your camels too, until they finish drinking"; empties the jar into the trough; runs again and again | DIAL | S1E16 | NS |
-| G-24-09 | 21 | The man gazes at her in silence, to know whether the LORD has prospered his way | NARR | S1E16 | NS |
-| G-24-10 | 22 | A gold nose-ring of **half a shekel** (*beka*) and two bracelets of **ten shekels** of gold **[T]** (half-shekel / two tablets symbolism) | NARR, MEAS | S1E16 | NS |
-| G-24-11 | 23–25 | "Whose daughter are you? Is there room in your father's house to lodge?"; "Daughter of Bethuel, son of Milcah, whom she bore to Nahor; we have straw and fodder enough, and room to lodge" | DIAL | S1E16 | NS |
-| G-24-12 | 26–27 | The man bows and worships: "Blessed be the LORD… who has not forsaken His kindness and truth toward my master… led me to the house of my master's brothers" | DIAL | S1E16 | NS |
+| G-24-01 | 1 | Abraham old, advanced in days; the LORD blessed him in all (*ba-kol*) | NARR | S1E16 | C |
+| G-24-02 | 2–4 | To his servant, the eldest of his house, ruling all he has **[T]** (Eliezer): "Put your hand under my thigh; swear by the LORD, God of heaven and earth, not to take a wife for my son from the Canaanites; go to my land and kindred" | DIAL | S1E16 | C |
+| G-24-03 | 5–8 | "Perhaps the woman will not follow me… shall I bring your son back?"; "Beware, do not bring my son back there… He will send His angel before you… if she is unwilling you are clear of this oath" | DIAL | S1E16 | C |
+| G-24-04 | 9 | The servant puts his hand under Abraham's thigh and swears | NARR | S1E16 | C |
+| G-24-05 | 10 | **Ten camels**; all his master's goods in hand; goes to **Aram-naharaim**, to the **city of Nahor** | NARR, ITIN | S1E16 | C |
+| G-24-06 | 11–14 | Camels kneel by the well at evening, when women go out to draw; prayer: "LORD, God of my master Abraham, make it happen before me today… the maiden to whom I say 'Lower your jar', and she says 'Drink, and I will water your camels too', she is the one You appointed" | DIAL | S1E16 | C |
+| G-24-07 | 15–16 | Before he finishes speaking, **Rebekah** (daughter of Bethuel son of Milcah, wife of Nahor) comes out with her jar on her shoulder; very beautiful, a virgin; goes down to the spring, fills, comes up | NARR | S1E16 | C |
+| G-24-08 | 17–20 | "Let me sip a little water"; "Drink, my lord"; quickly lowers the jar; "I will draw for your camels too, until they finish drinking"; empties the jar into the trough; runs again and again | DIAL | S1E16 | C |
+| G-24-09 | 21 | The man gazes at her in silence, to know whether the LORD has prospered his way | NARR | S1E16 | C |
+| G-24-10 | 22 | A gold nose-ring of **half a shekel** (*beka*) and two bracelets of **ten shekels** of gold **[T]** (half-shekel / two tablets symbolism) | NARR, MEAS | S1E16 | C |
+| G-24-11 | 23–25 | "Whose daughter are you? Is there room in your father's house to lodge?"; "Daughter of Bethuel, son of Milcah, whom she bore to Nahor; we have straw and fodder enough, and room to lodge" | DIAL | S1E16 | C |
+| G-24-12 | 26–27 | The man bows and worships: "Blessed be the LORD… who has not forsaken His kindness and truth toward my master… led me to the house of my master's brothers" | DIAL | S1E16 | C |
 | G-24-13 | 28–31 | The maiden runs and tells her **mother's household**; **Laban**, her brother, runs out to the man at the spring, having seen the ring and bracelets and heard her words: "Come in, blessed of the LORD; why stand outside? I have prepared the house and a place for the camels" | DIAL | S1E17 | NS |
 | G-24-14 | 32–33 | Camels ungirded; straw and fodder; water to wash his feet and his men's feet; food set before him: "I will not eat until I have told my errand"; "Speak" | DIAL | S1E17 | NS |
 | G-24-15 | 34–49 | The servant's full retelling: Abraham's wealth and blessing; Sarah bore a son in old age; the oath; the prayer at the well; Rebekah's words and deeds; the ring and bracelets; "Now if you will deal kindly and truly with my master, tell me; if not, tell me, that I may turn right or left" | DIAL | S1E17 | NS |
