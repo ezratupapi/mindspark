@@ -1,0 +1,12 @@
+# THE TORAH: THE COMPLETE EPIC SERIES (Production Bible)
+
+| Phase | Status | Folder |
+|---|---|---|
+| 1. Complete coverage map (187 chapters, 4,626 line items) | COMPLETE | `phase1-coverage-map/` |
+| 2. Character database (casting bible, aging system, chronology, profiles, complete roster) | COMPLETE | `phase2-character-database/` |
+| 3. Season structures and episode list (assigning every coverage item to an episode) | NEXT | `phase3-seasons-and-episodes/` |
+| 4. Screenplay: Season 1, Episode 1 | Not started | |
+| 5. Screenplays: rest of Genesis | Not started | |
+| 6. Screenplays: Exodus → Deuteronomy | Not started | |
+
+Coverage tracker: 4,626 items NOT STARTED · 0 IN PROGRESS · 0 COMPLETED.
