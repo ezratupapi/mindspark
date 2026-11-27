@@ -4,8 +4,8 @@
 |---|---|---|
 | 1. Complete coverage map (187 chapters, 4,626 line items) | COMPLETE | `phase1-coverage-map/` |
 | 2. Character database (casting bible, aging system, chronology, profiles, complete roster) | COMPLETE | `phase2-character-database/` |
-| 3. Season structures and episode list (assigning every coverage item to an episode) | NEXT | `phase3-seasons-and-episodes/` |
-| 4. Screenplay: Season 1, Episode 1 | Not started | |
+| 3. Season structures and episode list (140 episodes, ~126 h; every item assigned) | COMPLETE | `phase3-seasons-and-episodes/` |
+| 4. Screenplay: Season 1, Episode 1 | NEXT | `screenplays/` |
 | 5. Screenplays: rest of Genesis | Not started | |
 | 6. Screenplays: Exodus → Deuteronomy | Not started | |
 

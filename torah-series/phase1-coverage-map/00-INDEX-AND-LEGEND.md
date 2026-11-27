@@ -80,4 +80,4 @@ Each item's **Ep** column reads `TBD` until Phase 3 assigns it to an episode.
 | Deuteronomy | 957 | 957 | 0 | 0 |
 | **Total** | **4,626** | **4,626** | **0** | **0** |
 
-**Production position:** Phase 1 (Coverage Map) is COMPLETE. The next step is Phase 2 (Character Database).
+**Production position:** Phases 1–3 are COMPLETE. Every item now carries its episode code in the Ep column. Next: Phase 4, the S1E01 screenplay.
