@@ -240,35 +240,35 @@
 ### Genesis 17 (1–27): the Covenant of Circumcision
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-17-01 | 1–2 | Abram **99**; the LORD appears: "I am **El Shaddai**; walk before Me and be wholehearted"; covenant, great multiplication | DIAL | S1E11 | NS |
-| G-17-02 | 3–6 | Abram falls on his face; "You shall be father of a multitude of nations; no longer Abram but **Abraham**"; kings will come from you | DIAL | S1E11 | NS |
-| G-17-03 | 7–8 | Everlasting covenant: to be God to you and your seed; all the land of Canaan, an everlasting possession | DIAL | S1E11 | NS |
-| G-17-04 | 9–11 | Law of **circumcision** (*brit milah*): every male circumcised; flesh of the foreskin; sign of the covenant | LAW | S1E11 | NS |
-| G-17-05 | 12–13 | At **8 days old**; house-born and purchased with money, even from foreigners; "My covenant in your flesh, an everlasting covenant" | LAW | S1E11 | NS |
-| G-17-06 | 14 | Uncircumcised male cut off (*karet*) from his people; broke My covenant | LAW | S1E11 | NS |
-| G-17-07 | 15–16 | "Sarai your wife: not Sarai but **Sarah**"; blessed; a son from her; mother of nations; kings of peoples from her | DIAL, BLESS | S1E11 | NS |
-| G-17-08 | 17–18 | Abraham falls on his face and laughs: "Shall a child be born to a man of 100? Shall Sarah, who is 90, bear?"; "O that Ishmael might live before You!" | DIAL | S1E11 | NS |
-| G-17-09 | 19–21 | "Sarah shall bear a son; call him **Isaac** (*Yitzchak*)"; covenant with Isaac; Ishmael blessed, fruitful, **12 princes**, great nation; Isaac "at this set time next year" | DIAL, PROPH | S1E11 | NS |
-| G-17-10 | 22 | God finishes speaking and goes up from Abraham | NARR | S1E11 | NS |
-| G-17-11 | 23–27 | That very day Abraham circumcises Ishmael and every male of his house; Abraham **99**, Ishmael **13**; all the men, house-born and purchased | NARR | S1E11 | NS |
+| G-17-01 | 1–2 | Abram **99**; the LORD appears: "I am **El Shaddai**; walk before Me and be wholehearted"; covenant, great multiplication | DIAL | S1E11 | C |
+| G-17-02 | 3–6 | Abram falls on his face; "You shall be father of a multitude of nations; no longer Abram but **Abraham**"; kings will come from you | DIAL | S1E11 | C |
+| G-17-03 | 7–8 | Everlasting covenant: to be God to you and your seed; all the land of Canaan, an everlasting possession | DIAL | S1E11 | C |
+| G-17-04 | 9–11 | Law of **circumcision** (*brit milah*): every male circumcised; flesh of the foreskin; sign of the covenant | LAW | S1E11 | C |
+| G-17-05 | 12–13 | At **8 days old**; house-born and purchased with money, even from foreigners; "My covenant in your flesh, an everlasting covenant" | LAW | S1E11 | C |
+| G-17-06 | 14 | Uncircumcised male cut off (*karet*) from his people; broke My covenant | LAW | S1E11 | C |
+| G-17-07 | 15–16 | "Sarai your wife: not Sarai but **Sarah**"; blessed; a son from her; mother of nations; kings of peoples from her | DIAL, BLESS | S1E11 | C |
+| G-17-08 | 17–18 | Abraham falls on his face and laughs: "Shall a child be born to a man of 100? Shall Sarah, who is 90, bear?"; "O that Ishmael might live before You!" | DIAL | S1E11 | C |
+| G-17-09 | 19–21 | "Sarah shall bear a son; call him **Isaac** (*Yitzchak*)"; covenant with Isaac; Ishmael blessed, fruitful, **12 princes**, great nation; Isaac "at this set time next year" | DIAL, PROPH | S1E11 | C |
+| G-17-10 | 22 | God finishes speaking and goes up from Abraham | NARR | S1E11 | C |
+| G-17-11 | 23–27 | That very day Abraham circumcises Ishmael and every male of his house; Abraham **99**, Ishmael **13**; all the men, house-born and purchased | NARR | S1E11 | C |
 
 ## PARASHAT VAYERA (18:1–22:24)
 
 ### Genesis 18 (1–33)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-18-01 | 1–2 | The LORD appears at the terebinths of Mamre; Abraham at the tent door in the heat of the day **[T]** (3rd day after circumcision); lifts his eyes: **three men**; runs to meet them, bows | NARR | S1E12 | NS |
-| G-18-02 | 3–5 | "My lord, if I have found favor, do not pass by; let a little water be brought, wash your feet, recline under the tree; a morsel of bread" | DIAL | S1E12 | NS |
-| G-18-03 | 6–8 | Hastens to Sarah: "Three *se'ahs* of fine meal, knead, make cakes"; runs to the herd, a tender good calf; the young man prepares it; curds, milk and the calf set before them; he stands by them under the tree; they eat | NARR, DIAL, MEAS | S1E12 | NS |
-| G-18-04 | 9–10 | "Where is Sarah your wife?" "In the tent"; "I will surely return at this season and Sarah will have a son"; Sarah listening at the tent door behind him | DIAL | S1E12 | NS |
-| G-18-05 | 11–12 | Both old, advanced in days; Sarah past the way of women; she laughs within herself: "After I am worn, shall I have pleasure, my lord being old?" | NARR, DIAL | S1E12 | NS |
-| G-18-06 | 13–15 | "Why did Sarah laugh…? Is anything too wondrous for the LORD?"; Sarah denies: "I did not laugh," for she was afraid; "No, you did laugh" **[T]** (God alters her words for peace) | DIAL | S1E12 | NS |
-| G-18-07 | 16 | The men rise and look toward Sodom; Abraham walks with them to send them off | NARR | S1E12 | NS |
-| G-18-08 | 17–19 | "Shall I hide from Abraham what I am doing?… I have known him, that he will command his children… to do righteousness and justice" | DIAL | S1E12 | NS |
-| G-18-09 | 20–21 | "The outcry of Sodom and Gomorrah is great, their sin very grievous; I will go down and see" | DIAL | S1E12 | NS |
-| G-18-10 | 22–25 | The men turn toward Sodom; Abraham still stands before the LORD; draws near: "Will You sweep away the righteous with the wicked?… Shall not the Judge of all the earth do justly?" | DIAL | S1E12 | NS |
-| G-18-11 | 26–32 | The bargaining: **50**, "I am but dust and ashes", **45**, **40**, **30**, **20**, **10**: "I will not destroy for the sake of ten" | DIAL | S1E12 | NS |
-| G-18-12 | 33 | The LORD departs; Abraham returns to his place | NARR | S1E12 | NS |
+| G-18-01 | 1–2 | The LORD appears at the terebinths of Mamre; Abraham at the tent door in the heat of the day **[T]** (3rd day after circumcision); lifts his eyes: **three men**; runs to meet them, bows | NARR | S1E12 | C |
+| G-18-02 | 3–5 | "My lord, if I have found favor, do not pass by; let a little water be brought, wash your feet, recline under the tree; a morsel of bread" | DIAL | S1E12 | C |
+| G-18-03 | 6–8 | Hastens to Sarah: "Three *se'ahs* of fine meal, knead, make cakes"; runs to the herd, a tender good calf; the young man prepares it; curds, milk and the calf set before them; he stands by them under the tree; they eat | NARR, DIAL, MEAS | S1E12 | C |
+| G-18-04 | 9–10 | "Where is Sarah your wife?" "In the tent"; "I will surely return at this season and Sarah will have a son"; Sarah listening at the tent door behind him | DIAL | S1E12 | C |
+| G-18-05 | 11–12 | Both old, advanced in days; Sarah past the way of women; she laughs within herself: "After I am worn, shall I have pleasure, my lord being old?" | NARR, DIAL | S1E12 | C |
+| G-18-06 | 13–15 | "Why did Sarah laugh…? Is anything too wondrous for the LORD?"; Sarah denies: "I did not laugh," for she was afraid; "No, you did laugh" **[T]** (God alters her words for peace) | DIAL | S1E12 | C |
+| G-18-07 | 16 | The men rise and look toward Sodom; Abraham walks with them to send them off | NARR | S1E12 | C |
+| G-18-08 | 17–19 | "Shall I hide from Abraham what I am doing?… I have known him, that he will command his children… to do righteousness and justice" | DIAL | S1E12 | C |
+| G-18-09 | 20–21 | "The outcry of Sodom and Gomorrah is great, their sin very grievous; I will go down and see" | DIAL | S1E12 | C |
+| G-18-10 | 22–25 | The men turn toward Sodom; Abraham still stands before the LORD; draws near: "Will You sweep away the righteous with the wicked?… Shall not the Judge of all the earth do justly?" | DIAL | S1E12 | C |
+| G-18-11 | 26–32 | The bargaining: **50**, "I am but dust and ashes", **45**, **40**, **30**, **20**, **10**: "I will not destroy for the sake of ten" | DIAL | S1E12 | C |
+| G-18-12 | 33 | The LORD departs; Abraham returns to his place | NARR | S1E12 | C |
 
 ### Genesis 19 (1–38): Sodom
 | ID | Vv. | Content | Tags | Ep | St |
