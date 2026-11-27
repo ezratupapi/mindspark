@@ -367,18 +367,18 @@
 | G-24-10 | 22 | A gold nose-ring of **half a shekel** (*beka*) and two bracelets of **ten shekels** of gold **[T]** (half-shekel / two tablets symbolism) | NARR, MEAS | S1E16 | C |
 | G-24-11 | 23–25 | "Whose daughter are you? Is there room in your father's house to lodge?"; "Daughter of Bethuel, son of Milcah, whom she bore to Nahor; we have straw and fodder enough, and room to lodge" | DIAL | S1E16 | C |
 | G-24-12 | 26–27 | The man bows and worships: "Blessed be the LORD… who has not forsaken His kindness and truth toward my master… led me to the house of my master's brothers" | DIAL | S1E16 | C |
-| G-24-13 | 28–31 | The maiden runs and tells her **mother's household**; **Laban**, her brother, runs out to the man at the spring, having seen the ring and bracelets and heard her words: "Come in, blessed of the LORD; why stand outside? I have prepared the house and a place for the camels" | DIAL | S1E17 | NS |
-| G-24-14 | 32–33 | Camels ungirded; straw and fodder; water to wash his feet and his men's feet; food set before him: "I will not eat until I have told my errand"; "Speak" | DIAL | S1E17 | NS |
-| G-24-15 | 34–49 | The servant's full retelling: Abraham's wealth and blessing; Sarah bore a son in old age; the oath; the prayer at the well; Rebekah's words and deeds; the ring and bracelets; "Now if you will deal kindly and truly with my master, tell me; if not, tell me, that I may turn right or left" | DIAL | S1E17 | NS |
-| G-24-16 | 50–51 | Laban and Bethuel: "The matter comes from the LORD; we cannot speak to you bad or good; here is Rebekah, take her and go" | DIAL | S1E17 | NS |
-| G-24-17 | 52–54 | The servant bows to the earth; brings out silver and gold jewels and garments for Rebekah; precious things (*migdanot*) for her brother and mother; they eat, drink and lodge; morning: "Send me to my master" | NARR, DIAL | S1E17 | NS |
-| G-24-18 | 55–58 | Brother and mother: "Let the maiden stay with us some days, **or ten**"; "Do not delay me"; "Let us call the maiden and ask her"; "Will you go with this man?" "**I will go** (*Elech*)" | DIAL | S1E17 | NS |
-| G-24-19 | 59–60 | They send Rebekah, her **nurse** (named in 35:8 as Deborah), the servant and his men; blessing: "Our sister, may you become **thousands of ten thousands**; may your seed possess the gate of those who hate them" | BLESS, DIAL | S1E17 | NS |
-| G-24-20 | 61 | Rebekah and her maidens ride on the camels; follow the man | NARR | S1E17 | NS |
-| G-24-21 | 62–63 | Isaac comes from **Beer-lahai-roi**, dwelling in the Negev; goes out to meditate (*la-suach* **[T]**: the Minchah prayer) in the field toward evening; lifts his eyes: camels coming | NARR | S1E17 | NS |
-| G-24-22 | 64–65 | Rebekah sees Isaac; alights (*vatipol*) from the camel; "Who is that man walking in the field toward us?" "It is my master"; she takes her **veil** and covers herself | DIAL | S1E17 | NS |
-| G-24-23 | 66 | The servant tells Isaac all he has done | NARR | S1E17 | NS |
-| G-24-24 | 67 | Isaac brings her into the tent of **Sarah his mother**; takes Rebekah; she becomes his wife; he loves her; comforted after his mother | NARR | S1E17 | NS |
+| G-24-13 | 28–31 | The maiden runs and tells her **mother's household**; **Laban**, her brother, runs out to the man at the spring, having seen the ring and bracelets and heard her words: "Come in, blessed of the LORD; why stand outside? I have prepared the house and a place for the camels" | DIAL | S1E17 | C |
+| G-24-14 | 32–33 | Camels ungirded; straw and fodder; water to wash his feet and his men's feet; food set before him: "I will not eat until I have told my errand"; "Speak" | DIAL | S1E17 | C |
+| G-24-15 | 34–49 | The servant's full retelling: Abraham's wealth and blessing; Sarah bore a son in old age; the oath; the prayer at the well; Rebekah's words and deeds; the ring and bracelets; "Now if you will deal kindly and truly with my master, tell me; if not, tell me, that I may turn right or left" | DIAL | S1E17 | C |
+| G-24-16 | 50–51 | Laban and Bethuel: "The matter comes from the LORD; we cannot speak to you bad or good; here is Rebekah, take her and go" | DIAL | S1E17 | C |
+| G-24-17 | 52–54 | The servant bows to the earth; brings out silver and gold jewels and garments for Rebekah; precious things (*migdanot*) for her brother and mother; they eat, drink and lodge; morning: "Send me to my master" | NARR, DIAL | S1E17 | C |
+| G-24-18 | 55–58 | Brother and mother: "Let the maiden stay with us some days, **or ten**"; "Do not delay me"; "Let us call the maiden and ask her"; "Will you go with this man?" "**I will go** (*Elech*)" | DIAL | S1E17 | C |
+| G-24-19 | 59–60 | They send Rebekah, her **nurse** (named in 35:8 as Deborah), the servant and his men; blessing: "Our sister, may you become **thousands of ten thousands**; may your seed possess the gate of those who hate them" | BLESS, DIAL | S1E17 | C |
+| G-24-20 | 61 | Rebekah and her maidens ride on the camels; follow the man | NARR | S1E17 | C |
+| G-24-21 | 62–63 | Isaac comes from **Beer-lahai-roi**, dwelling in the Negev; goes out to meditate (*la-suach* **[T]**: the Minchah prayer) in the field toward evening; lifts his eyes: camels coming | NARR | S1E17 | C |
+| G-24-22 | 64–65 | Rebekah sees Isaac; alights (*vatipol*) from the camel; "Who is that man walking in the field toward us?" "It is my master"; she takes her **veil** and covers herself | DIAL | S1E17 | C |
+| G-24-23 | 66 | The servant tells Isaac all he has done | NARR | S1E17 | C |
+| G-24-24 | 67 | Isaac brings her into the tent of **Sarah his mother**; takes Rebekah; she becomes his wife; he loves her; comforted after his mother | NARR | S1E17 | C |
 
 ### Genesis 25:1–18
 | ID | Vv. | Content | Tags | Ep | St |
