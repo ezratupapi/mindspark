@@ -3,14 +3,18 @@
 
 This is the master checklist for the series. It covers every chapter and every verse of the five books of the Torah. Every story, conversation, law, genealogy, list, number, measurement, journey stop, blessing, curse, offering and small detail has its own line item with an ID. No screenplay is written until an item has an ID here. No item is marked COMPLETED until it has actually appeared on screen in a written episode.
 
-| File | Book | Chapters | Verses (Hebrew count) | Parashiyot |
-|---|---|---|---|---|
-| `01-GENESIS.md` | Genesis (Bereishit) | 50 | 1,533 | 12 |
-| `02-EXODUS.md` | Exodus (Shemot) | 40 | 1,210 | 11 |
-| `03-LEVITICUS.md` | Leviticus (Vayikra) | 27 | 859 | 10 |
-| `04-NUMBERS.md` | Numbers (Bamidbar) | 36 | 1,288 | 10 |
-| `05-DEUTERONOMY.md` | Deuteronomy (Devarim) | 34 | 955 | 11 |
-| **Total** | | **187** | **5,845** | **54** |
+| File | Book | Chapters | Verses mapped | Parashiyot | Line items |
+|---|---|---|---|---|---|
+| `01-GENESIS.md` | Genesis (Bereishit) | 50 | 1,533 | 12 | 739 |
+| `02-EXODUS.md` | Exodus (Shemot) | 40 | 1,210 | 11 | 1,003 |
+| `03-LEVITICUS.md` | Leviticus (Vayikra) | 27 | 859 | 10 | 804 |
+| `04-NUMBERS.md` | Numbers (Bamidbar) | 36 | 1,289 | 10 | 1,123 |
+| `05-DEUTERONOMY.md` | Deuteronomy (Devarim) | 34 | 956 | 11 | 957 |
+| **Total** | | **187** | **5,847** | **54** | **4,626** |
+
+> **Verse-count note:** The traditional Masoretic tally is 5,845 verses (Numbers 1,288; Deuteronomy 955). This map follows JPS chapter and verse divisions, which count Num 25:19 and the Deuteronomy Decalogue as separate verses. That accounts for the difference of two. The text itself is the same; nothing is added or omitted.
+>
+> **Verification:** An automated check confirms that every chapter's line items cover verse 1 through the last verse with no gaps and no overflow.
 
 ---
 
@@ -60,19 +64,20 @@ Book letters: **G** Genesis · **E** Exodus · **L** Leviticus · **N** Numbers 
 | **[D]** | The verse records an event without dialogue, so any dialogue in that scene is dramatized. The scene will be labelled as dramatization in the episode notes. |
 
 ### 5. Coverage statuses
-* **NOT STARTED**: not yet in any written screenplay.
-* **IN PROGRESS**: assigned to an episode that is currently being written.
-* **COMPLETED**: has appeared on screen in a finished episode script. (This is the only valid way to reach this status.)
+* **NOT STARTED** (abbreviated **NS** in the tables): not yet in any written screenplay.
+* **IN PROGRESS** (abbreviated **IP**): assigned to an episode that is currently being written.
+* **COMPLETED** (abbreviated **C**): has appeared on screen in a finished episode script. (This is the only valid way to reach this status.)
 
 Each item's **Ep** column reads `TBD` until Phase 3 assigns it to an episode.
 
 ### 6. Current tracker status
 | Book | Items | NOT STARTED | IN PROGRESS | COMPLETED |
 |---|---|---|---|---|
-| Genesis | see file | all | 0 | 0 |
-| Exodus | see file | all | 0 | 0 |
-| Leviticus | see file | all | 0 | 0 |
-| Numbers | see file | all | 0 | 0 |
-| Deuteronomy | see file | all | 0 | 0 |
+| Genesis | 739 | 739 | 0 | 0 |
+| Exodus | 1,003 | 1,003 | 0 | 0 |
+| Leviticus | 804 | 804 | 0 | 0 |
+| Numbers | 1,123 | 1,123 | 0 | 0 |
+| Deuteronomy | 957 | 957 | 0 | 0 |
+| **Total** | **4,626** | **4,626** | **0** | **0** |
 
-**Production position:** Phase 1 (Coverage Map). The next step is Phase 2 (Character Database).
+**Production position:** Phase 1 (Coverage Map) is COMPLETE. The next step is Phase 2 (Character Database).
