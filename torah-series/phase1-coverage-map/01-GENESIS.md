@@ -292,32 +292,32 @@
 ### Genesis 20 (1–18): Abimelech of Gerar
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-20-01 | 1–2 | Abraham journeys to the Negev, between **Kadesh and Shur**; sojourns in **Gerar**; "She is my sister"; **Abimelech** king of Gerar takes Sarah | NARR, ITIN | S1E14 | NS |
-| G-20-02 | 3–7 | God in a dream of the night: "You are a dead man because of the woman; she is married"; Abimelech had not come near her: "Lord, will You slay a righteous nation? With integrity of heart and innocence of hands I did this"; "I kept you from sinning; I did not let you touch her; return her, for he is a **prophet**; he will pray for you" | DIAL, PROPH | S1E14 | NS |
-| G-20-03 | 8 | Abimelech rises early, tells his servants; they are very afraid | NARR | S1E14 | NS |
-| G-20-04 | 9–10 | "What have you done to us? How have I sinned… deeds that ought not be done… What did you see?" | DIAL | S1E14 | NS |
-| G-20-05 | 11–13 | "I thought, 'Surely there is no fear of God in this place'; she is indeed my sister, daughter of my father but not my mother; when God caused me to wander from my father's house…" | DIAL | S1E14 | NS |
-| G-20-06 | 14–16 | Abimelech gives sheep, oxen, servants; restores Sarah; "My land is before you, dwell where you please"; to Sarah: "I have given your brother **1,000 pieces of silver**; it is a covering of the eyes for you… you are vindicated" | DIAL, MEAS | S1E14 | NS |
-| G-20-07 | 17–18 | Abraham prays; God heals Abimelech, his wife and maidservants and they bear; the LORD had closed every womb of the house because of Sarah | NARR | S1E14 | NS |
+| G-20-01 | 1–2 | Abraham journeys to the Negev, between **Kadesh and Shur**; sojourns in **Gerar**; "She is my sister"; **Abimelech** king of Gerar takes Sarah | NARR, ITIN | S1E14 | C |
+| G-20-02 | 3–7 | God in a dream of the night: "You are a dead man because of the woman; she is married"; Abimelech had not come near her: "Lord, will You slay a righteous nation? With integrity of heart and innocence of hands I did this"; "I kept you from sinning; I did not let you touch her; return her, for he is a **prophet**; he will pray for you" | DIAL, PROPH | S1E14 | C |
+| G-20-03 | 8 | Abimelech rises early, tells his servants; they are very afraid | NARR | S1E14 | C |
+| G-20-04 | 9–10 | "What have you done to us? How have I sinned… deeds that ought not be done… What did you see?" | DIAL | S1E14 | C |
+| G-20-05 | 11–13 | "I thought, 'Surely there is no fear of God in this place'; she is indeed my sister, daughter of my father but not my mother; when God caused me to wander from my father's house…" | DIAL | S1E14 | C |
+| G-20-06 | 14–16 | Abimelech gives sheep, oxen, servants; restores Sarah; "My land is before you, dwell where you please"; to Sarah: "I have given your brother **1,000 pieces of silver**; it is a covering of the eyes for you… you are vindicated" | DIAL, MEAS | S1E14 | C |
+| G-20-07 | 17–18 | Abraham prays; God heals Abimelech, his wife and maidservants and they bear; the LORD had closed every womb of the house because of Sarah | NARR | S1E14 | C |
 
 ### Genesis 21 (1–34)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-21-01 | 1–2 | The LORD remembers Sarah as He said; she conceives and bears a son to Abraham in his old age at the set time | NARR | S1E14 | NS |
-| G-21-02 | 3–5 | Named **Isaac**; circumcised on the **8th day** as commanded; Abraham **100** | NARR, LAW | S1E14 | NS |
-| G-21-03 | 6–7 | Sarah: "God has made laughter for me; all who hear will laugh with me… Who would have said to Abraham that Sarah would nurse children?" | DIAL | S1E14 | NS |
-| G-21-04 | 8 | The child grows and is weaned; a great feast on the day of the weaning | NARR | S1E14 | NS |
-| G-21-05 | 9–10 | Sarah sees the son of Hagar the Egyptian "*metzachek*" (mocking/playing **[U][T]**); "Cast out this handmaid and her son; he shall not inherit with my son Isaac" | DIAL | S1E14 | NS |
-| G-21-06 | 11–13 | Very grievous to Abraham; God: "Whatever Sarah tells you, listen to her voice; in Isaac shall seed be called to you; the handmaid's son also I will make a nation" | DIAL | S1E14 | NS |
-| G-21-07 | 14 | Early morning: bread and a **skin of water** on Hagar's shoulder, with the child; she wanders in the **wilderness of Beersheba** | NARR | S1E14 | NS |
-| G-21-08 | 15–16 | Water spent; she casts the child under a shrub; sits opposite, **a bowshot away**: "Let me not see the death of the child"; lifts her voice and weeps | NARR, DIAL | S1E14 | NS |
-| G-21-09 | 17–19 | God hears the voice of the lad "where he is" **[T]**; angel calls from heaven: "What troubles you, Hagar? Fear not… lift up the lad… I will make him a great nation"; God opens her eyes; she sees a **well**, fills the skin, gives him drink | DIAL, NARR | S1E14 | NS |
-| G-21-10 | 20–21 | God is with the lad; he grows, dwells in the wilderness, becomes an **archer**; dwells in the wilderness of **Paran**; his mother takes him a wife from Egypt | NARR | S1E14 | NS |
-| G-21-11 | 22–24 | **Abimelech** and **Phicol**, his army captain: "God is with you in all you do; swear to me you will not deal falsely with me or my descendants"; Abraham: "I will swear" | DIAL | S1E14 | NS |
-| G-21-12 | 25–26 | Abraham reproves Abimelech about a **well** seized by Abimelech's servants; "I did not know… nor did you tell me" | DIAL | S1E14 | NS |
-| G-21-13 | 27–31 | Sheep and oxen given; covenant made; **seven ewe-lambs** set apart: "a witness that I dug this well"; place called **Beersheba** ("well of the oath / of seven") | NARR, DIAL | S1E14 | NS |
-| G-21-14 | 32 | Abimelech and Phicol return to the land of the **Philistines** | NARR | S1E14 | NS |
-| G-21-15 | 33–34 | Abraham plants a **tamarisk** (*eshel* **[T]**: an inn) in Beersheba; calls on the name of the LORD, **El Olam** (Everlasting God); sojourns many days in the land of the Philistines | NARR | S1E14 | NS |
+| G-21-01 | 1–2 | The LORD remembers Sarah as He said; she conceives and bears a son to Abraham in his old age at the set time | NARR | S1E14 | C |
+| G-21-02 | 3–5 | Named **Isaac**; circumcised on the **8th day** as commanded; Abraham **100** | NARR, LAW | S1E14 | C |
+| G-21-03 | 6–7 | Sarah: "God has made laughter for me; all who hear will laugh with me… Who would have said to Abraham that Sarah would nurse children?" | DIAL | S1E14 | C |
+| G-21-04 | 8 | The child grows and is weaned; a great feast on the day of the weaning | NARR | S1E14 | C |
+| G-21-05 | 9–10 | Sarah sees the son of Hagar the Egyptian "*metzachek*" (mocking/playing **[U][T]**); "Cast out this handmaid and her son; he shall not inherit with my son Isaac" | DIAL | S1E14 | C |
+| G-21-06 | 11–13 | Very grievous to Abraham; God: "Whatever Sarah tells you, listen to her voice; in Isaac shall seed be called to you; the handmaid's son also I will make a nation" | DIAL | S1E14 | C |
+| G-21-07 | 14 | Early morning: bread and a **skin of water** on Hagar's shoulder, with the child; she wanders in the **wilderness of Beersheba** | NARR | S1E14 | C |
+| G-21-08 | 15–16 | Water spent; she casts the child under a shrub; sits opposite, **a bowshot away**: "Let me not see the death of the child"; lifts her voice and weeps | NARR, DIAL | S1E14 | C |
+| G-21-09 | 17–19 | God hears the voice of the lad "where he is" **[T]**; angel calls from heaven: "What troubles you, Hagar? Fear not… lift up the lad… I will make him a great nation"; God opens her eyes; she sees a **well**, fills the skin, gives him drink | DIAL, NARR | S1E14 | C |
+| G-21-10 | 20–21 | God is with the lad; he grows, dwells in the wilderness, becomes an **archer**; dwells in the wilderness of **Paran**; his mother takes him a wife from Egypt | NARR | S1E14 | C |
+| G-21-11 | 22–24 | **Abimelech** and **Phicol**, his army captain: "God is with you in all you do; swear to me you will not deal falsely with me or my descendants"; Abraham: "I will swear" | DIAL | S1E14 | C |
+| G-21-12 | 25–26 | Abraham reproves Abimelech about a **well** seized by Abimelech's servants; "I did not know… nor did you tell me" | DIAL | S1E14 | C |
+| G-21-13 | 27–31 | Sheep and oxen given; covenant made; **seven ewe-lambs** set apart: "a witness that I dug this well"; place called **Beersheba** ("well of the oath / of seven") | NARR, DIAL | S1E14 | C |
+| G-21-14 | 32 | Abimelech and Phicol return to the land of the **Philistines** | NARR | S1E14 | C |
+| G-21-15 | 33–34 | Abraham plants a **tamarisk** (*eshel* **[T]**: an inn) in Beersheba; calls on the name of the LORD, **El Olam** (Everlasting God); sojourns many days in the land of the Philistines | NARR | S1E14 | C |
 
 ### Genesis 22 (1–24): the Akedah (Binding of Isaac)
 | ID | Vv. | Content | Tags | Ep | St |
