@@ -383,32 +383,32 @@
 ### Genesis 25:1–18
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-25-01 | 1–2 | Abraham takes another wife, **Keturah** **[T]** (identified with Hagar); she bears **Zimran, Jokshan, Medan, Midian, Ishbak, Shuah** | GEN | S1E18 | NS |
-| G-25-02 | 3 | **Jokshan**: Sheba, Dedan. **Dedan**: Asshurim, Letushim, Leummim | GEN | S1E18 | NS |
-| G-25-03 | 4 | **Midian**: Ephah, Epher, Hanoch, Abida, Eldaah; all children of Keturah | GEN | S1E18 | NS |
-| G-25-04 | 5–6 | Abraham gives **all he has to Isaac**; to the concubines' sons gives **gifts** and sends them away eastward while he is still alive | NARR | S1E18 | NS |
-| G-25-05 | 7–8 | Abraham's life **175 years**; breathes his last in a good old age, old and satisfied; gathered to his people | DEATH | S1E18 | NS |
-| G-25-06 | 9–10 | **Isaac and Ishmael** his sons bury him in the cave of Machpelah, field of Ephron son of Zohar the Hittite before Mamre; there Abraham and Sarah | DEATH | S1E18 | NS |
-| G-25-07 | 11 | After Abraham's death God blesses Isaac; Isaac dwells by Beer-lahai-roi | NARR | S1E18 | NS |
-| G-25-08 | 12–15 | Generations of **Ishmael**: **Nebaioth** (firstborn), **Kedar, Adbeel, Mibsam, Mishma, Dumah, Massa, Hadad, Tema, Jetur, Naphish, Kedemah** | GEN | S1E18 | NS |
-| G-25-09 | 16 | These are Ishmael's sons by villages and encampments: **12 princes** by their nations | GEN | S1E18 | NS |
-| G-25-10 | 17 | Ishmael's life **137 years**; breathes his last, gathered to his people | DEATH | S1E18 | NS |
-| G-25-11 | 18 | They dwell from **Havilah to Shur**, before Egypt toward Assyria; "he fell (settled) before all his brothers" | ITIN | S1E18 | NS |
+| G-25-01 | 1–2 | Abraham takes another wife, **Keturah** **[T]** (identified with Hagar); she bears **Zimran, Jokshan, Medan, Midian, Ishbak, Shuah** | GEN | S1E18 | C |
+| G-25-02 | 3 | **Jokshan**: Sheba, Dedan. **Dedan**: Asshurim, Letushim, Leummim | GEN | S1E18 | C |
+| G-25-03 | 4 | **Midian**: Ephah, Epher, Hanoch, Abida, Eldaah; all children of Keturah | GEN | S1E18 | C |
+| G-25-04 | 5–6 | Abraham gives **all he has to Isaac**; to the concubines' sons gives **gifts** and sends them away eastward while he is still alive | NARR | S1E18 | C |
+| G-25-05 | 7–8 | Abraham's life **175 years**; breathes his last in a good old age, old and satisfied; gathered to his people | DEATH | S1E18 | C |
+| G-25-06 | 9–10 | **Isaac and Ishmael** his sons bury him in the cave of Machpelah, field of Ephron son of Zohar the Hittite before Mamre; there Abraham and Sarah | DEATH | S1E18 | C |
+| G-25-07 | 11 | After Abraham's death God blesses Isaac; Isaac dwells by Beer-lahai-roi | NARR | S1E18 | C |
+| G-25-08 | 12–15 | Generations of **Ishmael**: **Nebaioth** (firstborn), **Kedar, Adbeel, Mibsam, Mishma, Dumah, Massa, Hadad, Tema, Jetur, Naphish, Kedemah** | GEN | S1E18 | C |
+| G-25-09 | 16 | These are Ishmael's sons by villages and encampments: **12 princes** by their nations | GEN | S1E18 | C |
+| G-25-10 | 17 | Ishmael's life **137 years**; breathes his last, gathered to his people | DEATH | S1E18 | C |
+| G-25-11 | 18 | They dwell from **Havilah to Shur**, before Egypt toward Assyria; "he fell (settled) before all his brothers" | ITIN | S1E18 | C |
 
 ## PARASHAT TOLEDOT (25:19–28:9)
 
 ### Genesis 25:19–34
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-25-12 | 19–20 | Generations of Isaac son of Abraham; Isaac **40** when he takes Rebekah, daughter of **Bethuel the Aramean** of **Paddan-aram**, sister of **Laban the Aramean** | GEN | S1E18 | NS |
-| G-25-13 | 21 | Isaac entreats the LORD opposite (*le-nochach*) his wife, for she is barren; the LORD is entreated; Rebekah conceives | NARR | S1E18 | NS |
-| G-25-14 | 22 | The children struggle within her: "If so, why am I?"; she goes to inquire of the LORD **[T]** (at the academy of Shem and Eber) | NARR, DIAL | S1E18 | NS |
-| G-25-15 | 23 | "Two nations in your womb; two peoples shall separate from your body; one stronger than the other; the elder shall serve the younger" | PROPH | S1E18 | NS |
-| G-25-16 | 24–26 | Twins: the first comes out **red (*admoni*)**, all like a hairy mantle: **Esau**; then his brother, hand grasping Esau's **heel (*akev*)**: **Jacob**; Isaac **60** | NARR, GEN | S1E18 | NS |
-| G-25-17 | 27–28 | Esau a cunning hunter, man of the field; Jacob a wholehearted (*tam*) man, dwelling in tents **[T]** (of study); Isaac loves Esau "for game was in his mouth"; Rebekah loves Jacob | NARR | S1E18 | NS |
-| G-25-18 | 29–30 | Jacob cooks a stew; Esau comes in from the field, faint: "Let me gulp some of this red, red stuff"; hence named **Edom** | DIAL | S1E18 | NS |
-| G-25-19 | 31–33 | "Sell me your **birthright** first (*ka-yom*)"; "I am going to die, what use is a birthright?"; "Swear to me first"; he swears and sells | DIAL | S1E18 | NS |
-| G-25-20 | 34 | Bread and **lentil** stew; he eats, drinks, rises, goes; "Esau despised the birthright" **[T]** (lentils as mourners' food for Abraham) | NARR | S1E18 | NS |
+| G-25-12 | 19–20 | Generations of Isaac son of Abraham; Isaac **40** when he takes Rebekah, daughter of **Bethuel the Aramean** of **Paddan-aram**, sister of **Laban the Aramean** | GEN | S1E18 | C |
+| G-25-13 | 21 | Isaac entreats the LORD opposite (*le-nochach*) his wife, for she is barren; the LORD is entreated; Rebekah conceives | NARR | S1E18 | C |
+| G-25-14 | 22 | The children struggle within her: "If so, why am I?"; she goes to inquire of the LORD **[T]** (at the academy of Shem and Eber) | NARR, DIAL | S1E18 | C |
+| G-25-15 | 23 | "Two nations in your womb; two peoples shall separate from your body; one stronger than the other; the elder shall serve the younger" | PROPH | S1E18 | C |
+| G-25-16 | 24–26 | Twins: the first comes out **red (*admoni*)**, all like a hairy mantle: **Esau**; then his brother, hand grasping Esau's **heel (*akev*)**: **Jacob**; Isaac **60** | NARR, GEN | S1E18 | C |
+| G-25-17 | 27–28 | Esau a cunning hunter, man of the field; Jacob a wholehearted (*tam*) man, dwelling in tents **[T]** (of study); Isaac loves Esau "for game was in his mouth"; Rebekah loves Jacob | NARR | S1E18 | C |
+| G-25-18 | 29–30 | Jacob cooks a stew; Esau comes in from the field, faint: "Let me gulp some of this red, red stuff"; hence named **Edom** | DIAL | S1E18 | C |
+| G-25-19 | 31–33 | "Sell me your **birthright** first (*ka-yom*)"; "I am going to die, what use is a birthright?"; "Swear to me first"; he swears and sells | DIAL | S1E18 | C |
+| G-25-20 | 34 | Bread and **lentil** stew; he eats, drinks, rises, goes; "Esau despised the birthright" **[T]** (lentils as mourners' food for Abraham) | NARR | S1E18 | C |
 
 ### Genesis 26 (1–35)
 | ID | Vv. | Content | Tags | Ep | St |

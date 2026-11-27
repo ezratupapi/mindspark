@@ -73,11 +73,11 @@ Each item's **Ep** column reads `TBD` until Phase 3 assigns it to an episode.
 ### 6. Current tracker status
 | Book | Items | NOT STARTED | IN PROGRESS | COMPLETED |
 |---|---|---|---|---|
-| Genesis | 739 | 472 | 0 | 267 |
+| Genesis | 739 | 452 | 0 | 287 |
 | Exodus | 1,003 | 1,003 | 0 | 0 |
 | Leviticus | 804 | 804 | 0 | 0 |
 | Numbers | 1,123 | 1,123 | 0 | 0 |
 | Deuteronomy | 957 | 957 | 0 | 0 |
-| **Total** | **4,626** | **4,359** | **0** | **267** |
+| **Total** | **4,626** | **4,339** | **0** | **287** |
 
-**Production position:** Phases 1–3 are COMPLETE. Screenplays have been written through **S1E17**. Next: S1E18 (Genesis 25:1).
+**Production position:** Phases 1–3 are COMPLETE. Screenplays have been written through **S1E18**. Next: S1E19 (Genesis 26:1).
