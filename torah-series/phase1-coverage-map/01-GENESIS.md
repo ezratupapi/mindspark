@@ -139,55 +139,55 @@
 ### Genesis 10 (1–32): the Table of Nations (70 nations **[T]**)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-10-01 | 1 | Generations of the sons of Noah; sons born after the flood | GEN | S1E07 | NS |
-| G-10-02 | 2–5 | **Japheth**: Gomer, Magog, Madai, Javan, Tubal, Meshech, Tiras. **Gomer**: Ashkenaz, Riphath, Togarmah. **Javan**: Elishah, Tarshish, Kittim, Dodanim. From these the islands/coastlands of the nations divided by tongue, family and nation | GEN | S1E07 | NS |
-| G-10-03 | 6–7 | **Ham**: Cush, Mizraim, Put, Canaan. **Cush**: Seba, Havilah, Sabtah, Raamah, Sabteca. **Raamah**: Sheba, Dedan | GEN | S1E07 | NS |
-| G-10-04 | 8–12 | **Nimrod** son of Cush: first mighty one on earth, "a mighty hunter before the LORD"; kingdom begins at **Babel, Erech, Accad, Calneh** in Shinar; from there Asshur goes out (or he goes to Assyria **[U]**) and builds **Nineveh, Rehoboth-ir, Calah, Resen** (the great city) | GEN, NARR | S1E07 | NS |
-| G-10-05 | 13–14 | **Mizraim**: Ludim, Anamim, Lehabim, Naphtuhim, Pathrusim, Casluhim (from whom the **Philistines** came), Caphtorim | GEN | S1E07 | NS |
-| G-10-06 | 15–18 | **Canaan**: Sidon (firstborn), Heth, the Jebusite, Amorite, Girgashite, Hivite, Arkite, Sinite, Arvadite, Zemarite, Hamathite; Canaanite families spread | GEN | S1E07 | NS |
-| G-10-07 | 19–20 | Canaanite border: from Sidon toward Gerar to Gaza; toward Sodom, Gomorrah, Admah, Zeboiim to Lasha | GEN, ITIN | S1E07 | NS |
-| G-10-08 | 21–24 | **Shem**, father of all the children of **Eber**, elder brother of Japheth: Elam, Asshur, Arpachshad, Lud, Aram. **Aram**: Uz, Hul, Gether, Mash. Arpachshad → **Shelah** → **Eber** | GEN | S1E07 | NS |
-| G-10-09 | 25 | Eber's two sons: **Peleg** ("in his days the earth was divided") and **Joktan** | GEN | S1E07 | NS |
-| G-10-10 | 26–30 | **Joktan's 13 sons**: Almodad, Sheleph, Hazarmaveth, Jerah, Hadoram, Uzal, Diklah, Obal, Abimael, Sheba, Ophir, Havilah, Jobab; dwelling from Mesha toward Sephar, the eastern mountain | GEN, ITIN | S1E07 | NS |
-| G-10-11 | 31–32 | Summary: families of the sons of Noah by their nations; from these the nations divided after the flood | GEN | S1E07 | NS |
+| G-10-01 | 1 | Generations of the sons of Noah; sons born after the flood | GEN | S1E07 | C |
+| G-10-02 | 2–5 | **Japheth**: Gomer, Magog, Madai, Javan, Tubal, Meshech, Tiras. **Gomer**: Ashkenaz, Riphath, Togarmah. **Javan**: Elishah, Tarshish, Kittim, Dodanim. From these the islands/coastlands of the nations divided by tongue, family and nation | GEN | S1E07 | C |
+| G-10-03 | 6–7 | **Ham**: Cush, Mizraim, Put, Canaan. **Cush**: Seba, Havilah, Sabtah, Raamah, Sabteca. **Raamah**: Sheba, Dedan | GEN | S1E07 | C |
+| G-10-04 | 8–12 | **Nimrod** son of Cush: first mighty one on earth, "a mighty hunter before the LORD"; kingdom begins at **Babel, Erech, Accad, Calneh** in Shinar; from there Asshur goes out (or he goes to Assyria **[U]**) and builds **Nineveh, Rehoboth-ir, Calah, Resen** (the great city) | GEN, NARR | S1E07 | C |
+| G-10-05 | 13–14 | **Mizraim**: Ludim, Anamim, Lehabim, Naphtuhim, Pathrusim, Casluhim (from whom the **Philistines** came), Caphtorim | GEN | S1E07 | C |
+| G-10-06 | 15–18 | **Canaan**: Sidon (firstborn), Heth, the Jebusite, Amorite, Girgashite, Hivite, Arkite, Sinite, Arvadite, Zemarite, Hamathite; Canaanite families spread | GEN | S1E07 | C |
+| G-10-07 | 19–20 | Canaanite border: from Sidon toward Gerar to Gaza; toward Sodom, Gomorrah, Admah, Zeboiim to Lasha | GEN, ITIN | S1E07 | C |
+| G-10-08 | 21–24 | **Shem**, father of all the children of **Eber**, elder brother of Japheth: Elam, Asshur, Arpachshad, Lud, Aram. **Aram**: Uz, Hul, Gether, Mash. Arpachshad → **Shelah** → **Eber** | GEN | S1E07 | C |
+| G-10-09 | 25 | Eber's two sons: **Peleg** ("in his days the earth was divided") and **Joktan** | GEN | S1E07 | C |
+| G-10-10 | 26–30 | **Joktan's 13 sons**: Almodad, Sheleph, Hazarmaveth, Jerah, Hadoram, Uzal, Diklah, Obal, Abimael, Sheba, Ophir, Havilah, Jobab; dwelling from Mesha toward Sephar, the eastern mountain | GEN, ITIN | S1E07 | C |
+| G-10-11 | 31–32 | Summary: families of the sons of Noah by their nations; from these the nations divided after the flood | GEN | S1E07 | C |
 
 ### Genesis 11 (1–32)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-11-01 | 1–2 | Whole earth one language, one set of words (*devarim achadim*); journeying east, they find a plain in **Shinar** | NARR | S1E07 | NS |
-| G-11-02 | 3–4 | "Let us make bricks and burn them thoroughly"; brick for stone, bitumen (*chemar*) for mortar; "Let us build a city and a tower with its top in heaven, and make a name, lest we be scattered" | DIAL, MEAS | S1E07 | NS |
-| G-11-03 | 5–7 | The LORD "comes down to see" the city and tower; "one people, one language… nothing withheld from them"; "Let us go down and confound their language" | DIAL | S1E07 | NS |
-| G-11-04 | 8–9 | Scattered over the earth; they stop building; named **Babel** "because there the LORD confounded (*balal*) the language" | NARR | S1E07 | NS |
-| G-11-05 | 10–11 | Generations of Shem: **Shem** at 100 begets Arpachshad 2 years after the flood; lives 500 more | GEN | S1E08 | NS |
-| G-11-06 | 12–13 | **Arpachshad** at 35 begets Shelah; lives 403 more | GEN | S1E08 | NS |
-| G-11-07 | 14–15 | **Shelah** at 30 begets Eber; lives 403 more | GEN | S1E08 | NS |
-| G-11-08 | 16–17 | **Eber** at 34 begets Peleg; lives 430 more | GEN | S1E08 | NS |
-| G-11-09 | 18–19 | **Peleg** at 30 begets Reu; lives 209 more | GEN | S1E08 | NS |
-| G-11-10 | 20–21 | **Reu** at 32 begets Serug; lives 207 more | GEN | S1E08 | NS |
-| G-11-11 | 22–23 | **Serug** at 30 begets Nahor; lives 200 more | GEN | S1E08 | NS |
-| G-11-12 | 24–25 | **Nahor** at 29 begets Terah; lives 119 more | GEN | S1E08 | NS |
-| G-11-13 | 26 | **Terah** at 70 begets **Abram, Nahor and Haran** | GEN | S1E08 | NS |
-| G-11-14 | 27–28 | Generations of Terah: Haran begets **Lot**; Haran dies before his father Terah in **Ur of the Chaldees**, land of his birth **[T]** (midrash of Abram and the furnace: noted as tradition only) | GEN, DEATH | S1E08 | NS |
-| G-11-15 | 29 | Abram marries **Sarai**; Nahor marries **Milcah**, daughter of Haran (father of Milcah and **Iscah** **[T]**: Rashi identifies Iscah with Sarai) | GEN | S1E08 | NS |
-| G-11-16 | 30 | "Sarai was barren; she had no child" | NARR | S1E08 | NS |
-| G-11-17 | 31 | Terah takes Abram, Lot and Sarai out of Ur toward Canaan; they come to **Haran** and settle there | NARR, ITIN | S1E08 | NS |
-| G-11-18 | 32 | Terah's days **205 years**; dies in Haran | DEATH | S1E08 | NS |
+| G-11-01 | 1–2 | Whole earth one language, one set of words (*devarim achadim*); journeying east, they find a plain in **Shinar** | NARR | S1E07 | C |
+| G-11-02 | 3–4 | "Let us make bricks and burn them thoroughly"; brick for stone, bitumen (*chemar*) for mortar; "Let us build a city and a tower with its top in heaven, and make a name, lest we be scattered" | DIAL, MEAS | S1E07 | C |
+| G-11-03 | 5–7 | The LORD "comes down to see" the city and tower; "one people, one language… nothing withheld from them"; "Let us go down and confound their language" | DIAL | S1E07 | C |
+| G-11-04 | 8–9 | Scattered over the earth; they stop building; named **Babel** "because there the LORD confounded (*balal*) the language" | NARR | S1E07 | C |
+| G-11-05 | 10–11 | Generations of Shem: **Shem** at 100 begets Arpachshad 2 years after the flood; lives 500 more | GEN | S1E08 | C |
+| G-11-06 | 12–13 | **Arpachshad** at 35 begets Shelah; lives 403 more | GEN | S1E08 | C |
+| G-11-07 | 14–15 | **Shelah** at 30 begets Eber; lives 403 more | GEN | S1E08 | C |
+| G-11-08 | 16–17 | **Eber** at 34 begets Peleg; lives 430 more | GEN | S1E08 | C |
+| G-11-09 | 18–19 | **Peleg** at 30 begets Reu; lives 209 more | GEN | S1E08 | C |
+| G-11-10 | 20–21 | **Reu** at 32 begets Serug; lives 207 more | GEN | S1E08 | C |
+| G-11-11 | 22–23 | **Serug** at 30 begets Nahor; lives 200 more | GEN | S1E08 | C |
+| G-11-12 | 24–25 | **Nahor** at 29 begets Terah; lives 119 more | GEN | S1E08 | C |
+| G-11-13 | 26 | **Terah** at 70 begets **Abram, Nahor and Haran** | GEN | S1E08 | C |
+| G-11-14 | 27–28 | Generations of Terah: Haran begets **Lot**; Haran dies before his father Terah in **Ur of the Chaldees**, land of his birth **[T]** (midrash of Abram and the furnace: noted as tradition only) | GEN, DEATH | S1E08 | C |
+| G-11-15 | 29 | Abram marries **Sarai**; Nahor marries **Milcah**, daughter of Haran (father of Milcah and **Iscah** **[T]**: Rashi identifies Iscah with Sarai) | GEN | S1E08 | C |
+| G-11-16 | 30 | "Sarai was barren; she had no child" | NARR | S1E08 | C |
+| G-11-17 | 31 | Terah takes Abram, Lot and Sarai out of Ur toward Canaan; they come to **Haran** and settle there | NARR, ITIN | S1E08 | C |
+| G-11-18 | 32 | Terah's days **205 years**; dies in Haran | DEATH | S1E08 | C |
 
 ## PARASHAT LECH LECHA (12:1–17:27)
 
 ### Genesis 12 (1–20)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-12-01 | 1–3 | "Go forth (*Lech lecha*) from your land, your birthplace, your father's house, to the land I will show you"; great nation; "I will bless you, make your name great, you shall be a blessing; I will bless those who bless you and curse him who curses you; in you all families of the earth shall be blessed" | DIAL, BLESS | S1E08 | NS |
-| G-12-02 | 4–5 | Abram goes, **75 years** old; Lot with him; Sarai, all their possessions, and "the souls they had made in Haran" **[T]** (converts); they come to Canaan | NARR, ITIN | S1E08 | NS |
-| G-12-03 | 6 | Passes through the land to **Shechem**, to the terebinth (*Elon*) of **Moreh**; "the Canaanite was then in the land" | ITIN | S1E08 | NS |
-| G-12-04 | 7 | The LORD appears: "To your seed I will give this land"; Abram builds an altar | NARR, DIAL | S1E08 | NS |
-| G-12-05 | 8 | Moves to the hill east of **Bethel**, tent between Bethel (west) and **Ai** (east); altar; calls on the name of the LORD | ITIN | S1E08 | NS |
-| G-12-06 | 9 | Journeys on toward the **Negev** | ITIN | S1E08 | NS |
-| G-12-07 | 10–13 | Famine; Abram goes down to **Egypt** to sojourn; at the border: "You are a woman of beautiful appearance… say you are my sister, that it may go well with me" | NARR, DIAL | S1E08 | NS |
-| G-12-08 | 14–16 | Egyptians see her beauty; Pharaoh's princes praise her; she is taken into **Pharaoh's house**; Abram given sheep, oxen, he-donkeys, servants, she-donkeys and camels | NARR | S1E08 | NS |
-| G-12-09 | 17 | The LORD plagues Pharaoh and his house with great plagues because of Sarai | NARR | S1E08 | NS |
-| G-12-10 | 18–20 | Pharaoh: "What is this you have done? Why did you not tell me she is your wife?… take her and go"; men escort them away with all they have | DIAL | S1E08 | NS |
+| G-12-01 | 1–3 | "Go forth (*Lech lecha*) from your land, your birthplace, your father's house, to the land I will show you"; great nation; "I will bless you, make your name great, you shall be a blessing; I will bless those who bless you and curse him who curses you; in you all families of the earth shall be blessed" | DIAL, BLESS | S1E08 | C |
+| G-12-02 | 4–5 | Abram goes, **75 years** old; Lot with him; Sarai, all their possessions, and "the souls they had made in Haran" **[T]** (converts); they come to Canaan | NARR, ITIN | S1E08 | C |
+| G-12-03 | 6 | Passes through the land to **Shechem**, to the terebinth (*Elon*) of **Moreh**; "the Canaanite was then in the land" | ITIN | S1E08 | C |
+| G-12-04 | 7 | The LORD appears: "To your seed I will give this land"; Abram builds an altar | NARR, DIAL | S1E08 | C |
+| G-12-05 | 8 | Moves to the hill east of **Bethel**, tent between Bethel (west) and **Ai** (east); altar; calls on the name of the LORD | ITIN | S1E08 | C |
+| G-12-06 | 9 | Journeys on toward the **Negev** | ITIN | S1E08 | C |
+| G-12-07 | 10–13 | Famine; Abram goes down to **Egypt** to sojourn; at the border: "You are a woman of beautiful appearance… say you are my sister, that it may go well with me" | NARR, DIAL | S1E08 | C |
+| G-12-08 | 14–16 | Egyptians see her beauty; Pharaoh's princes praise her; she is taken into **Pharaoh's house**; Abram given sheep, oxen, he-donkeys, servants, she-donkeys and camels | NARR | S1E08 | C |
+| G-12-09 | 17 | The LORD plagues Pharaoh and his house with great plagues because of Sarai | NARR | S1E08 | C |
+| G-12-10 | 18–20 | Pharaoh: "What is this you have done? Why did you not tell me she is your wife?… take her and go"; men escort them away with all they have | DIAL | S1E08 | C |
 
 ### Genesis 13 (1–18)
 | ID | Vv. | Content | Tags | Ep | St |
