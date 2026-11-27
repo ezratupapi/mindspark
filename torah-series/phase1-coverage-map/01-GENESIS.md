@@ -413,23 +413,23 @@
 ### Genesis 26 (1–35)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-26-01 | 1 | Famine (besides the first in Abraham's days); Isaac goes to **Abimelech king of the Philistines** in **Gerar** | NARR | S1E19 | NS |
-| G-26-02 | 2–5 | The LORD appears: "Do not go down to Egypt; sojourn in this land; I will be with you… to you and your seed all these lands; I will fulfill the oath to Abraham; seed as the stars… because Abraham obeyed My voice, kept My charge, My commandments, My statutes and My laws (*torotai*)" | DIAL | S1E19 | NS |
-| G-26-03 | 6–7 | Isaac dwells in Gerar; men ask about his wife: "She is my sister," fearing they would kill him for Rebekah, who is beautiful | DIAL | S1E19 | NS |
-| G-26-04 | 8–9 | After a long time Abimelech looks out a window and sees Isaac "sporting (*metzachek*)" with Rebekah; "Surely she is your wife; why did you say sister?"; "Lest I die because of her" | DIAL | S1E19 | NS |
-| G-26-05 | 10–11 | "What have you done to us? One of the people might easily have lain with your wife, bringing guilt"; Abimelech's decree: whoever touches this man or his wife shall surely die | DIAL, LAW | S1E19 | NS |
-| G-26-06 | 12–14 | Isaac sows and reaps **a hundredfold** that year; the LORD blesses him; grows greater and greater; flocks, herds, great household; the Philistines envy him | NARR | S1E19 | NS |
-| G-26-07 | 15 | The Philistines stopped up all the wells Abraham's servants had dug, filling them with earth | NARR | S1E19 | NS |
-| G-26-08 | 16–17 | Abimelech: "Go from us, for you are much mightier than we"; Isaac encamps in the **valley (*nachal*) of Gerar** | DIAL, ITIN | S1E19 | NS |
-| G-26-09 | 18 | Re-digs his father's wells; calls them by the **same names** his father had | NARR | S1E19 | NS |
-| G-26-10 | 19–20 | New well of living water; herdsmen of Gerar quarrel: "The water is ours"; named **Esek** (contention) | NARR | S1E19 | NS |
-| G-26-11 | 21 | Another well; quarrel again; named **Sitnah** (enmity) | NARR | S1E19 | NS |
-| G-26-12 | 22 | Moves on; digs another; no quarrel; named **Rehoboth** (broad places): "Now the LORD has made room for us; we shall be fruitful in the land" | NARR, DIAL | S1E19 | NS |
-| G-26-13 | 23–25 | Goes up to **Beersheba**; the LORD appears that night: "I am the God of Abraham your father; fear not… for My servant Abraham's sake"; altar built; calls on the name; pitches his tent; servants dig a well | DIAL, NARR | S1E19 | NS |
-| G-26-14 | 26–29 | Abimelech comes from Gerar with **Ahuzzath** his friend and **Phicol** his army captain; Isaac: "Why have you come, since you hate me?"; "We plainly saw the LORD was with you… let there be an oath… that you do us no harm, as we did not touch you… you are now blessed of the LORD" | DIAL | S1E19 | NS |
-| G-26-15 | 30–31 | Isaac makes them a feast; they eat and drink; rise early, swear to one another; depart in peace | NARR | S1E19 | NS |
-| G-26-16 | 32–33 | That same day his servants report: "We have found water"; named **Shibah**; hence the city **Beersheba** "to this day" | NARR | S1E19 | NS |
-| G-26-17 | 34–35 | Esau at **40** takes **Judith** daughter of **Beeri** the Hittite and **Basemath** daughter of **Elon** the Hittite; a bitterness of spirit to Isaac and Rebekah | GEN, NARR | S1E19 | NS |
+| G-26-01 | 1 | Famine (besides the first in Abraham's days); Isaac goes to **Abimelech king of the Philistines** in **Gerar** | NARR | S1E19 | C |
+| G-26-02 | 2–5 | The LORD appears: "Do not go down to Egypt; sojourn in this land; I will be with you… to you and your seed all these lands; I will fulfill the oath to Abraham; seed as the stars… because Abraham obeyed My voice, kept My charge, My commandments, My statutes and My laws (*torotai*)" | DIAL | S1E19 | C |
+| G-26-03 | 6–7 | Isaac dwells in Gerar; men ask about his wife: "She is my sister," fearing they would kill him for Rebekah, who is beautiful | DIAL | S1E19 | C |
+| G-26-04 | 8–9 | After a long time Abimelech looks out a window and sees Isaac "sporting (*metzachek*)" with Rebekah; "Surely she is your wife; why did you say sister?"; "Lest I die because of her" | DIAL | S1E19 | C |
+| G-26-05 | 10–11 | "What have you done to us? One of the people might easily have lain with your wife, bringing guilt"; Abimelech's decree: whoever touches this man or his wife shall surely die | DIAL, LAW | S1E19 | C |
+| G-26-06 | 12–14 | Isaac sows and reaps **a hundredfold** that year; the LORD blesses him; grows greater and greater; flocks, herds, great household; the Philistines envy him | NARR | S1E19 | C |
+| G-26-07 | 15 | The Philistines stopped up all the wells Abraham's servants had dug, filling them with earth | NARR | S1E19 | C |
+| G-26-08 | 16–17 | Abimelech: "Go from us, for you are much mightier than we"; Isaac encamps in the **valley (*nachal*) of Gerar** | DIAL, ITIN | S1E19 | C |
+| G-26-09 | 18 | Re-digs his father's wells; calls them by the **same names** his father had | NARR | S1E19 | C |
+| G-26-10 | 19–20 | New well of living water; herdsmen of Gerar quarrel: "The water is ours"; named **Esek** (contention) | NARR | S1E19 | C |
+| G-26-11 | 21 | Another well; quarrel again; named **Sitnah** (enmity) | NARR | S1E19 | C |
+| G-26-12 | 22 | Moves on; digs another; no quarrel; named **Rehoboth** (broad places): "Now the LORD has made room for us; we shall be fruitful in the land" | NARR, DIAL | S1E19 | C |
+| G-26-13 | 23–25 | Goes up to **Beersheba**; the LORD appears that night: "I am the God of Abraham your father; fear not… for My servant Abraham's sake"; altar built; calls on the name; pitches his tent; servants dig a well | DIAL, NARR | S1E19 | C |
+| G-26-14 | 26–29 | Abimelech comes from Gerar with **Ahuzzath** his friend and **Phicol** his army captain; Isaac: "Why have you come, since you hate me?"; "We plainly saw the LORD was with you… let there be an oath… that you do us no harm, as we did not touch you… you are now blessed of the LORD" | DIAL | S1E19 | C |
+| G-26-15 | 30–31 | Isaac makes them a feast; they eat and drink; rise early, swear to one another; depart in peace | NARR | S1E19 | C |
+| G-26-16 | 32–33 | That same day his servants report: "We have found water"; named **Shibah**; hence the city **Beersheba** "to this day" | NARR | S1E19 | C |
+| G-26-17 | 34–35 | Esau at **40** takes **Judith** daughter of **Beeri** the Hittite and **Basemath** daughter of **Elon** the Hittite; a bitterness of spirit to Isaac and Rebekah | GEN, NARR | S1E19 | C |
 
 ### Genesis 27 (1–46): the Stolen Blessing
 | ID | Vv. | Content | Tags | Ep | St |
