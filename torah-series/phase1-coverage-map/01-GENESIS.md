@@ -466,31 +466,31 @@
 ### Genesis 28:10–22: Jacob's Ladder
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-28-05 | 10–11 | Jacob leaves Beersheba toward Haran; "lights upon the place" (*vayifga ba-makom* **[T]**: the evening prayer); stays the night because the sun has set; takes of the **stones of the place**, puts them at his head, lies down | NARR | S1E21 | NS |
-| G-28-06 | 12 | Dream: a **ladder (*sullam*)** set on the earth, its top reaching heaven; angels of God ascending and descending on it | PROPH | S1E21 | NS |
-| G-28-07 | 13–15 | The LORD standing over him: "I am the LORD, God of Abraham your father and God of Isaac; the land you lie on I give to you and your seed; seed as the dust of the earth; spread west, east, north, south; in you and your seed all families blessed; **I am with you, I will guard you wherever you go**, bring you back; I will not leave you" | DIAL, PROPH | S1E21 | NS |
-| G-28-08 | 16–17 | Jacob awakes: "Surely the LORD is in this place and I did not know"; afraid: "**How awesome is this place!** This is none other than the house of God; this is the gate of heaven" | DIAL | S1E21 | NS |
-| G-28-09 | 18 | Rises early; takes the stone he put at his head; sets it up as a **pillar (*matzevah*)**; pours **oil** on top | NARR | S1E21 | NS |
-| G-28-10 | 19 | Calls the place **Bethel**; the city's name formerly **Luz** | NARR | S1E21 | NS |
-| G-28-11 | 20–22 | Jacob's vow: "If God will be with me, guard me on this way, give me **bread to eat and a garment to wear**, and I return in peace to my father's house, the LORD shall be my God; this stone shall be God's house; of all You give me I will surely give **a tenth** to You" | DIAL | S1E21 | NS |
+| G-28-05 | 10–11 | Jacob leaves Beersheba toward Haran; "lights upon the place" (*vayifga ba-makom* **[T]**: the evening prayer); stays the night because the sun has set; takes of the **stones of the place**, puts them at his head, lies down | NARR | S1E21 | C |
+| G-28-06 | 12 | Dream: a **ladder (*sullam*)** set on the earth, its top reaching heaven; angels of God ascending and descending on it | PROPH | S1E21 | C |
+| G-28-07 | 13–15 | The LORD standing over him: "I am the LORD, God of Abraham your father and God of Isaac; the land you lie on I give to you and your seed; seed as the dust of the earth; spread west, east, north, south; in you and your seed all families blessed; **I am with you, I will guard you wherever you go**, bring you back; I will not leave you" | DIAL, PROPH | S1E21 | C |
+| G-28-08 | 16–17 | Jacob awakes: "Surely the LORD is in this place and I did not know"; afraid: "**How awesome is this place!** This is none other than the house of God; this is the gate of heaven" | DIAL | S1E21 | C |
+| G-28-09 | 18 | Rises early; takes the stone he put at his head; sets it up as a **pillar (*matzevah*)**; pours **oil** on top | NARR | S1E21 | C |
+| G-28-10 | 19 | Calls the place **Bethel**; the city's name formerly **Luz** | NARR | S1E21 | C |
+| G-28-11 | 20–22 | Jacob's vow: "If God will be with me, guard me on this way, give me **bread to eat and a garment to wear**, and I return in peace to my father's house, the LORD shall be my God; this stone shall be God's house; of all You give me I will surely give **a tenth** to You" | DIAL | S1E21 | C |
 
 ### Genesis 29 (1–35)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-29-01 | 1–3 | Jacob "lifts his feet", goes to the land of the people of the east; a **well in the field**, **three flocks** lying by it; a **great stone** on the well's mouth; when all flocks gather they roll the stone, water, and replace it | NARR | S1E21 | NS |
-| G-29-02 | 4–6 | "My brothers, where are you from?" "From Haran"; "Do you know Laban son of Nahor?" "We know him"; "Is it well with him?" "Well; and here is **Rachel** his daughter coming with the sheep" | DIAL | S1E21 | NS |
-| G-29-03 | 7–8 | "It is still high day… water the sheep and go feed them"; "We cannot until all the flocks gather and they roll the stone" | DIAL | S1E21 | NS |
-| G-29-04 | 9–10 | While he speaks, Rachel comes with her father's sheep, for she is a shepherdess; Jacob sees her, goes near, **rolls the stone** from the well's mouth alone; waters Laban's flock | NARR | S1E21 | NS |
-| G-29-05 | 11–12 | Jacob kisses Rachel, lifts his voice and weeps; tells her he is her father's kinsman, Rebekah's son; she runs and tells her father | NARR | S1E21 | NS |
-| G-29-06 | 13–14 | Laban runs to meet him; embraces, kisses, brings him to his house; Jacob tells all these things; "Surely you are **my bone and my flesh**"; stays **a month** | DIAL | S1E21 | NS |
-| G-29-07 | 15 | "Because you are my brother, should you serve me for nothing? Tell me your wages" | DIAL | S1E21 | NS |
-| G-29-08 | 16–17 | Laban's two daughters: elder **Leah**, younger **Rachel**; Leah's eyes are tender/weak (*rakot* **[U][T]**); Rachel beautiful of form and appearance | NARR | S1E21 | NS |
-| G-29-09 | 18–20 | Jacob loves Rachel: "I will serve you **seven years** for Rachel your younger daughter"; "Better I give her to you than another; stay with me"; seven years "seemed to him but a few days, because of his love for her" | DIAL | S1E21 | NS |
-| G-29-10 | 21–24 | "Give me my wife, for my days are fulfilled"; Laban gathers all the men and makes a **feast**; in the evening brings **Leah** to him **[T]** (Rachel gives Leah the signs); gives his handmaid **Zilpah** to Leah | NARR, DIAL | S1E21 | NS |
-| G-29-11 | 25 | In the morning, "behold, it was Leah!": "What is this you have done to me? Did I not serve you for Rachel? Why have you deceived me?" | DIAL | S1E21 | NS |
-| G-29-12 | 26–27 | "It is not done so in our place, to give the younger before the firstborn; fulfill **this one's week**, and we will give you the other also for another seven years" | DIAL | S1E21 | NS |
-| G-29-13 | 28–29 | Jacob does so; fulfills the week; Laban gives him Rachel; gives his handmaid **Bilhah** to Rachel | NARR | S1E21 | NS |
-| G-29-14 | 30 | Jacob loves Rachel more than Leah; serves **seven more years** | NARR | S1E21 | NS |
+| G-29-01 | 1–3 | Jacob "lifts his feet", goes to the land of the people of the east; a **well in the field**, **three flocks** lying by it; a **great stone** on the well's mouth; when all flocks gather they roll the stone, water, and replace it | NARR | S1E21 | C |
+| G-29-02 | 4–6 | "My brothers, where are you from?" "From Haran"; "Do you know Laban son of Nahor?" "We know him"; "Is it well with him?" "Well; and here is **Rachel** his daughter coming with the sheep" | DIAL | S1E21 | C |
+| G-29-03 | 7–8 | "It is still high day… water the sheep and go feed them"; "We cannot until all the flocks gather and they roll the stone" | DIAL | S1E21 | C |
+| G-29-04 | 9–10 | While he speaks, Rachel comes with her father's sheep, for she is a shepherdess; Jacob sees her, goes near, **rolls the stone** from the well's mouth alone; waters Laban's flock | NARR | S1E21 | C |
+| G-29-05 | 11–12 | Jacob kisses Rachel, lifts his voice and weeps; tells her he is her father's kinsman, Rebekah's son; she runs and tells her father | NARR | S1E21 | C |
+| G-29-06 | 13–14 | Laban runs to meet him; embraces, kisses, brings him to his house; Jacob tells all these things; "Surely you are **my bone and my flesh**"; stays **a month** | DIAL | S1E21 | C |
+| G-29-07 | 15 | "Because you are my brother, should you serve me for nothing? Tell me your wages" | DIAL | S1E21 | C |
+| G-29-08 | 16–17 | Laban's two daughters: elder **Leah**, younger **Rachel**; Leah's eyes are tender/weak (*rakot* **[U][T]**); Rachel beautiful of form and appearance | NARR | S1E21 | C |
+| G-29-09 | 18–20 | Jacob loves Rachel: "I will serve you **seven years** for Rachel your younger daughter"; "Better I give her to you than another; stay with me"; seven years "seemed to him but a few days, because of his love for her" | DIAL | S1E21 | C |
+| G-29-10 | 21–24 | "Give me my wife, for my days are fulfilled"; Laban gathers all the men and makes a **feast**; in the evening brings **Leah** to him **[T]** (Rachel gives Leah the signs); gives his handmaid **Zilpah** to Leah | NARR, DIAL | S1E21 | C |
+| G-29-11 | 25 | In the morning, "behold, it was Leah!": "What is this you have done to me? Did I not serve you for Rachel? Why have you deceived me?" | DIAL | S1E21 | C |
+| G-29-12 | 26–27 | "It is not done so in our place, to give the younger before the firstborn; fulfill **this one's week**, and we will give you the other also for another seven years" | DIAL | S1E21 | C |
+| G-29-13 | 28–29 | Jacob does so; fulfills the week; Laban gives him Rachel; gives his handmaid **Bilhah** to Rachel | NARR | S1E21 | C |
+| G-29-14 | 30 | Jacob loves Rachel more than Leah; serves **seven more years** | NARR | S1E21 | C |
 | G-29-15 | 31–32 | The LORD sees Leah is "hated" (less loved); opens her womb; Rachel barren; Leah bears **Reuben**: "The LORD has seen my affliction; now my husband will love me" | GEN, DIAL | S1E22 | NS |
 | G-29-16 | 33 | **Simeon**: "The LORD has heard that I am hated" | GEN, DIAL | S1E22 | NS |
 | G-29-17 | 34 | **Levi**: "Now my husband will be joined (*yilaveh*) to me, for I have borne him three sons" | GEN, DIAL | S1E22 | NS |
