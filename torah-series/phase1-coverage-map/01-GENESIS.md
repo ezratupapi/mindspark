@@ -273,21 +273,21 @@
 ### Genesis 19 (1–38): Sodom
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-19-01 | 1–3 | Two angels reach Sodom at evening; **Lot sitting in the gate**; bows; "Turn in to your servant's house"; "No, we will lodge in the street"; he presses greatly; a feast; bakes **matzot** | NARR, DIAL | S1E13 | NS |
-| G-19-02 | 4–5 | Before they lie down, men of Sodom, young and old, from every quarter, surround the house: "Bring them out to us, that we may know them" **[S]** | DIAL | S1E13 | NS |
-| G-19-03 | 6–9 | Lot goes out, shuts the door: "Please, my brothers, do no evil"; his offer of his daughters (shown off-camera, restrained) **[S]**; "This one came to sojourn and would play the judge!"; they press against Lot to break the door | DIAL | S1E13 | NS |
-| G-19-04 | 10–11 | The men pull Lot inside, shut the door; strike the men at the door with **blindness**, small and great; they weary themselves to find the door | NARR | S1E13 | NS |
-| G-19-05 | 12–13 | "Whom else do you have here? Son-in-law, sons, daughters… bring them out; we are destroying this place" | DIAL | S1E13 | NS |
-| G-19-06 | 14 | Lot speaks to his sons-in-law who had taken (or were to take **[U]**) his daughters: "Get out!"; he seems to them like one jesting | DIAL | S1E13 | NS |
-| G-19-07 | 15–16 | At dawn the angels urge: "Take your wife and your two daughters"; he lingers; they seize his hand and his wife's and daughters' hands, "the LORD being merciful to him", and set him outside the city | NARR, DIAL | S1E13 | NS |
-| G-19-08 | 17–22 | "Escape for your life; **do not look behind you**, nor stay in the plain; flee to the mountain"; Lot: "I cannot escape to the mountain… this city is near, a little one (*mitz'ar*)"; "I grant this also… hurry"; the city named **Zoar** | DIAL | S1E13 | NS |
-| G-19-09 | 23–25 | Sun risen as Lot enters Zoar; the LORD rains **brimstone and fire** from the LORD out of heaven on Sodom and Gomorrah; overthrows those cities, the whole plain, inhabitants and vegetation | NARR | S1E13 | NS |
-| G-19-10 | 26 | Lot's wife looks back from behind him and becomes a **pillar of salt** | NARR | S1E13 | NS |
-| G-19-11 | 27–28 | Abraham rises early to the place he stood before the LORD; looks toward Sodom, Gomorrah and the plain; smoke rises like the smoke of a **kiln** | NARR | S1E13 | NS |
-| G-19-12 | 29 | "God remembered Abraham and sent Lot out of the midst of the overthrow" | NARR | S1E13 | NS |
-| G-19-13 | 30 | Lot goes up from Zoar, afraid; dwells in a **cave** in the mountain with his two daughters | NARR | S1E13 | NS |
-| G-19-14 | 31–36 | The daughters: "Our father is old and there is no man on earth to come to us"; wine on two nights; each conceives by their father **[S]** (handled with extreme restraint, no depiction) | NARR, DIAL | S1E13 | NS |
-| G-19-15 | 37–38 | Elder bears **Moab** (father of the Moabites "to this day"); younger bears **Ben-ammi** (father of the children of **Ammon**) | GEN | S1E13 | NS |
+| G-19-01 | 1–3 | Two angels reach Sodom at evening; **Lot sitting in the gate**; bows; "Turn in to your servant's house"; "No, we will lodge in the street"; he presses greatly; a feast; bakes **matzot** | NARR, DIAL | S1E13 | C |
+| G-19-02 | 4–5 | Before they lie down, men of Sodom, young and old, from every quarter, surround the house: "Bring them out to us, that we may know them" **[S]** | DIAL | S1E13 | C |
+| G-19-03 | 6–9 | Lot goes out, shuts the door: "Please, my brothers, do no evil"; his offer of his daughters (shown off-camera, restrained) **[S]**; "This one came to sojourn and would play the judge!"; they press against Lot to break the door | DIAL | S1E13 | C |
+| G-19-04 | 10–11 | The men pull Lot inside, shut the door; strike the men at the door with **blindness**, small and great; they weary themselves to find the door | NARR | S1E13 | C |
+| G-19-05 | 12–13 | "Whom else do you have here? Son-in-law, sons, daughters… bring them out; we are destroying this place" | DIAL | S1E13 | C |
+| G-19-06 | 14 | Lot speaks to his sons-in-law who had taken (or were to take **[U]**) his daughters: "Get out!"; he seems to them like one jesting | DIAL | S1E13 | C |
+| G-19-07 | 15–16 | At dawn the angels urge: "Take your wife and your two daughters"; he lingers; they seize his hand and his wife's and daughters' hands, "the LORD being merciful to him", and set him outside the city | NARR, DIAL | S1E13 | C |
+| G-19-08 | 17–22 | "Escape for your life; **do not look behind you**, nor stay in the plain; flee to the mountain"; Lot: "I cannot escape to the mountain… this city is near, a little one (*mitz'ar*)"; "I grant this also… hurry"; the city named **Zoar** | DIAL | S1E13 | C |
+| G-19-09 | 23–25 | Sun risen as Lot enters Zoar; the LORD rains **brimstone and fire** from the LORD out of heaven on Sodom and Gomorrah; overthrows those cities, the whole plain, inhabitants and vegetation | NARR | S1E13 | C |
+| G-19-10 | 26 | Lot's wife looks back from behind him and becomes a **pillar of salt** | NARR | S1E13 | C |
+| G-19-11 | 27–28 | Abraham rises early to the place he stood before the LORD; looks toward Sodom, Gomorrah and the plain; smoke rises like the smoke of a **kiln** | NARR | S1E13 | C |
+| G-19-12 | 29 | "God remembered Abraham and sent Lot out of the midst of the overthrow" | NARR | S1E13 | C |
+| G-19-13 | 30 | Lot goes up from Zoar, afraid; dwells in a **cave** in the mountain with his two daughters | NARR | S1E13 | C |
+| G-19-14 | 31–36 | The daughters: "Our father is old and there is no man on earth to come to us"; wine on two nights; each conceives by their father **[S]** (handled with extreme restraint, no depiction) | NARR, DIAL | S1E13 | C |
+| G-19-15 | 37–38 | Elder bears **Moab** (father of the Moabites "to this day"); younger bears **Ben-ammi** (father of the children of **Ammon**) | GEN | S1E13 | C |
 
 ### Genesis 20 (1–18): Abimelech of Gerar
 | ID | Vv. | Content | Tags | Ep | St |
