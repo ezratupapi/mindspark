@@ -88,53 +88,53 @@
 ### Genesis 6:9–22
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-06-06 | 9–10 | "These are the generations of Noah": a righteous man, wholehearted in his generations; walked with God; three sons | NARR | S1E05 | NS |
-| G-06-07 | 11–12 | Earth corrupt before God, filled with violence (*chamas*); all flesh has corrupted its way | NARR | S1E05 | NS |
-| G-06-08 | 13–16 | Command to build the **Ark**: *gopher* wood **[U]**; rooms/cells (*kinnim*); pitch inside and out; **300 cubits long, 50 wide, 30 high**; a *tzohar* (window or light) **[U]**, finished to a cubit above; door in the side; **lower, second and third decks** | DIAL, MEAS | S1E05 | NS |
-| G-06-09 | 17–21 | Flood announced to destroy all flesh; "I will establish My covenant with you"; Noah, his wife, his sons and their wives to enter; two of every kind, male and female; birds, cattle, creeping things; gather all food | DIAL | S1E05 | NS |
-| G-06-10 | 22 | "Noah did according to all that God commanded him" | NARR | S1E05 | NS |
+| G-06-06 | 9–10 | "These are the generations of Noah": a righteous man, wholehearted in his generations; walked with God; three sons | NARR | S1E05 | C |
+| G-06-07 | 11–12 | Earth corrupt before God, filled with violence (*chamas*); all flesh has corrupted its way | NARR | S1E05 | C |
+| G-06-08 | 13–16 | Command to build the **Ark**: *gopher* wood **[U]**; rooms/cells (*kinnim*); pitch inside and out; **300 cubits long, 50 wide, 30 high**; a *tzohar* (window or light) **[U]**, finished to a cubit above; door in the side; **lower, second and third decks** | DIAL, MEAS | S1E05 | C |
+| G-06-09 | 17–21 | Flood announced to destroy all flesh; "I will establish My covenant with you"; Noah, his wife, his sons and their wives to enter; two of every kind, male and female; birds, cattle, creeping things; gather all food | DIAL | S1E05 | C |
+| G-06-10 | 22 | "Noah did according to all that God commanded him" | NARR | S1E05 | C |
 
 ### Genesis 7 (1–24)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-07-01 | 1–4 | "Come into the ark… you I have seen righteous"; **seven pairs** of clean animals, **one pair** of unclean, **seven pairs** of birds; in **7 days**, rain for **40 days and 40 nights** | DIAL, MEAS | S1E05 | NS |
-| G-07-02 | 5–6 | Noah obeys; Noah is **600 years** old when the flood comes | NARR | S1E05 | NS |
-| G-07-03 | 7–9 | Noah's family enters because of the waters; animals come two by two to Noah | NARR | S1E05 | NS |
-| G-07-04 | 10–12 | After 7 days: in Noah's 600th year, **2nd month, 17th day**, the fountains of the great deep burst and the windows of heaven open; rain 40 days and nights | NARR | S1E05 | NS |
-| G-07-05 | 13–16 | On that very day: Noah, Shem, Ham, Japheth, Noah's wife and the three daughters-in-law enter, with every beast, cattle, creeping thing and bird; "and the LORD shut him in" | NARR | S1E05 | NS |
-| G-07-06 | 17–20 | Waters increase and lift the ark; the ark floats; all high mountains covered; waters **15 cubits** above them | NARR, MEAS | S1E05 | NS |
-| G-07-07 | 21–23 | All flesh dies: birds, cattle, beasts, swarming things, every man; all with the breath of life in their nostrils; "only Noah was left, and those with him in the ark" **[S]** | NARR, DEATH | S1E05 | NS |
-| G-07-08 | 24 | Waters prevail **150 days** | NARR | S1E05 | NS |
+| G-07-01 | 1–4 | "Come into the ark… you I have seen righteous"; **seven pairs** of clean animals, **one pair** of unclean, **seven pairs** of birds; in **7 days**, rain for **40 days and 40 nights** | DIAL, MEAS | S1E05 | C |
+| G-07-02 | 5–6 | Noah obeys; Noah is **600 years** old when the flood comes | NARR | S1E05 | C |
+| G-07-03 | 7–9 | Noah's family enters because of the waters; animals come two by two to Noah | NARR | S1E05 | C |
+| G-07-04 | 10–12 | After 7 days: in Noah's 600th year, **2nd month, 17th day**, the fountains of the great deep burst and the windows of heaven open; rain 40 days and nights | NARR | S1E05 | C |
+| G-07-05 | 13–16 | On that very day: Noah, Shem, Ham, Japheth, Noah's wife and the three daughters-in-law enter, with every beast, cattle, creeping thing and bird; "and the LORD shut him in" | NARR | S1E05 | C |
+| G-07-06 | 17–20 | Waters increase and lift the ark; the ark floats; all high mountains covered; waters **15 cubits** above them | NARR, MEAS | S1E05 | C |
+| G-07-07 | 21–23 | All flesh dies: birds, cattle, beasts, swarming things, every man; all with the breath of life in their nostrils; "only Noah was left, and those with him in the ark" **[S]** | NARR, DEATH | S1E05 | C |
+| G-07-08 | 24 | Waters prevail **150 days** | NARR | S1E05 | C |
 
 ### Genesis 8 (1–22)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-08-01 | 1–3 | God remembers Noah and every creature; a wind passes over the earth; fountains and windows stopped; rain restrained; waters recede after 150 days | NARR | S1E06 | NS |
-| G-08-02 | 4 | **7th month, 17th day**: the ark rests on the **mountains of Ararat** | NARR, ITIN | S1E06 | NS |
-| G-08-03 | 5 | **10th month, 1st day**: mountaintops seen | NARR | S1E06 | NS |
-| G-08-04 | 6–7 | After 40 days Noah opens the window; sends the **raven**, which goes to and fro until the waters dry | NARR | S1E06 | NS |
-| G-08-05 | 8–9 | First **dove**: no rest for the sole of its foot; returns; Noah puts out his hand and brings it in | NARR | S1E06 | NS |
-| G-08-06 | 10–11 | Seven days later the second dove returns at evening with a **freshly plucked olive leaf** | NARR | S1E06 | NS |
-| G-08-07 | 12 | Seven days later the third dove does not return | NARR | S1E06 | NS |
-| G-08-08 | 13 | **601st year, 1st month, 1st day**: waters dried; Noah removes the ark's covering; the ground's face is dry | NARR | S1E06 | NS |
-| G-08-09 | 14 | **2nd month, 27th day**: the earth fully dry | NARR | S1E06 | NS |
-| G-08-10 | 15–19 | "Go out of the ark"; command to bring out every creature to swarm and multiply; all exit by their families | DIAL, NARR | S1E06 | NS |
-| G-08-11 | 20–22 | Noah builds an **altar**; offers burnt offerings of every clean beast and bird; a pleasing aroma; "I will not again curse the ground… the imagination of man's heart is evil from youth"; "seedtime and harvest, cold and heat, summer and winter, day and night shall not cease" | OFFR, DIAL | S1E06 | NS |
+| G-08-01 | 1–3 | God remembers Noah and every creature; a wind passes over the earth; fountains and windows stopped; rain restrained; waters recede after 150 days | NARR | S1E06 | C |
+| G-08-02 | 4 | **7th month, 17th day**: the ark rests on the **mountains of Ararat** | NARR, ITIN | S1E06 | C |
+| G-08-03 | 5 | **10th month, 1st day**: mountaintops seen | NARR | S1E06 | C |
+| G-08-04 | 6–7 | After 40 days Noah opens the window; sends the **raven**, which goes to and fro until the waters dry | NARR | S1E06 | C |
+| G-08-05 | 8–9 | First **dove**: no rest for the sole of its foot; returns; Noah puts out his hand and brings it in | NARR | S1E06 | C |
+| G-08-06 | 10–11 | Seven days later the second dove returns at evening with a **freshly plucked olive leaf** | NARR | S1E06 | C |
+| G-08-07 | 12 | Seven days later the third dove does not return | NARR | S1E06 | C |
+| G-08-08 | 13 | **601st year, 1st month, 1st day**: waters dried; Noah removes the ark's covering; the ground's face is dry | NARR | S1E06 | C |
+| G-08-09 | 14 | **2nd month, 27th day**: the earth fully dry | NARR | S1E06 | C |
+| G-08-10 | 15–19 | "Go out of the ark"; command to bring out every creature to swarm and multiply; all exit by their families | DIAL, NARR | S1E06 | C |
+| G-08-11 | 20–22 | Noah builds an **altar**; offers burnt offerings of every clean beast and bird; a pleasing aroma; "I will not again curse the ground… the imagination of man's heart is evil from youth"; "seedtime and harvest, cold and heat, summer and winter, day and night shall not cease" | OFFR, DIAL | S1E06 | C |
 
 ### Genesis 9 (1–29)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-09-01 | 1–3 | Blessing of fruitfulness renewed; fear of man on every beast; every moving thing given as food "as the green herb" | BLESS, LAW | S1E06 | NS |
-| G-09-02 | 4 | Prohibition: flesh with its life, its blood, shall not be eaten (*ever min ha-chai* **[T]**) | LAW | S1E06 | NS |
-| G-09-03 | 5–6 | Accounting for human blood from beast and man; "Whoever sheds man's blood, by man shall his blood be shed, for in the image of God He made man" | LAW | S1E06 | NS |
-| G-09-04 | 7 | "Be fruitful and multiply, swarm in the earth" **[T]** (basis of the 7 Noahide laws) | BLESS | S1E06 | NS |
-| G-09-05 | 8–11 | Covenant with Noah, his seed and every living creature: never again a flood to destroy the earth | DIAL | S1E06 | NS |
-| G-09-06 | 12–17 | Sign of the covenant: **the bow in the cloud**; "I will see it and remember the everlasting covenant" | DIAL, NARR | S1E06 | NS |
-| G-09-07 | 18–19 | Noah's sons Shem, Ham and Japheth; Ham the father of **Canaan**; the whole earth spread from them | GEN | S1E06 | NS |
-| G-09-08 | 20–21 | Noah, "man of the ground", plants a **vineyard**, drinks wine, becomes drunk, uncovered in his tent | NARR | S1E06 | NS |
-| G-09-09 | 22–23 | Ham sees his father's nakedness and tells his brothers; Shem and Japheth take a garment, walk backward, cover him, faces turned away **[S][T]** | NARR | S1E06 | NS |
-| G-09-10 | 24–27 | Noah awakes and knows: "Cursed be Canaan; a servant of servants"; "Blessed be the LORD, God of Shem"; "God enlarge Japheth; he shall dwell in the tents of Shem" | CURSE, BLESS, DIAL | S1E06 | NS |
-| G-09-11 | 28–29 | Noah lives **350 years** after the flood; dies at **950** | DEATH | S1E06 | NS |
+| G-09-01 | 1–3 | Blessing of fruitfulness renewed; fear of man on every beast; every moving thing given as food "as the green herb" | BLESS, LAW | S1E06 | C |
+| G-09-02 | 4 | Prohibition: flesh with its life, its blood, shall not be eaten (*ever min ha-chai* **[T]**) | LAW | S1E06 | C |
+| G-09-03 | 5–6 | Accounting for human blood from beast and man; "Whoever sheds man's blood, by man shall his blood be shed, for in the image of God He made man" | LAW | S1E06 | C |
+| G-09-04 | 7 | "Be fruitful and multiply, swarm in the earth" **[T]** (basis of the 7 Noahide laws) | BLESS | S1E06 | C |
+| G-09-05 | 8–11 | Covenant with Noah, his seed and every living creature: never again a flood to destroy the earth | DIAL | S1E06 | C |
+| G-09-06 | 12–17 | Sign of the covenant: **the bow in the cloud**; "I will see it and remember the everlasting covenant" | DIAL, NARR | S1E06 | C |
+| G-09-07 | 18–19 | Noah's sons Shem, Ham and Japheth; Ham the father of **Canaan**; the whole earth spread from them | GEN | S1E06 | C |
+| G-09-08 | 20–21 | Noah, "man of the ground", plants a **vineyard**, drinks wine, becomes drunk, uncovered in his tent | NARR | S1E06 | C |
+| G-09-09 | 22–23 | Ham sees his father's nakedness and tells his brothers; Shem and Japheth take a garment, walk backward, cover him, faces turned away **[S][T]** | NARR | S1E06 | C |
+| G-09-10 | 24–27 | Noah awakes and knows: "Cursed be Canaan; a servant of servants"; "Blessed be the LORD, God of Shem"; "God enlarge Japheth; he shall dwell in the tents of Shem" | CURSE, BLESS, DIAL | S1E06 | C |
+| G-09-11 | 28–29 | Noah lives **350 years** after the flood; dies at **950** | DEATH | S1E06 | C |
 
 ### Genesis 10 (1–32): the Table of Nations (70 nations **[T]**)
 | ID | Vv. | Content | Tags | Ep | St |
