@@ -47,41 +47,41 @@
 ### Genesis 4 (1–26)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-04-01 | 1–2 | Birth of **Cain** ("I have acquired a man with the LORD") and **Abel**; Abel a shepherd, Cain a tiller of the ground | NARR, GEN | S1E03 | NS |
-| G-04-02 | 3–5 | Offerings: Cain from the fruit of the ground; Abel from the firstlings of his flock and their fat; Abel's accepted, Cain's not; Cain very angry, his face falls | NARR | S1E03 | NS |
-| G-04-03 | 6–7 | God to Cain: "Why are you angry?… If you do well, will there not be uplifting? If not, sin crouches at the door; its desire is toward you, but you may rule over it" | DIAL | S1E03 | NS |
-| G-04-04 | 8 | "Cain spoke to Abel his brother" (words unrecorded **[D][T]**); in the field Cain rises up and kills Abel **[S]** | NARR | S1E03 | NS |
-| G-04-05 | 9–12 | "Where is Abel your brother?" "I do not know. Am I my brother's keeper?" "The voice of your brother's bloods cries to Me from the ground"; cursed from the ground; it will not yield its strength; a fugitive and wanderer (*na va-nad*) | DIAL, CURSE | S1E03 | NS |
-| G-04-06 | 13–15 | "My punishment/iniquity is too great to bear"; fear of being killed; sevenfold vengeance on anyone who kills Cain; the sign (*ot*) placed on Cain **[U]** | DIAL | S1E03 | NS |
-| G-04-07 | 16 | Cain departs and dwells in the land of **Nod**, east of Eden | NARR, ITIN | S1E03 | NS |
-| G-04-08 | 17–18 | Cain's wife bears **Enoch**; Cain builds a city named Enoch; line: Enoch → **Irad** → **Mehujael** → **Methushael** → **Lamech** | GEN | S1E03 | NS |
-| G-04-09 | 19–22 | Lamech's two wives, **Adah** and **Zillah**; Adah bears **Jabal** (father of tent-dwellers with livestock) and **Jubal** (father of all who play lyre and pipe); Zillah bears **Tubal-cain** (forger of bronze and iron tools) and his sister **Naamah** | GEN | S1E03 | NS |
-| G-04-10 | 23–24 | Lamech's song to his wives: "I have slain a man for wounding me… if Cain is avenged sevenfold, Lamech seventy-sevenfold" | POEM, DIAL | S1E03 | NS |
-| G-04-11 | 25–26 | Adam and Eve's son **Seth** ("God has appointed me another seed instead of Abel"); Seth's son **Enosh**; "then men began to call on the name of the LORD" **[T]** | GEN | S1E03 | NS |
+| G-04-01 | 1–2 | Birth of **Cain** ("I have acquired a man with the LORD") and **Abel**; Abel a shepherd, Cain a tiller of the ground | NARR, GEN | S1E03 | C |
+| G-04-02 | 3–5 | Offerings: Cain from the fruit of the ground; Abel from the firstlings of his flock and their fat; Abel's accepted, Cain's not; Cain very angry, his face falls | NARR | S1E03 | C |
+| G-04-03 | 6–7 | God to Cain: "Why are you angry?… If you do well, will there not be uplifting? If not, sin crouches at the door; its desire is toward you, but you may rule over it" | DIAL | S1E03 | C |
+| G-04-04 | 8 | "Cain spoke to Abel his brother" (words unrecorded **[D][T]**); in the field Cain rises up and kills Abel **[S]** | NARR | S1E03 | C |
+| G-04-05 | 9–12 | "Where is Abel your brother?" "I do not know. Am I my brother's keeper?" "The voice of your brother's bloods cries to Me from the ground"; cursed from the ground; it will not yield its strength; a fugitive and wanderer (*na va-nad*) | DIAL, CURSE | S1E03 | C |
+| G-04-06 | 13–15 | "My punishment/iniquity is too great to bear"; fear of being killed; sevenfold vengeance on anyone who kills Cain; the sign (*ot*) placed on Cain **[U]** | DIAL | S1E03 | C |
+| G-04-07 | 16 | Cain departs and dwells in the land of **Nod**, east of Eden | NARR, ITIN | S1E03 | C |
+| G-04-08 | 17–18 | Cain's wife bears **Enoch**; Cain builds a city named Enoch; line: Enoch → **Irad** → **Mehujael** → **Methushael** → **Lamech** | GEN | S1E03 | C |
+| G-04-09 | 19–22 | Lamech's two wives, **Adah** and **Zillah**; Adah bears **Jabal** (father of tent-dwellers with livestock) and **Jubal** (father of all who play lyre and pipe); Zillah bears **Tubal-cain** (forger of bronze and iron tools) and his sister **Naamah** | GEN | S1E03 | C |
+| G-04-10 | 23–24 | Lamech's song to his wives: "I have slain a man for wounding me… if Cain is avenged sevenfold, Lamech seventy-sevenfold" | POEM, DIAL | S1E03 | C |
+| G-04-11 | 25–26 | Adam and Eve's son **Seth** ("God has appointed me another seed instead of Abel"); Seth's son **Enosh**; "then men began to call on the name of the LORD" **[T]** | GEN | S1E03 | C |
 
 ### Genesis 5 (1–32): the ten generations from Adam to Noah
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-05-01 | 1–2 | "This is the book of the generations of Adam"; created in God's likeness, male and female, blessed, named *Adam* | GEN | S1E04 | NS |
-| G-05-02 | 3–5 | **Adam**: at 130 begets Seth in his likeness and image; lives 800 more years, has sons and daughters; dies at **930** | GEN, DEATH | S1E04 | NS |
-| G-05-03 | 6–8 | **Seth**: at 105 begets Enosh; lives 807 more; dies at **912** | GEN, DEATH | S1E04 | NS |
-| G-05-04 | 9–11 | **Enosh**: at 90 begets Kenan; lives 815 more; dies at **905** | GEN, DEATH | S1E04 | NS |
-| G-05-05 | 12–14 | **Kenan**: at 70 begets Mahalalel; lives 840 more; dies at **910** | GEN, DEATH | S1E04 | NS |
-| G-05-06 | 15–17 | **Mahalalel**: at 65 begets Jared; lives 830 more; dies at **895** | GEN, DEATH | S1E04 | NS |
-| G-05-07 | 18–20 | **Jared**: at 162 begets Enoch; lives 800 more; dies at **962** | GEN, DEATH | S1E04 | NS |
-| G-05-08 | 21–24 | **Enoch**: at 65 begets Methuselah; walks with God 300 years; total **365**; "and he was not, for God took him" **[T]** | GEN | S1E04 | NS |
-| G-05-09 | 25–27 | **Methuselah**: at 187 begets Lamech; lives 782 more; dies at **969** (the longest life recorded) | GEN, DEATH | S1E04 | NS |
-| G-05-10 | 28–31 | **Lamech**: at 182 begets a son and names him **Noah**: "This one will comfort us from our work and the toil of our hands, from the ground the LORD cursed"; lives 595 more; dies at **777** | GEN, DIAL, DEATH | S1E04 | NS |
-| G-05-11 | 32 | Noah at 500 begets **Shem, Ham and Japheth** | GEN | S1E04 | NS |
+| G-05-01 | 1–2 | "This is the book of the generations of Adam"; created in God's likeness, male and female, blessed, named *Adam* | GEN | S1E04 | C |
+| G-05-02 | 3–5 | **Adam**: at 130 begets Seth in his likeness and image; lives 800 more years, has sons and daughters; dies at **930** | GEN, DEATH | S1E04 | C |
+| G-05-03 | 6–8 | **Seth**: at 105 begets Enosh; lives 807 more; dies at **912** | GEN, DEATH | S1E04 | C |
+| G-05-04 | 9–11 | **Enosh**: at 90 begets Kenan; lives 815 more; dies at **905** | GEN, DEATH | S1E04 | C |
+| G-05-05 | 12–14 | **Kenan**: at 70 begets Mahalalel; lives 840 more; dies at **910** | GEN, DEATH | S1E04 | C |
+| G-05-06 | 15–17 | **Mahalalel**: at 65 begets Jared; lives 830 more; dies at **895** | GEN, DEATH | S1E04 | C |
+| G-05-07 | 18–20 | **Jared**: at 162 begets Enoch; lives 800 more; dies at **962** | GEN, DEATH | S1E04 | C |
+| G-05-08 | 21–24 | **Enoch**: at 65 begets Methuselah; walks with God 300 years; total **365**; "and he was not, for God took him" **[T]** | GEN | S1E04 | C |
+| G-05-09 | 25–27 | **Methuselah**: at 187 begets Lamech; lives 782 more; dies at **969** (the longest life recorded) | GEN, DEATH | S1E04 | C |
+| G-05-10 | 28–31 | **Lamech**: at 182 begets a son and names him **Noah**: "This one will comfort us from our work and the toil of our hands, from the ground the LORD cursed"; lives 595 more; dies at **777** | GEN, DIAL, DEATH | S1E04 | C |
+| G-05-11 | 32 | Noah at 500 begets **Shem, Ham and Japheth** | GEN | S1E04 | C |
 
 ### Genesis 6:1–8
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-06-01 | 1–2 | Men multiply; the "sons of God" (*bnei ha-elohim*) see the daughters of men and take wives of all they choose **[U][T]** (nobles or judges in Targum and Rashi) | NARR | S1E04 | NS |
-| G-06-02 | 3 | "My spirit shall not abide in man forever… his days shall be 120 years" | DIAL | S1E04 | NS |
-| G-06-03 | 4 | The **Nephilim** in the earth in those days and after; the mighty men of old, men of renown **[U]** | NARR | S1E04 | NS |
-| G-06-04 | 5–7 | God sees great wickedness; every imagination of the heart only evil continually; God "regrets" having made man and is grieved at heart; decides to blot out man, beast, creeping thing and bird | NARR, DIAL | S1E04 | NS |
-| G-06-05 | 8 | "But Noah found favor in the eyes of the LORD" | NARR | S1E04 | NS |
+| G-06-01 | 1–2 | Men multiply; the "sons of God" (*bnei ha-elohim*) see the daughters of men and take wives of all they choose **[U][T]** (nobles or judges in Targum and Rashi) | NARR | S1E04 | C |
+| G-06-02 | 3 | "My spirit shall not abide in man forever… his days shall be 120 years" | DIAL | S1E04 | C |
+| G-06-03 | 4 | The **Nephilim** in the earth in those days and after; the mighty men of old, men of renown **[U]** | NARR | S1E04 | C |
+| G-06-04 | 5–7 | God sees great wickedness; every imagination of the heart only evil continually; God "regrets" having made man and is grieved at heart; decides to blot out man, beast, creeping thing and bird | NARR, DIAL | S1E04 | C |
+| G-06-05 | 8 | "But Noah found favor in the eyes of the LORD" | NARR | S1E04 | C |
 
 ## PARASHAT NOACH (6:9–11:32)
 
