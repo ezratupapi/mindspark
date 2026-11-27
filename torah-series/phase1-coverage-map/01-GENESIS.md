@@ -192,50 +192,50 @@
 ### Genesis 13 (1–18)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-13-01 | 1–4 | Abram goes up from Egypt to the Negev with wife and Lot; very rich in cattle, silver and gold; returns by stages to Bethel, to the altar he first built; calls on the name | ITIN | S1E09 | NS |
-| G-13-02 | 5–7 | Lot also has flocks, herds and tents; the land cannot bear them together; strife between the herdsmen; "the Canaanite and the Perizzite then dwelt in the land" | NARR | S1E09 | NS |
-| G-13-03 | 8–9 | "Let there be no strife between me and you… for we are brothers; is not all the land before you? If you go left I go right…" | DIAL | S1E09 | NS |
-| G-13-04 | 10–11 | Lot lifts his eyes and sees the whole **plain of the Jordan** well watered "like the garden of the LORD, like the land of Egypt, as you come to **Zoar**" (before Sodom's destruction); Lot chooses it and journeys east | NARR | S1E09 | NS |
-| G-13-05 | 12–13 | Abram dwells in Canaan; Lot in the cities of the plain, tent up to **Sodom**; "the men of Sodom were wicked and great sinners against the LORD" | NARR | S1E09 | NS |
-| G-13-06 | 14–17 | After Lot parts: "Lift your eyes… north, south, east and west; all the land you see to you and your seed forever; seed as the dust of the earth; arise, walk through the length and breadth" | DIAL, BLESS | S1E09 | NS |
-| G-13-07 | 18 | Abram moves his tent to the terebinths of **Mamre** in **Hebron**; builds an altar | ITIN | S1E09 | NS |
+| G-13-01 | 1–4 | Abram goes up from Egypt to the Negev with wife and Lot; very rich in cattle, silver and gold; returns by stages to Bethel, to the altar he first built; calls on the name | ITIN | S1E09 | C |
+| G-13-02 | 5–7 | Lot also has flocks, herds and tents; the land cannot bear them together; strife between the herdsmen; "the Canaanite and the Perizzite then dwelt in the land" | NARR | S1E09 | C |
+| G-13-03 | 8–9 | "Let there be no strife between me and you… for we are brothers; is not all the land before you? If you go left I go right…" | DIAL | S1E09 | C |
+| G-13-04 | 10–11 | Lot lifts his eyes and sees the whole **plain of the Jordan** well watered "like the garden of the LORD, like the land of Egypt, as you come to **Zoar**" (before Sodom's destruction); Lot chooses it and journeys east | NARR | S1E09 | C |
+| G-13-05 | 12–13 | Abram dwells in Canaan; Lot in the cities of the plain, tent up to **Sodom**; "the men of Sodom were wicked and great sinners against the LORD" | NARR | S1E09 | C |
+| G-13-06 | 14–17 | After Lot parts: "Lift your eyes… north, south, east and west; all the land you see to you and your seed forever; seed as the dust of the earth; arise, walk through the length and breadth" | DIAL, BLESS | S1E09 | C |
+| G-13-07 | 18 | Abram moves his tent to the terebinths of **Mamre** in **Hebron**; builds an altar | ITIN | S1E09 | C |
 
 ### Genesis 14 (1–24): the War of the Kings
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-14-01 | 1–2 | Four kings: **Amraphel** (Shinar), **Arioch** (Ellasar), **Chedorlaomer** (Elam), **Tidal** (king of Goiim) vs five: **Bera** (Sodom), **Birsha** (Gomorrah), **Shinab** (Admah), **Shemeber** (Zeboiim), king of **Bela/Zoar** | NARR, LIST | S1E09 | NS |
-| G-14-02 | 3–4 | Five join in the **Valley of Siddim** (the Salt Sea); served Chedorlaomer **12 years**, rebelled in the **13th** | NARR | S1E09 | NS |
-| G-14-03 | 5–7 | **14th year** campaign: defeat **Rephaim** in Ashteroth-karnaim, **Zuzim** in Ham, **Emim** in Shaveh-kiriathaim, **Horites** in Mount Seir to El-paran by the wilderness; turn to **En-mishpat (Kadesh)**; smite the whole country of the **Amalekites** and the **Amorites** in Hazazon-tamar | NARR, ITIN | S1E09 | NS |
-| G-14-04 | 8–10 | Battle in the Valley of Siddim: four kings against five; the valley full of **bitumen pits**; kings of Sodom and Gomorrah flee and fall there; the rest flee to the mountain | NARR | S1E09 | NS |
-| G-14-05 | 11–12 | Goods and food of Sodom and Gomorrah taken; **Lot** and his goods captured | NARR | S1E09 | NS |
-| G-14-06 | 13 | A fugitive (*palit*) tells **"Abram the Hebrew"** **[T]**; Abram dwelling at the terebinths of Mamre the Amorite, brother of **Eshcol** and **Aner**, allies by covenant | NARR | S1E09 | NS |
-| G-14-07 | 14–16 | Abram arms his trained men, born in his house, **318** **[T]**; pursues to **Dan**; divides his forces at night; smites them; pursues to **Hobah** north of Damascus; recovers all the goods, Lot, the women and the people | NARR, MEAS | S1E09 | NS |
-| G-14-08 | 17 | King of Sodom meets him in the **Valley of Shaveh** (the King's Valley) | NARR | S1E09 | NS |
-| G-14-09 | 18–20 | **Melchizedek**, king of **Salem**, brings out bread and wine; priest of **El Elyon**; blesses: "Blessed be Abram of God Most High, Maker of heaven and earth; blessed be God Most High who delivered your enemies"; Abram gives him **a tenth** of everything **[T]** (Shem identified with Melchizedek) | DIAL, BLESS | S1E09 | NS |
-| G-14-10 | 21–24 | King of Sodom: "Give me the souls; take the goods"; Abram: "I have lifted my hand to the LORD… not a thread nor a sandal-strap… lest you say 'I made Abram rich'"; only what the young men ate, and the share of **Aner, Eshcol and Mamre** | DIAL | S1E09 | NS |
+| G-14-01 | 1–2 | Four kings: **Amraphel** (Shinar), **Arioch** (Ellasar), **Chedorlaomer** (Elam), **Tidal** (king of Goiim) vs five: **Bera** (Sodom), **Birsha** (Gomorrah), **Shinab** (Admah), **Shemeber** (Zeboiim), king of **Bela/Zoar** | NARR, LIST | S1E09 | C |
+| G-14-02 | 3–4 | Five join in the **Valley of Siddim** (the Salt Sea); served Chedorlaomer **12 years**, rebelled in the **13th** | NARR | S1E09 | C |
+| G-14-03 | 5–7 | **14th year** campaign: defeat **Rephaim** in Ashteroth-karnaim, **Zuzim** in Ham, **Emim** in Shaveh-kiriathaim, **Horites** in Mount Seir to El-paran by the wilderness; turn to **En-mishpat (Kadesh)**; smite the whole country of the **Amalekites** and the **Amorites** in Hazazon-tamar | NARR, ITIN | S1E09 | C |
+| G-14-04 | 8–10 | Battle in the Valley of Siddim: four kings against five; the valley full of **bitumen pits**; kings of Sodom and Gomorrah flee and fall there; the rest flee to the mountain | NARR | S1E09 | C |
+| G-14-05 | 11–12 | Goods and food of Sodom and Gomorrah taken; **Lot** and his goods captured | NARR | S1E09 | C |
+| G-14-06 | 13 | A fugitive (*palit*) tells **"Abram the Hebrew"** **[T]**; Abram dwelling at the terebinths of Mamre the Amorite, brother of **Eshcol** and **Aner**, allies by covenant | NARR | S1E09 | C |
+| G-14-07 | 14–16 | Abram arms his trained men, born in his house, **318** **[T]**; pursues to **Dan**; divides his forces at night; smites them; pursues to **Hobah** north of Damascus; recovers all the goods, Lot, the women and the people | NARR, MEAS | S1E09 | C |
+| G-14-08 | 17 | King of Sodom meets him in the **Valley of Shaveh** (the King's Valley) | NARR | S1E09 | C |
+| G-14-09 | 18–20 | **Melchizedek**, king of **Salem**, brings out bread and wine; priest of **El Elyon**; blesses: "Blessed be Abram of God Most High, Maker of heaven and earth; blessed be God Most High who delivered your enemies"; Abram gives him **a tenth** of everything **[T]** (Shem identified with Melchizedek) | DIAL, BLESS | S1E09 | C |
+| G-14-10 | 21–24 | King of Sodom: "Give me the souls; take the goods"; Abram: "I have lifted my hand to the LORD… not a thread nor a sandal-strap… lest you say 'I made Abram rich'"; only what the young men ate, and the share of **Aner, Eshcol and Mamre** | DIAL | S1E09 | C |
 
 ### Genesis 15 (1–21): the Covenant Between the Pieces
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-15-01 | 1 | Word of the LORD in a vision: "Fear not, Abram; I am your shield; your reward exceedingly great" | DIAL, PROPH | S1E10 | NS |
-| G-15-02 | 2–3 | "What will You give me, seeing I go childless? The heir of my house is **Eliezer of Damascus**… one born in my house is my heir" | DIAL | S1E10 | NS |
-| G-15-03 | 4–5 | "This one shall not be your heir; one from your own body"; brought outside: "Look toward heaven and count the stars… so shall your seed be" | DIAL | S1E10 | NS |
-| G-15-04 | 6 | "He believed in the LORD, and He counted it to him as righteousness" | NARR | S1E10 | NS |
-| G-15-05 | 7–8 | "I am the LORD who brought you out of Ur of the Chaldees to give you this land"; "How shall I know that I will inherit it?" | DIAL | S1E10 | NS |
-| G-15-06 | 9–11 | A heifer, she-goat and ram, each **three years old**, a turtledove and a young pigeon; animals divided in the middle, halves facing; birds not divided; birds of prey descend; Abram drives them away | OFFR, NARR | S1E10 | NS |
-| G-15-07 | 12–16 | At sunset a deep sleep; "a dread, great darkness"; prophecy: seed strangers in a land not theirs, enslaved and afflicted **400 years**; that nation judged; they will come out with great possessions; "you shall go to your fathers in peace, buried in a good old age"; return in the **4th generation**, "for the iniquity of the Amorite is not yet full" | PROPH, DIAL | S1E10 | NS |
-| G-15-08 | 17 | After dark: a **smoking furnace and a flaming torch** pass between the pieces | NARR | S1E10 | NS |
-| G-15-09 | 18–21 | Covenant: "To your seed I have given this land, from the **river of Egypt** to the great river **Euphrates**"; the ten peoples: **Kenite, Kenizzite, Kadmonite, Hittite, Perizzite, Rephaim, Amorite, Canaanite, Girgashite, Jebusite** | DIAL, LIST | S1E10 | NS |
+| G-15-01 | 1 | Word of the LORD in a vision: "Fear not, Abram; I am your shield; your reward exceedingly great" | DIAL, PROPH | S1E10 | C |
+| G-15-02 | 2–3 | "What will You give me, seeing I go childless? The heir of my house is **Eliezer of Damascus**… one born in my house is my heir" | DIAL | S1E10 | C |
+| G-15-03 | 4–5 | "This one shall not be your heir; one from your own body"; brought outside: "Look toward heaven and count the stars… so shall your seed be" | DIAL | S1E10 | C |
+| G-15-04 | 6 | "He believed in the LORD, and He counted it to him as righteousness" | NARR | S1E10 | C |
+| G-15-05 | 7–8 | "I am the LORD who brought you out of Ur of the Chaldees to give you this land"; "How shall I know that I will inherit it?" | DIAL | S1E10 | C |
+| G-15-06 | 9–11 | A heifer, she-goat and ram, each **three years old**, a turtledove and a young pigeon; animals divided in the middle, halves facing; birds not divided; birds of prey descend; Abram drives them away | OFFR, NARR | S1E10 | C |
+| G-15-07 | 12–16 | At sunset a deep sleep; "a dread, great darkness"; prophecy: seed strangers in a land not theirs, enslaved and afflicted **400 years**; that nation judged; they will come out with great possessions; "you shall go to your fathers in peace, buried in a good old age"; return in the **4th generation**, "for the iniquity of the Amorite is not yet full" | PROPH, DIAL | S1E10 | C |
+| G-15-08 | 17 | After dark: a **smoking furnace and a flaming torch** pass between the pieces | NARR | S1E10 | C |
+| G-15-09 | 18–21 | Covenant: "To your seed I have given this land, from the **river of Egypt** to the great river **Euphrates**"; the ten peoples: **Kenite, Kenizzite, Kadmonite, Hittite, Perizzite, Rephaim, Amorite, Canaanite, Girgashite, Jebusite** | DIAL, LIST | S1E10 | C |
 
 ### Genesis 16 (1–16)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-16-01 | 1–3 | Sarai has no child; has an Egyptian handmaid **Hagar**; "Go in to my handmaid; perhaps I will be built up through her"; after **10 years** in Canaan, Sarai gives Hagar to Abram as wife | NARR, DIAL | S1E10 | NS |
-| G-16-02 | 4–6 | Hagar conceives; her mistress becomes light in her eyes; Sarai: "My wrong be upon you… the LORD judge between me and you"; Abram: "Your maid is in your hand"; Sarai afflicts her; Hagar flees | DIAL | S1E10 | NS |
-| G-16-03 | 7–9 | An angel finds her by a spring in the wilderness on the way to **Shur**: "Hagar, Sarai's maid, where have you come from and where are you going?" "I flee from my mistress"; "Return and submit" | DIAL | S1E10 | NS |
-| G-16-04 | 10–12 | "I will greatly multiply your seed"; "you will bear a son; call him **Ishmael**, for the LORD has heard your affliction"; "a wild donkey of a man, his hand against everyone… he shall dwell before all his brothers" | PROPH, DIAL | S1E10 | NS |
-| G-16-05 | 13–14 | Hagar names the LORD "**El Roi**" (God of seeing); the well called **Beer-lahai-roi**, between **Kadesh and Bered** | NARR, ITIN | S1E10 | NS |
-| G-16-06 | 15–16 | Hagar bears Ishmael; Abram names him; Abram is **86** | GEN | S1E10 | NS |
+| G-16-01 | 1–3 | Sarai has no child; has an Egyptian handmaid **Hagar**; "Go in to my handmaid; perhaps I will be built up through her"; after **10 years** in Canaan, Sarai gives Hagar to Abram as wife | NARR, DIAL | S1E10 | C |
+| G-16-02 | 4–6 | Hagar conceives; her mistress becomes light in her eyes; Sarai: "My wrong be upon you… the LORD judge between me and you"; Abram: "Your maid is in your hand"; Sarai afflicts her; Hagar flees | DIAL | S1E10 | C |
+| G-16-03 | 7–9 | An angel finds her by a spring in the wilderness on the way to **Shur**: "Hagar, Sarai's maid, where have you come from and where are you going?" "I flee from my mistress"; "Return and submit" | DIAL | S1E10 | C |
+| G-16-04 | 10–12 | "I will greatly multiply your seed"; "you will bear a son; call him **Ishmael**, for the LORD has heard your affliction"; "a wild donkey of a man, his hand against everyone… he shall dwell before all his brothers" | PROPH, DIAL | S1E10 | C |
+| G-16-05 | 13–14 | Hagar names the LORD "**El Roi**" (God of seeing); the well called **Beer-lahai-roi**, between **Kadesh and Bered** | NARR, ITIN | S1E10 | C |
+| G-16-06 | 15–16 | Hagar bears Ishmael; Abram names him; Abram is **86** | GEN | S1E10 | C |
 
 ### Genesis 17 (1–27): the Covenant of Circumcision
 | ID | Vv. | Content | Tags | Ep | St |
