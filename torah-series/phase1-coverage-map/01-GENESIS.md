@@ -434,32 +434,32 @@
 ### Genesis 27 (1–46): the Stolen Blessing
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-27-01 | 1–4 | Isaac old, eyes too dim to see; calls Esau, "my son"; "Here I am"; "I do not know the day of my death; take your weapons, your **quiver and bow**; hunt game; make me savory food as I love; that my soul may bless you before I die" | DIAL | S1E20 | NS |
-| G-27-02 | 5–10 | Rebekah hears; tells Jacob: "Obey my voice… two good kids from the flock… I will make savory food… you bring it to your father, that he bless you before his death" | DIAL | S1E20 | NS |
-| G-27-03 | 11–12 | "Esau my brother is a **hairy man** and I a smooth man; perhaps my father will feel me… a curse and not a blessing" | DIAL | S1E20 | NS |
-| G-27-04 | 13 | "**Upon me be your curse, my son**; only obey my voice" | DIAL | S1E20 | NS |
-| G-27-05 | 14–17 | He brings them; she makes savory food; dresses Jacob in Esau's **best garments** kept in the house; **goat skins** on his hands and the smooth of his neck; gives him the food and bread | NARR | S1E20 | NS |
-| G-27-06 | 18–20 | "My father." "Here I am; who are you, my son?" "I am Esau your firstborn… sit and eat"; "How did you find it so quickly?" "Because the LORD your God sent it before me" | DIAL | S1E20 | NS |
-| G-27-07 | 21–23 | "Come near that I may feel you"; "**The voice is the voice of Jacob, but the hands are the hands of Esau**"; he does not recognize him; blesses him | DIAL | S1E20 | NS |
-| G-27-08 | 24–25 | "Are you really my son Esau?" "I am"; he eats; Jacob brings wine; he drinks | DIAL | S1E20 | NS |
-| G-27-09 | 26–27 | "Come near and kiss me"; smells his garments: "The smell of my son is as the smell of a field the LORD has blessed" | DIAL | S1E20 | NS |
-| G-27-10 | 28–29 | Blessing: "God give you of the **dew of heaven**, the fatness of the earth, plenty of grain and wine; peoples serve you, nations bow; be lord over your brothers; your mother's sons bow to you; cursed who curses you, blessed who blesses you" | BLESS | S1E20 | NS |
-| G-27-11 | 30–31 | Jacob has scarcely gone out when Esau comes in from his hunt with savory food: "Let my father arise and eat" | NARR, DIAL | S1E20 | NS |
-| G-27-12 | 32–33 | "Who are you?" "Your son, your firstborn, Esau"; Isaac trembles with an exceedingly great trembling: "Who then hunted game and brought it… I blessed him; **indeed he shall be blessed**" | DIAL | S1E20 | NS |
-| G-27-13 | 34–36 | Esau cries an **exceedingly great and bitter cry**: "Bless me, me too, my father!"; "Your brother came with guile"; "Is he not rightly named Jacob? He supplanted me **twice**: my birthright, and now my blessing; have you not reserved a blessing for me?" | DIAL | S1E20 | NS |
-| G-27-14 | 37–38 | "I have made him your lord… grain and wine I sustained him with; what then shall I do for you, my son?"; "Have you but one blessing, my father? Bless me too"; Esau lifts his voice and weeps | DIAL | S1E20 | NS |
-| G-27-15 | 39–40 | Esau's blessing: "Of the fatness of the earth your dwelling, of the dew of heaven; **by your sword you shall live**, serve your brother; when you break loose, you shall shake his yoke from your neck" | BLESS | S1E20 | NS |
-| G-27-16 | 41 | Esau hates Jacob; says in his heart: "The days of mourning for my father are near; then I will kill my brother Jacob" | NARR | S1E20 | NS |
-| G-27-17 | 42–45 | Rebekah is told; to Jacob: "Esau comforts himself by planning to kill you; flee to **Laban my brother in Haran**; stay a few days (*yamim achadim*) until your brother's fury turns… why should I be bereaved of you both in one day?" | DIAL | S1E20 | NS |
-| G-27-18 | 46 | Rebekah to Isaac: "I am weary of my life because of the **daughters of Heth**; if Jacob takes such a wife, what good is my life?" | DIAL | S1E20 | NS |
+| G-27-01 | 1–4 | Isaac old, eyes too dim to see; calls Esau, "my son"; "Here I am"; "I do not know the day of my death; take your weapons, your **quiver and bow**; hunt game; make me savory food as I love; that my soul may bless you before I die" | DIAL | S1E20 | C |
+| G-27-02 | 5–10 | Rebekah hears; tells Jacob: "Obey my voice… two good kids from the flock… I will make savory food… you bring it to your father, that he bless you before his death" | DIAL | S1E20 | C |
+| G-27-03 | 11–12 | "Esau my brother is a **hairy man** and I a smooth man; perhaps my father will feel me… a curse and not a blessing" | DIAL | S1E20 | C |
+| G-27-04 | 13 | "**Upon me be your curse, my son**; only obey my voice" | DIAL | S1E20 | C |
+| G-27-05 | 14–17 | He brings them; she makes savory food; dresses Jacob in Esau's **best garments** kept in the house; **goat skins** on his hands and the smooth of his neck; gives him the food and bread | NARR | S1E20 | C |
+| G-27-06 | 18–20 | "My father." "Here I am; who are you, my son?" "I am Esau your firstborn… sit and eat"; "How did you find it so quickly?" "Because the LORD your God sent it before me" | DIAL | S1E20 | C |
+| G-27-07 | 21–23 | "Come near that I may feel you"; "**The voice is the voice of Jacob, but the hands are the hands of Esau**"; he does not recognize him; blesses him | DIAL | S1E20 | C |
+| G-27-08 | 24–25 | "Are you really my son Esau?" "I am"; he eats; Jacob brings wine; he drinks | DIAL | S1E20 | C |
+| G-27-09 | 26–27 | "Come near and kiss me"; smells his garments: "The smell of my son is as the smell of a field the LORD has blessed" | DIAL | S1E20 | C |
+| G-27-10 | 28–29 | Blessing: "God give you of the **dew of heaven**, the fatness of the earth, plenty of grain and wine; peoples serve you, nations bow; be lord over your brothers; your mother's sons bow to you; cursed who curses you, blessed who blesses you" | BLESS | S1E20 | C |
+| G-27-11 | 30–31 | Jacob has scarcely gone out when Esau comes in from his hunt with savory food: "Let my father arise and eat" | NARR, DIAL | S1E20 | C |
+| G-27-12 | 32–33 | "Who are you?" "Your son, your firstborn, Esau"; Isaac trembles with an exceedingly great trembling: "Who then hunted game and brought it… I blessed him; **indeed he shall be blessed**" | DIAL | S1E20 | C |
+| G-27-13 | 34–36 | Esau cries an **exceedingly great and bitter cry**: "Bless me, me too, my father!"; "Your brother came with guile"; "Is he not rightly named Jacob? He supplanted me **twice**: my birthright, and now my blessing; have you not reserved a blessing for me?" | DIAL | S1E20 | C |
+| G-27-14 | 37–38 | "I have made him your lord… grain and wine I sustained him with; what then shall I do for you, my son?"; "Have you but one blessing, my father? Bless me too"; Esau lifts his voice and weeps | DIAL | S1E20 | C |
+| G-27-15 | 39–40 | Esau's blessing: "Of the fatness of the earth your dwelling, of the dew of heaven; **by your sword you shall live**, serve your brother; when you break loose, you shall shake his yoke from your neck" | BLESS | S1E20 | C |
+| G-27-16 | 41 | Esau hates Jacob; says in his heart: "The days of mourning for my father are near; then I will kill my brother Jacob" | NARR | S1E20 | C |
+| G-27-17 | 42–45 | Rebekah is told; to Jacob: "Esau comforts himself by planning to kill you; flee to **Laban my brother in Haran**; stay a few days (*yamim achadim*) until your brother's fury turns… why should I be bereaved of you both in one day?" | DIAL | S1E20 | C |
+| G-27-18 | 46 | Rebekah to Isaac: "I am weary of my life because of the **daughters of Heth**; if Jacob takes such a wife, what good is my life?" | DIAL | S1E20 | C |
 
 ### Genesis 28:1–9
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-28-01 | 1–2 | Isaac calls Jacob, blesses and charges him: "Do not take a wife of Canaan; go to **Paddan-aram**, house of **Bethuel** your mother's father; take a wife of Laban's daughters" | DIAL | S1E20 | NS |
-| G-28-02 | 3–4 | "**El Shaddai** bless you, make you fruitful, an assembly of peoples; give you the **blessing of Abraham**, you and your seed, to inherit the land of your sojournings" | BLESS | S1E20 | NS |
-| G-28-03 | 5 | Isaac sends Jacob; he goes to Paddan-aram, to Laban son of Bethuel, brother of Rebekah, "mother of Jacob and Esau" | NARR | S1E20 | NS |
-| G-28-04 | 6–9 | Esau sees Isaac blessed Jacob and sent him, charging him not to marry Canaanites; sees Canaanite women displease his father; goes to **Ishmael** and takes **Mahalath** daughter of Ishmael, sister of **Nebaioth**, in addition to his wives | NARR, GEN | S1E20 | NS |
+| G-28-01 | 1–2 | Isaac calls Jacob, blesses and charges him: "Do not take a wife of Canaan; go to **Paddan-aram**, house of **Bethuel** your mother's father; take a wife of Laban's daughters" | DIAL | S1E20 | C |
+| G-28-02 | 3–4 | "**El Shaddai** bless you, make you fruitful, an assembly of peoples; give you the **blessing of Abraham**, you and your seed, to inherit the land of your sojournings" | BLESS | S1E20 | C |
+| G-28-03 | 5 | Isaac sends Jacob; he goes to Paddan-aram, to Laban son of Bethuel, brother of Rebekah, "mother of Jacob and Esau" | NARR | S1E20 | C |
+| G-28-04 | 6–9 | Esau sees Isaac blessed Jacob and sent him, charging him not to marry Canaanites; sees Canaanite women displease his father; goes to **Ishmael** and takes **Mahalath** daughter of Ishmael, sister of **Nebaioth**, in addition to his wives | NARR, GEN | S1E20 | C |
 
 ## PARASHAT VAYETZE (28:10–32:3)
 
