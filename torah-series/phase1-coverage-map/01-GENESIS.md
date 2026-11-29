@@ -658,26 +658,26 @@
 ### Genesis 37 (1–36)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-37-01 | 1 | Jacob dwells in the land of his father's sojournings, Canaan | NARR | S1E28 | NS |
-| G-37-02 | 2 | Generations of Jacob: **Joseph, 17**, shepherding with his brothers, a lad with the sons of **Bilhah and Zilpah**; brings an **evil report** of them to his father | NARR | S1E28 | NS |
-| G-37-03 | 3 | Israel loves Joseph more than all, son of his old age; makes him a ***ketonet passim*** **[U]** (coat of many colors / long-sleeved tunic) | NARR | S1E28 | NS |
-| G-37-04 | 4 | Brothers see their father loves him more; hate him; cannot speak peaceably to him | NARR | S1E28 | NS |
-| G-37-05 | 5–8 | First dream: "We were binding **sheaves** in the field; my sheaf arose and stood upright; your sheaves gathered round and bowed to my sheaf"; "Will you reign over us? Rule over us?"; hate him more | DIAL | S1E28 | NS |
-| G-37-06 | 9–10 | Second dream: "The **sun, the moon and eleven stars** bowed to me"; tells father and brothers; father rebukes: "Shall I and your mother and brothers bow to the earth to you?" **[T]** (Rachel already dead) | DIAL | S1E28 | NS |
-| G-37-07 | 11 | Brothers envy him; **his father kept the matter** in mind | NARR | S1E28 | NS |
-| G-37-08 | 12–14 | Brothers feed the flock in **Shechem**; Israel: "Come, I will send you to them"; "Here I am"; "See whether it is well (*shalom*) with your brothers and the flock; bring me word"; sent from the valley of **Hebron** | DIAL | S1E28 | NS |
-| G-37-09 | 15–17 | A man finds him **wandering in the field**: "What do you seek?" "I seek my brothers; tell me where they feed"; "They have gone; I heard them say, 'Let us go to **Dothan**'" **[T]** (the man as an angel); Joseph finds them in Dothan | DIAL | S1E28 | NS |
-| G-37-10 | 18–20 | They see him afar; conspire to kill him: "Here comes **this master of dreams**; let us kill him, cast him into a pit, say an evil beast devoured him; we will see what becomes of his dreams" | DIAL | S1E28 | NS |
-| G-37-11 | 21–22 | **Reuben** hears, delivers him: "Let us not take his life; shed no blood; cast him into this pit in the wilderness, lay no hand on him", to restore him to his father | DIAL | S1E28 | NS |
-| G-37-12 | 23–24 | They **strip Joseph of his tunic**, the *ketonet passim*; cast him into the pit; "the pit was empty; no water in it" **[T]** (but snakes and scorpions) | NARR | S1E28 | NS |
-| G-37-13 | 25 | They sit to **eat bread**; a caravan of **Ishmaelites** from **Gilead**, camels bearing **gum (*nechot*), balm (*tzori*), and ladanum (*lot*)** **[U]**, going down to Egypt | NARR | S1E28 | NS |
-| G-37-14 | 26–27 | **Judah**: "What profit if we slay our brother and cover his blood? Let us **sell him** to the Ishmaelites; let not our hand be on him, for he is our brother, our flesh"; brothers agree | DIAL | S1E28 | NS |
-| G-37-15 | 28 | **Midianite merchants** pass by; they draw Joseph up, sell him to the Ishmaelites for **20 pieces of silver**; brought to Egypt **[U]** (who sold whom is debated) | NARR, MEAS | S1E28 | NS |
-| G-37-16 | 29–30 | Reuben returns to the pit; Joseph is gone; rends his clothes: "**The child is not; and I, where shall I go?**" | DIAL | S1E28 | NS |
-| G-37-17 | 31–32 | They slaughter a **goat**, dip the tunic in the blood; send it to their father: "We found this; recognize (*haker na*) whether it is your son's tunic" | NARR, DIAL | S1E28 | NS |
-| G-37-18 | 33 | "It is my son's tunic; an evil beast has devoured him; **Joseph is surely torn in pieces**" | DIAL | S1E28 | NS |
-| G-37-19 | 34–35 | Jacob rends his garments, puts **sackcloth** on his loins, mourns many days; all his sons and daughters rise to comfort him; he refuses: "**I will go down to Sheol to my son mourning**"; his father weeps for him | DIAL, NARR | S1E28 | NS |
-| G-37-20 | 36 | The **Medanites** sell him in Egypt to **Potiphar**, officer (*seris*) of Pharaoh, **captain of the guard** (*sar ha-tabachim*) | NARR | S1E28 | NS |
+| G-37-01 | 1 | Jacob dwells in the land of his father's sojournings, Canaan | NARR | S1E28 | C |
+| G-37-02 | 2 | Generations of Jacob: **Joseph, 17**, shepherding with his brothers, a lad with the sons of **Bilhah and Zilpah**; brings an **evil report** of them to his father | NARR | S1E28 | C |
+| G-37-03 | 3 | Israel loves Joseph more than all, son of his old age; makes him a ***ketonet passim*** **[U]** (coat of many colors / long-sleeved tunic) | NARR | S1E28 | C |
+| G-37-04 | 4 | Brothers see their father loves him more; hate him; cannot speak peaceably to him | NARR | S1E28 | C |
+| G-37-05 | 5–8 | First dream: "We were binding **sheaves** in the field; my sheaf arose and stood upright; your sheaves gathered round and bowed to my sheaf"; "Will you reign over us? Rule over us?"; hate him more | DIAL | S1E28 | C |
+| G-37-06 | 9–10 | Second dream: "The **sun, the moon and eleven stars** bowed to me"; tells father and brothers; father rebukes: "Shall I and your mother and brothers bow to the earth to you?" **[T]** (Rachel already dead) | DIAL | S1E28 | C |
+| G-37-07 | 11 | Brothers envy him; **his father kept the matter** in mind | NARR | S1E28 | C |
+| G-37-08 | 12–14 | Brothers feed the flock in **Shechem**; Israel: "Come, I will send you to them"; "Here I am"; "See whether it is well (*shalom*) with your brothers and the flock; bring me word"; sent from the valley of **Hebron** | DIAL | S1E28 | C |
+| G-37-09 | 15–17 | A man finds him **wandering in the field**: "What do you seek?" "I seek my brothers; tell me where they feed"; "They have gone; I heard them say, 'Let us go to **Dothan**'" **[T]** (the man as an angel); Joseph finds them in Dothan | DIAL | S1E28 | C |
+| G-37-10 | 18–20 | They see him afar; conspire to kill him: "Here comes **this master of dreams**; let us kill him, cast him into a pit, say an evil beast devoured him; we will see what becomes of his dreams" | DIAL | S1E28 | C |
+| G-37-11 | 21–22 | **Reuben** hears, delivers him: "Let us not take his life; shed no blood; cast him into this pit in the wilderness, lay no hand on him", to restore him to his father | DIAL | S1E28 | C |
+| G-37-12 | 23–24 | They **strip Joseph of his tunic**, the *ketonet passim*; cast him into the pit; "the pit was empty; no water in it" **[T]** (but snakes and scorpions) | NARR | S1E28 | C |
+| G-37-13 | 25 | They sit to **eat bread**; a caravan of **Ishmaelites** from **Gilead**, camels bearing **gum (*nechot*), balm (*tzori*), and ladanum (*lot*)** **[U]**, going down to Egypt | NARR | S1E28 | C |
+| G-37-14 | 26–27 | **Judah**: "What profit if we slay our brother and cover his blood? Let us **sell him** to the Ishmaelites; let not our hand be on him, for he is our brother, our flesh"; brothers agree | DIAL | S1E28 | C |
+| G-37-15 | 28 | **Midianite merchants** pass by; they draw Joseph up, sell him to the Ishmaelites for **20 pieces of silver**; brought to Egypt **[U]** (who sold whom is debated) | NARR, MEAS | S1E28 | C |
+| G-37-16 | 29–30 | Reuben returns to the pit; Joseph is gone; rends his clothes: "**The child is not; and I, where shall I go?**" | DIAL | S1E28 | C |
+| G-37-17 | 31–32 | They slaughter a **goat**, dip the tunic in the blood; send it to their father: "We found this; recognize (*haker na*) whether it is your son's tunic" | NARR, DIAL | S1E28 | C |
+| G-37-18 | 33 | "It is my son's tunic; an evil beast has devoured him; **Joseph is surely torn in pieces**" | DIAL | S1E28 | C |
+| G-37-19 | 34–35 | Jacob rends his garments, puts **sackcloth** on his loins, mourns many days; all his sons and daughters rise to comfort him; he refuses: "**I will go down to Sheol to my son mourning**"; his father weeps for him | DIAL, NARR | S1E28 | C |
+| G-37-20 | 36 | The **Medanites** sell him in Egypt to **Potiphar**, officer (*seris*) of Pharaoh, **captain of the guard** (*sar ha-tabachim*) | NARR | S1E28 | C |
 
 ### Genesis 38 (1–30): Judah and Tamar **[S]**
 | ID | Vv. | Content | Tags | Ep | St |
