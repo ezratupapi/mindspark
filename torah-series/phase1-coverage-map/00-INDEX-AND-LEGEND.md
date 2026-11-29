@@ -74,10 +74,10 @@ Each item's **Ep** column reads `TBD` until Phase 3 assigns it to an episode.
 | Book | Items | NOT STARTED | IN PROGRESS | COMPLETED |
 |---|---|---|---|---|
 | Genesis | 739 | 0 | 0 | 739 |
-| Exodus | 1,003 | 151 | 0 | 852 |
+| Exodus | 1,003 | 90 | 0 | 913 |
 | Leviticus | 804 | 804 | 0 | 0 |
 | Numbers | 1,123 | 1,123 | 0 | 0 |
 | Deuteronomy | 957 | 957 | 0 | 0 |
-| **Total** | **4,626** | **3,035** | **0** | **1,591** |
+| **Total** | **4,626** | **2,974** | **0** | **1,652** |
 
-**Production position:** Phases 1–3 are COMPLETE. Screenplays have been written through **S2E26**. Next: S2E27 (Exodus 36:8).
+**Production position:** Phases 1–3 are COMPLETE. Screenplays have been written through **S2E27**. Next: S2E28 (Exodus 38:21).

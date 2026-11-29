@@ -1034,75 +1034,75 @@
 | E-36-05 | 4–5 | All the wise men come, each from his work: "**The people bring much more than enough (*marbim ha-am le-havi*)** for the service of the work which the LORD commanded" | DIAL | S2E26 | C |
 | E-36-06 | 6 | Moses gives commandment; they **proclaim throughout the camp**: "**Let neither man nor woman make any more work for the offering of the sanctuary**"; **the people were restrained (*vayikale*) from bringing** | DIAL | S2E26 | C |
 | E-36-07 | 7 | "**The stuff they had was sufficient for all the work to make it, and too much (*ve-hoter*)**" | NARR | S2E26 | C |
-| E-36-08 | 8–9 | Construction: **the ten linen curtains** with cherubim; each **28 by 4 cubits** | MEAS | S2E27 | NS |
-| E-36-09 | 10–12 | **Five coupled, five coupled; fifty blue loops** on each edge, opposite one another | MEAS | S2E27 | NS |
-| E-36-10 | 13 | **Fifty clasps of gold**; the Mishkan one | MEAS | S2E27 | NS |
-| E-36-11 | 14–16 | **Eleven goats'-hair curtains**, each **30 by 4**; **five by themselves, six by themselves** | MEAS | S2E27 | NS |
-| E-36-12 | 17–18 | **Fifty loops** on each set's edge; **fifty clasps of bronze**; the Tent one | MEAS | S2E27 | NS |
-| E-36-13 | 19 | **Covering of rams' skins dyed red**, and **covering of tachash skins above** | MEAS | S2E27 | NS |
-| E-36-14 | 20–22 | **Boards of acacia, standing up; 10 cubits by 1½; two tenons each**, joined | MEAS | S2E27 | NS |
-| E-36-15 | 23–24 | **Twenty boards south**, **forty silver sockets** | MEAS | S2E27 | NS |
-| E-36-16 | 25–26 | **Twenty boards north**, **forty silver sockets** | MEAS | S2E27 | NS |
-| E-36-17 | 27–30 | **West: six boards**; **two corner boards**, coupled beneath and to the top into one ring; **eight boards, sixteen sockets** | MEAS | S2E27 | NS |
-| E-36-18 | 31–33 | **Bars of acacia: five per side, five for the west**; **the middle bar through the midst from end to end** | MEAS | S2E27 | NS |
-| E-36-19 | 34 | **Boards overlaid with gold; gold rings for the bars; bars overlaid with gold** | MEAS | S2E27 | NS |
-| E-36-20 | 35 | **The Parochet**: blue, purple, scarlet, fine twined linen; **cherubim, skilled work** | MEAS | S2E27 | NS |
-| E-36-21 | 36 | **Four pillars of acacia overlaid with gold; hooks of gold; four sockets of silver cast** | MEAS | S2E27 | NS |
-| E-36-22 | 37 | **The Screen for the door of the Tent**: blue, purple, scarlet, fine twined linen, **embroiderer's work** | MEAS | S2E27 | NS |
-| E-36-23 | 38 | **Its five pillars with their hooks**; **overlaid their capitals (*rasheihem*) and their bands with gold**; **their five sockets of bronze** | MEAS | S2E27 | NS |
+| E-36-08 | 8–9 | Construction: **the ten linen curtains** with cherubim; each **28 by 4 cubits** | MEAS | S2E27 | C |
+| E-36-09 | 10–12 | **Five coupled, five coupled; fifty blue loops** on each edge, opposite one another | MEAS | S2E27 | C |
+| E-36-10 | 13 | **Fifty clasps of gold**; the Mishkan one | MEAS | S2E27 | C |
+| E-36-11 | 14–16 | **Eleven goats'-hair curtains**, each **30 by 4**; **five by themselves, six by themselves** | MEAS | S2E27 | C |
+| E-36-12 | 17–18 | **Fifty loops** on each set's edge; **fifty clasps of bronze**; the Tent one | MEAS | S2E27 | C |
+| E-36-13 | 19 | **Covering of rams' skins dyed red**, and **covering of tachash skins above** | MEAS | S2E27 | C |
+| E-36-14 | 20–22 | **Boards of acacia, standing up; 10 cubits by 1½; two tenons each**, joined | MEAS | S2E27 | C |
+| E-36-15 | 23–24 | **Twenty boards south**, **forty silver sockets** | MEAS | S2E27 | C |
+| E-36-16 | 25–26 | **Twenty boards north**, **forty silver sockets** | MEAS | S2E27 | C |
+| E-36-17 | 27–30 | **West: six boards**; **two corner boards**, coupled beneath and to the top into one ring; **eight boards, sixteen sockets** | MEAS | S2E27 | C |
+| E-36-18 | 31–33 | **Bars of acacia: five per side, five for the west**; **the middle bar through the midst from end to end** | MEAS | S2E27 | C |
+| E-36-19 | 34 | **Boards overlaid with gold; gold rings for the bars; bars overlaid with gold** | MEAS | S2E27 | C |
+| E-36-20 | 35 | **The Parochet**: blue, purple, scarlet, fine twined linen; **cherubim, skilled work** | MEAS | S2E27 | C |
+| E-36-21 | 36 | **Four pillars of acacia overlaid with gold; hooks of gold; four sockets of silver cast** | MEAS | S2E27 | C |
+| E-36-22 | 37 | **The Screen for the door of the Tent**: blue, purple, scarlet, fine twined linen, **embroiderer's work** | MEAS | S2E27 | C |
+| E-36-23 | 38 | **Its five pillars with their hooks**; **overlaid their capitals (*rasheihem*) and their bands with gold**; **their five sockets of bronze** | MEAS | S2E27 | C |
 
 ### Exodus 37 (1–29)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-37-01 | 1 | **Bezalel makes the Ark** of acacia wood: **2½ by 1½ by 1½ cubits** **[T]** (Bezalel personally made the Ark) | MEAS | S2E27 | NS |
-| E-37-02 | 2 | **Overlaid with pure gold within and without; a crown of gold** round about | MEAS | S2E27 | NS |
-| E-37-03 | 3 | **Four rings of gold** on its four feet; two on one side, two on the other | MEAS | S2E27 | NS |
-| E-37-04 | 4–5 | **Poles of acacia overlaid with gold**; put into the rings to bear the ark | MEAS | S2E27 | NS |
-| E-37-05 | 6 | **The ark-cover of pure gold: 2½ by 1½** | MEAS | S2E27 | NS |
-| E-37-06 | 7–8 | **Two cherubim of gold, beaten work**, at the two ends; **of one piece with the cover** | MEAS | S2E27 | NS |
-| E-37-07 | 9 | Cherubim **spread out their wings on high, screening the cover; faces one to another**, toward the cover | MEAS | S2E27 | NS |
-| E-37-08 | 10 | **The Table** of acacia: **2 by 1 by 1½** | MEAS | S2E27 | NS |
-| E-37-09 | 11 | **Overlaid with pure gold; a crown of gold** | MEAS | S2E27 | NS |
-| E-37-10 | 12 | **A border of a handbreadth** round about; a golden crown to the border | MEAS | S2E27 | NS |
-| E-37-11 | 13–14 | **Four rings of gold** at the four corners of its four feet; **close by the border**, holders for the poles | MEAS | S2E27 | NS |
-| E-37-12 | 15 | **Poles of acacia overlaid with gold** | MEAS | S2E27 | NS |
-| E-37-13 | 16 | **The vessels on the table: dishes, pans, bowls, jars** for pouring, of pure gold | MEAS | S2E27 | NS |
-| E-37-14 | 17 | **The Menorah of pure gold, beaten work**: base, shaft, cups, knops, flowers of one piece | MEAS | S2E27 | NS |
-| E-37-15 | 18 | **Six branches**: three on one side, three on the other | MEAS | S2E27 | NS |
-| E-37-16 | 19 | **Three cups like almond blossoms** in each branch, a knop and a flower | MEAS | S2E27 | NS |
-| E-37-17 | 20 | **Four cups in the shaft** like almond blossoms, its knops and flowers | MEAS | S2E27 | NS |
-| E-37-18 | 21 | **A knop under each pair of branches**, for the six branches | MEAS | S2E27 | NS |
-| E-37-19 | 22 | Knops and branches of one piece; **all one beaten work of pure gold** | MEAS | S2E27 | NS |
-| E-37-20 | 23 | **Seven lamps; tongs and snuff-dishes of pure gold** | MEAS | S2E27 | NS |
-| E-37-21 | 24 | **Of a talent of pure gold** he made it and all its vessels | MEAS | S2E27 | NS |
-| E-37-22 | 25 | **The Incense Altar** of acacia: **1 by 1, foursquare; 2 high**; horns of one piece | MEAS | S2E27 | NS |
-| E-37-23 | 26 | **Overlaid with pure gold**: top, sides, horns; **a crown of gold** | MEAS | S2E27 | NS |
-| E-37-24 | 27 | **Two golden rings under its crown**, upon two sides, for the poles | MEAS | S2E27 | NS |
-| E-37-25 | 28 | **Poles of acacia overlaid with gold** | MEAS | S2E27 | NS |
-| E-37-26 | 29 | **The holy anointing oil, and the pure incense of sweet spices**, after the art of the perfumer | MEAS | S2E27 | NS |
+| E-37-01 | 1 | **Bezalel makes the Ark** of acacia wood: **2½ by 1½ by 1½ cubits** **[T]** (Bezalel personally made the Ark) | MEAS | S2E27 | C |
+| E-37-02 | 2 | **Overlaid with pure gold within and without; a crown of gold** round about | MEAS | S2E27 | C |
+| E-37-03 | 3 | **Four rings of gold** on its four feet; two on one side, two on the other | MEAS | S2E27 | C |
+| E-37-04 | 4–5 | **Poles of acacia overlaid with gold**; put into the rings to bear the ark | MEAS | S2E27 | C |
+| E-37-05 | 6 | **The ark-cover of pure gold: 2½ by 1½** | MEAS | S2E27 | C |
+| E-37-06 | 7–8 | **Two cherubim of gold, beaten work**, at the two ends; **of one piece with the cover** | MEAS | S2E27 | C |
+| E-37-07 | 9 | Cherubim **spread out their wings on high, screening the cover; faces one to another**, toward the cover | MEAS | S2E27 | C |
+| E-37-08 | 10 | **The Table** of acacia: **2 by 1 by 1½** | MEAS | S2E27 | C |
+| E-37-09 | 11 | **Overlaid with pure gold; a crown of gold** | MEAS | S2E27 | C |
+| E-37-10 | 12 | **A border of a handbreadth** round about; a golden crown to the border | MEAS | S2E27 | C |
+| E-37-11 | 13–14 | **Four rings of gold** at the four corners of its four feet; **close by the border**, holders for the poles | MEAS | S2E27 | C |
+| E-37-12 | 15 | **Poles of acacia overlaid with gold** | MEAS | S2E27 | C |
+| E-37-13 | 16 | **The vessels on the table: dishes, pans, bowls, jars** for pouring, of pure gold | MEAS | S2E27 | C |
+| E-37-14 | 17 | **The Menorah of pure gold, beaten work**: base, shaft, cups, knops, flowers of one piece | MEAS | S2E27 | C |
+| E-37-15 | 18 | **Six branches**: three on one side, three on the other | MEAS | S2E27 | C |
+| E-37-16 | 19 | **Three cups like almond blossoms** in each branch, a knop and a flower | MEAS | S2E27 | C |
+| E-37-17 | 20 | **Four cups in the shaft** like almond blossoms, its knops and flowers | MEAS | S2E27 | C |
+| E-37-18 | 21 | **A knop under each pair of branches**, for the six branches | MEAS | S2E27 | C |
+| E-37-19 | 22 | Knops and branches of one piece; **all one beaten work of pure gold** | MEAS | S2E27 | C |
+| E-37-20 | 23 | **Seven lamps; tongs and snuff-dishes of pure gold** | MEAS | S2E27 | C |
+| E-37-21 | 24 | **Of a talent of pure gold** he made it and all its vessels | MEAS | S2E27 | C |
+| E-37-22 | 25 | **The Incense Altar** of acacia: **1 by 1, foursquare; 2 high**; horns of one piece | MEAS | S2E27 | C |
+| E-37-23 | 26 | **Overlaid with pure gold**: top, sides, horns; **a crown of gold** | MEAS | S2E27 | C |
+| E-37-24 | 27 | **Two golden rings under its crown**, upon two sides, for the poles | MEAS | S2E27 | C |
+| E-37-25 | 28 | **Poles of acacia overlaid with gold** | MEAS | S2E27 | C |
+| E-37-26 | 29 | **The holy anointing oil, and the pure incense of sweet spices**, after the art of the perfumer | MEAS | S2E27 | C |
 
 ### Exodus 38:1–20
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-38-01 | 1 | **The Altar of Burnt Offering** of acacia: **5 by 5 cubits, foursquare; 3 high** | MEAS | S2E27 | NS |
-| E-38-02 | 2 | **Horns** on its four corners, of one piece; **overlaid with bronze** | MEAS | S2E27 | NS |
-| E-38-03 | 3 | **All its vessels: pots, shovels, basins, flesh-hooks, fire-pans**; all of bronze | MEAS | S2E27 | NS |
-| E-38-04 | 4 | **A grating of network of bronze, under the ledge**, reaching halfway up | MEAS | S2E27 | NS |
-| E-38-05 | 5 | **Four rings** for the four ends of the grating, holders for the poles | MEAS | S2E27 | NS |
-| E-38-06 | 6–7 | **Poles of acacia overlaid with bronze**; into the rings on the sides; **hollow with planks** | MEAS | S2E27 | NS |
-| E-38-07 | 8 | **The Laver of bronze, its base of bronze, from the mirrors (*mar'ot*) of the serving women (*ha-tzov'ot*) who served at the door of the Tent of Meeting** **[T]** (Moses hesitated; God: "these are dearest to Me", since with them the women encouraged their husbands in Egypt) | MEAS, NARR | S2E27 | NS |
-| E-38-08 | 9 | **The Court**: **south side hangings of fine twined linen, 100 cubits** | MEAS | S2E27 | NS |
-| E-38-09 | 10 | **Twenty pillars, twenty sockets of bronze**; **hooks and bands of silver** | MEAS | S2E27 | NS |
-| E-38-10 | 11 | **North side 100 cubits**; twenty pillars, twenty bronze sockets; silver hooks and bands | MEAS | S2E27 | NS |
-| E-38-11 | 12 | **West side 50 cubits**; ten pillars, ten sockets; silver hooks and bands | MEAS | S2E27 | NS |
-| E-38-12 | 13 | **East side 50 cubits** | MEAS | S2E27 | NS |
-| E-38-13 | 14 | **One side (of the gate) 15 cubits**; three pillars, three sockets | MEAS | S2E27 | NS |
-| E-38-14 | 15 | **Other side 15 cubits**; three pillars, three sockets | MEAS | S2E27 | NS |
-| E-38-15 | 16 | **All the hangings of the court round about of fine twined linen** | MEAS | S2E27 | NS |
-| E-38-16 | 17 | **Sockets for the pillars of bronze; hooks and bands of silver; overlaying of their capitals of silver**; all pillars banded with silver | MEAS | S2E27 | NS |
-| E-38-17 | 18 | **The screen for the gate of the court: embroiderer's work**, blue, purple, scarlet, fine twined linen; **20 cubits long; 5 cubits high in breadth (height)**, answerable to the hangings | MEAS | S2E27 | NS |
-| E-38-18 | 19 | **Its four pillars, four sockets of bronze; hooks of silver; overlaying of capitals and bands of silver** | MEAS | S2E27 | NS |
-| E-38-19 | 20 | **All the pegs of the Mishkan and of the court round about, of bronze** | MEAS | S2E27 | NS |
+| E-38-01 | 1 | **The Altar of Burnt Offering** of acacia: **5 by 5 cubits, foursquare; 3 high** | MEAS | S2E27 | C |
+| E-38-02 | 2 | **Horns** on its four corners, of one piece; **overlaid with bronze** | MEAS | S2E27 | C |
+| E-38-03 | 3 | **All its vessels: pots, shovels, basins, flesh-hooks, fire-pans**; all of bronze | MEAS | S2E27 | C |
+| E-38-04 | 4 | **A grating of network of bronze, under the ledge**, reaching halfway up | MEAS | S2E27 | C |
+| E-38-05 | 5 | **Four rings** for the four ends of the grating, holders for the poles | MEAS | S2E27 | C |
+| E-38-06 | 6–7 | **Poles of acacia overlaid with bronze**; into the rings on the sides; **hollow with planks** | MEAS | S2E27 | C |
+| E-38-07 | 8 | **The Laver of bronze, its base of bronze, from the mirrors (*mar'ot*) of the serving women (*ha-tzov'ot*) who served at the door of the Tent of Meeting** **[T]** (Moses hesitated; God: "these are dearest to Me", since with them the women encouraged their husbands in Egypt) | MEAS, NARR | S2E27 | C |
+| E-38-08 | 9 | **The Court**: **south side hangings of fine twined linen, 100 cubits** | MEAS | S2E27 | C |
+| E-38-09 | 10 | **Twenty pillars, twenty sockets of bronze**; **hooks and bands of silver** | MEAS | S2E27 | C |
+| E-38-10 | 11 | **North side 100 cubits**; twenty pillars, twenty bronze sockets; silver hooks and bands | MEAS | S2E27 | C |
+| E-38-11 | 12 | **West side 50 cubits**; ten pillars, ten sockets; silver hooks and bands | MEAS | S2E27 | C |
+| E-38-12 | 13 | **East side 50 cubits** | MEAS | S2E27 | C |
+| E-38-13 | 14 | **One side (of the gate) 15 cubits**; three pillars, three sockets | MEAS | S2E27 | C |
+| E-38-14 | 15 | **Other side 15 cubits**; three pillars, three sockets | MEAS | S2E27 | C |
+| E-38-15 | 16 | **All the hangings of the court round about of fine twined linen** | MEAS | S2E27 | C |
+| E-38-16 | 17 | **Sockets for the pillars of bronze; hooks and bands of silver; overlaying of their capitals of silver**; all pillars banded with silver | MEAS | S2E27 | C |
+| E-38-17 | 18 | **The screen for the gate of the court: embroiderer's work**, blue, purple, scarlet, fine twined linen; **20 cubits long; 5 cubits high in breadth (height)**, answerable to the hangings | MEAS | S2E27 | C |
+| E-38-18 | 19 | **Its four pillars, four sockets of bronze; hooks of silver; overlaying of capitals and bands of silver** | MEAS | S2E27 | C |
+| E-38-19 | 20 | **All the pegs of the Mishkan and of the court round about, of bronze** | MEAS | S2E27 | C |
 
 ## PARASHAT PEKUDEI (38:21–40:38)
 
