@@ -682,23 +682,23 @@
 ### Genesis 38 (1–30): Judah and Tamar **[S]**
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-38-01 | 1 | At that time **Judah goes down** from his brothers; turns in to an **Adullamite** named **Hirah** | NARR | S1E29 | NS |
-| G-38-02 | 2–5 | Sees the daughter of a Canaanite named **Shua**; marries her; sons: **Er** (Judah names), **Onan** (she names), **Shelah** (she names; Judah at **Chezib** at the birth) | GEN | S1E29 | NS |
-| G-38-03 | 6–7 | Judah takes **Tamar** as wife for Er; Er evil in the LORD's sight; the LORD slays him | NARR, DEATH | S1E29 | NS |
-| G-38-04 | 8–10 | "Go in to your brother's wife, perform the duty of a **brother-in-law (*yabem*)**, raise seed for your brother"; Onan knows the seed would not be his; wastes it **[S]**; displeasing; he dies too | NARR, LAW, DEATH | S1E29 | NS |
-| G-38-05 | 11 | "Remain a widow in your father's house until **Shelah** grows up," fearing he too would die; Tamar dwells in her father's house | DIAL | S1E29 | NS |
-| G-38-06 | 12 | After many days Judah's wife, **Shua's daughter**, dies; Judah comforted; goes up to his **sheep-shearers at Timnah** with Hirah | DEATH, NARR | S1E29 | NS |
-| G-38-07 | 13–14 | Tamar told; removes her widow's garments, covers with a **veil**, sits at the **entrance of Enaim** (*petach enayim*) on the road to Timnah, seeing Shelah grown and not given to her | NARR | S1E29 | NS |
-| G-38-08 | 15–16 | Judah takes her for a harlot because her face is covered; turns to her: "Let me come in to you," not knowing she is his daughter-in-law; "What will you give me?" | DIAL | S1E29 | NS |
-| G-38-09 | 17–18 | "A **kid of the goats**"; "Give me a pledge until you send it"; "What pledge?"; "Your **signet (*chotam*), your cord (*petil*), and your staff (*mateh*)**"; he gives them; she conceives **[S]** | DIAL | S1E29 | NS |
-| G-38-10 | 19 | She rises, goes, removes her veil, puts on widow's garments | NARR | S1E29 | NS |
-| G-38-11 | 20–23 | Judah sends the kid by Hirah to retrieve the pledge; cannot find her; asks: "Where is the ***kedeshah*** at Enaim?" "**There has been no *kedeshah* here**"; Judah: "Let her keep them, lest we be shamed; I sent this kid and you did not find her" | DIAL | S1E29 | NS |
-| G-38-12 | 24 | About **three months** later: "Tamar your daughter-in-law has played the harlot; she is with child"; Judah: "**Bring her out and let her be burnt**" | DIAL | S1E29 | NS |
-| G-38-13 | 25 | As she is brought out, she sends to her father-in-law: "By the man whose these are I am with child; **recognize (*haker na*)**, whose are these: the signet, cord and staff?" **[T]** (she did not shame him publicly) | DIAL | S1E29 | NS |
-| G-38-14 | 26 | Judah acknowledges: "**She is more righteous than I** (*tzadkah mimeni*), because I did not give her to Shelah my son"; he knew her again no more | DIAL | S1E29 | NS |
-| G-38-15 | 27–28 | Twins in her womb; in labor one puts out a hand; the midwife ties a **scarlet thread**: "This came out first" | NARR, DIAL | S1E29 | NS |
-| G-38-16 | 29 | He draws back his hand; his brother comes out: "What a breach you have made!"; named **Perez** **[T]** (ancestor of David) | NARR, DIAL | S1E29 | NS |
-| G-38-17 | 30 | Afterward his brother with the scarlet thread; named **Zerah** | NARR | S1E29 | NS |
+| G-38-01 | 1 | At that time **Judah goes down** from his brothers; turns in to an **Adullamite** named **Hirah** | NARR | S1E29 | C |
+| G-38-02 | 2–5 | Sees the daughter of a Canaanite named **Shua**; marries her; sons: **Er** (Judah names), **Onan** (she names), **Shelah** (she names; Judah at **Chezib** at the birth) | GEN | S1E29 | C |
+| G-38-03 | 6–7 | Judah takes **Tamar** as wife for Er; Er evil in the LORD's sight; the LORD slays him | NARR, DEATH | S1E29 | C |
+| G-38-04 | 8–10 | "Go in to your brother's wife, perform the duty of a **brother-in-law (*yabem*)**, raise seed for your brother"; Onan knows the seed would not be his; wastes it **[S]**; displeasing; he dies too | NARR, LAW, DEATH | S1E29 | C |
+| G-38-05 | 11 | "Remain a widow in your father's house until **Shelah** grows up," fearing he too would die; Tamar dwells in her father's house | DIAL | S1E29 | C |
+| G-38-06 | 12 | After many days Judah's wife, **Shua's daughter**, dies; Judah comforted; goes up to his **sheep-shearers at Timnah** with Hirah | DEATH, NARR | S1E29 | C |
+| G-38-07 | 13–14 | Tamar told; removes her widow's garments, covers with a **veil**, sits at the **entrance of Enaim** (*petach enayim*) on the road to Timnah, seeing Shelah grown and not given to her | NARR | S1E29 | C |
+| G-38-08 | 15–16 | Judah takes her for a harlot because her face is covered; turns to her: "Let me come in to you," not knowing she is his daughter-in-law; "What will you give me?" | DIAL | S1E29 | C |
+| G-38-09 | 17–18 | "A **kid of the goats**"; "Give me a pledge until you send it"; "What pledge?"; "Your **signet (*chotam*), your cord (*petil*), and your staff (*mateh*)**"; he gives them; she conceives **[S]** | DIAL | S1E29 | C |
+| G-38-10 | 19 | She rises, goes, removes her veil, puts on widow's garments | NARR | S1E29 | C |
+| G-38-11 | 20–23 | Judah sends the kid by Hirah to retrieve the pledge; cannot find her; asks: "Where is the ***kedeshah*** at Enaim?" "**There has been no *kedeshah* here**"; Judah: "Let her keep them, lest we be shamed; I sent this kid and you did not find her" | DIAL | S1E29 | C |
+| G-38-12 | 24 | About **three months** later: "Tamar your daughter-in-law has played the harlot; she is with child"; Judah: "**Bring her out and let her be burnt**" | DIAL | S1E29 | C |
+| G-38-13 | 25 | As she is brought out, she sends to her father-in-law: "By the man whose these are I am with child; **recognize (*haker na*)**, whose are these: the signet, cord and staff?" **[T]** (she did not shame him publicly) | DIAL | S1E29 | C |
+| G-38-14 | 26 | Judah acknowledges: "**She is more righteous than I** (*tzadkah mimeni*), because I did not give her to Shelah my son"; he knew her again no more | DIAL | S1E29 | C |
+| G-38-15 | 27–28 | Twins in her womb; in labor one puts out a hand; the midwife ties a **scarlet thread**: "This came out first" | NARR, DIAL | S1E29 | C |
+| G-38-16 | 29 | He draws back his hand; his brother comes out: "What a breach you have made!"; named **Perez** **[T]** (ancestor of David) | NARR, DIAL | S1E29 | C |
+| G-38-17 | 30 | Afterward his brother with the scarlet thread; named **Zerah** | NARR | S1E29 | C |
 
 ### Genesis 39 (1–23): Joseph in Potiphar's House
 | ID | Vv. | Content | Tags | Ep | St |
