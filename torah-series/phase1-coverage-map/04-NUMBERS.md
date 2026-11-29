@@ -859,30 +859,30 @@
 ### Numbers 25:1–9: Baal-peor **[S]**
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-25-01 | 1 | **Israel abode in Shittim; the people began to commit harlotry with the daughters of Moab** (following Balaam's counsel **[T]**: market stalls, wine, idols) | NARR | S4E20 | NS |
-| N-25-02 | 2 | **They called the people unto the sacrifices of their gods; the people did eat, and bowed down to their gods** | NARR | S4E20 | NS |
-| N-25-03 | 3 | **Israel joined himself unto Baal-peor (*vayitzamed*)** **[T]** (a cult of degrading worship); **the anger of the LORD was kindled against Israel** | NARR | S4E20 | NS |
-| N-25-04 | 4 | "**Take all the chiefs of the people, and hang them up unto the LORD in face of the sun, that the fierce anger of the LORD may turn away from Israel**" **[T]** (the chiefs to judge and execute the guilty) | DIAL | S4E20 | NS |
-| N-25-05 | 5 | **Moses said unto the judges of Israel: "Slay you every one his men that have joined themselves unto Baal-peor"** | DIAL | S4E20 | NS |
-| N-25-06 | 6 | **Behold, one of the children of Israel came and brought unto his brethren a Midianite woman in the sight of Moses, and in the sight of all the congregation, while they were weeping at the door of the Tent of Meeting** **[T]** (Moses forgets the law, in the forgetting the zealot's role opens) | NARR | S4E20 | NS |
-| N-25-07 | 7 | **When Phinehas, the son of Eleazar, the son of Aaron the priest, saw it, he rose up from the midst of the congregation, and took a spear (*romach*) in his hand** | NARR | S4E20 | NS |
-| N-25-08 | 8a | **He went after the man of Israel into the chamber (*kubah*), and thrust both of them through** **[S]** (off-screen) | NARR, DEATH | S4E20 | NS |
-| N-25-09 | 8b | **So the plague was stayed from the children of Israel** | NARR | S4E20 | NS |
-| N-25-10 | 9 | **Those that died by the plague were 24,000** | CENS, DEATH | S4E20 | NS |
+| N-25-01 | 1 | **Israel abode in Shittim; the people began to commit harlotry with the daughters of Moab** (following Balaam's counsel **[T]**: market stalls, wine, idols) | NARR | S4E20 | C |
+| N-25-02 | 2 | **They called the people unto the sacrifices of their gods; the people did eat, and bowed down to their gods** | NARR | S4E20 | C |
+| N-25-03 | 3 | **Israel joined himself unto Baal-peor (*vayitzamed*)** **[T]** (a cult of degrading worship); **the anger of the LORD was kindled against Israel** | NARR | S4E20 | C |
+| N-25-04 | 4 | "**Take all the chiefs of the people, and hang them up unto the LORD in face of the sun, that the fierce anger of the LORD may turn away from Israel**" **[T]** (the chiefs to judge and execute the guilty) | DIAL | S4E20 | C |
+| N-25-05 | 5 | **Moses said unto the judges of Israel: "Slay you every one his men that have joined themselves unto Baal-peor"** | DIAL | S4E20 | C |
+| N-25-06 | 6 | **Behold, one of the children of Israel came and brought unto his brethren a Midianite woman in the sight of Moses, and in the sight of all the congregation, while they were weeping at the door of the Tent of Meeting** **[T]** (Moses forgets the law, in the forgetting the zealot's role opens) | NARR | S4E20 | C |
+| N-25-07 | 7 | **When Phinehas, the son of Eleazar, the son of Aaron the priest, saw it, he rose up from the midst of the congregation, and took a spear (*romach*) in his hand** | NARR | S4E20 | C |
+| N-25-08 | 8a | **He went after the man of Israel into the chamber (*kubah*), and thrust both of them through** **[S]** (off-screen) | NARR, DEATH | S4E20 | C |
+| N-25-09 | 8b | **So the plague was stayed from the children of Israel** | NARR | S4E20 | C |
+| N-25-10 | 9 | **Those that died by the plague were 24,000** | CENS, DEATH | S4E20 | C |
 
 ## PARASHAT PINCHAS (25:10–30:1)
 
 ### Numbers 25:10–19
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-25-11 | 10–11 | "**Phinehas, the son of Eleazar, the son of Aaron the priest** **[T]** (lineage given to silence the tribes mocking his maternal descent from Jethro/Putiel), **has turned My wrath away from the children of Israel, in that he was very jealous for My sake among them, so that I consumed not the children of Israel in My jealousy**" | DIAL | S4E20 | NS |
-| N-25-12 | 12 | "**Wherefore say: Behold, I give unto him My covenant of peace (*briti shalom*)**" (the broken *vav* of *shalom* in the scroll **[T]**) | DIAL | S4E20 | NS |
-| N-25-13 | 13 | "**It shall be unto him, and to his seed after him, the covenant of an everlasting priesthood; because he was jealous for his God, and made atonement for the children of Israel**" | DIAL | S4E20 | NS |
-| N-25-14 | 14 | **The name of the man of Israel that was slain: Zimri, the son of Salu, a prince of a fathers' house among the Simeonites** | NARR | S4E20 | NS |
-| N-25-15 | 15 | **The name of the Midianite woman that was slain: Cozbi, the daughter of Zur; he was head of the people of a fathers' house in Midian** | NARR | S4E20 | NS |
-| N-25-16 | 16–17 | "**Harass the Midianites (*tzaror et ha-Midyanim*), and smite them**" | DIAL | S4E20 | NS |
-| N-25-17 | 18 | "**For they harass you, by their wiles wherewith they have beguiled you in the matter of Peor, and in the matter of Cozbi, the daughter of the prince of Midian, their sister, who was slain on the day of the plague in the matter of Peor**" | DIAL | S4E20 | NS |
-| N-25-18 | 19 [Eng 26:1a] | **And it came to pass after the plague** (the scroll's open section break mid-verse **[T]**) | NARR | S4E20 | NS |
+| N-25-11 | 10–11 | "**Phinehas, the son of Eleazar, the son of Aaron the priest** **[T]** (lineage given to silence the tribes mocking his maternal descent from Jethro/Putiel), **has turned My wrath away from the children of Israel, in that he was very jealous for My sake among them, so that I consumed not the children of Israel in My jealousy**" | DIAL | S4E20 | C |
+| N-25-12 | 12 | "**Wherefore say: Behold, I give unto him My covenant of peace (*briti shalom*)**" (the broken *vav* of *shalom* in the scroll **[T]**) | DIAL | S4E20 | C |
+| N-25-13 | 13 | "**It shall be unto him, and to his seed after him, the covenant of an everlasting priesthood; because he was jealous for his God, and made atonement for the children of Israel**" | DIAL | S4E20 | C |
+| N-25-14 | 14 | **The name of the man of Israel that was slain: Zimri, the son of Salu, a prince of a fathers' house among the Simeonites** | NARR | S4E20 | C |
+| N-25-15 | 15 | **The name of the Midianite woman that was slain: Cozbi, the daughter of Zur; he was head of the people of a fathers' house in Midian** | NARR | S4E20 | C |
+| N-25-16 | 16–17 | "**Harass the Midianites (*tzaror et ha-Midyanim*), and smite them**" | DIAL | S4E20 | C |
+| N-25-17 | 18 | "**For they harass you, by their wiles wherewith they have beguiled you in the matter of Peor, and in the matter of Cozbi, the daughter of the prince of Midian, their sister, who was slain on the day of the plague in the matter of Peor**" | DIAL | S4E20 | C |
+| N-25-18 | 19 [Eng 26:1a] | **And it came to pass after the plague** (the scroll's open section break mid-verse **[T]**) | NARR | S4E20 | C |
 
 ### Numbers 26 (1–65): the Second Census
 | ID | Vv. | Content | Tags | Ep | St |
