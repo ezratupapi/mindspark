@@ -350,29 +350,29 @@
 ### Exodus 15 (1–27): the Song at the Sea
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-15-01 | 1 | **Then sang (*Az yashir*) Moses and the children of Israel**: "I will sing to the LORD, for He is highly exalted; **the horse and his rider He has thrown into the sea**" | POEM | S2E11 | NS |
-| E-15-02 | 2 | "**The LORD is my strength and song (*Ozi ve-zimrat Yah*)**, He has become my salvation; **this is my God and I will glorify Him (*Zeh Eli ve-anvehu*)**; my father's God, I will exalt Him" | POEM | S2E11 | NS |
-| E-15-03 | 3 | "**The LORD is a man of war; the LORD is His name**" | POEM | S2E11 | NS |
-| E-15-04 | 4–5 | "Pharaoh's chariots and host He cast into the sea; his chosen captains sunk in the Reed Sea; the deeps cover them; they went down **like a stone**" | POEM | S2E11 | NS |
-| E-15-05 | 6–7 | "Your right hand, O LORD, glorious in power; Your right hand dashes the enemy; in the greatness of Your excellency You overthrow those who rise against You; You send forth Your wrath, it consumes them **as stubble**" | POEM | S2E11 | NS |
-| E-15-06 | 8 | "With the **blast of Your nostrils** the waters were piled up; the floods stood upright **as a heap**; the deeps congealed in the heart of the sea" | POEM | S2E11 | NS |
-| E-15-07 | 9 | "The enemy said: '**I will pursue, I will overtake, I will divide the spoil**; my lust shall be satisfied; I will draw my sword, my hand shall destroy them'" | POEM | S2E11 | NS |
-| E-15-08 | 10 | "You blew with Your wind, the sea covered them; they sank **as lead** in the mighty waters" | POEM | S2E11 | NS |
-| E-15-09 | 11 | "**Who is like You among the mighty (*Mi chamocha ba-elim*), O LORD?** Who is like You, glorious in holiness, **awesome in praises**, doing wonders?" | POEM | S2E11 | NS |
-| E-15-10 | 12–13 | "You stretched out Your right hand, the earth swallowed them; in Your **kindness You led** the people You redeemed; guided them in Your strength **to Your holy habitation**" | POEM | S2E11 | NS |
-| E-15-11 | 14–16 | "The peoples heard, they tremble; **pangs on the inhabitants of Philistia**; then the **chiefs of Edom** were affrighted; the **mighty men of Moab**, trembling seizes them; all the **inhabitants of Canaan melt away**; terror and dread fall upon them; by the greatness of Your arm they are **still as a stone**, till Your people pass over, O LORD, till the people **You have acquired (*kanita*)** pass over" | POEM, PROPH | S2E11 | NS |
-| E-15-12 | 17 | "You bring them in and **plant them in the mountain of Your inheritance**, the place You made to dwell in, O LORD, **the Sanctuary, O Lord, which Your hands established**" | POEM, PROPH | S2E11 | NS |
-| E-15-13 | 18 | "**The LORD shall reign forever and ever** (*Adonai yimloch le-olam va-ed*)" | POEM | S2E11 | NS |
-| E-15-14 | 19 | "For the horses of Pharaoh went in with his chariots and horsemen into the sea; the LORD brought back the waters upon them; but Israel walked on dry land in the midst of the sea" | POEM | S2E11 | NS |
-| E-15-15 | 20 | **Miriam the prophetess, the sister of Aaron**, takes a **timbrel (*tof*)** in her hand; **all the women go out after her with timbrels and with dances** | NARR | S2E11 | NS |
-| E-15-16 | 21 | Miriam answers them: "**Sing to the LORD, for He is highly exalted; the horse and his rider He has thrown into the sea**" | POEM | S2E11 | NS |
-| E-15-17 | 22 | Moses leads Israel onward from the Reed Sea; they go out into the **wilderness of Shur**; go **three days** in the wilderness and **find no water** | NARR, ITIN | S2E11 | NS |
-| E-15-18 | 23 | They come to **Marah**; cannot drink its waters, for they are **bitter (*marim*)**; hence named Marah | NARR, ITIN | S2E11 | NS |
-| E-15-19 | 24 | The people **murmur** against Moses: "**What shall we drink?**" | DIAL | S2E11 | NS |
-| E-15-20 | 25a | He cries to the LORD; the LORD shows him **a tree (*etz*)**; he casts it into the waters; **the waters are made sweet** | NARR | S2E11 | NS |
-| E-15-21 | 25b | There He makes for them **a statute and an ordinance (*chok u-mishpat*)** **[T]** (Shabbat, red heifer, civil law taught at Marah); there He **proves** them | LAW | S2E11 | NS |
-| E-15-22 | 26 | "If you will diligently hearken to the voice of the LORD your God, do what is right in His eyes, give ear to His commandments, keep all His statutes, **none of the diseases I put on Egypt** will I put on you, for **I am the LORD your Healer (*Adonai rofe'cha*)**" | DIAL | S2E11 | NS |
-| E-15-23 | 27 | They come to **Elim**: **twelve springs of water and seventy palm trees**; encamp there by the waters | ITIN, MEAS | S2E11 | NS |
+| E-15-01 | 1 | **Then sang (*Az yashir*) Moses and the children of Israel**: "I will sing to the LORD, for He is highly exalted; **the horse and his rider He has thrown into the sea**" | POEM | S2E11 | C |
+| E-15-02 | 2 | "**The LORD is my strength and song (*Ozi ve-zimrat Yah*)**, He has become my salvation; **this is my God and I will glorify Him (*Zeh Eli ve-anvehu*)**; my father's God, I will exalt Him" | POEM | S2E11 | C |
+| E-15-03 | 3 | "**The LORD is a man of war; the LORD is His name**" | POEM | S2E11 | C |
+| E-15-04 | 4–5 | "Pharaoh's chariots and host He cast into the sea; his chosen captains sunk in the Reed Sea; the deeps cover them; they went down **like a stone**" | POEM | S2E11 | C |
+| E-15-05 | 6–7 | "Your right hand, O LORD, glorious in power; Your right hand dashes the enemy; in the greatness of Your excellency You overthrow those who rise against You; You send forth Your wrath, it consumes them **as stubble**" | POEM | S2E11 | C |
+| E-15-06 | 8 | "With the **blast of Your nostrils** the waters were piled up; the floods stood upright **as a heap**; the deeps congealed in the heart of the sea" | POEM | S2E11 | C |
+| E-15-07 | 9 | "The enemy said: '**I will pursue, I will overtake, I will divide the spoil**; my lust shall be satisfied; I will draw my sword, my hand shall destroy them'" | POEM | S2E11 | C |
+| E-15-08 | 10 | "You blew with Your wind, the sea covered them; they sank **as lead** in the mighty waters" | POEM | S2E11 | C |
+| E-15-09 | 11 | "**Who is like You among the mighty (*Mi chamocha ba-elim*), O LORD?** Who is like You, glorious in holiness, **awesome in praises**, doing wonders?" | POEM | S2E11 | C |
+| E-15-10 | 12–13 | "You stretched out Your right hand, the earth swallowed them; in Your **kindness You led** the people You redeemed; guided them in Your strength **to Your holy habitation**" | POEM | S2E11 | C |
+| E-15-11 | 14–16 | "The peoples heard, they tremble; **pangs on the inhabitants of Philistia**; then the **chiefs of Edom** were affrighted; the **mighty men of Moab**, trembling seizes them; all the **inhabitants of Canaan melt away**; terror and dread fall upon them; by the greatness of Your arm they are **still as a stone**, till Your people pass over, O LORD, till the people **You have acquired (*kanita*)** pass over" | POEM, PROPH | S2E11 | C |
+| E-15-12 | 17 | "You bring them in and **plant them in the mountain of Your inheritance**, the place You made to dwell in, O LORD, **the Sanctuary, O Lord, which Your hands established**" | POEM, PROPH | S2E11 | C |
+| E-15-13 | 18 | "**The LORD shall reign forever and ever** (*Adonai yimloch le-olam va-ed*)" | POEM | S2E11 | C |
+| E-15-14 | 19 | "For the horses of Pharaoh went in with his chariots and horsemen into the sea; the LORD brought back the waters upon them; but Israel walked on dry land in the midst of the sea" | POEM | S2E11 | C |
+| E-15-15 | 20 | **Miriam the prophetess, the sister of Aaron**, takes a **timbrel (*tof*)** in her hand; **all the women go out after her with timbrels and with dances** | NARR | S2E11 | C |
+| E-15-16 | 21 | Miriam answers them: "**Sing to the LORD, for He is highly exalted; the horse and his rider He has thrown into the sea**" | POEM | S2E11 | C |
+| E-15-17 | 22 | Moses leads Israel onward from the Reed Sea; they go out into the **wilderness of Shur**; go **three days** in the wilderness and **find no water** | NARR, ITIN | S2E11 | C |
+| E-15-18 | 23 | They come to **Marah**; cannot drink its waters, for they are **bitter (*marim*)**; hence named Marah | NARR, ITIN | S2E11 | C |
+| E-15-19 | 24 | The people **murmur** against Moses: "**What shall we drink?**" | DIAL | S2E11 | C |
+| E-15-20 | 25a | He cries to the LORD; the LORD shows him **a tree (*etz*)**; he casts it into the waters; **the waters are made sweet** | NARR | S2E11 | C |
+| E-15-21 | 25b | There He makes for them **a statute and an ordinance (*chok u-mishpat*)** **[T]** (Shabbat, red heifer, civil law taught at Marah); there He **proves** them | LAW | S2E11 | C |
+| E-15-22 | 26 | "If you will diligently hearken to the voice of the LORD your God, do what is right in His eyes, give ear to His commandments, keep all His statutes, **none of the diseases I put on Egypt** will I put on you, for **I am the LORD your Healer (*Adonai rofe'cha*)**" | DIAL | S2E11 | C |
+| E-15-23 | 27 | They come to **Elim**: **twelve springs of water and seventy palm trees**; encamp there by the waters | ITIN, MEAS | S2E11 | C |
 
 ### Exodus 16 (1–36): Manna and Quail
 | ID | Vv. | Content | Tags | Ep | St |
