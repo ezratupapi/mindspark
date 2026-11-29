@@ -544,39 +544,39 @@
 ### Numbers 16 (1–35) [Eng 16:1–35]: Korah's Rebellion
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-16-01 | 1 | "**Now Korah, the son of Izhar, the son of Kohath, the son of Levi, took (*vayikach*)** **[T]** (took himself aside; persuaded with words), **with Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben**" **[T]** (On's wife saves him: "Whoever wins, you're still a disciple") | NARR | S4E14 | NS |
-| N-16-02 | 2 | **They rose up before Moses, with certain of the children of Israel, 250 men; they were princes of the congregation, the elect men of the assembly, men of renown** **[T]** (dressed in all-blue cloaks: "Does a garment of blue need tzitzit? Does a house full of scrolls need a mezuzah?") | NARR | S4E14 | NS |
-| N-16-03 | 3 | **They assembled against Moses and Aaron**: "**You take too much upon you (*rav lachem*), seeing all the congregation are holy, every one of them, and the LORD is among them; wherefore then lift you up yourselves above the assembly of the LORD?**" | DIAL | S4E14 | NS |
-| N-16-04 | 4 | **When Moses heard it, he fell upon his face** | NARR | S4E14 | NS |
-| N-16-05 | 5 | To Korah and all his company: "**In the morning the LORD will show who are His, and who is holy, and will cause him to come near unto Him; even him whom He may choose will He cause to come near unto Him**" **[T]** (just as boundaries were set for day and night) | DIAL | S4E14 | NS |
-| N-16-06 | 6 | "**This do: take your censers (*machtot*), Korah, and all his company**" | DIAL | S4E14 | NS |
-| N-16-07 | 7 | "**Put fire therein, and put incense upon them before the LORD tomorrow; the man whom the LORD shall choose, he shall be holy; you take too much upon you, you sons of Levi**" | DIAL | S4E14 | NS |
-| N-16-08 | 8 | Moses to Korah: "**Hear now, you sons of Levi**" | DIAL | S4E14 | NS |
-| N-16-09 | 9 | "**Is it but a small thing unto you, that the God of Israel has separated you from the congregation of Israel, to bring you near to Himself, to do the service of the Mishkan of the LORD, and to stand before the congregation to minister unto them**" | DIAL | S4E14 | NS |
-| N-16-10 | 10 | "**That He has brought you near, and all your brethren the sons of Levi with you? And will you seek the priesthood also?**" | DIAL | S4E14 | NS |
-| N-16-11 | 11 | "**Therefore you and all your company are gathered together against the LORD; and as to Aaron, what is he that you murmur against him?**" | DIAL | S4E14 | NS |
-| N-16-12 | 12 | **Moses sent to call Dathan and Abiram, the sons of Eliab**; they said: "**We will not come up**" | DIAL | S4E14 | NS |
-| N-16-13 | 13 | "**Is it a small thing that you have brought us up out of a land flowing with milk and honey** (Egypt!), **to kill us in the wilderness, but you must needs make yourself also a prince over us?**" | DIAL | S4E14 | NS |
-| N-16-14 | 14 | "**Moreover you have not brought us into a land flowing with milk and honey, nor given us inheritance of fields and vineyards; will you put out the eyes of these men? We will not come up**" | DIAL | S4E14 | NS |
-| N-16-15 | 15 | **Moses was very wroth**: "**Respect not You their offering; I have not taken one donkey from them, neither have I hurt one of them**" | DIAL | S4E14 | NS |
-| N-16-16 | 16 | Moses to Korah: "**Be you and all your congregation before the LORD, you, and they, and Aaron, tomorrow**" | DIAL | S4E14 | NS |
-| N-16-17 | 17 | "**Take every man his censer, put incense upon them, bring before the LORD every man his censer, 250 censers; you also, and Aaron, each his censer**" | DIAL | S4E14 | NS |
-| N-16-18 | 18 | **They took every man his censer, put fire in them, laid incense thereon, and stood at the door of the Tent of Meeting with Moses and Aaron** | NARR | S4E14 | NS |
-| N-16-19 | 19 | **Korah assembled all the congregation against them unto the door of the Tent; the glory of the LORD appeared unto all the congregation** **[T]** (Korah spent the night canvassing every tribe) | NARR | S4E14 | NS |
-| N-16-20 | 20–21 | To Moses and Aaron: "**Separate yourselves from among this congregation, that I may consume them in a moment**" | DIAL | S4E14 | NS |
-| N-16-21 | 22 | **They fell upon their faces**: "**O God, the God of the spirits of all flesh (*Elohei ha-ruchot le-chol basar*), shall one man sin, and will You be wroth with all the congregation?**" | DIAL | S4E14 | NS |
-| N-16-22 | 23–24 | "**Speak unto the congregation, saying: Get you up from about the dwelling (*mishkan*) of Korah, Dathan, and Abiram**" | DIAL | S4E14 | NS |
-| N-16-23 | 25 | **Moses rose up and went unto Dathan and Abiram; the elders of Israel followed him** | NARR | S4E14 | NS |
-| N-16-24 | 26 | "**Depart, I pray you, from the tents of these wicked men, and touch nothing of theirs, lest you be swept away in all their sins**" | DIAL | S4E14 | NS |
-| N-16-25 | 27 | **So they got them up from the dwelling of Korah, Dathan, and Abiram, on every side; Dathan and Abiram came out, and stood at the door of their tents, with their wives, their sons, and their little ones** **[T]** (defiantly) | NARR | S4E14 | NS |
-| N-16-26 | 28 | Moses: "**Hereby you shall know that the LORD has sent me to do all these works, and that I have not done them of my own mind**" | DIAL | S4E14 | NS |
-| N-16-27 | 29 | "**If these men die the common death of all men, or if they be visited after the visitation of all men, then the LORD has not sent me**" | DIAL | S4E14 | NS |
-| N-16-28 | 30 | "**But if the LORD make a new thing (*beriah yivra*), and the ground open her mouth, and swallow them up, with all that appertain unto them, and they go down alive into Sheol, then you shall understand that these men have despised the LORD**" **[T]** (the mouth of the earth created at twilight of the sixth day of Creation) | DIAL | S4E14 | NS |
-| N-16-29 | 31 | **As he made an end of speaking all these words, the ground did cleave asunder that was under them** | NARR | S4E14 | NS |
-| N-16-30 | 32 | **The earth opened her mouth, and swallowed them up, and their households, and all the men that appertained unto Korah, and all their goods** **[S]** | NARR | S4E14 | NS |
-| N-16-31 | 33 | **They, and all that appertained to them, went down alive into Sheol; the earth closed upon them; they perished from among the assembly** | NARR, DEATH | S4E14 | NS |
-| N-16-32 | 34 | **All Israel that were round about them fled at the cry of them**: "**Lest the earth swallow us up**" | DIAL | S4E14 | NS |
-| N-16-33 | 35 | **Fire came forth from the LORD, and devoured the 250 men that offered the incense** **[S]** | NARR, DEATH | S4E14 | NS |
+| N-16-01 | 1 | "**Now Korah, the son of Izhar, the son of Kohath, the son of Levi, took (*vayikach*)** **[T]** (took himself aside; persuaded with words), **with Dathan and Abiram, the sons of Eliab, and On, the son of Peleth, sons of Reuben**" **[T]** (On's wife saves him: "Whoever wins, you're still a disciple") | NARR | S4E14 | C |
+| N-16-02 | 2 | **They rose up before Moses, with certain of the children of Israel, 250 men; they were princes of the congregation, the elect men of the assembly, men of renown** **[T]** (dressed in all-blue cloaks: "Does a garment of blue need tzitzit? Does a house full of scrolls need a mezuzah?") | NARR | S4E14 | C |
+| N-16-03 | 3 | **They assembled against Moses and Aaron**: "**You take too much upon you (*rav lachem*), seeing all the congregation are holy, every one of them, and the LORD is among them; wherefore then lift you up yourselves above the assembly of the LORD?**" | DIAL | S4E14 | C |
+| N-16-04 | 4 | **When Moses heard it, he fell upon his face** | NARR | S4E14 | C |
+| N-16-05 | 5 | To Korah and all his company: "**In the morning the LORD will show who are His, and who is holy, and will cause him to come near unto Him; even him whom He may choose will He cause to come near unto Him**" **[T]** (just as boundaries were set for day and night) | DIAL | S4E14 | C |
+| N-16-06 | 6 | "**This do: take your censers (*machtot*), Korah, and all his company**" | DIAL | S4E14 | C |
+| N-16-07 | 7 | "**Put fire therein, and put incense upon them before the LORD tomorrow; the man whom the LORD shall choose, he shall be holy; you take too much upon you, you sons of Levi**" | DIAL | S4E14 | C |
+| N-16-08 | 8 | Moses to Korah: "**Hear now, you sons of Levi**" | DIAL | S4E14 | C |
+| N-16-09 | 9 | "**Is it but a small thing unto you, that the God of Israel has separated you from the congregation of Israel, to bring you near to Himself, to do the service of the Mishkan of the LORD, and to stand before the congregation to minister unto them**" | DIAL | S4E14 | C |
+| N-16-10 | 10 | "**That He has brought you near, and all your brethren the sons of Levi with you? And will you seek the priesthood also?**" | DIAL | S4E14 | C |
+| N-16-11 | 11 | "**Therefore you and all your company are gathered together against the LORD; and as to Aaron, what is he that you murmur against him?**" | DIAL | S4E14 | C |
+| N-16-12 | 12 | **Moses sent to call Dathan and Abiram, the sons of Eliab**; they said: "**We will not come up**" | DIAL | S4E14 | C |
+| N-16-13 | 13 | "**Is it a small thing that you have brought us up out of a land flowing with milk and honey** (Egypt!), **to kill us in the wilderness, but you must needs make yourself also a prince over us?**" | DIAL | S4E14 | C |
+| N-16-14 | 14 | "**Moreover you have not brought us into a land flowing with milk and honey, nor given us inheritance of fields and vineyards; will you put out the eyes of these men? We will not come up**" | DIAL | S4E14 | C |
+| N-16-15 | 15 | **Moses was very wroth**: "**Respect not You their offering; I have not taken one donkey from them, neither have I hurt one of them**" | DIAL | S4E14 | C |
+| N-16-16 | 16 | Moses to Korah: "**Be you and all your congregation before the LORD, you, and they, and Aaron, tomorrow**" | DIAL | S4E14 | C |
+| N-16-17 | 17 | "**Take every man his censer, put incense upon them, bring before the LORD every man his censer, 250 censers; you also, and Aaron, each his censer**" | DIAL | S4E14 | C |
+| N-16-18 | 18 | **They took every man his censer, put fire in them, laid incense thereon, and stood at the door of the Tent of Meeting with Moses and Aaron** | NARR | S4E14 | C |
+| N-16-19 | 19 | **Korah assembled all the congregation against them unto the door of the Tent; the glory of the LORD appeared unto all the congregation** **[T]** (Korah spent the night canvassing every tribe) | NARR | S4E14 | C |
+| N-16-20 | 20–21 | To Moses and Aaron: "**Separate yourselves from among this congregation, that I may consume them in a moment**" | DIAL | S4E14 | C |
+| N-16-21 | 22 | **They fell upon their faces**: "**O God, the God of the spirits of all flesh (*Elohei ha-ruchot le-chol basar*), shall one man sin, and will You be wroth with all the congregation?**" | DIAL | S4E14 | C |
+| N-16-22 | 23–24 | "**Speak unto the congregation, saying: Get you up from about the dwelling (*mishkan*) of Korah, Dathan, and Abiram**" | DIAL | S4E14 | C |
+| N-16-23 | 25 | **Moses rose up and went unto Dathan and Abiram; the elders of Israel followed him** | NARR | S4E14 | C |
+| N-16-24 | 26 | "**Depart, I pray you, from the tents of these wicked men, and touch nothing of theirs, lest you be swept away in all their sins**" | DIAL | S4E14 | C |
+| N-16-25 | 27 | **So they got them up from the dwelling of Korah, Dathan, and Abiram, on every side; Dathan and Abiram came out, and stood at the door of their tents, with their wives, their sons, and their little ones** **[T]** (defiantly) | NARR | S4E14 | C |
+| N-16-26 | 28 | Moses: "**Hereby you shall know that the LORD has sent me to do all these works, and that I have not done them of my own mind**" | DIAL | S4E14 | C |
+| N-16-27 | 29 | "**If these men die the common death of all men, or if they be visited after the visitation of all men, then the LORD has not sent me**" | DIAL | S4E14 | C |
+| N-16-28 | 30 | "**But if the LORD make a new thing (*beriah yivra*), and the ground open her mouth, and swallow them up, with all that appertain unto them, and they go down alive into Sheol, then you shall understand that these men have despised the LORD**" **[T]** (the mouth of the earth created at twilight of the sixth day of Creation) | DIAL | S4E14 | C |
+| N-16-29 | 31 | **As he made an end of speaking all these words, the ground did cleave asunder that was under them** | NARR | S4E14 | C |
+| N-16-30 | 32 | **The earth opened her mouth, and swallowed them up, and their households, and all the men that appertained unto Korah, and all their goods** **[S]** | NARR | S4E14 | C |
+| N-16-31 | 33 | **They, and all that appertained to them, went down alive into Sheol; the earth closed upon them; they perished from among the assembly** | NARR, DEATH | S4E14 | C |
+| N-16-32 | 34 | **All Israel that were round about them fled at the cry of them**: "**Lest the earth swallow us up**" | DIAL | S4E14 | C |
+| N-16-33 | 35 | **Fire came forth from the LORD, and devoured the 250 men that offered the incense** **[S]** | NARR, DEATH | S4E14 | C |
 
 ### Numbers 17 (1–28) [Eng 16:36–50; 17:1–13]
 | ID | Vv. | Content | Tags | Ep | St |
