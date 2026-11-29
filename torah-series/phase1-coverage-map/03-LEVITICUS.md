@@ -585,52 +585,52 @@
 ### Leviticus 19 (1–37): the Holiness Code
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-19-01 | 1–2 | "Speak to **all the congregation of the children of Israel** **[T]** (in full assembly, *hakhel*): **You shall be holy (*Kedoshim tihyu*); for I the LORD your God am holy**" | LAW | S3E13 | NS |
-| L-19-02 | 3a | "**You shall fear every man his mother and his father**" (mother first here **[T]**; reverence: not sitting in their place, not contradicting them) | LAW | S3E13 | NS |
-| L-19-03 | 3b | "**And you shall keep My Shabbatot**; I am the LORD your God" **[T]** (a parent cannot command you to break Shabbat) | LAW | S3E13 | NS |
-| L-19-04 | 4 | "**Turn not to the idols (*elilim*), nor make to yourselves molten gods**" | LAW | S3E13 | NS |
-| L-19-05 | 5–6 | "**When you offer a sacrifice of peace offerings, you shall offer it that you may be accepted**; **it shall be eaten the same day you offer it, and on the morrow**" | LAW | S3E13 | NS |
-| L-19-06 | 7–8 | "**If aught remain until the third day, it shall be burnt; if eaten on the third day, it is a vile thing (*piggul*), not accepted**; he that eats it bears his iniquity, he has profaned the holy thing; cut off" | LAW | S3E13 | NS |
-| L-19-07 | 9 | **Corner of the field (*pe'ah*)**: "**When you reap the harvest of your land, you shall not wholly reap the corner of your field**; **neither shall you gather the gleaning (*leket*) of your harvest**" | LAW | S3E13 | NS |
-| L-19-08 | 10a | "**You shall not glean your vineyard (*olelot*, small clusters), neither gather the fallen fruit (*peret*) of your vineyard**" | LAW | S3E13 | NS |
-| L-19-09 | 10b | "**You shall leave them for the poor and for the stranger**; I am the LORD your God" | LAW | S3E13 | NS |
-| L-19-10 | 11a | "**You shall not steal (*lo tignovu*)**" **[T]** (property theft here) | LAW | S3E13 | NS |
-| L-19-11 | 11b | "**Neither shall you deal falsely (*lo techachashu*)** **[T]** (denying a debt or deposit), **nor lie (*lo teshakru*) one to another**" | LAW | S3E13 | NS |
-| L-19-12 | 12 | "**You shall not swear by My name falsely, so that you profane the name of your God**" | LAW | S3E13 | NS |
-| L-19-13 | 13a | "**You shall not oppress (*lo ta'ashok*) your neighbor, nor rob him (*lo tigzol*)**" | LAW | S3E13 | NS |
-| L-19-14 | 13b | "**The wages of a hired servant shall not abide with you all night until the morning**" | LAW | S3E13 | NS |
-| L-19-15 | 14a | "**You shall not curse the deaf (*lo tekalel cheresh*)**" | LAW | S3E13 | NS |
-| L-19-16 | 14b | "**Nor put a stumbling-block before the blind (*lifnei iver lo titen michshol*)**; but you shall fear your God; I am the LORD" **[T]** (giving misleading advice; enabling another's sin) | LAW | S3E13 | NS |
-| L-19-17 | 15 | "**You shall do no unrighteousness in judgment**; **you shall not respect the person of the poor, nor favor the person of the mighty**; **in righteousness shall you judge your neighbor**" **[T]** (judge others favorably, *dan le-kaf zechut*) | LAW | S3E13 | NS |
-| L-19-18 | 16a | "**You shall not go up and down as a talebearer (*lo telech rachil*) among your people**" (*lashon hara* **[T]**) | LAW | S3E13 | NS |
-| L-19-19 | 16b | "**Neither shall you stand idly by the blood of your neighbor (*lo ta'amod al dam re'echa*)**; I am the LORD" | LAW | S3E13 | NS |
-| L-19-20 | 17a | "**You shall not hate your brother in your heart**" | LAW | S3E13 | NS |
-| L-19-21 | 17b | "**You shall surely rebuke your neighbor (*hoche'ach tochi'ach*), and not bear sin because of him**" **[T]** (not to shame him publicly) | LAW | S3E13 | NS |
-| L-19-22 | 18a | "**You shall not take vengeance (*lo tikom*), nor bear any grudge (*lo titor*) against the children of your people**" **[T]** (the sickle example: "I won't lend to you as you didn't lend to me" vs "I'll lend, unlike you") | LAW | S3E13 | NS |
-| L-19-23 | 18b | "**But you shall love your neighbor as yourself (*ve-ahavta le-re'acha kamocha*); I am the LORD**" **[T]** (Rabbi Akiva: "a great principle of the Torah"; Hillel: "What is hateful to you, do not do to your fellow") | LAW | S3E13 | NS |
-| L-19-24 | 19a | "**You shall keep My statutes**: **you shall not let your cattle gender with a diverse kind (*kilei behemah*)**" | LAW | S3E13 | NS |
-| L-19-25 | 19b | "**You shall not sow your field with two kinds of seed (*kilei zera'im*)**" | LAW | S3E13 | NS |
-| L-19-26 | 19c | "**Neither shall there come upon you a garment of two kinds of stuff mingled together (*sha'atnez*)**" | LAW | S3E13 | NS |
-| L-19-27 | 20 | **The designated maidservant (*shifchah charufah*)**: "**Whoever lies carnally with a woman who is a bondmaid, designated to a man, not at all redeemed nor given her freedom, there shall be inquisition (*bikoret*); they shall not be put to death, because she was not free**" **[S]** | LAW | S3E13 | NS |
-| L-19-28 | 21–22 | "**He shall bring his guilt offering to the LORD: a ram for a guilt offering**"; atonement; forgiven | OFFR | S3E13 | NS |
-| L-19-29 | 23 | **Orlah**: "**When you come into the land and plant all manner of trees for food, you shall count its fruit as forbidden (*va-araltem orlato*)**: **three years it shall be as forbidden to you; it shall not be eaten**" | LAW | S3E13 | NS |
-| L-19-30 | 24 | "**In the fourth year all its fruit shall be holy, for giving praise to the LORD (*kodesh hilulim*)**" (*neta revai* **[T]**: eaten in Jerusalem) | LAW | S3E13 | NS |
-| L-19-31 | 25 | "**In the fifth year you may eat of its fruit, that it may yield to you more richly its increase**; I am the LORD your God" | LAW | S3E13 | NS |
-| L-19-32 | 26a | "**You shall not eat with the blood (*al ha-dam*)**" **[T]** (before the blood is drained; feasting before praying) | LAW | S3E13 | NS |
-| L-19-33 | 26b | "**Neither shall you practice divination (*lo tenachashu*) nor soothsaying (*lo te'onenu*)**" **[T]** (omens: "the bread fell from my mouth"; auspicious times) | LAW | S3E13 | NS |
-| L-19-34 | 27a | "**You shall not round the corners of your head (*lo takifu pe'at roshchem*)**" (*pe'ot* **[T]**) | LAW | S3E13 | NS |
-| L-19-35 | 27b | "**Neither shall you destroy the corners of your beard (*pe'at zekanecha*)**" **[T]** (by razor, five points) | LAW | S3E13 | NS |
-| L-19-36 | 28a | "**You shall not make any cuttings in your flesh for the dead (*seret la-nefesh*)**" | LAW | S3E13 | NS |
-| L-19-37 | 28b | "**Nor imprint any marks upon you (*ketovet ka'aka*, tattoo)**; I am the LORD" | LAW | S3E13 | NS |
-| L-19-38 | 29 | "**Profane not your daughter, to make her a harlot**; lest the land fall into harlotry and become full of lewdness" | LAW | S3E13 | NS |
-| L-19-39 | 30 | "**You shall keep My Shabbatot, and reverence My sanctuary (*u-mikdashi tira'u*)**; I am the LORD" **[T]** (not entering the Temple Mount with staff, shoes, or dusty feet; synagogue decorum) | LAW | S3E13 | NS |
-| L-19-40 | 31 | "**Turn not to the ghosts (*ovot*), nor to familiar spirits (*yidonim*); seek them not out, to be defiled by them**" **[U]** | LAW | S3E13 | NS |
-| L-19-41 | 32 | "**You shall rise up before the hoary head (*mipnei seivah takum*), and honor the face of the old man (*ve-hadarta pnei zaken*)**, and you shall fear your God" **[T]** (both the aged and the sage) | LAW | S3E13 | NS |
-| L-19-42 | 33 | "**If a stranger sojourns with you in your land, you shall not do him wrong (*lo tonu oto*)**" **[T]** (*ona'at devarim*: not reminding a convert of his past) | LAW | S3E13 | NS |
-| L-19-43 | 34 | "**The stranger shall be to you as the home-born, and you shall love him as yourself; for you were strangers in the land of Egypt**" | LAW | S3E13 | NS |
-| L-19-44 | 35 | "**You shall do no unrighteousness in judgment, in measure of length (*midah*), of weight (*mishkal*), or of quantity (*mesurah*)**" | LAW | S3E13 | NS |
-| L-19-45 | 36 | "**Just balances (*moznei tzedek*), just weights (*avnei tzedek*), a just ephah, and a just hin, shall you have**; I am the LORD your God who brought you out of Egypt" | LAW, MEAS | S3E13 | NS |
-| L-19-46 | 37 | "**You shall observe all My statutes and all My ordinances, and do them**; I am the LORD" | LAW | S3E13 | NS |
+| L-19-01 | 1–2 | "Speak to **all the congregation of the children of Israel** **[T]** (in full assembly, *hakhel*): **You shall be holy (*Kedoshim tihyu*); for I the LORD your God am holy**" | LAW | S3E13 | C |
+| L-19-02 | 3a | "**You shall fear every man his mother and his father**" (mother first here **[T]**; reverence: not sitting in their place, not contradicting them) | LAW | S3E13 | C |
+| L-19-03 | 3b | "**And you shall keep My Shabbatot**; I am the LORD your God" **[T]** (a parent cannot command you to break Shabbat) | LAW | S3E13 | C |
+| L-19-04 | 4 | "**Turn not to the idols (*elilim*), nor make to yourselves molten gods**" | LAW | S3E13 | C |
+| L-19-05 | 5–6 | "**When you offer a sacrifice of peace offerings, you shall offer it that you may be accepted**; **it shall be eaten the same day you offer it, and on the morrow**" | LAW | S3E13 | C |
+| L-19-06 | 7–8 | "**If aught remain until the third day, it shall be burnt; if eaten on the third day, it is a vile thing (*piggul*), not accepted**; he that eats it bears his iniquity, he has profaned the holy thing; cut off" | LAW | S3E13 | C |
+| L-19-07 | 9 | **Corner of the field (*pe'ah*)**: "**When you reap the harvest of your land, you shall not wholly reap the corner of your field**; **neither shall you gather the gleaning (*leket*) of your harvest**" | LAW | S3E13 | C |
+| L-19-08 | 10a | "**You shall not glean your vineyard (*olelot*, small clusters), neither gather the fallen fruit (*peret*) of your vineyard**" | LAW | S3E13 | C |
+| L-19-09 | 10b | "**You shall leave them for the poor and for the stranger**; I am the LORD your God" | LAW | S3E13 | C |
+| L-19-10 | 11a | "**You shall not steal (*lo tignovu*)**" **[T]** (property theft here) | LAW | S3E13 | C |
+| L-19-11 | 11b | "**Neither shall you deal falsely (*lo techachashu*)** **[T]** (denying a debt or deposit), **nor lie (*lo teshakru*) one to another**" | LAW | S3E13 | C |
+| L-19-12 | 12 | "**You shall not swear by My name falsely, so that you profane the name of your God**" | LAW | S3E13 | C |
+| L-19-13 | 13a | "**You shall not oppress (*lo ta'ashok*) your neighbor, nor rob him (*lo tigzol*)**" | LAW | S3E13 | C |
+| L-19-14 | 13b | "**The wages of a hired servant shall not abide with you all night until the morning**" | LAW | S3E13 | C |
+| L-19-15 | 14a | "**You shall not curse the deaf (*lo tekalel cheresh*)**" | LAW | S3E13 | C |
+| L-19-16 | 14b | "**Nor put a stumbling-block before the blind (*lifnei iver lo titen michshol*)**; but you shall fear your God; I am the LORD" **[T]** (giving misleading advice; enabling another's sin) | LAW | S3E13 | C |
+| L-19-17 | 15 | "**You shall do no unrighteousness in judgment**; **you shall not respect the person of the poor, nor favor the person of the mighty**; **in righteousness shall you judge your neighbor**" **[T]** (judge others favorably, *dan le-kaf zechut*) | LAW | S3E13 | C |
+| L-19-18 | 16a | "**You shall not go up and down as a talebearer (*lo telech rachil*) among your people**" (*lashon hara* **[T]**) | LAW | S3E13 | C |
+| L-19-19 | 16b | "**Neither shall you stand idly by the blood of your neighbor (*lo ta'amod al dam re'echa*)**; I am the LORD" | LAW | S3E13 | C |
+| L-19-20 | 17a | "**You shall not hate your brother in your heart**" | LAW | S3E13 | C |
+| L-19-21 | 17b | "**You shall surely rebuke your neighbor (*hoche'ach tochi'ach*), and not bear sin because of him**" **[T]** (not to shame him publicly) | LAW | S3E13 | C |
+| L-19-22 | 18a | "**You shall not take vengeance (*lo tikom*), nor bear any grudge (*lo titor*) against the children of your people**" **[T]** (the sickle example: "I won't lend to you as you didn't lend to me" vs "I'll lend, unlike you") | LAW | S3E13 | C |
+| L-19-23 | 18b | "**But you shall love your neighbor as yourself (*ve-ahavta le-re'acha kamocha*); I am the LORD**" **[T]** (Rabbi Akiva: "a great principle of the Torah"; Hillel: "What is hateful to you, do not do to your fellow") | LAW | S3E13 | C |
+| L-19-24 | 19a | "**You shall keep My statutes**: **you shall not let your cattle gender with a diverse kind (*kilei behemah*)**" | LAW | S3E13 | C |
+| L-19-25 | 19b | "**You shall not sow your field with two kinds of seed (*kilei zera'im*)**" | LAW | S3E13 | C |
+| L-19-26 | 19c | "**Neither shall there come upon you a garment of two kinds of stuff mingled together (*sha'atnez*)**" | LAW | S3E13 | C |
+| L-19-27 | 20 | **The designated maidservant (*shifchah charufah*)**: "**Whoever lies carnally with a woman who is a bondmaid, designated to a man, not at all redeemed nor given her freedom, there shall be inquisition (*bikoret*); they shall not be put to death, because she was not free**" **[S]** | LAW | S3E13 | C |
+| L-19-28 | 21–22 | "**He shall bring his guilt offering to the LORD: a ram for a guilt offering**"; atonement; forgiven | OFFR | S3E13 | C |
+| L-19-29 | 23 | **Orlah**: "**When you come into the land and plant all manner of trees for food, you shall count its fruit as forbidden (*va-araltem orlato*)**: **three years it shall be as forbidden to you; it shall not be eaten**" | LAW | S3E13 | C |
+| L-19-30 | 24 | "**In the fourth year all its fruit shall be holy, for giving praise to the LORD (*kodesh hilulim*)**" (*neta revai* **[T]**: eaten in Jerusalem) | LAW | S3E13 | C |
+| L-19-31 | 25 | "**In the fifth year you may eat of its fruit, that it may yield to you more richly its increase**; I am the LORD your God" | LAW | S3E13 | C |
+| L-19-32 | 26a | "**You shall not eat with the blood (*al ha-dam*)**" **[T]** (before the blood is drained; feasting before praying) | LAW | S3E13 | C |
+| L-19-33 | 26b | "**Neither shall you practice divination (*lo tenachashu*) nor soothsaying (*lo te'onenu*)**" **[T]** (omens: "the bread fell from my mouth"; auspicious times) | LAW | S3E13 | C |
+| L-19-34 | 27a | "**You shall not round the corners of your head (*lo takifu pe'at roshchem*)**" (*pe'ot* **[T]**) | LAW | S3E13 | C |
+| L-19-35 | 27b | "**Neither shall you destroy the corners of your beard (*pe'at zekanecha*)**" **[T]** (by razor, five points) | LAW | S3E13 | C |
+| L-19-36 | 28a | "**You shall not make any cuttings in your flesh for the dead (*seret la-nefesh*)**" | LAW | S3E13 | C |
+| L-19-37 | 28b | "**Nor imprint any marks upon you (*ketovet ka'aka*, tattoo)**; I am the LORD" | LAW | S3E13 | C |
+| L-19-38 | 29 | "**Profane not your daughter, to make her a harlot**; lest the land fall into harlotry and become full of lewdness" | LAW | S3E13 | C |
+| L-19-39 | 30 | "**You shall keep My Shabbatot, and reverence My sanctuary (*u-mikdashi tira'u*)**; I am the LORD" **[T]** (not entering the Temple Mount with staff, shoes, or dusty feet; synagogue decorum) | LAW | S3E13 | C |
+| L-19-40 | 31 | "**Turn not to the ghosts (*ovot*), nor to familiar spirits (*yidonim*); seek them not out, to be defiled by them**" **[U]** | LAW | S3E13 | C |
+| L-19-41 | 32 | "**You shall rise up before the hoary head (*mipnei seivah takum*), and honor the face of the old man (*ve-hadarta pnei zaken*)**, and you shall fear your God" **[T]** (both the aged and the sage) | LAW | S3E13 | C |
+| L-19-42 | 33 | "**If a stranger sojourns with you in your land, you shall not do him wrong (*lo tonu oto*)**" **[T]** (*ona'at devarim*: not reminding a convert of his past) | LAW | S3E13 | C |
+| L-19-43 | 34 | "**The stranger shall be to you as the home-born, and you shall love him as yourself; for you were strangers in the land of Egypt**" | LAW | S3E13 | C |
+| L-19-44 | 35 | "**You shall do no unrighteousness in judgment, in measure of length (*midah*), of weight (*mishkal*), or of quantity (*mesurah*)**" | LAW | S3E13 | C |
+| L-19-45 | 36 | "**Just balances (*moznei tzedek*), just weights (*avnei tzedek*), a just ephah, and a just hin, shall you have**; I am the LORD your God who brought you out of Egypt" | LAW, MEAS | S3E13 | C |
+| L-19-46 | 37 | "**You shall observe all My statutes and all My ordinances, and do them**; I am the LORD" | LAW | S3E13 | C |
 
 ### Leviticus 20 (1–27): Penalties **[S]**
 | ID | Vv. | Content | Tags | Ep | St |
