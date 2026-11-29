@@ -355,40 +355,40 @@
 ### Numbers 11 (1–35): Complainers; Quail; the Seventy Elders
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-11-01 | 1 | "**The people were as murmurers (*ke-mitonenim*), speaking evil in the ears of the LORD**"; His anger kindled; **the fire of the LORD burnt among them, and devoured in the uttermost part (*bi-ktzeh*) of the camp** **[T]** (the *erev rav*, or the elite) | NARR | S4E10 | NS |
-| N-11-02 | 2 | **The people cried unto Moses; Moses prayed unto the LORD; the fire abated (*vatishka*)** | NARR | S4E10 | NS |
-| N-11-03 | 3 | **The name of that place was called Taberah (burning)**, because the fire of the LORD burnt among them | NARR, ITIN | S4E10 | NS |
-| N-11-04 | 4 | "**The mixed multitude (*asafsuf*) that was among them fell a-lusting (*hit'avu ta'avah*); the children of Israel also wept again, and said: Would that we were given flesh to eat!**" | DIAL | S4E10 | NS |
-| N-11-05 | 5 | "**We remember the fish, which we were wont to eat in Egypt for nought (*chinam*)** **[T]** (free of commandments), **the cucumbers, and the melons, and the leeks, and the onions, and the garlic**" | DIAL | S4E10 | NS |
-| N-11-06 | 6 | "**But now our soul is dried away; there is nothing at all; we have nought save this manna to look to**" | DIAL | S4E10 | NS |
-| N-11-07 | 7 | (Narrator's rebuttal **[T]**): "**The manna was like coriander seed, and its appearance as the appearance of bdellium (*bedolach*)**" **[U]** | NARR | S4E10 | NS |
-| N-11-08 | 8 | "**The people went about and gathered it, ground it in mills, or beat it in mortars, seethed it in pots, made cakes of it; its taste was as the taste of a cake baked with oil (*leshad ha-shamen*)**" **[T]** (it tasted however one wished) | NARR | S4E10 | NS |
-| N-11-09 | 9 | "**When the dew fell upon the camp in the night, the manna fell upon it**" (dew below and above, packed between layers **[T]**) | NARR | S4E10 | NS |
-| N-11-10 | 10 | **Moses heard the people weeping, family by family (*le-mishpechotav*), every man at the door of his tent** **[T]** (over the incest prohibitions); the anger of the LORD kindled greatly; **Moses was displeased** | NARR | S4E10 | NS |
-| N-11-11 | 11 | Moses: "**Wherefore have You dealt ill with Your servant? Why have I not found favor in Your sight, that You lay the burden of all this people upon me?**" | DIAL | S4E10 | NS |
-| N-11-12 | 12 | "**Have I conceived all this people? Have I brought them forth, that You should say unto me: Carry them in your bosom, as a nursing-father carries the sucking child, unto the land which You swore unto their fathers?**" | DIAL | S4E10 | NS |
-| N-11-13 | 13 | "**Whence should I have flesh to give unto all this people? For they trouble me with their weeping, saying: Give us flesh, that we may eat**" | DIAL | S4E10 | NS |
-| N-11-14 | 14 | "**I am not able to bear all this people myself alone, because it is too heavy for me**" | DIAL | S4E10 | NS |
-| N-11-15 | 15 | "**If You deal thus with me, kill me, I pray You, out of hand, if I have found favor in Your sight; and let me not look upon my wretchedness**" **[T]** ("their wretchedness": a scribal euphemism, *tikkun soferim*) | DIAL | S4E10 | NS |
-| N-11-16 | 16 | "**Gather unto Me seventy men of the elders of Israel, whom you know to be the elders of the people, and officers (*shoterim*) over them** **[T]** (the Hebrew officers beaten in Egypt); bring them unto the Tent of Meeting, that they may stand there with you" | DIAL | S4E10 | NS |
-| N-11-17 | 17 | "**I will come down and speak with you there; I will take of the spirit which is upon you, and will put it upon them; they shall bear the burden of the people with you**" **[T]** (like a candle lighting others, undiminished) | DIAL | S4E10 | NS |
-| N-11-18 | 18 | "**Say unto the people: Sanctify yourselves against tomorrow, and you shall eat flesh**; for you have wept in the ears of the LORD: 'Would that we were given flesh! For it was well with us in Egypt'" | DIAL | S4E10 | NS |
-| N-11-19 | 19–20 | "**You shall not eat one day, nor two days, nor five days, neither ten days, nor twenty days; but a whole month, until it come out at your nostrils, and it be loathsome unto you; because you have rejected the LORD who is among you, and have troubled Him with weeping, saying: Why came we forth out of Egypt?**" | DIAL | S4E10 | NS |
-| N-11-20 | 21 | Moses: "**The people, among whom I am, are 600,000 men on foot; and yet You have said: I will give them flesh, that they may eat a whole month!**" | DIAL | S4E10 | NS |
-| N-11-21 | 22 | "**If flocks and herds be slain for them, will they suffice them? Or if all the fish of the sea be gathered together for them, will they suffice them?**" | DIAL | S4E10 | NS |
-| N-11-22 | 23 | "**Is the LORD's hand waxed short? Now shall you see whether My word shall come to pass unto you or not**" | DIAL | S4E10 | NS |
-| N-11-23 | 24 | **Moses went out, told the people the words of the LORD; gathered seventy men of the elders, set them round about the Tent** | NARR | S4E10 | NS |
-| N-11-24 | 25 | **The LORD came down in the cloud, spoke unto him, took of the spirit upon him, put it upon the seventy elders; when the spirit rested upon them, they prophesied, but they did so no more (*ve-lo yasafu*)** **[U]** (or "did not cease") | NARR | S4E10 | NS |
-| N-11-25 | 26 | **There remained two men in the camp: Eldad and Medad**; the spirit rested upon them; **they were of them that were recorded, but had not gone out unto the Tent; they prophesied in the camp** **[T]** (72 slips, 70 marked "elder"; these two stayed back out of humility; Targum: they prophesied Moses' death) | NARR | S4E10 | NS |
-| N-11-26 | 27 | **There ran a young man (*ha-na'ar*)** **[T]** (Gershom), told Moses: "**Eldad and Medad are prophesying in the camp**" | DIAL | S4E10 | NS |
-| N-11-27 | 28 | **Joshua son of Nun, the minister of Moses from his youth**: "**My lord Moses, shut them in (*kela'em*)**" | DIAL | S4E10 | NS |
-| N-11-28 | 29 | Moses: "**Are you jealous for my sake? Would that all the LORD's people were prophets, that the LORD would put His spirit upon them!**" | DIAL | S4E10 | NS |
-| N-11-29 | 30 | **Moses withdrew into the camp, he and the elders of Israel** | NARR | S4E10 | NS |
-| N-11-30 | 31 | **There went forth a wind from the LORD, and brought across quails (*slavim*) from the sea, and let them fall by the camp, about a day's journey on this side, and a day's journey on the other side, round about the camp, and about two cubits above the face of the earth** | NARR, MEAS | S4E10 | NS |
-| N-11-31 | 32 | **The people rose up all that day, all the night, and all the next day, and gathered the quails; he that gathered least gathered ten homers; they spread them all abroad round about the camp** (to dry them **[T]**) | NARR, MEAS | S4E10 | NS |
-| N-11-32 | 33 | **While the flesh was yet between their teeth, ere it was chewed, the anger of the LORD was kindled against the people, and the LORD smote the people with a very great plague** **[S]** | NARR, DEATH | S4E10 | NS |
-| N-11-33 | 34 | **The name of that place was called Kibroth-hattaavah (graves of craving)**, because there they buried the people that lusted | NARR, ITIN | S4E10 | NS |
-| N-11-34 | 35 | **From Kibroth-hattaavah the people journeyed unto Hazeroth; and they abode at Hazeroth** | ITIN | S4E10 | NS |
+| N-11-01 | 1 | "**The people were as murmurers (*ke-mitonenim*), speaking evil in the ears of the LORD**"; His anger kindled; **the fire of the LORD burnt among them, and devoured in the uttermost part (*bi-ktzeh*) of the camp** **[T]** (the *erev rav*, or the elite) | NARR | S4E10 | C |
+| N-11-02 | 2 | **The people cried unto Moses; Moses prayed unto the LORD; the fire abated (*vatishka*)** | NARR | S4E10 | C |
+| N-11-03 | 3 | **The name of that place was called Taberah (burning)**, because the fire of the LORD burnt among them | NARR, ITIN | S4E10 | C |
+| N-11-04 | 4 | "**The mixed multitude (*asafsuf*) that was among them fell a-lusting (*hit'avu ta'avah*); the children of Israel also wept again, and said: Would that we were given flesh to eat!**" | DIAL | S4E10 | C |
+| N-11-05 | 5 | "**We remember the fish, which we were wont to eat in Egypt for nought (*chinam*)** **[T]** (free of commandments), **the cucumbers, and the melons, and the leeks, and the onions, and the garlic**" | DIAL | S4E10 | C |
+| N-11-06 | 6 | "**But now our soul is dried away; there is nothing at all; we have nought save this manna to look to**" | DIAL | S4E10 | C |
+| N-11-07 | 7 | (Narrator's rebuttal **[T]**): "**The manna was like coriander seed, and its appearance as the appearance of bdellium (*bedolach*)**" **[U]** | NARR | S4E10 | C |
+| N-11-08 | 8 | "**The people went about and gathered it, ground it in mills, or beat it in mortars, seethed it in pots, made cakes of it; its taste was as the taste of a cake baked with oil (*leshad ha-shamen*)**" **[T]** (it tasted however one wished) | NARR | S4E10 | C |
+| N-11-09 | 9 | "**When the dew fell upon the camp in the night, the manna fell upon it**" (dew below and above, packed between layers **[T]**) | NARR | S4E10 | C |
+| N-11-10 | 10 | **Moses heard the people weeping, family by family (*le-mishpechotav*), every man at the door of his tent** **[T]** (over the incest prohibitions); the anger of the LORD kindled greatly; **Moses was displeased** | NARR | S4E10 | C |
+| N-11-11 | 11 | Moses: "**Wherefore have You dealt ill with Your servant? Why have I not found favor in Your sight, that You lay the burden of all this people upon me?**" | DIAL | S4E10 | C |
+| N-11-12 | 12 | "**Have I conceived all this people? Have I brought them forth, that You should say unto me: Carry them in your bosom, as a nursing-father carries the sucking child, unto the land which You swore unto their fathers?**" | DIAL | S4E10 | C |
+| N-11-13 | 13 | "**Whence should I have flesh to give unto all this people? For they trouble me with their weeping, saying: Give us flesh, that we may eat**" | DIAL | S4E10 | C |
+| N-11-14 | 14 | "**I am not able to bear all this people myself alone, because it is too heavy for me**" | DIAL | S4E10 | C |
+| N-11-15 | 15 | "**If You deal thus with me, kill me, I pray You, out of hand, if I have found favor in Your sight; and let me not look upon my wretchedness**" **[T]** ("their wretchedness": a scribal euphemism, *tikkun soferim*) | DIAL | S4E10 | C |
+| N-11-16 | 16 | "**Gather unto Me seventy men of the elders of Israel, whom you know to be the elders of the people, and officers (*shoterim*) over them** **[T]** (the Hebrew officers beaten in Egypt); bring them unto the Tent of Meeting, that they may stand there with you" | DIAL | S4E10 | C |
+| N-11-17 | 17 | "**I will come down and speak with you there; I will take of the spirit which is upon you, and will put it upon them; they shall bear the burden of the people with you**" **[T]** (like a candle lighting others, undiminished) | DIAL | S4E10 | C |
+| N-11-18 | 18 | "**Say unto the people: Sanctify yourselves against tomorrow, and you shall eat flesh**; for you have wept in the ears of the LORD: 'Would that we were given flesh! For it was well with us in Egypt'" | DIAL | S4E10 | C |
+| N-11-19 | 19–20 | "**You shall not eat one day, nor two days, nor five days, neither ten days, nor twenty days; but a whole month, until it come out at your nostrils, and it be loathsome unto you; because you have rejected the LORD who is among you, and have troubled Him with weeping, saying: Why came we forth out of Egypt?**" | DIAL | S4E10 | C |
+| N-11-20 | 21 | Moses: "**The people, among whom I am, are 600,000 men on foot; and yet You have said: I will give them flesh, that they may eat a whole month!**" | DIAL | S4E10 | C |
+| N-11-21 | 22 | "**If flocks and herds be slain for them, will they suffice them? Or if all the fish of the sea be gathered together for them, will they suffice them?**" | DIAL | S4E10 | C |
+| N-11-22 | 23 | "**Is the LORD's hand waxed short? Now shall you see whether My word shall come to pass unto you or not**" | DIAL | S4E10 | C |
+| N-11-23 | 24 | **Moses went out, told the people the words of the LORD; gathered seventy men of the elders, set them round about the Tent** | NARR | S4E10 | C |
+| N-11-24 | 25 | **The LORD came down in the cloud, spoke unto him, took of the spirit upon him, put it upon the seventy elders; when the spirit rested upon them, they prophesied, but they did so no more (*ve-lo yasafu*)** **[U]** (or "did not cease") | NARR | S4E10 | C |
+| N-11-25 | 26 | **There remained two men in the camp: Eldad and Medad**; the spirit rested upon them; **they were of them that were recorded, but had not gone out unto the Tent; they prophesied in the camp** **[T]** (72 slips, 70 marked "elder"; these two stayed back out of humility; Targum: they prophesied Moses' death) | NARR | S4E10 | C |
+| N-11-26 | 27 | **There ran a young man (*ha-na'ar*)** **[T]** (Gershom), told Moses: "**Eldad and Medad are prophesying in the camp**" | DIAL | S4E10 | C |
+| N-11-27 | 28 | **Joshua son of Nun, the minister of Moses from his youth**: "**My lord Moses, shut them in (*kela'em*)**" | DIAL | S4E10 | C |
+| N-11-28 | 29 | Moses: "**Are you jealous for my sake? Would that all the LORD's people were prophets, that the LORD would put His spirit upon them!**" | DIAL | S4E10 | C |
+| N-11-29 | 30 | **Moses withdrew into the camp, he and the elders of Israel** | NARR | S4E10 | C |
+| N-11-30 | 31 | **There went forth a wind from the LORD, and brought across quails (*slavim*) from the sea, and let them fall by the camp, about a day's journey on this side, and a day's journey on the other side, round about the camp, and about two cubits above the face of the earth** | NARR, MEAS | S4E10 | C |
+| N-11-31 | 32 | **The people rose up all that day, all the night, and all the next day, and gathered the quails; he that gathered least gathered ten homers; they spread them all abroad round about the camp** (to dry them **[T]**) | NARR, MEAS | S4E10 | C |
+| N-11-32 | 33 | **While the flesh was yet between their teeth, ere it was chewed, the anger of the LORD was kindled against the people, and the LORD smote the people with a very great plague** **[S]** | NARR, DEATH | S4E10 | C |
+| N-11-33 | 34 | **The name of that place was called Kibroth-hattaavah (graves of craving)**, because there they buried the people that lusted | NARR, ITIN | S4E10 | C |
+| N-11-34 | 35 | **From Kibroth-hattaavah the people journeyed unto Hazeroth; and they abode at Hazeroth** | ITIN | S4E10 | C |
 
 ### Numbers 12 (1–16): Miriam and Aaron
 | ID | Vv. | Content | Tags | Ep | St |
