@@ -1171,42 +1171,42 @@
 ### Exodus 40 (1–38): the Mishkan Erected
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-40-01 | 1–2 | "**On the first day of the first month you shall rear up the Mishkan of the Tent of Meeting**" | DIAL | S2E29 | NS |
-| E-40-02 | 3 | "Put therein **the Ark of the Testimony**; **screen the Ark with the veil**" | DIAL | S2E29 | NS |
-| E-40-03 | 4 | "Bring in **the Table**, set in order **the things upon it**; bring in **the Menorah**, light its lamps" | DIAL | S2E29 | NS |
-| E-40-04 | 5 | "Set **the golden altar for incense before the Ark of the Testimony**; put **the screen of the door** to the Mishkan" | DIAL | S2E29 | NS |
-| E-40-05 | 6 | "Set **the altar of burnt offering before the door of the Mishkan**" | DIAL | S2E29 | NS |
-| E-40-06 | 7 | "Set **the laver between the Tent and the altar**; put water therein" | DIAL | S2E29 | NS |
-| E-40-07 | 8 | "Set up **the court round about**; hang up **the screen of the gate of the court**" | DIAL | S2E29 | NS |
-| E-40-08 | 9 | "**Take the anointing oil, anoint the Mishkan and all therein**; hallow it and its furniture; it shall be holy" | DIAL | S2E29 | NS |
-| E-40-09 | 10 | "**Anoint the altar of burnt offering** and all its vessels; it shall be **most holy**" | DIAL | S2E29 | NS |
-| E-40-10 | 11 | "**Anoint the laver and its base**, sanctify it" | DIAL | S2E29 | NS |
-| E-40-11 | 12 | "**Bring Aaron and his sons to the door of the Tent; wash them with water**" | DIAL | S2E29 | NS |
-| E-40-12 | 13 | "**Put upon Aaron the holy garments, anoint him, sanctify him**, that he minister to Me" | DIAL | S2E29 | NS |
-| E-40-13 | 14 | "**Bring his sons, put tunics upon them**" | DIAL | S2E29 | NS |
-| E-40-14 | 15 | "**Anoint them as you anointed their father**; their anointing shall be **an everlasting priesthood throughout their generations**" | DIAL | S2E29 | NS |
-| E-40-15 | 16 | **Thus did Moses; according to all the LORD commanded him, so did he** | NARR | S2E29 | NS |
-| E-40-16 | 17 | **In the first month in the second year, on the first day of the month, the Mishkan was reared up** **[T]** (Moses had erected and dismantled it daily during the seven days of consecration) | NARR | S2E29 | NS |
-| E-40-17 | 18 | **Moses reared up the Mishkan**: laid its **sockets**, set up its **boards**, put in its **bars**, reared up its **pillars** | NARR | S2E29 | NS |
-| E-40-18 | 19 | **Spread the tent over the Mishkan**; put **the covering of the tent above** upon it, as commanded | NARR | S2E29 | NS |
-| E-40-19 | 20 | **Took and put the Testimony into the Ark**; **set the poles on the Ark**; **put the ark-cover above upon the Ark** | NARR | S2E29 | NS |
-| E-40-20 | 21 | **Brought the Ark into the Mishkan; set up the veil of the screen; screened the Ark of the Testimony**, as commanded | NARR | S2E29 | NS |
-| E-40-21 | 22 | **Put the Table in the Tent, upon the side of the Mishkan northward, outside the veil** | NARR | S2E29 | NS |
-| E-40-22 | 23 | **Set the bread in order upon it before the LORD**, as commanded | NARR | S2E29 | NS |
-| E-40-23 | 24 | **Put the Menorah in the Tent, over against the Table, on the side of the Mishkan southward** | NARR | S2E29 | NS |
-| E-40-24 | 25 | **Lit the lamps before the LORD**, as commanded | NARR | S2E29 | NS |
-| E-40-25 | 26 | **Put the golden altar in the Tent, before the veil** | NARR | S2E29 | NS |
-| E-40-26 | 27 | **Burnt thereon incense of sweet spices**, as commanded | NARR | S2E29 | NS |
-| E-40-27 | 28 | **Put the screen of the door to the Mishkan** | NARR | S2E29 | NS |
-| E-40-28 | 29 | **Set the altar of burnt offering at the door of the Mishkan of the Tent of Meeting; offered upon it the burnt offering and the meal offering**, as commanded | NARR, OFFR | S2E29 | NS |
-| E-40-29 | 30 | **Set the laver between the Tent and the altar; put water therein to wash** | NARR | S2E29 | NS |
-| E-40-30 | 31–32 | **Moses, Aaron and his sons washed their hands and feet thereat**; when they went into the Tent and came near the altar, **they washed**, as commanded | NARR | S2E29 | NS |
-| E-40-31 | 33 | **Reared up the court round about the Mishkan and the altar; set up the screen of the court gate**; **so Moses finished the work (*vayechal Moshe et ha-melachah*)** | NARR | S2E29 | NS |
-| E-40-32 | 34 | **The cloud covered the Tent of Meeting, and the glory of the LORD filled the Mishkan** | NARR | S2E29 | NS |
-| E-40-33 | 35 | **Moses was not able to enter the Tent of Meeting, because the cloud abode thereon, and the glory of the LORD filled the Mishkan** | NARR | S2E29 | NS |
-| E-40-34 | 36 | **Whenever the cloud was taken up from over the Mishkan, the children of Israel went onward in all their journeys** | NARR | S2E29 | NS |
-| E-40-35 | 37 | **If the cloud was not taken up, they journeyed not till the day that it was taken up** | NARR | S2E29 | NS |
-| E-40-36 | 38 | **The cloud of the LORD was upon the Mishkan by day, and there was fire therein by night, in the sight of all the house of Israel, throughout all their journeys** | NARR | S2E29 | NS |
+| E-40-01 | 1–2 | "**On the first day of the first month you shall rear up the Mishkan of the Tent of Meeting**" | DIAL | S2E29 | C |
+| E-40-02 | 3 | "Put therein **the Ark of the Testimony**; **screen the Ark with the veil**" | DIAL | S2E29 | C |
+| E-40-03 | 4 | "Bring in **the Table**, set in order **the things upon it**; bring in **the Menorah**, light its lamps" | DIAL | S2E29 | C |
+| E-40-04 | 5 | "Set **the golden altar for incense before the Ark of the Testimony**; put **the screen of the door** to the Mishkan" | DIAL | S2E29 | C |
+| E-40-05 | 6 | "Set **the altar of burnt offering before the door of the Mishkan**" | DIAL | S2E29 | C |
+| E-40-06 | 7 | "Set **the laver between the Tent and the altar**; put water therein" | DIAL | S2E29 | C |
+| E-40-07 | 8 | "Set up **the court round about**; hang up **the screen of the gate of the court**" | DIAL | S2E29 | C |
+| E-40-08 | 9 | "**Take the anointing oil, anoint the Mishkan and all therein**; hallow it and its furniture; it shall be holy" | DIAL | S2E29 | C |
+| E-40-09 | 10 | "**Anoint the altar of burnt offering** and all its vessels; it shall be **most holy**" | DIAL | S2E29 | C |
+| E-40-10 | 11 | "**Anoint the laver and its base**, sanctify it" | DIAL | S2E29 | C |
+| E-40-11 | 12 | "**Bring Aaron and his sons to the door of the Tent; wash them with water**" | DIAL | S2E29 | C |
+| E-40-12 | 13 | "**Put upon Aaron the holy garments, anoint him, sanctify him**, that he minister to Me" | DIAL | S2E29 | C |
+| E-40-13 | 14 | "**Bring his sons, put tunics upon them**" | DIAL | S2E29 | C |
+| E-40-14 | 15 | "**Anoint them as you anointed their father**; their anointing shall be **an everlasting priesthood throughout their generations**" | DIAL | S2E29 | C |
+| E-40-15 | 16 | **Thus did Moses; according to all the LORD commanded him, so did he** | NARR | S2E29 | C |
+| E-40-16 | 17 | **In the first month in the second year, on the first day of the month, the Mishkan was reared up** **[T]** (Moses had erected and dismantled it daily during the seven days of consecration) | NARR | S2E29 | C |
+| E-40-17 | 18 | **Moses reared up the Mishkan**: laid its **sockets**, set up its **boards**, put in its **bars**, reared up its **pillars** | NARR | S2E29 | C |
+| E-40-18 | 19 | **Spread the tent over the Mishkan**; put **the covering of the tent above** upon it, as commanded | NARR | S2E29 | C |
+| E-40-19 | 20 | **Took and put the Testimony into the Ark**; **set the poles on the Ark**; **put the ark-cover above upon the Ark** | NARR | S2E29 | C |
+| E-40-20 | 21 | **Brought the Ark into the Mishkan; set up the veil of the screen; screened the Ark of the Testimony**, as commanded | NARR | S2E29 | C |
+| E-40-21 | 22 | **Put the Table in the Tent, upon the side of the Mishkan northward, outside the veil** | NARR | S2E29 | C |
+| E-40-22 | 23 | **Set the bread in order upon it before the LORD**, as commanded | NARR | S2E29 | C |
+| E-40-23 | 24 | **Put the Menorah in the Tent, over against the Table, on the side of the Mishkan southward** | NARR | S2E29 | C |
+| E-40-24 | 25 | **Lit the lamps before the LORD**, as commanded | NARR | S2E29 | C |
+| E-40-25 | 26 | **Put the golden altar in the Tent, before the veil** | NARR | S2E29 | C |
+| E-40-26 | 27 | **Burnt thereon incense of sweet spices**, as commanded | NARR | S2E29 | C |
+| E-40-27 | 28 | **Put the screen of the door to the Mishkan** | NARR | S2E29 | C |
+| E-40-28 | 29 | **Set the altar of burnt offering at the door of the Mishkan of the Tent of Meeting; offered upon it the burnt offering and the meal offering**, as commanded | NARR, OFFR | S2E29 | C |
+| E-40-29 | 30 | **Set the laver between the Tent and the altar; put water therein to wash** | NARR | S2E29 | C |
+| E-40-30 | 31–32 | **Moses, Aaron and his sons washed their hands and feet thereat**; when they went into the Tent and came near the altar, **they washed**, as commanded | NARR | S2E29 | C |
+| E-40-31 | 33 | **Reared up the court round about the Mishkan and the altar; set up the screen of the court gate**; **so Moses finished the work (*vayechal Moshe et ha-melachah*)** | NARR | S2E29 | C |
+| E-40-32 | 34 | **The cloud covered the Tent of Meeting, and the glory of the LORD filled the Mishkan** | NARR | S2E29 | C |
+| E-40-33 | 35 | **Moses was not able to enter the Tent of Meeting, because the cloud abode thereon, and the glory of the LORD filled the Mishkan** | NARR | S2E29 | C |
+| E-40-34 | 36 | **Whenever the cloud was taken up from over the Mishkan, the children of Israel went onward in all their journeys** | NARR | S2E29 | C |
+| E-40-35 | 37 | **If the cloud was not taken up, they journeyed not till the day that it was taken up** | NARR | S2E29 | C |
+| E-40-36 | 38 | **The cloud of the LORD was upon the Mishkan by day, and there was fire therein by night, in the sight of all the house of Israel, throughout all their journeys** | NARR | S2E29 | C |
 
 ---
 **END OF EXODUS · CHAZAK CHAZAK V'NITCHAZEK**
