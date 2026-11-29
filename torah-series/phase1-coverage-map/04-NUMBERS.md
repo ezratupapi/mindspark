@@ -1081,80 +1081,80 @@
 | N-31-22 | 23a | "**Every thing that may abide the fire, you shall make to go through the fire, and it shall be clean; nevertheless it shall be purified with the water of sprinkling**" **[T]** (*kashering* by fire, *libun*, and *tevilat kelim*: immersing vessels from non-Jews) | LAW | S4E24 | C |
 | N-31-23 | 23b | "**All that abides not the fire you shall make to go through the water**" (*hag'alah*: purging in boiling water **[T]**) | LAW | S4E24 | C |
 | N-31-24 | 24 | "**You shall wash your clothes on the seventh day, and you shall be clean, and afterward you may come into the camp**" | LAW | S4E24 | C |
-| N-31-25 | 25–26 | "**Take the sum of the prey that was taken, both of man and of beast, you, and Eleazar the priest, and the heads of the fathers' houses**" | DIAL | S4E25 | NS |
-| N-31-26 | 27 | "**Divide the prey into two parts: between the men skilled in war, that went out to battle, and all the congregation**" | LAW | S4E25 | NS |
-| N-31-27 | 28–29 | "**Levy a tribute (*mechas*) unto the LORD of the men of war: one soul of five hundred, of the persons, and of the beeves, and of the donkeys, and of the flocks; take it of their half, and give it unto Eleazar the priest, as a portion set apart for the LORD**" | LAW, MEAS | S4E25 | NS |
-| N-31-28 | 30 | "**Of the children of Israel's half, you shall take one drawn out of every fifty, of the persons, beeves, donkeys, flocks, of all the cattle, and give them unto the Levites, that keep the charge of the Mishkan**" | LAW, MEAS | S4E25 | NS |
-| N-31-29 | 31 | **Moses and Eleazar the priest did as the LORD commanded Moses** | NARR | S4E25 | NS |
-| N-31-30 | 32 | **The prey, over and above the booty which the men of war took: 675,000 sheep** | CENS | S4E25 | NS |
-| N-31-31 | 33 | **72,000 beeves** | CENS | S4E25 | NS |
-| N-31-32 | 34 | **61,000 donkeys** | CENS | S4E25 | NS |
-| N-31-33 | 35 | **32,000 persons in all** (the young girls) | CENS | S4E25 | NS |
-| N-31-34 | 36 | **The half, the portion of them that went out to war: 337,500 sheep** | CENS | S4E25 | NS |
-| N-31-35 | 37 | **The LORD's tribute of the sheep: 675** | CENS | S4E25 | NS |
-| N-31-36 | 38 | **Beeves: 36,000; the LORD's tribute: 72** | CENS | S4E25 | NS |
-| N-31-37 | 39 | **Donkeys: 30,500; the LORD's tribute: 61** | CENS | S4E25 | NS |
-| N-31-38 | 40 | **Persons: 16,000; the LORD's tribute: 32 persons** (to serve the Sanctuary, not as sacrifices **[T]**) | CENS | S4E25 | NS |
-| N-31-39 | 41 | **Moses gave the tribute, set apart for the LORD, unto Eleazar the priest**, as commanded | NARR | S4E25 | NS |
-| N-31-40 | 42 | **Of the children of Israel's half, which Moses divided off from the men that warred** | NARR | S4E25 | NS |
-| N-31-41 | 43 | **The congregation's half: 337,500 sheep** | CENS | S4E25 | NS |
-| N-31-42 | 44 | **36,000 beeves** | CENS | S4E25 | NS |
-| N-31-43 | 45 | **30,500 donkeys** | CENS | S4E25 | NS |
-| N-31-44 | 46 | **16,000 persons** | CENS | S4E25 | NS |
-| N-31-45 | 47 | **Of the children of Israel's half, Moses took one drawn out of every fifty, both of man and of beast, and gave them unto the Levites** | NARR | S4E25 | NS |
-| N-31-46 | 48 | **The officers over the thousands of the host, the captains of thousands and captains of hundreds, came near unto Moses** | NARR | S4E25 | NS |
-| N-31-47 | 49 | "**Your servants have taken the sum of the men of war that are under our charge, and there lacks not one man of us**" | DIAL | S4E25 | NS |
-| N-31-48 | 50 | "**We have brought the LORD's offering, what every man has gotten, of jewels of gold: armlets (*etz'adah*), and bracelets (*tzamid*), signet-rings (*taba'at*), ear-rings (*agil*), and girdles (*kumaz*)** **[U]**, **to make atonement for our souls before the LORD**" (for impure thoughts **[T]**) | DIAL, LIST | S4E25 | NS |
-| N-31-49 | 51 | **Moses and Eleazar the priest took the gold of them, even all wrought jewels** | NARR | S4E25 | NS |
-| N-31-50 | 52 | **All the gold of the gift that they set apart for the LORD, of the captains of thousands and of hundreds: 16,750 shekels** | MEAS | S4E25 | NS |
-| N-31-51 | 53 | **The men of war had taken booty, every man for himself** | NARR | S4E25 | NS |
-| N-31-52 | 54 | **Moses and Eleazar the priest took the gold of the captains, and brought it into the Tent of Meeting, for a memorial for the children of Israel before the LORD** | NARR | S4E25 | NS |
+| N-31-25 | 25–26 | "**Take the sum of the prey that was taken, both of man and of beast, you, and Eleazar the priest, and the heads of the fathers' houses**" | DIAL | S4E25 | C |
+| N-31-26 | 27 | "**Divide the prey into two parts: between the men skilled in war, that went out to battle, and all the congregation**" | LAW | S4E25 | C |
+| N-31-27 | 28–29 | "**Levy a tribute (*mechas*) unto the LORD of the men of war: one soul of five hundred, of the persons, and of the beeves, and of the donkeys, and of the flocks; take it of their half, and give it unto Eleazar the priest, as a portion set apart for the LORD**" | LAW, MEAS | S4E25 | C |
+| N-31-28 | 30 | "**Of the children of Israel's half, you shall take one drawn out of every fifty, of the persons, beeves, donkeys, flocks, of all the cattle, and give them unto the Levites, that keep the charge of the Mishkan**" | LAW, MEAS | S4E25 | C |
+| N-31-29 | 31 | **Moses and Eleazar the priest did as the LORD commanded Moses** | NARR | S4E25 | C |
+| N-31-30 | 32 | **The prey, over and above the booty which the men of war took: 675,000 sheep** | CENS | S4E25 | C |
+| N-31-31 | 33 | **72,000 beeves** | CENS | S4E25 | C |
+| N-31-32 | 34 | **61,000 donkeys** | CENS | S4E25 | C |
+| N-31-33 | 35 | **32,000 persons in all** (the young girls) | CENS | S4E25 | C |
+| N-31-34 | 36 | **The half, the portion of them that went out to war: 337,500 sheep** | CENS | S4E25 | C |
+| N-31-35 | 37 | **The LORD's tribute of the sheep: 675** | CENS | S4E25 | C |
+| N-31-36 | 38 | **Beeves: 36,000; the LORD's tribute: 72** | CENS | S4E25 | C |
+| N-31-37 | 39 | **Donkeys: 30,500; the LORD's tribute: 61** | CENS | S4E25 | C |
+| N-31-38 | 40 | **Persons: 16,000; the LORD's tribute: 32 persons** (to serve the Sanctuary, not as sacrifices **[T]**) | CENS | S4E25 | C |
+| N-31-39 | 41 | **Moses gave the tribute, set apart for the LORD, unto Eleazar the priest**, as commanded | NARR | S4E25 | C |
+| N-31-40 | 42 | **Of the children of Israel's half, which Moses divided off from the men that warred** | NARR | S4E25 | C |
+| N-31-41 | 43 | **The congregation's half: 337,500 sheep** | CENS | S4E25 | C |
+| N-31-42 | 44 | **36,000 beeves** | CENS | S4E25 | C |
+| N-31-43 | 45 | **30,500 donkeys** | CENS | S4E25 | C |
+| N-31-44 | 46 | **16,000 persons** | CENS | S4E25 | C |
+| N-31-45 | 47 | **Of the children of Israel's half, Moses took one drawn out of every fifty, both of man and of beast, and gave them unto the Levites** | NARR | S4E25 | C |
+| N-31-46 | 48 | **The officers over the thousands of the host, the captains of thousands and captains of hundreds, came near unto Moses** | NARR | S4E25 | C |
+| N-31-47 | 49 | "**Your servants have taken the sum of the men of war that are under our charge, and there lacks not one man of us**" | DIAL | S4E25 | C |
+| N-31-48 | 50 | "**We have brought the LORD's offering, what every man has gotten, of jewels of gold: armlets (*etz'adah*), and bracelets (*tzamid*), signet-rings (*taba'at*), ear-rings (*agil*), and girdles (*kumaz*)** **[U]**, **to make atonement for our souls before the LORD**" (for impure thoughts **[T]**) | DIAL, LIST | S4E25 | C |
+| N-31-49 | 51 | **Moses and Eleazar the priest took the gold of them, even all wrought jewels** | NARR | S4E25 | C |
+| N-31-50 | 52 | **All the gold of the gift that they set apart for the LORD, of the captains of thousands and of hundreds: 16,750 shekels** | MEAS | S4E25 | C |
+| N-31-51 | 53 | **The men of war had taken booty, every man for himself** | NARR | S4E25 | C |
+| N-31-52 | 54 | **Moses and Eleazar the priest took the gold of the captains, and brought it into the Tent of Meeting, for a memorial for the children of Israel before the LORD** | NARR | S4E25 | C |
 
 ### Numbers 32 (1–42): Reuben, Gad and Half-Manasseh
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-32-01 | 1 | **The children of Reuben and the children of Gad had a very great multitude of cattle; they saw the land of Jazer, and the land of Gilead, that the place was a place for cattle** | NARR | S4E25 | NS |
-| N-32-02 | 2 | **They came and spoke unto Moses, Eleazar the priest, and unto the princes of the congregation** | NARR | S4E25 | NS |
-| N-32-03 | 3 | "**Ataroth, and Dibon, and Jazer, and Nimrah, and Heshbon, and Elealeh, and Sebam, and Nebo, and Beon**" | DIAL, LIST | S4E25 | NS |
-| N-32-04 | 4 | "**The land which the LORD smote before the congregation of Israel is a land for cattle, and your servants have cattle**" | DIAL | S4E25 | NS |
-| N-32-05 | 5 | "**If we have found favor in your sight, let this land be given unto your servants for a possession; bring us not over the Jordan**" | DIAL | S4E25 | NS |
-| N-32-06 | 6 | Moses: "**Shall your brethren go to the war, and shall you sit here?**" | DIAL | S4E25 | NS |
-| N-32-07 | 7 | "**Wherefore will you turn away (*teni'un*) the heart of the children of Israel from going over into the land which the LORD has given them?**" | DIAL | S4E25 | NS |
-| N-32-08 | 8 | "**Thus did your fathers, when I sent them from Kadesh-barnea to see the land**" | DIAL | S4E25 | NS |
-| N-32-09 | 9 | "**For when they went up unto the valley of Eshcol, and saw the land, they turned away the heart of the children of Israel**" | DIAL | S4E25 | NS |
-| N-32-10 | 10–11 | "**The LORD's anger was kindled in that day, and He swore, saying: Surely none of the men that came up out of Egypt, from twenty years old and upward, shall see the land… because they have not wholly followed Me**" | DIAL | S4E25 | NS |
-| N-32-11 | 12 | "**Save Caleb the son of Jephunneh the Kenizzite, and Joshua the son of Nun; because they have wholly followed the LORD**" | DIAL | S4E25 | NS |
-| N-32-12 | 13 | "**The LORD's anger was kindled against Israel, and He made them wander to and fro in the wilderness forty years, until all the generation, that had done evil in the sight of the LORD, was consumed**" | DIAL | S4E25 | NS |
-| N-32-13 | 14 | "**And, behold, you are risen up in your fathers' stead, a brood of sinful men (*tarbut anashim chata'im*), to augment yet the fierce anger of the LORD toward Israel**" | DIAL | S4E25 | NS |
-| N-32-14 | 15 | "**For if you turn away from after Him, He will yet again leave them in the wilderness; and so you will destroy all this people**" | DIAL | S4E25 | NS |
-| N-32-15 | 16 | **They came near unto him**: "**We will build sheepfolds here for our cattle, and cities for our little ones**" (cattle first **[T]**: Moses corrects the order) | DIAL | S4E25 | NS |
-| N-32-16 | 17 | "**But we ourselves will be ready armed (*chushim*) to go before the children of Israel, until we have brought them unto their place; and our little ones shall dwell in the fortified cities because of the inhabitants of the land**" | DIAL | S4E25 | NS |
-| N-32-17 | 18 | "**We will not return unto our houses, until the children of Israel have inherited every man his inheritance**" | DIAL | S4E25 | NS |
-| N-32-18 | 19 | "**For we will not inherit with them on the other side of the Jordan, and forward; because our inheritance is fallen to us on this side of the Jordan eastward**" | DIAL | S4E25 | NS |
-| N-32-19 | 20 | Moses: "**If you will do this thing: if you will arm yourselves to go before the LORD to the war**" | DIAL | S4E25 | NS |
-| N-32-20 | 21 | "**And every armed man of you will pass over the Jordan before the LORD, until He has driven out His enemies from before Him**" | DIAL | S4E25 | NS |
-| N-32-21 | 22 | "**And the land be subdued before the LORD, and you return afterward; then you shall be clear (*neki'im*) before the LORD, and before Israel, and this land shall be unto you for a possession before the LORD**" **[T]** (source of avoiding even the appearance of wrongdoing) | DIAL | S4E25 | NS |
-| N-32-22 | 23 | "**But if you will not do so, behold, you have sinned against the LORD; and know you your sin which will find you (*ve-de'u chatatchem asher timtza etchem*)**" | DIAL | S4E25 | NS |
-| N-32-23 | 24 | "**Build you cities for your little ones, and folds for your sheep; and do that which has proceeded out of your mouth**" | DIAL | S4E25 | NS |
-| N-32-24 | 25 | **The children of Gad and the children of Reuben spoke unto Moses**: "**Your servants will do as my lord commands**" | DIAL | S4E25 | NS |
-| N-32-25 | 26 | "**Our little ones, our wives, our flocks, and all our cattle, shall be there in the cities of Gilead**" | DIAL | S4E25 | NS |
-| N-32-26 | 27 | "**But your servants will pass over, every man that is armed for war, before the LORD to battle, as my lord speaks**" | DIAL | S4E25 | NS |
-| N-32-27 | 28 | **Moses gave charge concerning them to Eleazar the priest, and to Joshua the son of Nun, and to the heads of the fathers' houses of the tribes** | NARR | S4E25 | NS |
-| N-32-28 | 29 | "**If the children of Gad and the children of Reuben will pass with you over the Jordan, every man that is armed to battle, before the LORD, and the land shall be subdued before you, then you shall give them the land of Gilead for a possession**" | DIAL | S4E25 | NS |
-| N-32-29 | 30 | "**But if they will not pass over with you armed, they shall have possessions among you in the land of Canaan**" (the double condition: source of the law of conditions in contracts, *tenai kaful* **[T]**) | DIAL | S4E25 | NS |
-| N-32-30 | 31 | "**As the LORD has said unto your servants, so will we do**" | DIAL | S4E25 | NS |
-| N-32-31 | 32 | "**We will pass over armed before the LORD into the land of Canaan, and the possession of our inheritance shall remain with us beyond the Jordan**" | DIAL | S4E25 | NS |
-| N-32-32 | 33 | **Moses gave unto them, even to the children of Gad, to the children of Reuben, and unto the half-tribe of Manasseh the son of Joseph** (first mention of their joining **[T]**), **the kingdom of Sihon king of the Amorites, and the kingdom of Og king of Bashan, the land, according to the cities thereof with their borders** | NARR | S4E25 | NS |
-| N-32-33 | 34 | **The children of Gad built Dibon, Ataroth, and Aroer** | NARR, LIST | S4E25 | NS |
-| N-32-34 | 35 | **Atroth-shophan, Jazer, and Jogbehah** | LIST | S4E25 | NS |
-| N-32-35 | 36 | **Beth-nimrah, and Beth-haran; fortified cities, and folds for sheep** | LIST | S4E25 | NS |
-| N-32-36 | 37 | **The children of Reuben built Heshbon, Elealeh, and Kiriathaim** | NARR, LIST | S4E25 | NS |
-| N-32-37 | 38a | **Nebo, and Baal-meon, their names being changed** (idolatrous names **[T]**), **and Sibmah** | LIST | S4E25 | NS |
-| N-32-38 | 38b | **They gave other names unto the cities which they built** | NARR | S4E25 | NS |
-| N-32-39 | 39 | **The children of Machir the son of Manasseh went to Gilead, and took it, and dispossessed the Amorites that were therein** | NARR | S4E25 | NS |
-| N-32-40 | 40 | **Moses gave Gilead unto Machir the son of Manasseh; and he dwelt therein** | NARR | S4E25 | NS |
-| N-32-41 | 41 | **Jair the son of Manasseh went and took the villages thereof, and called them Havvoth-jair (villages of Jair)** | NARR | S4E25 | NS |
-| N-32-42 | 42 | **Nobah went and took Kenath, and the villages thereof, and called it Nobah, after his own name** (the *heh* of *lah* without a *mappik* **[T]**: the name did not last) | NARR | S4E25 | NS |
+| N-32-01 | 1 | **The children of Reuben and the children of Gad had a very great multitude of cattle; they saw the land of Jazer, and the land of Gilead, that the place was a place for cattle** | NARR | S4E25 | C |
+| N-32-02 | 2 | **They came and spoke unto Moses, Eleazar the priest, and unto the princes of the congregation** | NARR | S4E25 | C |
+| N-32-03 | 3 | "**Ataroth, and Dibon, and Jazer, and Nimrah, and Heshbon, and Elealeh, and Sebam, and Nebo, and Beon**" | DIAL, LIST | S4E25 | C |
+| N-32-04 | 4 | "**The land which the LORD smote before the congregation of Israel is a land for cattle, and your servants have cattle**" | DIAL | S4E25 | C |
+| N-32-05 | 5 | "**If we have found favor in your sight, let this land be given unto your servants for a possession; bring us not over the Jordan**" | DIAL | S4E25 | C |
+| N-32-06 | 6 | Moses: "**Shall your brethren go to the war, and shall you sit here?**" | DIAL | S4E25 | C |
+| N-32-07 | 7 | "**Wherefore will you turn away (*teni'un*) the heart of the children of Israel from going over into the land which the LORD has given them?**" | DIAL | S4E25 | C |
+| N-32-08 | 8 | "**Thus did your fathers, when I sent them from Kadesh-barnea to see the land**" | DIAL | S4E25 | C |
+| N-32-09 | 9 | "**For when they went up unto the valley of Eshcol, and saw the land, they turned away the heart of the children of Israel**" | DIAL | S4E25 | C |
+| N-32-10 | 10–11 | "**The LORD's anger was kindled in that day, and He swore, saying: Surely none of the men that came up out of Egypt, from twenty years old and upward, shall see the land… because they have not wholly followed Me**" | DIAL | S4E25 | C |
+| N-32-11 | 12 | "**Save Caleb the son of Jephunneh the Kenizzite, and Joshua the son of Nun; because they have wholly followed the LORD**" | DIAL | S4E25 | C |
+| N-32-12 | 13 | "**The LORD's anger was kindled against Israel, and He made them wander to and fro in the wilderness forty years, until all the generation, that had done evil in the sight of the LORD, was consumed**" | DIAL | S4E25 | C |
+| N-32-13 | 14 | "**And, behold, you are risen up in your fathers' stead, a brood of sinful men (*tarbut anashim chata'im*), to augment yet the fierce anger of the LORD toward Israel**" | DIAL | S4E25 | C |
+| N-32-14 | 15 | "**For if you turn away from after Him, He will yet again leave them in the wilderness; and so you will destroy all this people**" | DIAL | S4E25 | C |
+| N-32-15 | 16 | **They came near unto him**: "**We will build sheepfolds here for our cattle, and cities for our little ones**" (cattle first **[T]**: Moses corrects the order) | DIAL | S4E25 | C |
+| N-32-16 | 17 | "**But we ourselves will be ready armed (*chushim*) to go before the children of Israel, until we have brought them unto their place; and our little ones shall dwell in the fortified cities because of the inhabitants of the land**" | DIAL | S4E25 | C |
+| N-32-17 | 18 | "**We will not return unto our houses, until the children of Israel have inherited every man his inheritance**" | DIAL | S4E25 | C |
+| N-32-18 | 19 | "**For we will not inherit with them on the other side of the Jordan, and forward; because our inheritance is fallen to us on this side of the Jordan eastward**" | DIAL | S4E25 | C |
+| N-32-19 | 20 | Moses: "**If you will do this thing: if you will arm yourselves to go before the LORD to the war**" | DIAL | S4E25 | C |
+| N-32-20 | 21 | "**And every armed man of you will pass over the Jordan before the LORD, until He has driven out His enemies from before Him**" | DIAL | S4E25 | C |
+| N-32-21 | 22 | "**And the land be subdued before the LORD, and you return afterward; then you shall be clear (*neki'im*) before the LORD, and before Israel, and this land shall be unto you for a possession before the LORD**" **[T]** (source of avoiding even the appearance of wrongdoing) | DIAL | S4E25 | C |
+| N-32-22 | 23 | "**But if you will not do so, behold, you have sinned against the LORD; and know you your sin which will find you (*ve-de'u chatatchem asher timtza etchem*)**" | DIAL | S4E25 | C |
+| N-32-23 | 24 | "**Build you cities for your little ones, and folds for your sheep; and do that which has proceeded out of your mouth**" | DIAL | S4E25 | C |
+| N-32-24 | 25 | **The children of Gad and the children of Reuben spoke unto Moses**: "**Your servants will do as my lord commands**" | DIAL | S4E25 | C |
+| N-32-25 | 26 | "**Our little ones, our wives, our flocks, and all our cattle, shall be there in the cities of Gilead**" | DIAL | S4E25 | C |
+| N-32-26 | 27 | "**But your servants will pass over, every man that is armed for war, before the LORD to battle, as my lord speaks**" | DIAL | S4E25 | C |
+| N-32-27 | 28 | **Moses gave charge concerning them to Eleazar the priest, and to Joshua the son of Nun, and to the heads of the fathers' houses of the tribes** | NARR | S4E25 | C |
+| N-32-28 | 29 | "**If the children of Gad and the children of Reuben will pass with you over the Jordan, every man that is armed to battle, before the LORD, and the land shall be subdued before you, then you shall give them the land of Gilead for a possession**" | DIAL | S4E25 | C |
+| N-32-29 | 30 | "**But if they will not pass over with you armed, they shall have possessions among you in the land of Canaan**" (the double condition: source of the law of conditions in contracts, *tenai kaful* **[T]**) | DIAL | S4E25 | C |
+| N-32-30 | 31 | "**As the LORD has said unto your servants, so will we do**" | DIAL | S4E25 | C |
+| N-32-31 | 32 | "**We will pass over armed before the LORD into the land of Canaan, and the possession of our inheritance shall remain with us beyond the Jordan**" | DIAL | S4E25 | C |
+| N-32-32 | 33 | **Moses gave unto them, even to the children of Gad, to the children of Reuben, and unto the half-tribe of Manasseh the son of Joseph** (first mention of their joining **[T]**), **the kingdom of Sihon king of the Amorites, and the kingdom of Og king of Bashan, the land, according to the cities thereof with their borders** | NARR | S4E25 | C |
+| N-32-33 | 34 | **The children of Gad built Dibon, Ataroth, and Aroer** | NARR, LIST | S4E25 | C |
+| N-32-34 | 35 | **Atroth-shophan, Jazer, and Jogbehah** | LIST | S4E25 | C |
+| N-32-35 | 36 | **Beth-nimrah, and Beth-haran; fortified cities, and folds for sheep** | LIST | S4E25 | C |
+| N-32-36 | 37 | **The children of Reuben built Heshbon, Elealeh, and Kiriathaim** | NARR, LIST | S4E25 | C |
+| N-32-37 | 38a | **Nebo, and Baal-meon, their names being changed** (idolatrous names **[T]**), **and Sibmah** | LIST | S4E25 | C |
+| N-32-38 | 38b | **They gave other names unto the cities which they built** | NARR | S4E25 | C |
+| N-32-39 | 39 | **The children of Machir the son of Manasseh went to Gilead, and took it, and dispossessed the Amorites that were therein** | NARR | S4E25 | C |
+| N-32-40 | 40 | **Moses gave Gilead unto Machir the son of Manasseh; and he dwelt therein** | NARR | S4E25 | C |
+| N-32-41 | 41 | **Jair the son of Manasseh went and took the villages thereof, and called them Havvoth-jair (villages of Jair)** | NARR | S4E25 | C |
+| N-32-42 | 42 | **Nobah went and took Kenath, and the villages thereof, and called it Nobah, after his own name** (the *heh* of *lah* without a *mappik* **[T]**: the name did not last) | NARR | S4E25 | C |
 
 ## PARASHAT MASEI (33:1–36:13)
 
