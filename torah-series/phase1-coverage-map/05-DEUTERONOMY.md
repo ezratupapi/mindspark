@@ -941,64 +941,64 @@
 ### Deuteronomy 29:1–8 [Eng 29:2–9]
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-29-01 | 1 [2] | **Moses called unto all Israel**: "**You have seen all that the LORD did before your eyes in the land of Egypt unto Pharaoh, and unto all his servants, and unto all his land**" | DIAL | S5E21 | NS |
-| D-29-02 | 2 [3] | "**The great trials which your eyes saw, the signs and those great wonders**" | DIAL | S5E21 | NS |
-| D-29-03 | 3 [4] | "**But the LORD has not given you a heart to know, and eyes to see, and ears to hear, unto this day**" **[T]** ("it takes forty years to understand one's teacher"; on the day the tribe of Levi received a Torah scroll and the others protested) | DIAL | S5E21 | NS |
-| D-29-04 | 4 [5] | "**I have led you forty years in the wilderness; your clothes are not waxed old upon you, and your shoe is not waxed old upon your foot**" | DIAL | S5E21 | NS |
-| D-29-05 | 5 [6] | "**You have not eaten bread, neither have you drunk wine or strong drink; that you might know that I am the LORD your God**" | DIAL | S5E21 | NS |
-| D-29-06 | 6 [7] | "**When you came unto this place, Sihon the king of Heshbon, and Og the king of Bashan, came out against us unto battle, and we smote them**" | DIAL | S5E21 | NS |
-| D-29-07 | 7 [8] | "**We took their land, and gave it for an inheritance unto the Reubenites, and to the Gadites, and to the half-tribe of the Manassites**" | DIAL | S5E21 | NS |
-| D-29-08 | 8 [9] | "**Observe therefore the words of this covenant, and do them, that you may make all that you do to prosper (*taskilu*)**" | DIAL | S5E21 | NS |
+| D-29-01 | 1 [2] | **Moses called unto all Israel**: "**You have seen all that the LORD did before your eyes in the land of Egypt unto Pharaoh, and unto all his servants, and unto all his land**" | DIAL | S5E21 | C |
+| D-29-02 | 2 [3] | "**The great trials which your eyes saw, the signs and those great wonders**" | DIAL | S5E21 | C |
+| D-29-03 | 3 [4] | "**But the LORD has not given you a heart to know, and eyes to see, and ears to hear, unto this day**" **[T]** ("it takes forty years to understand one's teacher"; on the day the tribe of Levi received a Torah scroll and the others protested) | DIAL | S5E21 | C |
+| D-29-04 | 4 [5] | "**I have led you forty years in the wilderness; your clothes are not waxed old upon you, and your shoe is not waxed old upon your foot**" | DIAL | S5E21 | C |
+| D-29-05 | 5 [6] | "**You have not eaten bread, neither have you drunk wine or strong drink; that you might know that I am the LORD your God**" | DIAL | S5E21 | C |
+| D-29-06 | 6 [7] | "**When you came unto this place, Sihon the king of Heshbon, and Og the king of Bashan, came out against us unto battle, and we smote them**" | DIAL | S5E21 | C |
+| D-29-07 | 7 [8] | "**We took their land, and gave it for an inheritance unto the Reubenites, and to the Gadites, and to the half-tribe of the Manassites**" | DIAL | S5E21 | C |
+| D-29-08 | 8 [9] | "**Observe therefore the words of this covenant, and do them, that you may make all that you do to prosper (*taskilu*)**" | DIAL | S5E21 | C |
 
 ## PARASHAT NITZAVIM (29:9–30:20)
 
 ### Deuteronomy 29:9–28 [Eng 29:10–29]
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-29-09 | 9 [10] | "**You are standing (*Atem nitzavim*) this day all of you before the LORD your God: your heads, your tribes, your elders, and your officers, even all the men of Israel**" (on the day of Moses' death **[T]**; a consolation after the 98 curses: "you still stand") | DIAL | S5E21 | NS |
-| D-29-10 | 10 [11] | "**Your little ones, your wives, and your stranger that is in the midst of your camp, from the hewer of your wood unto the drawer of your water**" (Canaanites who came disguised, as later the Gibeonites **[T]**) | DIAL | S5E21 | NS |
-| D-29-11 | 11 [12] | "**That you should enter into the covenant of the LORD your God, and into His oath (*alah*), which the LORD your God makes with you this day**" | DIAL | S5E21 | NS |
-| D-29-12 | 12 [13] | "**That He may establish you this day unto Himself for a people, and that He may be unto you a God, as He spoke unto you, and as He swore unto your fathers, to Abraham, to Isaac, and to Jacob**" | DIAL | S5E21 | NS |
-| D-29-13 | 13 [14] | "**Neither with you only do I make this covenant and this oath**" | DIAL | S5E21 | NS |
-| D-29-14 | 14 [15] | "**But with him that stands here with us this day before the LORD our God, and also with him that is not here with us this day**" (all future generations and converts: souls present at Sinai **[T]**) | DIAL | S5E21 | NS |
-| D-29-15 | 15 [16] | "**For you know how we dwelt in the land of Egypt; and how we came through the midst of the nations through which you passed**" | DIAL | S5E21 | NS |
-| D-29-16 | 16 [17] | "**You have seen their detestable things, and their idols, wood and stone, silver and gold, which were with them**" | DIAL | S5E21 | NS |
-| D-29-17 | 17 [18] | "**Lest there should be among you man, or woman, or family, or tribe, whose heart turns away this day from the LORD our God, to go to serve the gods of those nations; lest there should be among you a root that bears gall and wormwood**" | DIAL | S5E21 | NS |
-| D-29-18 | 18 [19] | "**And it come to pass, when he hears the words of this curse, that he bless himself in his heart, saying: I shall have peace, though I walk in the stubbornness of my heart, that the watered be swept away with the dry**" | DIAL | S5E21 | NS |
-| D-29-19 | 19 [20] | "**The LORD will not be willing to pardon him, but then the anger of the LORD and His jealousy shall be kindled against that man, and all the curse that is written in this book shall lie upon him, and the LORD shall blot out his name from under heaven**" | CURSE | S5E21 | NS |
-| D-29-20 | 20 [21] | "**The LORD shall separate him unto evil out of all the tribes of Israel, according to all the curses of the covenant that is written in this book of the Torah**" | CURSE | S5E21 | NS |
-| D-29-21 | 21 [22] | "**The generation to come, your children that shall rise up after you, and the foreigner that shall come from a far land, shall say, when they see the plagues of that land, and the sicknesses wherewith the LORD has made it sick**" | PROPH | S5E21 | NS |
-| D-29-22 | 22 [23] | "**That the whole land thereof is brimstone, and salt, and a burning, that it is not sown, nor bears, nor any grass grows therein, like the overthrow of Sodom and Gomorrah, Admah and Zeboiim, which the LORD overthrew in His anger, and in His wrath**" (callback: Gen 19) | PROPH | S5E21 | NS |
-| D-29-23 | 23 [24] | "**Even all the nations shall say: Wherefore has the LORD done thus unto this land? What means the heat of this great anger?**" | PROPH, DIAL | S5E21 | NS |
-| D-29-24 | 24 [25] | "**Then men shall say: Because they forsook the covenant of the LORD, the God of their fathers, which He made with them when He brought them forth out of the land of Egypt**" | PROPH, DIAL | S5E21 | NS |
-| D-29-25 | 25 [26] | "**And went and served other gods, and worshipped them, gods that they knew not, and that He had not allotted unto them**" | PROPH | S5E21 | NS |
-| D-29-26 | 26 [27] | "**Therefore the anger of the LORD was kindled against this land, to bring upon it all the curse that is written in this book**" | PROPH | S5E21 | NS |
-| D-29-27 | 27 [28] | "**The LORD rooted them out of their land in anger, and in wrath, and in great indignation, and cast them into another land, as it is this day**" (the large *lamed* of *vayashlichem* in the scroll **[T]**) | PROPH | S5E21 | NS |
-| D-29-28 | 28 [29] | "**The secret things (*ha-nistarot*) belong unto the LORD our God; but the things that are revealed (*ha-niglot*) belong unto us and to our children forever, that we may do all the words of this Torah**" (the dots over *lanu u-levaneinu* **[T]**: collective responsibility for revealed sins only, from the crossing of the Jordan) | DIAL | S5E21 | NS |
+| D-29-09 | 9 [10] | "**You are standing (*Atem nitzavim*) this day all of you before the LORD your God: your heads, your tribes, your elders, and your officers, even all the men of Israel**" (on the day of Moses' death **[T]**; a consolation after the 98 curses: "you still stand") | DIAL | S5E21 | C |
+| D-29-10 | 10 [11] | "**Your little ones, your wives, and your stranger that is in the midst of your camp, from the hewer of your wood unto the drawer of your water**" (Canaanites who came disguised, as later the Gibeonites **[T]**) | DIAL | S5E21 | C |
+| D-29-11 | 11 [12] | "**That you should enter into the covenant of the LORD your God, and into His oath (*alah*), which the LORD your God makes with you this day**" | DIAL | S5E21 | C |
+| D-29-12 | 12 [13] | "**That He may establish you this day unto Himself for a people, and that He may be unto you a God, as He spoke unto you, and as He swore unto your fathers, to Abraham, to Isaac, and to Jacob**" | DIAL | S5E21 | C |
+| D-29-13 | 13 [14] | "**Neither with you only do I make this covenant and this oath**" | DIAL | S5E21 | C |
+| D-29-14 | 14 [15] | "**But with him that stands here with us this day before the LORD our God, and also with him that is not here with us this day**" (all future generations and converts: souls present at Sinai **[T]**) | DIAL | S5E21 | C |
+| D-29-15 | 15 [16] | "**For you know how we dwelt in the land of Egypt; and how we came through the midst of the nations through which you passed**" | DIAL | S5E21 | C |
+| D-29-16 | 16 [17] | "**You have seen their detestable things, and their idols, wood and stone, silver and gold, which were with them**" | DIAL | S5E21 | C |
+| D-29-17 | 17 [18] | "**Lest there should be among you man, or woman, or family, or tribe, whose heart turns away this day from the LORD our God, to go to serve the gods of those nations; lest there should be among you a root that bears gall and wormwood**" | DIAL | S5E21 | C |
+| D-29-18 | 18 [19] | "**And it come to pass, when he hears the words of this curse, that he bless himself in his heart, saying: I shall have peace, though I walk in the stubbornness of my heart, that the watered be swept away with the dry**" | DIAL | S5E21 | C |
+| D-29-19 | 19 [20] | "**The LORD will not be willing to pardon him, but then the anger of the LORD and His jealousy shall be kindled against that man, and all the curse that is written in this book shall lie upon him, and the LORD shall blot out his name from under heaven**" | CURSE | S5E21 | C |
+| D-29-20 | 20 [21] | "**The LORD shall separate him unto evil out of all the tribes of Israel, according to all the curses of the covenant that is written in this book of the Torah**" | CURSE | S5E21 | C |
+| D-29-21 | 21 [22] | "**The generation to come, your children that shall rise up after you, and the foreigner that shall come from a far land, shall say, when they see the plagues of that land, and the sicknesses wherewith the LORD has made it sick**" | PROPH | S5E21 | C |
+| D-29-22 | 22 [23] | "**That the whole land thereof is brimstone, and salt, and a burning, that it is not sown, nor bears, nor any grass grows therein, like the overthrow of Sodom and Gomorrah, Admah and Zeboiim, which the LORD overthrew in His anger, and in His wrath**" (callback: Gen 19) | PROPH | S5E21 | C |
+| D-29-23 | 23 [24] | "**Even all the nations shall say: Wherefore has the LORD done thus unto this land? What means the heat of this great anger?**" | PROPH, DIAL | S5E21 | C |
+| D-29-24 | 24 [25] | "**Then men shall say: Because they forsook the covenant of the LORD, the God of their fathers, which He made with them when He brought them forth out of the land of Egypt**" | PROPH, DIAL | S5E21 | C |
+| D-29-25 | 25 [26] | "**And went and served other gods, and worshipped them, gods that they knew not, and that He had not allotted unto them**" | PROPH | S5E21 | C |
+| D-29-26 | 26 [27] | "**Therefore the anger of the LORD was kindled against this land, to bring upon it all the curse that is written in this book**" | PROPH | S5E21 | C |
+| D-29-27 | 27 [28] | "**The LORD rooted them out of their land in anger, and in wrath, and in great indignation, and cast them into another land, as it is this day**" (the large *lamed* of *vayashlichem* in the scroll **[T]**) | PROPH | S5E21 | C |
+| D-29-28 | 28 [29] | "**The secret things (*ha-nistarot*) belong unto the LORD our God; but the things that are revealed (*ha-niglot*) belong unto us and to our children forever, that we may do all the words of this Torah**" (the dots over *lanu u-levaneinu* **[T]**: collective responsibility for revealed sins only, from the crossing of the Jordan) | DIAL | S5E21 | C |
 
 ### Deuteronomy 30 (1–20): Return and Choose Life
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-30-01 | 1 | "**It shall come to pass, when all these things are come upon you, the blessing and the curse, which I have set before you, and you shall bethink yourself (*va-hasheivota el levavecha*) among all the nations, whither the LORD your God has driven you**" | PROPH | S5E21 | NS |
-| D-30-02 | 2 | "**And shall return unto the LORD your God, and hearken to His voice according to all that I command you this day, you and your children, with all your heart, and with all your soul**" (the commandment of repentance, *teshuvah* **[T]**) | PROPH | S5E21 | NS |
-| D-30-03 | 3 | "**That then the LORD your God will turn your captivity (*ve-shav… et shevutcha*), and have compassion upon you, and will return and gather you from all the peoples, whither the LORD your God has scattered you**" ("He returns *with* them": the Shekhinah in exile **[T]**) | PROPH | S5E21 | NS |
-| D-30-04 | 4 | "**If any of yours that are dispersed be in the uttermost parts of heaven, from thence will the LORD your God gather you, and from thence will He fetch you**" | PROPH | S5E21 | NS |
-| D-30-05 | 5 | "**The LORD your God will bring you into the land which your fathers possessed, and you shall possess it; and He will do you good, and multiply you above your fathers**" | PROPH | S5E21 | NS |
-| D-30-06 | 6 | "**The LORD your God will circumcise your heart, and the heart of your seed, to love the LORD your God with all your heart, and with all your soul, that you may live**" | PROPH | S5E21 | NS |
-| D-30-07 | 7 | "**The LORD your God will put all these curses upon your enemies, and on them that hate you, that persecuted you**" | PROPH | S5E21 | NS |
-| D-30-08 | 8 | "**You shall return and hearken to the voice of the LORD, and do all His commandments which I command you this day**" | PROPH | S5E21 | NS |
-| D-30-09 | 9 | "**The LORD your God will make you overabundant in all the work of your hand, in the fruit of your body, and in the fruit of your cattle, and in the fruit of your land, for good; for the LORD will again rejoice over you for good, as He rejoiced over your fathers**" | PROPH, BLESS | S5E21 | NS |
-| D-30-10 | 10 | "**If you shall hearken to the voice of the LORD your God, to keep His commandments and His statutes which are written in this book of the Torah; if you turn unto the LORD your God with all your heart, and with all your soul**" | PROPH | S5E21 | NS |
-| D-30-11 | 11 | "**For this commandment which I command you this day, it is not too hard for you (*lo nifleit hi mimcha*), neither is it far off**" | DIAL | S5E21 | NS |
-| D-30-12 | 12 | "**It is not in heaven (*lo ba-shamayim hi*), that you should say: Who shall go up for us to heaven, and bring it unto us, and make us to hear it, that we may do it?**" (the Oven of Akhnai: "The Torah is not in heaven"; human sages decide law **[T]**) | DIAL | S5E21 | NS |
-| D-30-13 | 13 | "**Neither is it beyond the sea, that you should say: Who shall go over the sea for us, and bring it unto us, and make us to hear it, that we may do it?**" | DIAL | S5E21 | NS |
-| D-30-14 | 14 | "**But the word is very nigh unto you, in your mouth, and in your heart, that you may do it**" | DIAL | S5E21 | NS |
-| D-30-15 | 15 | "**See, I have set before you this day life and good, and death and evil**" | DIAL | S5E21 | NS |
-| D-30-16 | 16 | "**In that I command you this day to love the LORD your God, to walk in His ways, and to keep His commandments and His statutes and His ordinances; then you shall live and multiply, and the LORD your God shall bless you in the land whither you go in to possess it**" | DIAL, BLESS | S5E21 | NS |
-| D-30-17 | 17 | "**But if your heart turn away, and you will not hear, but shall be drawn away, and worship other gods, and serve them**" | DIAL | S5E21 | NS |
-| D-30-18 | 18 | "**I declare unto you this day, that you shall surely perish; you shall not prolong your days upon the land, whither you pass over the Jordan to go in to possess it**" | CURSE | S5E21 | NS |
-| D-30-19 | 19 | "**I call heaven and earth to witness against you this day, that I have set before you life and death, the blessing and the curse; therefore choose life (*u-vacharta ba-chayim*), that you may live, you and your seed**" (the foundation of free will **[T]**: Rambam) | DIAL | S5E21 | NS |
-| D-30-20 | 20 | "**To love the LORD your God, to hearken to His voice, and to cleave unto Him; for that is your life, and the length of your days; that you may dwell in the land which the LORD swore unto your fathers, to Abraham, to Isaac, and to Jacob, to give them**" | DIAL | S5E21 | NS |
+| D-30-01 | 1 | "**It shall come to pass, when all these things are come upon you, the blessing and the curse, which I have set before you, and you shall bethink yourself (*va-hasheivota el levavecha*) among all the nations, whither the LORD your God has driven you**" | PROPH | S5E21 | C |
+| D-30-02 | 2 | "**And shall return unto the LORD your God, and hearken to His voice according to all that I command you this day, you and your children, with all your heart, and with all your soul**" (the commandment of repentance, *teshuvah* **[T]**) | PROPH | S5E21 | C |
+| D-30-03 | 3 | "**That then the LORD your God will turn your captivity (*ve-shav… et shevutcha*), and have compassion upon you, and will return and gather you from all the peoples, whither the LORD your God has scattered you**" ("He returns *with* them": the Shekhinah in exile **[T]**) | PROPH | S5E21 | C |
+| D-30-04 | 4 | "**If any of yours that are dispersed be in the uttermost parts of heaven, from thence will the LORD your God gather you, and from thence will He fetch you**" | PROPH | S5E21 | C |
+| D-30-05 | 5 | "**The LORD your God will bring you into the land which your fathers possessed, and you shall possess it; and He will do you good, and multiply you above your fathers**" | PROPH | S5E21 | C |
+| D-30-06 | 6 | "**The LORD your God will circumcise your heart, and the heart of your seed, to love the LORD your God with all your heart, and with all your soul, that you may live**" | PROPH | S5E21 | C |
+| D-30-07 | 7 | "**The LORD your God will put all these curses upon your enemies, and on them that hate you, that persecuted you**" | PROPH | S5E21 | C |
+| D-30-08 | 8 | "**You shall return and hearken to the voice of the LORD, and do all His commandments which I command you this day**" | PROPH | S5E21 | C |
+| D-30-09 | 9 | "**The LORD your God will make you overabundant in all the work of your hand, in the fruit of your body, and in the fruit of your cattle, and in the fruit of your land, for good; for the LORD will again rejoice over you for good, as He rejoiced over your fathers**" | PROPH, BLESS | S5E21 | C |
+| D-30-10 | 10 | "**If you shall hearken to the voice of the LORD your God, to keep His commandments and His statutes which are written in this book of the Torah; if you turn unto the LORD your God with all your heart, and with all your soul**" | PROPH | S5E21 | C |
+| D-30-11 | 11 | "**For this commandment which I command you this day, it is not too hard for you (*lo nifleit hi mimcha*), neither is it far off**" | DIAL | S5E21 | C |
+| D-30-12 | 12 | "**It is not in heaven (*lo ba-shamayim hi*), that you should say: Who shall go up for us to heaven, and bring it unto us, and make us to hear it, that we may do it?**" (the Oven of Akhnai: "The Torah is not in heaven"; human sages decide law **[T]**) | DIAL | S5E21 | C |
+| D-30-13 | 13 | "**Neither is it beyond the sea, that you should say: Who shall go over the sea for us, and bring it unto us, and make us to hear it, that we may do it?**" | DIAL | S5E21 | C |
+| D-30-14 | 14 | "**But the word is very nigh unto you, in your mouth, and in your heart, that you may do it**" | DIAL | S5E21 | C |
+| D-30-15 | 15 | "**See, I have set before you this day life and good, and death and evil**" | DIAL | S5E21 | C |
+| D-30-16 | 16 | "**In that I command you this day to love the LORD your God, to walk in His ways, and to keep His commandments and His statutes and His ordinances; then you shall live and multiply, and the LORD your God shall bless you in the land whither you go in to possess it**" | DIAL, BLESS | S5E21 | C |
+| D-30-17 | 17 | "**But if your heart turn away, and you will not hear, but shall be drawn away, and worship other gods, and serve them**" | DIAL | S5E21 | C |
+| D-30-18 | 18 | "**I declare unto you this day, that you shall surely perish; you shall not prolong your days upon the land, whither you pass over the Jordan to go in to possess it**" | CURSE | S5E21 | C |
+| D-30-19 | 19 | "**I call heaven and earth to witness against you this day, that I have set before you life and death, the blessing and the curse; therefore choose life (*u-vacharta ba-chayim*), that you may live, you and your seed**" (the foundation of free will **[T]**: Rambam) | DIAL | S5E21 | C |
+| D-30-20 | 20 | "**To love the LORD your God, to hearken to His voice, and to cleave unto Him; for that is your life, and the length of your days; that you may dwell in the land which the LORD swore unto your fathers, to Abraham, to Isaac, and to Jacob, to give them**" | DIAL | S5E21 | C |
 
 ## PARASHAT VAYELECH (31:1–30)
 
