@@ -531,54 +531,54 @@
 ### Leviticus 17 (1–16): Slaughter and Blood
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-17-01 | 1–2 | "Speak to **Aaron, his sons, and all the children of Israel**: **this is the thing which the LORD has commanded**" | LAW | S3E12 | NS |
-| L-17-02 | 3–4 | "**Whatever man of the house of Israel slaughters an ox, lamb, or goat in the camp, or outside the camp, and has not brought it to the door of the Tent of Meeting** to present it as an offering… **blood shall be imputed to that man; he has shed blood; that man shall be cut off**" (no sacrifice outside the Sanctuary, *shechutei chutz* **[T]**) | LAW | S3E12 | NS |
-| L-17-03 | 5 | "**To the end that Israel may bring their sacrifices which they sacrifice in the open field**… to the priest, and sacrifice them **for sacrifices of peace offerings**" | LAW | S3E12 | NS |
-| L-17-04 | 6 | "**The priest dashes the blood against the altar at the door of the Tent; burns the fat for a sweet savor**" | LAW | S3E12 | NS |
-| L-17-05 | 7 | "**They shall no more sacrifice their sacrifices to the goat-demons (*se'irim*), after whom they go astray**; a statute forever" **[U]** | LAW | S3E12 | NS |
-| L-17-06 | 8–9 | "**Whatever man of Israel, or of the strangers, offers a burnt offering or sacrifice, and brings it not to the door of the Tent** to offer to the LORD: **that man shall be cut off**" | LAW | S3E12 | NS |
-| L-17-07 | 10 | "**Whatever man eats any manner of blood, I will set My face against that soul and cut him off**" | LAW | S3E12 | NS |
-| L-17-08 | 11 | "**For the life of the flesh is in the blood (*ki nefesh ha-basar ba-dam hi*)**; I have given it to you upon the altar to make atonement for your souls; **for it is the blood that makes atonement by reason of the life**" | LAW | S3E12 | NS |
-| L-17-09 | 12 | "Therefore I said: **no soul of you shall eat blood, neither shall any stranger** eat blood" | LAW | S3E12 | NS |
-| L-17-10 | 13 | **Covering the blood (*kisui ha-dam*)**: "**Whatever man hunts any beast or fowl that may be eaten, he shall pour out its blood and cover it with dust**" | LAW | S3E12 | NS |
-| L-17-11 | 14 | "**The life of all flesh is its blood**; you shall eat the blood of no manner of flesh; **whoever eats it shall be cut off**" | LAW | S3E12 | NS |
-| L-17-12 | 15 | "**Every soul that eats that which dies of itself, or that which is torn, native or stranger, shall wash his clothes, bathe in water, unclean until evening**; then clean" | LAW | S3E12 | NS |
-| L-17-13 | 16 | "**If he washes them not, nor bathes his flesh, he shall bear his iniquity**" | LAW | S3E12 | NS |
+| L-17-01 | 1–2 | "Speak to **Aaron, his sons, and all the children of Israel**: **this is the thing which the LORD has commanded**" | LAW | S3E12 | C |
+| L-17-02 | 3–4 | "**Whatever man of the house of Israel slaughters an ox, lamb, or goat in the camp, or outside the camp, and has not brought it to the door of the Tent of Meeting** to present it as an offering… **blood shall be imputed to that man; he has shed blood; that man shall be cut off**" (no sacrifice outside the Sanctuary, *shechutei chutz* **[T]**) | LAW | S3E12 | C |
+| L-17-03 | 5 | "**To the end that Israel may bring their sacrifices which they sacrifice in the open field**… to the priest, and sacrifice them **for sacrifices of peace offerings**" | LAW | S3E12 | C |
+| L-17-04 | 6 | "**The priest dashes the blood against the altar at the door of the Tent; burns the fat for a sweet savor**" | LAW | S3E12 | C |
+| L-17-05 | 7 | "**They shall no more sacrifice their sacrifices to the goat-demons (*se'irim*), after whom they go astray**; a statute forever" **[U]** | LAW | S3E12 | C |
+| L-17-06 | 8–9 | "**Whatever man of Israel, or of the strangers, offers a burnt offering or sacrifice, and brings it not to the door of the Tent** to offer to the LORD: **that man shall be cut off**" | LAW | S3E12 | C |
+| L-17-07 | 10 | "**Whatever man eats any manner of blood, I will set My face against that soul and cut him off**" | LAW | S3E12 | C |
+| L-17-08 | 11 | "**For the life of the flesh is in the blood (*ki nefesh ha-basar ba-dam hi*)**; I have given it to you upon the altar to make atonement for your souls; **for it is the blood that makes atonement by reason of the life**" | LAW | S3E12 | C |
+| L-17-09 | 12 | "Therefore I said: **no soul of you shall eat blood, neither shall any stranger** eat blood" | LAW | S3E12 | C |
+| L-17-10 | 13 | **Covering the blood (*kisui ha-dam*)**: "**Whatever man hunts any beast or fowl that may be eaten, he shall pour out its blood and cover it with dust**" | LAW | S3E12 | C |
+| L-17-11 | 14 | "**The life of all flesh is its blood**; you shall eat the blood of no manner of flesh; **whoever eats it shall be cut off**" | LAW | S3E12 | C |
+| L-17-12 | 15 | "**Every soul that eats that which dies of itself, or that which is torn, native or stranger, shall wash his clothes, bathe in water, unclean until evening**; then clean" | LAW | S3E12 | C |
+| L-17-13 | 16 | "**If he washes them not, nor bathes his flesh, he shall bear his iniquity**" | LAW | S3E12 | C |
 
 ### Leviticus 18 (1–30): Forbidden Relations **[S]**
 *Production note: presented entirely as legal instruction: Moses addressing the assembly, elders explaining kinship lines on a family-tree board. No sexual imagery of any kind.*
 
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-18-01 | 1–2 | "**I am the LORD your God**" | LAW | S3E12 | NS |
-| L-18-02 | 3 | "**After the doings of the land of Egypt, wherein you dwelt, you shall not do; after the doings of the land of Canaan, whither I bring you, you shall not do; neither shall you walk in their statutes**" | LAW | S3E12 | NS |
-| L-18-03 | 4 | "**My ordinances shall you do, My statutes shall you keep, to walk therein**; I am the LORD your God" | LAW | S3E12 | NS |
-| L-18-04 | 5 | "**You shall keep My statutes and ordinances, which if a man do, he shall live by them (*va-chai ba-hem*)**; I am the LORD" **[T]** (saving a life overrides almost all commandments) | LAW | S3E12 | NS |
-| L-18-05 | 6 | "**None of you shall approach to any that is near of kin to him, to uncover their nakedness**; I am the LORD" | LAW | S3E12 | NS |
-| L-18-06 | 7 | **Father; mother**: "she is your mother" | LAW | S3E12 | NS |
-| L-18-07 | 8 | **Father's wife** (stepmother): "it is your father's nakedness" | LAW | S3E12 | NS |
-| L-18-08 | 9 | **Sister**: daughter of father or mother, born at home or abroad | LAW | S3E12 | NS |
-| L-18-09 | 10 | **Son's daughter or daughter's daughter** (granddaughter) | LAW | S3E12 | NS |
-| L-18-10 | 11 | **Father's wife's daughter**, begotten of your father: "she is your sister" | LAW | S3E12 | NS |
-| L-18-11 | 12 | **Father's sister** (paternal aunt) | LAW | S3E12 | NS |
-| L-18-12 | 13 | **Mother's sister** (maternal aunt) | LAW | S3E12 | NS |
-| L-18-13 | 14 | **Father's brother's wife** ("approach not to his wife; she is your aunt") | LAW | S3E12 | NS |
-| L-18-14 | 15 | **Daughter-in-law**: "she is your son's wife" | LAW | S3E12 | NS |
-| L-18-15 | 16 | **Brother's wife** ("it is your brother's nakedness") (except levirate, Deut 25 **[T]**) | LAW | S3E12 | NS |
-| L-18-16 | 17 | **A woman and her daughter; her son's daughter or daughter's daughter**: "it is lewdness (*zimah*)" | LAW | S3E12 | NS |
-| L-18-17 | 18 | **Wife's sister, to be a rival to her, in her lifetime** | LAW | S3E12 | NS |
-| L-18-18 | 19 | **A woman in her menstrual impurity (*niddah*)** | LAW | S3E12 | NS |
-| L-18-19 | 20 | **Neighbor's wife** (adultery): "to defile yourself with her" | LAW | S3E12 | NS |
-| L-18-20 | 21 | "**You shall not give any of your seed to set them apart to Molech**, neither shall you profane the name of your God" **[U][T]** (passing children through fire) | LAW | S3E12 | NS |
-| L-18-21 | 22 | "**You shall not lie with a male as with a woman; it is an abomination (*to'evah*)**" | LAW | S3E12 | NS |
-| L-18-22 | 23 | "**You shall not lie with any beast… neither shall any woman stand before a beast; it is perversion (*tevel*)**" | LAW | S3E12 | NS |
-| L-18-23 | 24 | "**Defile not yourselves in any of these things; for in all these the nations are defiled, which I cast out from before you**" | LAW | S3E12 | NS |
-| L-18-24 | 25 | "**The land was defiled; therefore I visited its iniquity upon it, and the land vomited out (*vatakee*) her inhabitants**" | LAW | S3E12 | NS |
-| L-18-25 | 26 | "**You shall keep My statutes and ordinances, and shall not do any of these abominations; neither the native, nor the stranger** who sojourns among you" | LAW | S3E12 | NS |
-| L-18-26 | 27 | "**For all these abominations have the men of the land done, that were before you, and the land is defiled**" | LAW | S3E12 | NS |
-| L-18-27 | 28 | "**That the land vomit not you out also, when you defile it, as it vomited out the nation that was before you**" | LAW | S3E12 | NS |
-| L-18-28 | 29 | "**Whoever shall do any of these abominations, the souls that do them shall be cut off from among their people**" | LAW | S3E12 | NS |
-| L-18-29 | 30 | "**Therefore shall you keep My charge (*u-shmartem et mishmarti*)** **[T]** (make a fence, the rabbinic safeguards), that you do not any of these abominable customs… I am the LORD your God" | LAW | S3E12 | NS |
+| L-18-01 | 1–2 | "**I am the LORD your God**" | LAW | S3E12 | C |
+| L-18-02 | 3 | "**After the doings of the land of Egypt, wherein you dwelt, you shall not do; after the doings of the land of Canaan, whither I bring you, you shall not do; neither shall you walk in their statutes**" | LAW | S3E12 | C |
+| L-18-03 | 4 | "**My ordinances shall you do, My statutes shall you keep, to walk therein**; I am the LORD your God" | LAW | S3E12 | C |
+| L-18-04 | 5 | "**You shall keep My statutes and ordinances, which if a man do, he shall live by them (*va-chai ba-hem*)**; I am the LORD" **[T]** (saving a life overrides almost all commandments) | LAW | S3E12 | C |
+| L-18-05 | 6 | "**None of you shall approach to any that is near of kin to him, to uncover their nakedness**; I am the LORD" | LAW | S3E12 | C |
+| L-18-06 | 7 | **Father; mother**: "she is your mother" | LAW | S3E12 | C |
+| L-18-07 | 8 | **Father's wife** (stepmother): "it is your father's nakedness" | LAW | S3E12 | C |
+| L-18-08 | 9 | **Sister**: daughter of father or mother, born at home or abroad | LAW | S3E12 | C |
+| L-18-09 | 10 | **Son's daughter or daughter's daughter** (granddaughter) | LAW | S3E12 | C |
+| L-18-10 | 11 | **Father's wife's daughter**, begotten of your father: "she is your sister" | LAW | S3E12 | C |
+| L-18-11 | 12 | **Father's sister** (paternal aunt) | LAW | S3E12 | C |
+| L-18-12 | 13 | **Mother's sister** (maternal aunt) | LAW | S3E12 | C |
+| L-18-13 | 14 | **Father's brother's wife** ("approach not to his wife; she is your aunt") | LAW | S3E12 | C |
+| L-18-14 | 15 | **Daughter-in-law**: "she is your son's wife" | LAW | S3E12 | C |
+| L-18-15 | 16 | **Brother's wife** ("it is your brother's nakedness") (except levirate, Deut 25 **[T]**) | LAW | S3E12 | C |
+| L-18-16 | 17 | **A woman and her daughter; her son's daughter or daughter's daughter**: "it is lewdness (*zimah*)" | LAW | S3E12 | C |
+| L-18-17 | 18 | **Wife's sister, to be a rival to her, in her lifetime** | LAW | S3E12 | C |
+| L-18-18 | 19 | **A woman in her menstrual impurity (*niddah*)** | LAW | S3E12 | C |
+| L-18-19 | 20 | **Neighbor's wife** (adultery): "to defile yourself with her" | LAW | S3E12 | C |
+| L-18-20 | 21 | "**You shall not give any of your seed to set them apart to Molech**, neither shall you profane the name of your God" **[U][T]** (passing children through fire) | LAW | S3E12 | C |
+| L-18-21 | 22 | "**You shall not lie with a male as with a woman; it is an abomination (*to'evah*)**" | LAW | S3E12 | C |
+| L-18-22 | 23 | "**You shall not lie with any beast… neither shall any woman stand before a beast; it is perversion (*tevel*)**" | LAW | S3E12 | C |
+| L-18-23 | 24 | "**Defile not yourselves in any of these things; for in all these the nations are defiled, which I cast out from before you**" | LAW | S3E12 | C |
+| L-18-24 | 25 | "**The land was defiled; therefore I visited its iniquity upon it, and the land vomited out (*vatakee*) her inhabitants**" | LAW | S3E12 | C |
+| L-18-25 | 26 | "**You shall keep My statutes and ordinances, and shall not do any of these abominations; neither the native, nor the stranger** who sojourns among you" | LAW | S3E12 | C |
+| L-18-26 | 27 | "**For all these abominations have the men of the land done, that were before you, and the land is defiled**" | LAW | S3E12 | C |
+| L-18-27 | 28 | "**That the land vomit not you out also, when you defile it, as it vomited out the nation that was before you**" | LAW | S3E12 | C |
+| L-18-28 | 29 | "**Whoever shall do any of these abominations, the souls that do them shall be cut off from among their people**" | LAW | S3E12 | C |
+| L-18-29 | 30 | "**Therefore shall you keep My charge (*u-shmartem et mishmarti*)** **[T]** (make a fence, the rabbinic safeguards), that you do not any of these abominable customs… I am the LORD your God" | LAW | S3E12 | C |
 
 ## PARASHAT KEDOSHIM (19:1–20:27)
 
