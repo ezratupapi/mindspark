@@ -710,37 +710,37 @@
 | D-22-10 | 10 | "**You shall not plow with an ox and a donkey together**" (compassion for the weaker animal **[T]**) | LAW | S5E15 | C |
 | D-22-11 | 11 | "**You shall not wear a mingled stuff (*sha'atnez*), wool and linen together**" | LAW | S5E15 | C |
 | D-22-12 | 12 | "**You shall make you twisted cords (*gedilim*) upon the four corners of your covering, wherewith you cover yourself**" (tzitzit, only on four-cornered garments **[T]**) | LAW | S5E15 | C |
-| D-22-13 | 13 | **The slandered bride (*motzi shem ra*)** **[S]**: "**If any man take a wife, and go in unto her, and hate her**" | LAW | S5E16 | NS |
-| D-22-14 | 14 | "**And lay wanton charges against her, and bring up an evil name upon her, and say: I took this woman, and when I came nigh to her, I found not in her the tokens of virginity**" | LAW | S5E16 | NS |
-| D-22-15 | 15 | "**Then shall the father of the damsel, and her mother, take and bring forth the tokens of the damsel's virginity unto the elders of the city in the gate**" | LAW | S5E16 | NS |
-| D-22-16 | 16 | "**The damsel's father shall say unto the elders: I gave my daughter unto this man to wife, and he hates her**" | DIAL, LAW | S5E16 | NS |
-| D-22-17 | 17 | "**And, lo, he has laid wanton charges, saying: I found not in your daughter the tokens of virginity; and yet these are the tokens of my daughter's virginity. And they shall spread the garment before the elders of the city**" ("the matter shall be made clear as a cloth" **[T]**: testimony, not literal) | DIAL, LAW | S5E16 | NS |
-| D-22-18 | 18 | "**The elders of that city shall take the man and chastise him**" (lashes **[T]**) | LAW | S5E16 | NS |
-| D-22-19 | 19 | "**They shall fine him a hundred shekels of silver, and give them unto the father of the damsel, because he has brought up an evil name upon a virgin of Israel; and she shall be his wife; he may not put her away all his days**" (only if she wishes **[T]**) | LAW, MEAS | S5E16 | NS |
-| D-22-20 | 20 | "**But if this thing be true, that the tokens of virginity were not found in the damsel**" (with witnesses and warning of adultery during betrothal **[T]**) | LAW | S5E16 | NS |
-| D-22-21 | 21 | "**Then they shall bring out the damsel to the door of her father's house, and the men of her city shall stone her with stones, that she die; because she has wrought a wanton deed in Israel**" | LAW | S5E16 | NS |
-| D-22-22 | 22 | **Adultery**: "**If a man be found lying with a woman married to a husband, then they shall both of them die, the man that lay with the woman, and the woman**" | LAW | S5E16 | NS |
-| D-22-23 | 23 | **The betrothed maiden in the city**: "**If there be a damsel that is a virgin betrothed unto a man, and a man find her in the city, and lie with her**" | LAW | S5E16 | NS |
-| D-22-24 | 24 | "**Then you shall bring them both out unto the gate of that city, and you shall stone them with stones, that they die: the damsel, because she cried not, being in the city; and the man, because he has humbled his neighbor's wife**" (consent presumed absent a cry, only with witnesses **[T]**) | LAW | S5E16 | NS |
-| D-22-25 | 25 | **In the field: assault** **[S]**: "**But if the man find the damsel that is betrothed in the field, and the man take hold of her, and lie with her; then the man only that lay with her shall die**" | LAW | S5E16 | NS |
-| D-22-26 | 26 | "**But unto the damsel you shall do nothing; there is in the damsel no sin worthy of death; for as when a man rises against his neighbor, and slays him, even so is this matter**" (the victim is fully blameless; the comparison to murder **[T]**: just as one may kill to save a life) | LAW | S5E16 | NS |
-| D-22-27 | 27 | "**For he found her in the field; the betrothed damsel cried, and there was none to save her**" | LAW | S5E16 | NS |
-| D-22-28 | 28 | **Seizing an unbetrothed maiden** **[S]**: "**If a man find a damsel that is a virgin, that is not betrothed, and lay hold on her, and lie with her, and they be found**" | LAW | S5E16 | NS |
-| D-22-29 | 29 | "**Then the man that lay with her shall give unto the damsel's father fifty shekels of silver, and she shall be his wife, because he has humbled her; he may not put her away all his days**" **[T]** (only if she and her father consent: she has the power to refuse; he may never divorce her) | LAW, MEAS | S5E16 | NS |
-| D-23-01 | 23:1 [Eng 22:30] | "**A man shall not take his father's wife, and shall not uncover his father's skirt**" | LAW | S5E16 | NS |
+| D-22-13 | 13 | **The slandered bride (*motzi shem ra*)** **[S]**: "**If any man take a wife, and go in unto her, and hate her**" | LAW | S5E16 | C |
+| D-22-14 | 14 | "**And lay wanton charges against her, and bring up an evil name upon her, and say: I took this woman, and when I came nigh to her, I found not in her the tokens of virginity**" | LAW | S5E16 | C |
+| D-22-15 | 15 | "**Then shall the father of the damsel, and her mother, take and bring forth the tokens of the damsel's virginity unto the elders of the city in the gate**" | LAW | S5E16 | C |
+| D-22-16 | 16 | "**The damsel's father shall say unto the elders: I gave my daughter unto this man to wife, and he hates her**" | DIAL, LAW | S5E16 | C |
+| D-22-17 | 17 | "**And, lo, he has laid wanton charges, saying: I found not in your daughter the tokens of virginity; and yet these are the tokens of my daughter's virginity. And they shall spread the garment before the elders of the city**" ("the matter shall be made clear as a cloth" **[T]**: testimony, not literal) | DIAL, LAW | S5E16 | C |
+| D-22-18 | 18 | "**The elders of that city shall take the man and chastise him**" (lashes **[T]**) | LAW | S5E16 | C |
+| D-22-19 | 19 | "**They shall fine him a hundred shekels of silver, and give them unto the father of the damsel, because he has brought up an evil name upon a virgin of Israel; and she shall be his wife; he may not put her away all his days**" (only if she wishes **[T]**) | LAW, MEAS | S5E16 | C |
+| D-22-20 | 20 | "**But if this thing be true, that the tokens of virginity were not found in the damsel**" (with witnesses and warning of adultery during betrothal **[T]**) | LAW | S5E16 | C |
+| D-22-21 | 21 | "**Then they shall bring out the damsel to the door of her father's house, and the men of her city shall stone her with stones, that she die; because she has wrought a wanton deed in Israel**" | LAW | S5E16 | C |
+| D-22-22 | 22 | **Adultery**: "**If a man be found lying with a woman married to a husband, then they shall both of them die, the man that lay with the woman, and the woman**" | LAW | S5E16 | C |
+| D-22-23 | 23 | **The betrothed maiden in the city**: "**If there be a damsel that is a virgin betrothed unto a man, and a man find her in the city, and lie with her**" | LAW | S5E16 | C |
+| D-22-24 | 24 | "**Then you shall bring them both out unto the gate of that city, and you shall stone them with stones, that they die: the damsel, because she cried not, being in the city; and the man, because he has humbled his neighbor's wife**" (consent presumed absent a cry, only with witnesses **[T]**) | LAW | S5E16 | C |
+| D-22-25 | 25 | **In the field: assault** **[S]**: "**But if the man find the damsel that is betrothed in the field, and the man take hold of her, and lie with her; then the man only that lay with her shall die**" | LAW | S5E16 | C |
+| D-22-26 | 26 | "**But unto the damsel you shall do nothing; there is in the damsel no sin worthy of death; for as when a man rises against his neighbor, and slays him, even so is this matter**" (the victim is fully blameless; the comparison to murder **[T]**: just as one may kill to save a life) | LAW | S5E16 | C |
+| D-22-27 | 27 | "**For he found her in the field; the betrothed damsel cried, and there was none to save her**" | LAW | S5E16 | C |
+| D-22-28 | 28 | **Seizing an unbetrothed maiden** **[S]**: "**If a man find a damsel that is a virgin, that is not betrothed, and lay hold on her, and lie with her, and they be found**" | LAW | S5E16 | C |
+| D-22-29 | 29 | "**Then the man that lay with her shall give unto the damsel's father fifty shekels of silver, and she shall be his wife, because he has humbled her; he may not put her away all his days**" **[T]** (only if she and her father consent: she has the power to refuse; he may never divorce her) | LAW, MEAS | S5E16 | C |
+| D-23-01 | 23:1 [Eng 22:30] | "**A man shall not take his father's wife, and shall not uncover his father's skirt**" | LAW | S5E16 | C |
 
 ### Deuteronomy 23:2–26 [Eng 23:1–25]
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-23-02 | 2 [1] | **Entering the assembly (marriage restrictions **[T]**)**: "**He that is crushed or maimed in his privy parts shall not enter into the assembly of the LORD**" | LAW | S5E16 | NS |
-| D-23-03 | 3 [2] | "**A *mamzer* (child of a forbidden union **[T]**: adultery or incest) shall not enter into the assembly of the LORD; even to the tenth generation shall none of his enter**" | LAW | S5E16 | NS |
-| D-23-04 | 4 [3] | "**An Ammonite or a Moabite shall not enter into the assembly of the LORD; even to the tenth generation… forever**" **[T]** (males only, "Moabite, not Moabitess": allowing Ruth, ancestor of David) | LAW | S5E16 | NS |
-| D-23-05 | 5 [4] | "**Because they met you not with bread and with water in the way, when you came forth out of Egypt; and because they hired against you Balaam the son of Beor from Pethor of Aram-naharaim, to curse you**" | LAW | S5E16 | NS |
-| D-23-06 | 6 [5] | "**Nevertheless the LORD your God would not hearken unto Balaam; but the LORD your God turned the curse into a blessing unto you, because the LORD your God loved you**" (callback: Num 22–24) | DIAL | S5E16 | NS |
-| D-23-07 | 7 [6] | "**You shall not seek their peace nor their prosperity all your days forever**" | LAW | S5E16 | NS |
-| D-23-08 | 8a [7a] | "**You shall not abhor an Edomite, for he is your brother**" | LAW | S5E16 | NS |
-| D-23-09 | 8b [7b] | "**You shall not abhor an Egyptian, because you were a stranger in his land**" (gratitude for hosting, despite the slavery **[T]**) | LAW | S5E16 | NS |
-| D-23-10 | 9 [8] | "**The children of the third generation that are born unto them may enter into the assembly of the LORD**" | LAW | S5E16 | NS |
+| D-23-02 | 2 [1] | **Entering the assembly (marriage restrictions **[T]**)**: "**He that is crushed or maimed in his privy parts shall not enter into the assembly of the LORD**" | LAW | S5E16 | C |
+| D-23-03 | 3 [2] | "**A *mamzer* (child of a forbidden union **[T]**: adultery or incest) shall not enter into the assembly of the LORD; even to the tenth generation shall none of his enter**" | LAW | S5E16 | C |
+| D-23-04 | 4 [3] | "**An Ammonite or a Moabite shall not enter into the assembly of the LORD; even to the tenth generation… forever**" **[T]** (males only, "Moabite, not Moabitess": allowing Ruth, ancestor of David) | LAW | S5E16 | C |
+| D-23-05 | 5 [4] | "**Because they met you not with bread and with water in the way, when you came forth out of Egypt; and because they hired against you Balaam the son of Beor from Pethor of Aram-naharaim, to curse you**" | LAW | S5E16 | C |
+| D-23-06 | 6 [5] | "**Nevertheless the LORD your God would not hearken unto Balaam; but the LORD your God turned the curse into a blessing unto you, because the LORD your God loved you**" (callback: Num 22–24) | DIAL | S5E16 | C |
+| D-23-07 | 7 [6] | "**You shall not seek their peace nor their prosperity all your days forever**" | LAW | S5E16 | C |
+| D-23-08 | 8a [7a] | "**You shall not abhor an Edomite, for he is your brother**" | LAW | S5E16 | C |
+| D-23-09 | 8b [7b] | "**You shall not abhor an Egyptian, because you were a stranger in his land**" (gratitude for hosting, despite the slavery **[T]**) | LAW | S5E16 | C |
+| D-23-10 | 9 [8] | "**The children of the third generation that are born unto them may enter into the assembly of the LORD**" | LAW | S5E16 | C |
 | D-23-11 | 10 [9] | **The camp at war**: "**When you go forth in camp against your enemies, then you shall keep you from every evil thing**" (including evil speech **[T]**) | LAW | S5E17 | NS |
 | D-23-12 | 11 [10] | "**If there be among you any man, that is not clean by reason of that which chances him by night, then shall he go abroad out of the camp, he shall not come within the camp**" | LAW | S5E17 | NS |
 | D-23-13 | 12 [11] | "**But it shall be, when evening comes on, he shall bathe himself in water; and when the sun is down, he may come within the camp**" | LAW | S5E17 | NS |
