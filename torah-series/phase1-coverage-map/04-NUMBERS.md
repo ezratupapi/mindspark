@@ -887,68 +887,68 @@
 ### Numbers 26 (1–65): the Second Census
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-26-01 | 1–2 | **To Moses and to Eleazar** (Aaron now gone): "**Take the sum of all the congregation of the children of Israel, from twenty years old and upward, by their fathers' houses, all that are able to go forth to war in Israel**" **[T]** (a shepherd counting the flock after wolves attacked) | LAW, CENS | S4E21 | NS |
-| N-26-02 | 3–4 | **Moses and Eleazar spoke with them in the plains of Moab by the Jordan at Jericho**: "**From twenty years old and upward**; as the LORD commanded Moses and the children of Israel that came forth out of the land of Egypt" | DIAL | S4E21 | NS |
-| N-26-03 | 5 | **Reuben, the firstborn of Israel: the sons of Reuben: of Hanoch, the family of the Hanochites; of Pallu, the Palluites** (from here each clan name takes *heh*-*yod* of the Divine Name **[T]**) | GEN | S4E21 | NS |
-| N-26-04 | 6 | **Of Hezron, the Hezronites; of Carmi, the Carmites** | GEN | S4E21 | NS |
-| N-26-05 | 7 | **These are the families of the Reubenites: 43,730** | CENS | S4E21 | NS |
-| N-26-06 | 8 | **The sons of Pallu: Eliab** | GEN | S4E21 | NS |
-| N-26-07 | 9 | **The sons of Eliab: Nemuel, and Dathan, and Abiram; these are that Dathan and Abiram, the elect of the congregation, who strove against Moses and Aaron in the company of Korah, when they strove against the LORD** | GEN, NARR | S4E21 | NS |
-| N-26-08 | 10 | **The earth opened her mouth, and swallowed them up together with Korah, when that company died; what time the fire devoured 250 men, and they became a sign (*nes*)** | NARR | S4E21 | NS |
-| N-26-09 | 11 | "**Notwithstanding the sons of Korah died not**" **[T]** (they repented; a ledge in Gehinnom; later authored Psalms) | NARR | S4E21 | NS |
-| N-26-10 | 12 | **The sons of Simeon: of Nemuel, the Nemuelites; of Jamin, the Jaminites; of Jachin, the Jachinites** | GEN | S4E21 | NS |
-| N-26-11 | 13 | **Of Zerah, the Zerahites; of Shaul, the Shaulites** (Ohad missing from the Gen 46 list **[T]**) | GEN | S4E21 | NS |
-| N-26-12 | 14 | **These are the families of the Simeonites: 22,200** (down from 59,300: the plague of Peor fell on Simeon **[T]**) | CENS | S4E21 | NS |
-| N-26-13 | 15 | **The sons of Gad: of Zephon, the Zephonites; of Haggi, the Haggites; of Shuni, the Shunites** | GEN | S4E21 | NS |
-| N-26-14 | 16 | **Of Ozni, the Oznites; of Eri, the Erites** | GEN | S4E21 | NS |
-| N-26-15 | 17 | **Of Arod, the Arodites; of Areli, the Arelites** | GEN | S4E21 | NS |
-| N-26-16 | 18 | **These are the families of the sons of Gad: 40,500** | CENS | S4E21 | NS |
-| N-26-17 | 19 | **The sons of Judah: Er and Onan; and Er and Onan died in the land of Canaan** | GEN, DEATH | S4E21 | NS |
-| N-26-18 | 20 | **The sons of Judah after their families: of Shelah, the Shelanites; of Perez, the Perezites; of Zerah, the Zerahites** | GEN | S4E21 | NS |
-| N-26-19 | 21 | **The sons of Perez: of Hezron, the Hezronites; of Hamul, the Hamulites** | GEN | S4E21 | NS |
-| N-26-20 | 22 | **These are the families of Judah: 76,500** | CENS | S4E21 | NS |
-| N-26-21 | 23 | **The sons of Issachar: of Tola, the Tolaites; of Puvah, the Punites** | GEN | S4E21 | NS |
-| N-26-22 | 24 | **Of Jashub, the Jashubites; of Shimron, the Shimronites** | GEN | S4E21 | NS |
-| N-26-23 | 25 | **These are the families of Issachar: 64,300** | CENS | S4E21 | NS |
-| N-26-24 | 26 | **The sons of Zebulun: of Sered, the Seredites; of Elon, the Elonites; of Jahleel, the Jahleelites** | GEN | S4E21 | NS |
-| N-26-25 | 27 | **These are the families of the Zebulunites: 60,500** | CENS | S4E21 | NS |
-| N-26-26 | 28 | **The sons of Joseph after their families: Manasseh and Ephraim** | GEN | S4E21 | NS |
-| N-26-27 | 29 | **The sons of Manasseh: of Machir, the Machirites; and Machir begot Gilead; of Gilead, the Gileadites** | GEN | S4E21 | NS |
-| N-26-28 | 30 | **The sons of Gilead: of Iezer, the Iezerites; of Helek, the Helekites** | GEN | S4E21 | NS |
-| N-26-29 | 31 | **Of Asriel, the Asrielites; of Shechem, the Shechemites** | GEN | S4E21 | NS |
-| N-26-30 | 32 | **Of Shemida, the Shemidaites; of Hepher, the Hepherites** | GEN | S4E21 | NS |
-| N-26-31 | 33 | **Zelophehad the son of Hepher had no sons, but daughters; the names of the daughters of Zelophehad: Mahlah, Noa, Hoglah, Milcah, Tirzah** (introduced here before their story in ch. 27) | GEN | S4E21 | NS |
-| N-26-32 | 34 | **These are the families of Manasseh: 52,700** | CENS | S4E21 | NS |
-| N-26-33 | 35 | **The sons of Ephraim: of Shuthelah, the Shuthelahites; of Becher, the Becherites; of Tahan, the Tahanites** | GEN | S4E21 | NS |
-| N-26-34 | 36 | **The sons of Shuthelah: of Eran, the Eranites** | GEN | S4E21 | NS |
-| N-26-35 | 37 | **These are the families of the sons of Ephraim: 32,500**; these are the sons of Joseph after their families | CENS | S4E21 | NS |
-| N-26-36 | 38 | **The sons of Benjamin: of Bela, the Belaites; of Ashbel, the Ashbelites; of Ahiram, the Ahiramites** | GEN | S4E21 | NS |
-| N-26-37 | 39 | **Of Shephupham, the Shuphamites; of Hupham, the Huphamites** | GEN | S4E21 | NS |
-| N-26-38 | 40 | **The sons of Bela were Ard and Naaman: of Ard, the Ardites; of Naaman, the Naamites** | GEN | S4E21 | NS |
-| N-26-39 | 41 | **These are the sons of Benjamin: 45,600** | CENS | S4E21 | NS |
-| N-26-40 | 42 | **The sons of Dan: of Shuham, the Shuhamites** (= Hushim, Gen 46:23) | GEN | S4E21 | NS |
-| N-26-41 | 43 | **All the families of the Shuhamites: 64,400** (one son, yet the second-largest tribe **[T]**) | CENS | S4E21 | NS |
-| N-26-42 | 44 | **The sons of Asher: of Imnah, the Imnites; of Ishvi, the Ishvites; of Beriah, the Beriites** | GEN | S4E21 | NS |
-| N-26-43 | 45 | **Of the sons of Beriah: of Heber, the Heberites; of Malchiel, the Malchielites** | GEN | S4E21 | NS |
-| N-26-44 | 46 | **The name of the daughter of Asher was Serah** **[T]** (still alive: she recognized Moses' voice as the redeemer's) | GEN | S4E21 | NS |
-| N-26-45 | 47 | **These are the families of the sons of Asher: 53,400** | CENS | S4E21 | NS |
-| N-26-46 | 48 | **The sons of Naphtali: of Jahzeel, the Jahzeelites; of Guni, the Gunites** | GEN | S4E21 | NS |
-| N-26-47 | 49 | **Of Jezer, the Jezerites; of Shillem, the Shillemites** | GEN | S4E21 | NS |
-| N-26-48 | 50 | **These are the families of Naphtali: 45,400** | CENS | S4E21 | NS |
-| N-26-49 | 51 | **These are they that were numbered of the children of Israel: 601,730** | CENS | S4E21 | NS |
-| N-26-50 | 52–54 | "**Unto these the land shall be divided for an inheritance according to the number of names; to the more you shall give the more inheritance, and to the fewer you shall give the less**" | LAW | S4E21 | NS |
-| N-26-51 | 55 | "**Notwithstanding the land shall be divided by lot (*goral*); according to the names of the tribes of their fathers they shall inherit**" **[T]** (the lot spoke aloud, by the Holy Spirit through Eleazar's Urim) | LAW | S4E21 | NS |
-| N-26-52 | 56 | "**According to the lot shall their inheritance be divided between the more and the fewer**" | LAW | S4E21 | NS |
-| N-26-53 | 57 | **The Levites by families: of Gershon, the Gershonites; of Kohath, the Kohathites; of Merari, the Merarites** | GEN | S4E21 | NS |
-| N-26-54 | 58a | **The families of Levi: the Libnites, the Hebronites, the Mahlites, the Mushites, the Korahites** | GEN | S4E21 | NS |
-| N-26-55 | 58b | **Kohath begot Amram** | GEN | S4E21 | NS |
-| N-26-56 | 59 | **The name of Amram's wife was Jochebed, the daughter of Levi, who was born to Levi in Egypt; she bore unto Amram Aaron and Moses, and Miriam their sister** | GEN | S4E21 | NS |
-| N-26-57 | 60 | **Unto Aaron were born Nadab and Abihu, Eleazar and Ithamar** | GEN | S4E21 | NS |
-| N-26-58 | 61 | **Nadab and Abihu died, when they offered strange fire before the LORD** | DEATH | S4E21 | NS |
-| N-26-59 | 62 | **They that were numbered of them were 23,000, every male from a month old and upward; for they were not numbered among the children of Israel, because there was no inheritance given them** | CENS | S4E21 | NS |
-| N-26-60 | 63 | **These are they that were numbered by Moses and Eleazar the priest, in the plains of Moab by the Jordan at Jericho** | NARR | S4E21 | NS |
-| N-26-61 | 64 | **Among these there was not a man of them that were numbered by Moses and Aaron the priest… in the wilderness of Sinai** (the women were not included in the decree: they loved the land **[T]**) | NARR | S4E21 | NS |
-| N-26-62 | 65 | **For the LORD had said of them: "They shall surely die in the wilderness"; there was not left a man of them, save Caleb the son of Jephunneh, and Joshua the son of Nun** | NARR | S4E21 | NS |
+| N-26-01 | 1–2 | **To Moses and to Eleazar** (Aaron now gone): "**Take the sum of all the congregation of the children of Israel, from twenty years old and upward, by their fathers' houses, all that are able to go forth to war in Israel**" **[T]** (a shepherd counting the flock after wolves attacked) | LAW, CENS | S4E21 | C |
+| N-26-02 | 3–4 | **Moses and Eleazar spoke with them in the plains of Moab by the Jordan at Jericho**: "**From twenty years old and upward**; as the LORD commanded Moses and the children of Israel that came forth out of the land of Egypt" | DIAL | S4E21 | C |
+| N-26-03 | 5 | **Reuben, the firstborn of Israel: the sons of Reuben: of Hanoch, the family of the Hanochites; of Pallu, the Palluites** (from here each clan name takes *heh*-*yod* of the Divine Name **[T]**) | GEN | S4E21 | C |
+| N-26-04 | 6 | **Of Hezron, the Hezronites; of Carmi, the Carmites** | GEN | S4E21 | C |
+| N-26-05 | 7 | **These are the families of the Reubenites: 43,730** | CENS | S4E21 | C |
+| N-26-06 | 8 | **The sons of Pallu: Eliab** | GEN | S4E21 | C |
+| N-26-07 | 9 | **The sons of Eliab: Nemuel, and Dathan, and Abiram; these are that Dathan and Abiram, the elect of the congregation, who strove against Moses and Aaron in the company of Korah, when they strove against the LORD** | GEN, NARR | S4E21 | C |
+| N-26-08 | 10 | **The earth opened her mouth, and swallowed them up together with Korah, when that company died; what time the fire devoured 250 men, and they became a sign (*nes*)** | NARR | S4E21 | C |
+| N-26-09 | 11 | "**Notwithstanding the sons of Korah died not**" **[T]** (they repented; a ledge in Gehinnom; later authored Psalms) | NARR | S4E21 | C |
+| N-26-10 | 12 | **The sons of Simeon: of Nemuel, the Nemuelites; of Jamin, the Jaminites; of Jachin, the Jachinites** | GEN | S4E21 | C |
+| N-26-11 | 13 | **Of Zerah, the Zerahites; of Shaul, the Shaulites** (Ohad missing from the Gen 46 list **[T]**) | GEN | S4E21 | C |
+| N-26-12 | 14 | **These are the families of the Simeonites: 22,200** (down from 59,300: the plague of Peor fell on Simeon **[T]**) | CENS | S4E21 | C |
+| N-26-13 | 15 | **The sons of Gad: of Zephon, the Zephonites; of Haggi, the Haggites; of Shuni, the Shunites** | GEN | S4E21 | C |
+| N-26-14 | 16 | **Of Ozni, the Oznites; of Eri, the Erites** | GEN | S4E21 | C |
+| N-26-15 | 17 | **Of Arod, the Arodites; of Areli, the Arelites** | GEN | S4E21 | C |
+| N-26-16 | 18 | **These are the families of the sons of Gad: 40,500** | CENS | S4E21 | C |
+| N-26-17 | 19 | **The sons of Judah: Er and Onan; and Er and Onan died in the land of Canaan** | GEN, DEATH | S4E21 | C |
+| N-26-18 | 20 | **The sons of Judah after their families: of Shelah, the Shelanites; of Perez, the Perezites; of Zerah, the Zerahites** | GEN | S4E21 | C |
+| N-26-19 | 21 | **The sons of Perez: of Hezron, the Hezronites; of Hamul, the Hamulites** | GEN | S4E21 | C |
+| N-26-20 | 22 | **These are the families of Judah: 76,500** | CENS | S4E21 | C |
+| N-26-21 | 23 | **The sons of Issachar: of Tola, the Tolaites; of Puvah, the Punites** | GEN | S4E21 | C |
+| N-26-22 | 24 | **Of Jashub, the Jashubites; of Shimron, the Shimronites** | GEN | S4E21 | C |
+| N-26-23 | 25 | **These are the families of Issachar: 64,300** | CENS | S4E21 | C |
+| N-26-24 | 26 | **The sons of Zebulun: of Sered, the Seredites; of Elon, the Elonites; of Jahleel, the Jahleelites** | GEN | S4E21 | C |
+| N-26-25 | 27 | **These are the families of the Zebulunites: 60,500** | CENS | S4E21 | C |
+| N-26-26 | 28 | **The sons of Joseph after their families: Manasseh and Ephraim** | GEN | S4E21 | C |
+| N-26-27 | 29 | **The sons of Manasseh: of Machir, the Machirites; and Machir begot Gilead; of Gilead, the Gileadites** | GEN | S4E21 | C |
+| N-26-28 | 30 | **The sons of Gilead: of Iezer, the Iezerites; of Helek, the Helekites** | GEN | S4E21 | C |
+| N-26-29 | 31 | **Of Asriel, the Asrielites; of Shechem, the Shechemites** | GEN | S4E21 | C |
+| N-26-30 | 32 | **Of Shemida, the Shemidaites; of Hepher, the Hepherites** | GEN | S4E21 | C |
+| N-26-31 | 33 | **Zelophehad the son of Hepher had no sons, but daughters; the names of the daughters of Zelophehad: Mahlah, Noa, Hoglah, Milcah, Tirzah** (introduced here before their story in ch. 27) | GEN | S4E21 | C |
+| N-26-32 | 34 | **These are the families of Manasseh: 52,700** | CENS | S4E21 | C |
+| N-26-33 | 35 | **The sons of Ephraim: of Shuthelah, the Shuthelahites; of Becher, the Becherites; of Tahan, the Tahanites** | GEN | S4E21 | C |
+| N-26-34 | 36 | **The sons of Shuthelah: of Eran, the Eranites** | GEN | S4E21 | C |
+| N-26-35 | 37 | **These are the families of the sons of Ephraim: 32,500**; these are the sons of Joseph after their families | CENS | S4E21 | C |
+| N-26-36 | 38 | **The sons of Benjamin: of Bela, the Belaites; of Ashbel, the Ashbelites; of Ahiram, the Ahiramites** | GEN | S4E21 | C |
+| N-26-37 | 39 | **Of Shephupham, the Shuphamites; of Hupham, the Huphamites** | GEN | S4E21 | C |
+| N-26-38 | 40 | **The sons of Bela were Ard and Naaman: of Ard, the Ardites; of Naaman, the Naamites** | GEN | S4E21 | C |
+| N-26-39 | 41 | **These are the sons of Benjamin: 45,600** | CENS | S4E21 | C |
+| N-26-40 | 42 | **The sons of Dan: of Shuham, the Shuhamites** (= Hushim, Gen 46:23) | GEN | S4E21 | C |
+| N-26-41 | 43 | **All the families of the Shuhamites: 64,400** (one son, yet the second-largest tribe **[T]**) | CENS | S4E21 | C |
+| N-26-42 | 44 | **The sons of Asher: of Imnah, the Imnites; of Ishvi, the Ishvites; of Beriah, the Beriites** | GEN | S4E21 | C |
+| N-26-43 | 45 | **Of the sons of Beriah: of Heber, the Heberites; of Malchiel, the Malchielites** | GEN | S4E21 | C |
+| N-26-44 | 46 | **The name of the daughter of Asher was Serah** **[T]** (still alive: she recognized Moses' voice as the redeemer's) | GEN | S4E21 | C |
+| N-26-45 | 47 | **These are the families of the sons of Asher: 53,400** | CENS | S4E21 | C |
+| N-26-46 | 48 | **The sons of Naphtali: of Jahzeel, the Jahzeelites; of Guni, the Gunites** | GEN | S4E21 | C |
+| N-26-47 | 49 | **Of Jezer, the Jezerites; of Shillem, the Shillemites** | GEN | S4E21 | C |
+| N-26-48 | 50 | **These are the families of Naphtali: 45,400** | CENS | S4E21 | C |
+| N-26-49 | 51 | **These are they that were numbered of the children of Israel: 601,730** | CENS | S4E21 | C |
+| N-26-50 | 52–54 | "**Unto these the land shall be divided for an inheritance according to the number of names; to the more you shall give the more inheritance, and to the fewer you shall give the less**" | LAW | S4E21 | C |
+| N-26-51 | 55 | "**Notwithstanding the land shall be divided by lot (*goral*); according to the names of the tribes of their fathers they shall inherit**" **[T]** (the lot spoke aloud, by the Holy Spirit through Eleazar's Urim) | LAW | S4E21 | C |
+| N-26-52 | 56 | "**According to the lot shall their inheritance be divided between the more and the fewer**" | LAW | S4E21 | C |
+| N-26-53 | 57 | **The Levites by families: of Gershon, the Gershonites; of Kohath, the Kohathites; of Merari, the Merarites** | GEN | S4E21 | C |
+| N-26-54 | 58a | **The families of Levi: the Libnites, the Hebronites, the Mahlites, the Mushites, the Korahites** | GEN | S4E21 | C |
+| N-26-55 | 58b | **Kohath begot Amram** | GEN | S4E21 | C |
+| N-26-56 | 59 | **The name of Amram's wife was Jochebed, the daughter of Levi, who was born to Levi in Egypt; she bore unto Amram Aaron and Moses, and Miriam their sister** | GEN | S4E21 | C |
+| N-26-57 | 60 | **Unto Aaron were born Nadab and Abihu, Eleazar and Ithamar** | GEN | S4E21 | C |
+| N-26-58 | 61 | **Nadab and Abihu died, when they offered strange fire before the LORD** | DEATH | S4E21 | C |
+| N-26-59 | 62 | **They that were numbered of them were 23,000, every male from a month old and upward; for they were not numbered among the children of Israel, because there was no inheritance given them** | CENS | S4E21 | C |
+| N-26-60 | 63 | **These are they that were numbered by Moses and Eleazar the priest, in the plains of Moab by the Jordan at Jericho** | NARR | S4E21 | C |
+| N-26-61 | 64 | **Among these there was not a man of them that were numbered by Moses and Aaron the priest… in the wilderness of Sinai** (the women were not included in the decree: they loved the land **[T]**) | NARR | S4E21 | C |
+| N-26-62 | 65 | **For the LORD had said of them: "They shall surely die in the wilderness"; there was not left a man of them, save Caleb the son of Jephunneh, and Joshua the son of Nun** | NARR | S4E21 | C |
 
 ### Numbers 27 (1–23): Daughters of Zelophehad; Joshua Appointed
 | ID | Vv. | Content | Tags | Ep | St |
