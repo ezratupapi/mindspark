@@ -293,50 +293,50 @@
 ### Leviticus 11 (1–47): Clean and Unclean Animals (Kashrut)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-11-01 | 1–2 | **The LORD speaks to Moses and Aaron**: "**These are the living things which you may eat among all the beasts on the earth**" **[T]** (Moses held up each animal and showed them) | LAW | S3E07 | NS |
-| L-11-02 | 3 | **Land animals**: "**Whatever parts the hoof, and is wholly cloven-footed (*shosa'at shesa*), and chews the cud (*ma'alat gerah*)**, among the beasts, that may you eat" | LAW | S3E07 | NS |
-| L-11-03 | 4 | "Nevertheless these you shall not eat… **the camel (*gamal*)**, because it chews the cud but parts not the hoof; it is unclean to you" | LAW | S3E07 | NS |
-| L-11-04 | 5 | "**The rock-badger (*shafan*)** **[U]**, because it chews the cud but parts not the hoof" | LAW | S3E07 | NS |
-| L-11-05 | 6 | "**The hare (*arnevet*)** **[U]**, because it chews the cud but parts not the hoof" | LAW | S3E07 | NS |
-| L-11-06 | 7 | "**The swine (*chazir*)**, because it parts the hoof and is cloven-footed, but **chews not the cud**" | LAW | S3E07 | NS |
-| L-11-07 | 8 | "**Of their flesh you shall not eat, and their carcasses you shall not touch (*lo tiga'u*)**; they are unclean to you" **[T]** (on festivals, for one going to the Temple) | LAW | S3E07 | NS |
-| L-11-08 | 9 | **Water creatures**: "**Whatever has fins (*snapir*) and scales (*kaskeset*) in the waters, in the seas, and in the rivers**, them may you eat" | LAW | S3E07 | NS |
-| L-11-09 | 10–11 | "All that have not fins and scales in the seas and rivers, of all that swarm… **they are a detestable thing (*shekketz*) to you**; you shall not eat of their flesh; their carcasses you shall have in detestation" | LAW | S3E07 | NS |
-| L-11-10 | 12 | "**Whatever has no fins nor scales in the waters, that is a detestable thing to you**" | LAW | S3E07 | NS |
-| L-11-11 | 13 | **Forbidden birds (24 kinds)** **[U]** throughout (traditional and scholarly identifications shown with the Hebrew): **1 *nesher*** (eagle/vulture), **2 *peres*** (bearded vulture/ossifrage), **3 *ozniyah*** (black vulture/osprey) | LAW, LIST | S3E07 | NS |
-| L-11-12 | 14 | **4 *da'ah*** (kite), **5 *ayah* "after its kinds"** (falcon) | LAW, LIST | S3E07 | NS |
-| L-11-13 | 15 | **6 *orev* "every raven after its kinds"** | LAW, LIST | S3E07 | NS |
-| L-11-14 | 16 | **7 *bat ha-ya'anah*** (ostrich/owl), **8 *tachmas*** (night-hawk), **9 *shachaf*** (sea-gull), **10 *netz* "after its kinds"** (hawk) | LAW, LIST | S3E07 | NS |
-| L-11-15 | 17 | **11 *kos*** (little owl), **12 *shalach*** (cormorant), **13 *yanshuf*** (great owl) | LAW, LIST | S3E07 | NS |
-| L-11-16 | 18 | **14 *tinshemet*** (barn owl/horned owl), **15 *ka'at*** (pelican), **16 *racham*** (carrion vulture) | LAW, LIST | S3E07 | NS |
-| L-11-17 | 19 | **17 *chasidah*** (stork) **[T]** (kind only to its own), **18 *anafah* "after its kinds"** (heron), **19 *duchifat*** (hoopoe), **20 *atalef*** (bat) | LAW, LIST | S3E07 | NS |
-| L-11-18 | 20 | **Winged swarming things (*sheretz ha-of*)** **that go upon all fours**: a detestable thing | LAW | S3E07 | NS |
-| L-11-19 | 21 | "Yet these may you eat… **which have jointed legs (*kera'ayim*) above their feet, wherewith to leap upon the earth**" | LAW | S3E07 | NS |
-| L-11-20 | 22 | Permitted locusts: **the *arbeh* after its kinds, the *sal'am*, the *chargol*, the *chagav*** after their kinds **[U][T]** (Yemenite tradition of identification) | LAW, LIST | S3E07 | NS |
-| L-11-21 | 23 | "**All other winged swarming things which have four feet are a detestable thing to you**" | LAW | S3E07 | NS |
-| L-11-22 | 24–25 | **Carcass impurity**: "By these you shall become unclean: **whoever touches the carcass of them shall be unclean until the evening**; **whoever carries aught of the carcass shall wash his clothes** and be unclean until the evening" | LAW | S3E07 | NS |
-| L-11-23 | 26 | "**Every beast which parts the hoof but is not cloven-footed, nor chews the cud**: unclean; whoever touches them unclean" | LAW | S3E07 | NS |
-| L-11-24 | 27 | "**Whatever goes upon its paws (*kapav*)** among all beasts on all fours: unclean; whoever touches their carcass unclean until evening" | LAW | S3E07 | NS |
-| L-11-25 | 28 | "**He who carries their carcass shall wash his clothes**, unclean until evening" | LAW | S3E07 | NS |
-| L-11-26 | 29 | **The eight swarming things (*shemonah sheratzim*)** **[U]**: "**the weasel/mole (*choled*), the mouse (*achbar*), the great lizard (*tzav*) after its kinds**" | LAW, LIST | S3E07 | NS |
-| L-11-27 | 30 | "**the gecko (*anakah*), the land-crocodile (*ko'ach*), the lizard (*leta'ah*), the sand-lizard (*chomet*), the chameleon (*tinshemet*)**" | LAW, LIST | S3E07 | NS |
-| L-11-28 | 31 | "**These are unclean to you among all that swarm; whoever touches them when they are dead shall be unclean until the evening**" | LAW | S3E07 | NS |
-| L-11-29 | 32 | **Vessels**: whatever a dead *sheretz* falls upon is unclean: **any vessel of wood, raiment, skin, or sack (*sak*)**; **put into water (*mikveh*), unclean until evening, then clean** | LAW | S3E07 | NS |
-| L-11-30 | 33 | **Every earthen vessel (*kli cheres*)** into which any of them falls: **whatever is in it shall be unclean, and it you shall break** | LAW | S3E07 | NS |
-| L-11-31 | 34 | **Food**: "All food which may be eaten, **that on which water comes (*hechsher*)**, shall be unclean; **all drink** in every such vessel unclean" | LAW | S3E07 | NS |
-| L-11-32 | 35 | "Everything whereupon any part of their carcass falls is unclean; **oven (*tanur*) or range for pots (*kirayim*), it shall be broken in pieces**" | LAW | S3E07 | NS |
-| L-11-33 | 36 | "**Nevertheless a fountain (*ma'ayan*) or a cistern (*bor*), a gathering of water (*mikveh mayim*), shall be clean**; but he who touches their carcass shall be unclean" | LAW | S3E07 | NS |
-| L-11-34 | 37 | "**If any part of their carcass falls upon any sowing seed which is to be sown, it is clean**" | LAW | S3E07 | NS |
-| L-11-35 | 38 | "**But if water be put upon the seed**, and any part falls thereon, it is unclean to you" | LAW | S3E07 | NS |
-| L-11-36 | 39 | "**If any beast of which you may eat dies (of itself)**, he who touches its carcass shall be unclean until the evening" | LAW | S3E07 | NS |
-| L-11-37 | 40 | "**He who eats of its carcass shall wash his clothes**, unclean until evening; **he who carries** its carcass shall wash his clothes" | LAW | S3E07 | NS |
-| L-11-38 | 41 | "**Every swarming thing that swarms upon the earth is a detestable thing; it shall not be eaten**" | LAW | S3E07 | NS |
-| L-11-39 | 42 | "**Whatever goes upon the belly (*gachon*)** (the *vav* of *gachon* is the middle letter of the Torah **[T]**), whatever goes upon all fours, **whatever has many feet**… you shall not eat" | LAW | S3E07 | NS |
-| L-11-40 | 43 | "**You shall not make yourselves detestable (*al teshaktzu et nafshoteichem*)** with any swarming thing; neither make yourselves unclean with them, that you should be defiled thereby" | LAW | S3E07 | NS |
-| L-11-41 | 44 | "**For I am the LORD your God; sanctify yourselves and be holy, for I am holy**; neither shall you defile yourselves with any manner of swarming thing" | LAW | S3E07 | NS |
-| L-11-42 | 45 | "**For I am the LORD who brought you up out of Egypt, to be your God; you shall be holy, for I am holy**" **[T]** ("brought up": elevated) | LAW | S3E07 | NS |
-| L-11-43 | 46 | "**This is the law of the beast, of the fowl, of every living creature that moves in the waters, of every creature that swarms upon the earth**" | LAW | S3E07 | NS |
-| L-11-44 | 47 | "**To make a difference between the unclean and the clean, and between the living thing that may be eaten and the living thing that may not be eaten**" | LAW | S3E07 | NS |
+| L-11-01 | 1–2 | **The LORD speaks to Moses and Aaron**: "**These are the living things which you may eat among all the beasts on the earth**" **[T]** (Moses held up each animal and showed them) | LAW | S3E07 | C |
+| L-11-02 | 3 | **Land animals**: "**Whatever parts the hoof, and is wholly cloven-footed (*shosa'at shesa*), and chews the cud (*ma'alat gerah*)**, among the beasts, that may you eat" | LAW | S3E07 | C |
+| L-11-03 | 4 | "Nevertheless these you shall not eat… **the camel (*gamal*)**, because it chews the cud but parts not the hoof; it is unclean to you" | LAW | S3E07 | C |
+| L-11-04 | 5 | "**The rock-badger (*shafan*)** **[U]**, because it chews the cud but parts not the hoof" | LAW | S3E07 | C |
+| L-11-05 | 6 | "**The hare (*arnevet*)** **[U]**, because it chews the cud but parts not the hoof" | LAW | S3E07 | C |
+| L-11-06 | 7 | "**The swine (*chazir*)**, because it parts the hoof and is cloven-footed, but **chews not the cud**" | LAW | S3E07 | C |
+| L-11-07 | 8 | "**Of their flesh you shall not eat, and their carcasses you shall not touch (*lo tiga'u*)**; they are unclean to you" **[T]** (on festivals, for one going to the Temple) | LAW | S3E07 | C |
+| L-11-08 | 9 | **Water creatures**: "**Whatever has fins (*snapir*) and scales (*kaskeset*) in the waters, in the seas, and in the rivers**, them may you eat" | LAW | S3E07 | C |
+| L-11-09 | 10–11 | "All that have not fins and scales in the seas and rivers, of all that swarm… **they are a detestable thing (*shekketz*) to you**; you shall not eat of their flesh; their carcasses you shall have in detestation" | LAW | S3E07 | C |
+| L-11-10 | 12 | "**Whatever has no fins nor scales in the waters, that is a detestable thing to you**" | LAW | S3E07 | C |
+| L-11-11 | 13 | **Forbidden birds (24 kinds)** **[U]** throughout (traditional and scholarly identifications shown with the Hebrew): **1 *nesher*** (eagle/vulture), **2 *peres*** (bearded vulture/ossifrage), **3 *ozniyah*** (black vulture/osprey) | LAW, LIST | S3E07 | C |
+| L-11-12 | 14 | **4 *da'ah*** (kite), **5 *ayah* "after its kinds"** (falcon) | LAW, LIST | S3E07 | C |
+| L-11-13 | 15 | **6 *orev* "every raven after its kinds"** | LAW, LIST | S3E07 | C |
+| L-11-14 | 16 | **7 *bat ha-ya'anah*** (ostrich/owl), **8 *tachmas*** (night-hawk), **9 *shachaf*** (sea-gull), **10 *netz* "after its kinds"** (hawk) | LAW, LIST | S3E07 | C |
+| L-11-15 | 17 | **11 *kos*** (little owl), **12 *shalach*** (cormorant), **13 *yanshuf*** (great owl) | LAW, LIST | S3E07 | C |
+| L-11-16 | 18 | **14 *tinshemet*** (barn owl/horned owl), **15 *ka'at*** (pelican), **16 *racham*** (carrion vulture) | LAW, LIST | S3E07 | C |
+| L-11-17 | 19 | **17 *chasidah*** (stork) **[T]** (kind only to its own), **18 *anafah* "after its kinds"** (heron), **19 *duchifat*** (hoopoe), **20 *atalef*** (bat) | LAW, LIST | S3E07 | C |
+| L-11-18 | 20 | **Winged swarming things (*sheretz ha-of*)** **that go upon all fours**: a detestable thing | LAW | S3E07 | C |
+| L-11-19 | 21 | "Yet these may you eat… **which have jointed legs (*kera'ayim*) above their feet, wherewith to leap upon the earth**" | LAW | S3E07 | C |
+| L-11-20 | 22 | Permitted locusts: **the *arbeh* after its kinds, the *sal'am*, the *chargol*, the *chagav*** after their kinds **[U][T]** (Yemenite tradition of identification) | LAW, LIST | S3E07 | C |
+| L-11-21 | 23 | "**All other winged swarming things which have four feet are a detestable thing to you**" | LAW | S3E07 | C |
+| L-11-22 | 24–25 | **Carcass impurity**: "By these you shall become unclean: **whoever touches the carcass of them shall be unclean until the evening**; **whoever carries aught of the carcass shall wash his clothes** and be unclean until the evening" | LAW | S3E07 | C |
+| L-11-23 | 26 | "**Every beast which parts the hoof but is not cloven-footed, nor chews the cud**: unclean; whoever touches them unclean" | LAW | S3E07 | C |
+| L-11-24 | 27 | "**Whatever goes upon its paws (*kapav*)** among all beasts on all fours: unclean; whoever touches their carcass unclean until evening" | LAW | S3E07 | C |
+| L-11-25 | 28 | "**He who carries their carcass shall wash his clothes**, unclean until evening" | LAW | S3E07 | C |
+| L-11-26 | 29 | **The eight swarming things (*shemonah sheratzim*)** **[U]**: "**the weasel/mole (*choled*), the mouse (*achbar*), the great lizard (*tzav*) after its kinds**" | LAW, LIST | S3E07 | C |
+| L-11-27 | 30 | "**the gecko (*anakah*), the land-crocodile (*ko'ach*), the lizard (*leta'ah*), the sand-lizard (*chomet*), the chameleon (*tinshemet*)**" | LAW, LIST | S3E07 | C |
+| L-11-28 | 31 | "**These are unclean to you among all that swarm; whoever touches them when they are dead shall be unclean until the evening**" | LAW | S3E07 | C |
+| L-11-29 | 32 | **Vessels**: whatever a dead *sheretz* falls upon is unclean: **any vessel of wood, raiment, skin, or sack (*sak*)**; **put into water (*mikveh*), unclean until evening, then clean** | LAW | S3E07 | C |
+| L-11-30 | 33 | **Every earthen vessel (*kli cheres*)** into which any of them falls: **whatever is in it shall be unclean, and it you shall break** | LAW | S3E07 | C |
+| L-11-31 | 34 | **Food**: "All food which may be eaten, **that on which water comes (*hechsher*)**, shall be unclean; **all drink** in every such vessel unclean" | LAW | S3E07 | C |
+| L-11-32 | 35 | "Everything whereupon any part of their carcass falls is unclean; **oven (*tanur*) or range for pots (*kirayim*), it shall be broken in pieces**" | LAW | S3E07 | C |
+| L-11-33 | 36 | "**Nevertheless a fountain (*ma'ayan*) or a cistern (*bor*), a gathering of water (*mikveh mayim*), shall be clean**; but he who touches their carcass shall be unclean" | LAW | S3E07 | C |
+| L-11-34 | 37 | "**If any part of their carcass falls upon any sowing seed which is to be sown, it is clean**" | LAW | S3E07 | C |
+| L-11-35 | 38 | "**But if water be put upon the seed**, and any part falls thereon, it is unclean to you" | LAW | S3E07 | C |
+| L-11-36 | 39 | "**If any beast of which you may eat dies (of itself)**, he who touches its carcass shall be unclean until the evening" | LAW | S3E07 | C |
+| L-11-37 | 40 | "**He who eats of its carcass shall wash his clothes**, unclean until evening; **he who carries** its carcass shall wash his clothes" | LAW | S3E07 | C |
+| L-11-38 | 41 | "**Every swarming thing that swarms upon the earth is a detestable thing; it shall not be eaten**" | LAW | S3E07 | C |
+| L-11-39 | 42 | "**Whatever goes upon the belly (*gachon*)** (the *vav* of *gachon* is the middle letter of the Torah **[T]**), whatever goes upon all fours, **whatever has many feet**… you shall not eat" | LAW | S3E07 | C |
+| L-11-40 | 43 | "**You shall not make yourselves detestable (*al teshaktzu et nafshoteichem*)** with any swarming thing; neither make yourselves unclean with them, that you should be defiled thereby" | LAW | S3E07 | C |
+| L-11-41 | 44 | "**For I am the LORD your God; sanctify yourselves and be holy, for I am holy**; neither shall you defile yourselves with any manner of swarming thing" | LAW | S3E07 | C |
+| L-11-42 | 45 | "**For I am the LORD who brought you up out of Egypt, to be your God; you shall be holy, for I am holy**" **[T]** ("brought up": elevated) | LAW | S3E07 | C |
+| L-11-43 | 46 | "**This is the law of the beast, of the fowl, of every living creature that moves in the waters, of every creature that swarms upon the earth**" | LAW | S3E07 | C |
+| L-11-44 | 47 | "**To make a difference between the unclean and the clean, and between the living thing that may be eaten and the living thing that may not be eaten**" | LAW | S3E07 | C |
 
 ## PARASHAT TAZRIA (12:1–13:59)
 
