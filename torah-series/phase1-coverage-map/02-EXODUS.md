@@ -995,45 +995,45 @@
 ### Exodus 35 (1–35)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-35-01 | 1 | **Moses assembles (*Vayakhel*) all the congregation of Israel** **[T]** (the day after Yom Kippur): "These are the words which the LORD has commanded, that you should do them" | DIAL | S2E26 | NS |
-| E-35-02 | 2 | "**Six days shall work be done; the seventh day shall be holy to you, a Shabbat of solemn rest to the LORD**; whoever does any work therein shall be put to death" | LAW | S2E26 | NS |
-| E-35-03 | 3 | "**You shall kindle no fire throughout your habitations upon the Shabbat day**" | LAW | S2E26 | NS |
-| E-35-04 | 4–5a | "This is the thing the LORD commanded: **take from among you an offering to the LORD; whoever is of a willing heart (*nediv libo*)**, let him bring it" | DIAL | S2E26 | NS |
-| E-35-05 | 5b–9 | Materials restated: **gold, silver, bronze; blue, purple, scarlet, fine linen, goats' hair; rams' skins dyed red, tachash skins, acacia wood; oil for the light, spices for the anointing oil and sweet incense; onyx stones and stones to be set for the ephod and breastplate** | LIST, MEAS | S2E26 | NS |
-| E-35-06 | 10–11 | "**Let every wise-hearted man among you come and make all the LORD commanded**: **the Mishkan, its Tent, its covering, its clasps, its boards, its bars, its pillars, its sockets**" | DIAL, LIST | S2E26 | NS |
-| E-35-07 | 12 | "**The Ark and its poles, the ark-cover, the veil of the screen**" | LIST | S2E26 | NS |
-| E-35-08 | 13 | "**The Table, its poles, all its vessels, the showbread**" | LIST | S2E26 | NS |
-| E-35-09 | 14 | "**The Menorah for the light, its vessels, its lamps, the oil for the light**" | LIST | S2E26 | NS |
-| E-35-10 | 15 | "**The Altar of Incense, its poles, the anointing oil, the sweet incense, the screen for the door at the door of the Mishkan**" | LIST | S2E26 | NS |
-| E-35-11 | 16 | "**The Altar of Burnt Offering with its grating of bronze, its poles, all its vessels; the Laver and its base**" | LIST | S2E26 | NS |
-| E-35-12 | 17 | "**The hangings of the court, its pillars, their sockets, the screen for the gate of the court**" | LIST | S2E26 | NS |
-| E-35-13 | 18 | "**The pegs of the Mishkan, the pegs of the court, and their cords (*meitreihem*)**" | LIST | S2E26 | NS |
-| E-35-14 | 19 | "**The plaited garments for ministering in the holy place, the holy garments for Aaron the priest, and the garments of his sons**" | LIST | S2E26 | NS |
-| E-35-15 | 20 | **All the congregation departs from the presence of Moses** | NARR | S2E26 | NS |
-| E-35-16 | 21 | **They come, every one whose heart stirred him up (*nesa'o libo*), every one whom his spirit made willing**, and bring the LORD's offering for the work of the Tent, for all its service, and for the holy garments | NARR | S2E26 | NS |
-| E-35-17 | 22 | **They come, both men and women (*al ha-nashim*)** **[T]** (the women first), as many as were willing-hearted: **brooches (*chach*), earrings (*nezem*), signet-rings (*taba'at*), girdles/necklaces (*kumaz*)** **[U]**, all jewels of gold; **every man who offered a wave offering of gold** | NARR, LIST | S2E26 | NS |
-| E-35-18 | 23 | **Every man with whom was found blue, purple, scarlet, fine linen, goats' hair, rams' skins dyed red, tachash skins**, brought them | NARR | S2E26 | NS |
-| E-35-19 | 24 | **Every one who offered an offering of silver and bronze**; **every man with whom was found acacia wood** for any work | NARR | S2E26 | NS |
-| E-35-20 | 25 | **All the women that were wise-hearted did spin with their hands**, brought what they had spun: **the blue, purple, scarlet, and fine linen** | NARR | S2E26 | NS |
-| E-35-21 | 26 | **All the women whose heart stirred them up in wisdom spun the goats' hair** **[T]** (spun directly on the goats) | NARR | S2E26 | NS |
-| E-35-22 | 27 | **The rulers (*nesi'im*) brought the onyx stones and the stones to be set**, for the ephod and the breastplate **[T]** (they waited and were left only with this; their title is spelled defectively as a rebuke) | NARR | S2E26 | NS |
-| E-35-23 | 28 | **The spice and the oil**: for the light, for the anointing oil, for the sweet incense | NARR | S2E26 | NS |
-| E-35-24 | 29 | **The children of Israel brought a freewill offering (*nedavah*)**, every man and woman whose heart made them willing | NARR | S2E26 | NS |
-| E-35-25 | 30–31 | Moses: "**See, the LORD has called by name Bezalel son of Uri son of Hur, of the tribe of Judah**; He has filled him with the spirit of God, in wisdom, understanding, knowledge, all manner of workmanship" | DIAL | S2E26 | NS |
-| E-35-26 | 32–33 | "**To devise skillful works, to work in gold, silver, bronze; in cutting stones for setting, carving wood**, to work all manner of skillful workmanship" | DIAL | S2E26 | NS |
-| E-35-27 | 34 | "**He has put in his heart that he may teach (*u-lehorot*)**, both he and **Oholiab son of Ahisamach, of the tribe of Dan**" | DIAL | S2E26 | NS |
-| E-35-28 | 35 | "**He has filled them with wisdom of heart**, to work all manner of workmanship: **the craftsman (*charash*), the skilled designer (*choshev*), the embroiderer (*rokem*)** in blue, purple, scarlet, fine linen, and **the weaver (*oreg*)**" | DIAL, LIST | S2E26 | NS |
+| E-35-01 | 1 | **Moses assembles (*Vayakhel*) all the congregation of Israel** **[T]** (the day after Yom Kippur): "These are the words which the LORD has commanded, that you should do them" | DIAL | S2E26 | C |
+| E-35-02 | 2 | "**Six days shall work be done; the seventh day shall be holy to you, a Shabbat of solemn rest to the LORD**; whoever does any work therein shall be put to death" | LAW | S2E26 | C |
+| E-35-03 | 3 | "**You shall kindle no fire throughout your habitations upon the Shabbat day**" | LAW | S2E26 | C |
+| E-35-04 | 4–5a | "This is the thing the LORD commanded: **take from among you an offering to the LORD; whoever is of a willing heart (*nediv libo*)**, let him bring it" | DIAL | S2E26 | C |
+| E-35-05 | 5b–9 | Materials restated: **gold, silver, bronze; blue, purple, scarlet, fine linen, goats' hair; rams' skins dyed red, tachash skins, acacia wood; oil for the light, spices for the anointing oil and sweet incense; onyx stones and stones to be set for the ephod and breastplate** | LIST, MEAS | S2E26 | C |
+| E-35-06 | 10–11 | "**Let every wise-hearted man among you come and make all the LORD commanded**: **the Mishkan, its Tent, its covering, its clasps, its boards, its bars, its pillars, its sockets**" | DIAL, LIST | S2E26 | C |
+| E-35-07 | 12 | "**The Ark and its poles, the ark-cover, the veil of the screen**" | LIST | S2E26 | C |
+| E-35-08 | 13 | "**The Table, its poles, all its vessels, the showbread**" | LIST | S2E26 | C |
+| E-35-09 | 14 | "**The Menorah for the light, its vessels, its lamps, the oil for the light**" | LIST | S2E26 | C |
+| E-35-10 | 15 | "**The Altar of Incense, its poles, the anointing oil, the sweet incense, the screen for the door at the door of the Mishkan**" | LIST | S2E26 | C |
+| E-35-11 | 16 | "**The Altar of Burnt Offering with its grating of bronze, its poles, all its vessels; the Laver and its base**" | LIST | S2E26 | C |
+| E-35-12 | 17 | "**The hangings of the court, its pillars, their sockets, the screen for the gate of the court**" | LIST | S2E26 | C |
+| E-35-13 | 18 | "**The pegs of the Mishkan, the pegs of the court, and their cords (*meitreihem*)**" | LIST | S2E26 | C |
+| E-35-14 | 19 | "**The plaited garments for ministering in the holy place, the holy garments for Aaron the priest, and the garments of his sons**" | LIST | S2E26 | C |
+| E-35-15 | 20 | **All the congregation departs from the presence of Moses** | NARR | S2E26 | C |
+| E-35-16 | 21 | **They come, every one whose heart stirred him up (*nesa'o libo*), every one whom his spirit made willing**, and bring the LORD's offering for the work of the Tent, for all its service, and for the holy garments | NARR | S2E26 | C |
+| E-35-17 | 22 | **They come, both men and women (*al ha-nashim*)** **[T]** (the women first), as many as were willing-hearted: **brooches (*chach*), earrings (*nezem*), signet-rings (*taba'at*), girdles/necklaces (*kumaz*)** **[U]**, all jewels of gold; **every man who offered a wave offering of gold** | NARR, LIST | S2E26 | C |
+| E-35-18 | 23 | **Every man with whom was found blue, purple, scarlet, fine linen, goats' hair, rams' skins dyed red, tachash skins**, brought them | NARR | S2E26 | C |
+| E-35-19 | 24 | **Every one who offered an offering of silver and bronze**; **every man with whom was found acacia wood** for any work | NARR | S2E26 | C |
+| E-35-20 | 25 | **All the women that were wise-hearted did spin with their hands**, brought what they had spun: **the blue, purple, scarlet, and fine linen** | NARR | S2E26 | C |
+| E-35-21 | 26 | **All the women whose heart stirred them up in wisdom spun the goats' hair** **[T]** (spun directly on the goats) | NARR | S2E26 | C |
+| E-35-22 | 27 | **The rulers (*nesi'im*) brought the onyx stones and the stones to be set**, for the ephod and the breastplate **[T]** (they waited and were left only with this; their title is spelled defectively as a rebuke) | NARR | S2E26 | C |
+| E-35-23 | 28 | **The spice and the oil**: for the light, for the anointing oil, for the sweet incense | NARR | S2E26 | C |
+| E-35-24 | 29 | **The children of Israel brought a freewill offering (*nedavah*)**, every man and woman whose heart made them willing | NARR | S2E26 | C |
+| E-35-25 | 30–31 | Moses: "**See, the LORD has called by name Bezalel son of Uri son of Hur, of the tribe of Judah**; He has filled him with the spirit of God, in wisdom, understanding, knowledge, all manner of workmanship" | DIAL | S2E26 | C |
+| E-35-26 | 32–33 | "**To devise skillful works, to work in gold, silver, bronze; in cutting stones for setting, carving wood**, to work all manner of skillful workmanship" | DIAL | S2E26 | C |
+| E-35-27 | 34 | "**He has put in his heart that he may teach (*u-lehorot*)**, both he and **Oholiab son of Ahisamach, of the tribe of Dan**" | DIAL | S2E26 | C |
+| E-35-28 | 35 | "**He has filled them with wisdom of heart**, to work all manner of workmanship: **the craftsman (*charash*), the skilled designer (*choshev*), the embroiderer (*rokem*)** in blue, purple, scarlet, fine linen, and **the weaver (*oreg*)**" | DIAL, LIST | S2E26 | C |
 
 ### Exodus 36 (1–38)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-36-01 | 1 | **Bezalel and Oholiab and every wise-hearted man**, in whom the LORD has put wisdom and understanding to know how to work, shall work according to all the LORD commanded | NARR | S2E26 | NS |
-| E-36-02 | 2 | Moses calls **Bezalel and Oholiab and every wise-hearted man**, **every one whose heart stirred him up to come to the work** to do it | NARR | S2E26 | NS |
-| E-36-03 | 3a | **They receive of Moses all the offering** which Israel had brought | NARR | S2E26 | NS |
-| E-36-04 | 3b | **They bring yet more freewill offerings to him every morning (*ba-boker ba-boker*)** | NARR | S2E26 | NS |
-| E-36-05 | 4–5 | All the wise men come, each from his work: "**The people bring much more than enough (*marbim ha-am le-havi*)** for the service of the work which the LORD commanded" | DIAL | S2E26 | NS |
-| E-36-06 | 6 | Moses gives commandment; they **proclaim throughout the camp**: "**Let neither man nor woman make any more work for the offering of the sanctuary**"; **the people were restrained (*vayikale*) from bringing** | DIAL | S2E26 | NS |
-| E-36-07 | 7 | "**The stuff they had was sufficient for all the work to make it, and too much (*ve-hoter*)**" | NARR | S2E26 | NS |
+| E-36-01 | 1 | **Bezalel and Oholiab and every wise-hearted man**, in whom the LORD has put wisdom and understanding to know how to work, shall work according to all the LORD commanded | NARR | S2E26 | C |
+| E-36-02 | 2 | Moses calls **Bezalel and Oholiab and every wise-hearted man**, **every one whose heart stirred him up to come to the work** to do it | NARR | S2E26 | C |
+| E-36-03 | 3a | **They receive of Moses all the offering** which Israel had brought | NARR | S2E26 | C |
+| E-36-04 | 3b | **They bring yet more freewill offerings to him every morning (*ba-boker ba-boker*)** | NARR | S2E26 | C |
+| E-36-05 | 4–5 | All the wise men come, each from his work: "**The people bring much more than enough (*marbim ha-am le-havi*)** for the service of the work which the LORD commanded" | DIAL | S2E26 | C |
+| E-36-06 | 6 | Moses gives commandment; they **proclaim throughout the camp**: "**Let neither man nor woman make any more work for the offering of the sanctuary**"; **the people were restrained (*vayikale*) from bringing** | DIAL | S2E26 | C |
+| E-36-07 | 7 | "**The stuff they had was sufficient for all the work to make it, and too much (*ve-hoter*)**" | NARR | S2E26 | C |
 | E-36-08 | 8–9 | Construction: **the ten linen curtains** with cherubim; each **28 by 4 cubits** | MEAS | S2E27 | NS |
 | E-36-09 | 10–12 | **Five coupled, five coupled; fifty blue loops** on each edge, opposite one another | MEAS | S2E27 | NS |
 | E-36-10 | 13 | **Fifty clasps of gold**; the Mishkan one | MEAS | S2E27 | NS |
