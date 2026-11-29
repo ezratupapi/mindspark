@@ -50,27 +50,27 @@
 ### Numbers 2 (1–34): Arrangement of the Camp
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-02-01 | 1–2 | **To Moses and Aaron**: "**The children of Israel shall pitch by their fathers' houses, every man with his own standard (*degel*), according to the ensigns (*otot*)** **[T]** (each tribe's flag in the color of its breastplate stone; arrangement as at Jacob's bier); **a good way off (*mi-neged*) round about the Tent of Meeting**" | LAW, MEAS | S4E02 | NS |
-| N-02-02 | 3–4 | **EAST, toward the sunrising: the standard of the camp of Judah** **[T]** (lion emblem); prince **Nahshon son of Amminadab**; host **74,600** | CENS, MEAS | S4E02 | NS |
-| N-02-03 | 5–6 | Next: **Issachar**; prince **Nethanel son of Zuar**; **54,400** | CENS | S4E02 | NS |
-| N-02-04 | 7–8 | **Zebulun**; prince **Eliab son of Helon**; **57,400** | CENS | S4E02 | NS |
-| N-02-05 | 9 | **Camp of Judah total: 186,400; they shall set forth first** | CENS | S4E02 | NS |
-| N-02-06 | 10–11 | **SOUTH: the standard of the camp of Reuben** **[T]** (man / mandrakes emblem); prince **Elizur son of Shedeur**; **46,500** | CENS | S4E02 | NS |
-| N-02-07 | 12–13 | **Simeon**; prince **Shelumiel son of Zurishaddai**; **59,300** | CENS | S4E02 | NS |
-| N-02-08 | 14–15 | **Gad**; prince **Eliasaph son of Reuel** (= Deuel, 1:14 **[U]**: *dalet/resh*); **45,650** | CENS | S4E02 | NS |
-| N-02-09 | 16 | **Camp of Reuben total: 151,450; they shall set forth second** | CENS | S4E02 | NS |
-| N-02-10 | 17 | "**Then the Tent of Meeting shall set forward, with the camp of the Levites in the midst of the camps; as they encamp, so shall they set forward, every man in his place, by their standards**" | LAW | S4E02 | NS |
-| N-02-11 | 18–19 | **WEST: the standard of the camp of Ephraim** **[T]** (ox emblem); prince **Elishama son of Ammihud**; **40,500** | CENS | S4E02 | NS |
-| N-02-12 | 20–21 | **Manasseh**; prince **Gamaliel son of Pedahzur**; **32,200** | CENS | S4E02 | NS |
-| N-02-13 | 22–23 | **Benjamin**; prince **Abidan son of Gideoni**; **35,400** | CENS | S4E02 | NS |
-| N-02-14 | 24 | **Camp of Ephraim total: 108,100; they shall set forth third** | CENS | S4E02 | NS |
-| N-02-15 | 25–26 | **NORTH: the standard of the camp of Dan** **[T]** (eagle/serpent emblem); prince **Ahiezer son of Ammishaddai**; **62,700** | CENS | S4E02 | NS |
-| N-02-16 | 27–28 | **Asher**; prince **Pagiel son of Ochran**; **41,500** | CENS | S4E02 | NS |
-| N-02-17 | 29–30 | **Naphtali**; prince **Ahira son of Enan**; **53,400** | CENS | S4E02 | NS |
-| N-02-18 | 31 | **Camp of Dan total: 157,600; they shall set forth last (*la-acharonah*) by their standards** | CENS | S4E02 | NS |
-| N-02-19 | 32 | **Total of all the camps: 603,550** | CENS | S4E02 | NS |
-| N-02-20 | 33 | **The Levites were not numbered among the children of Israel, as the LORD commanded** | NARR | S4E02 | NS |
-| N-02-21 | 34 | "**Thus did the children of Israel; so they pitched by their standards, and so they set forward, every one by his families, according to his fathers' house**" | NARR | S4E02 | NS |
+| N-02-01 | 1–2 | **To Moses and Aaron**: "**The children of Israel shall pitch by their fathers' houses, every man with his own standard (*degel*), according to the ensigns (*otot*)** **[T]** (each tribe's flag in the color of its breastplate stone; arrangement as at Jacob's bier); **a good way off (*mi-neged*) round about the Tent of Meeting**" | LAW, MEAS | S4E02 | C |
+| N-02-02 | 3–4 | **EAST, toward the sunrising: the standard of the camp of Judah** **[T]** (lion emblem); prince **Nahshon son of Amminadab**; host **74,600** | CENS, MEAS | S4E02 | C |
+| N-02-03 | 5–6 | Next: **Issachar**; prince **Nethanel son of Zuar**; **54,400** | CENS | S4E02 | C |
+| N-02-04 | 7–8 | **Zebulun**; prince **Eliab son of Helon**; **57,400** | CENS | S4E02 | C |
+| N-02-05 | 9 | **Camp of Judah total: 186,400; they shall set forth first** | CENS | S4E02 | C |
+| N-02-06 | 10–11 | **SOUTH: the standard of the camp of Reuben** **[T]** (man / mandrakes emblem); prince **Elizur son of Shedeur**; **46,500** | CENS | S4E02 | C |
+| N-02-07 | 12–13 | **Simeon**; prince **Shelumiel son of Zurishaddai**; **59,300** | CENS | S4E02 | C |
+| N-02-08 | 14–15 | **Gad**; prince **Eliasaph son of Reuel** (= Deuel, 1:14 **[U]**: *dalet/resh*); **45,650** | CENS | S4E02 | C |
+| N-02-09 | 16 | **Camp of Reuben total: 151,450; they shall set forth second** | CENS | S4E02 | C |
+| N-02-10 | 17 | "**Then the Tent of Meeting shall set forward, with the camp of the Levites in the midst of the camps; as they encamp, so shall they set forward, every man in his place, by their standards**" | LAW | S4E02 | C |
+| N-02-11 | 18–19 | **WEST: the standard of the camp of Ephraim** **[T]** (ox emblem); prince **Elishama son of Ammihud**; **40,500** | CENS | S4E02 | C |
+| N-02-12 | 20–21 | **Manasseh**; prince **Gamaliel son of Pedahzur**; **32,200** | CENS | S4E02 | C |
+| N-02-13 | 22–23 | **Benjamin**; prince **Abidan son of Gideoni**; **35,400** | CENS | S4E02 | C |
+| N-02-14 | 24 | **Camp of Ephraim total: 108,100; they shall set forth third** | CENS | S4E02 | C |
+| N-02-15 | 25–26 | **NORTH: the standard of the camp of Dan** **[T]** (eagle/serpent emblem); prince **Ahiezer son of Ammishaddai**; **62,700** | CENS | S4E02 | C |
+| N-02-16 | 27–28 | **Asher**; prince **Pagiel son of Ochran**; **41,500** | CENS | S4E02 | C |
+| N-02-17 | 29–30 | **Naphtali**; prince **Ahira son of Enan**; **53,400** | CENS | S4E02 | C |
+| N-02-18 | 31 | **Camp of Dan total: 157,600; they shall set forth last (*la-acharonah*) by their standards** | CENS | S4E02 | C |
+| N-02-19 | 32 | **Total of all the camps: 603,550** | CENS | S4E02 | C |
+| N-02-20 | 33 | **The Levites were not numbered among the children of Israel, as the LORD commanded** | NARR | S4E02 | C |
+| N-02-21 | 34 | "**Thus did the children of Israel; so they pitched by their standards, and so they set forward, every one by his families, according to his fathers' house**" | NARR | S4E02 | C |
 
 ### Numbers 3 (1–51): the Levites
 | ID | Vv. | Content | Tags | Ep | St |
