@@ -377,33 +377,33 @@
 ### Exodus 16 (1–36): Manna and Quail
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-16-01 | 1 | They journey from Elim; all the congregation comes to the **wilderness of Sin**, between Elim and Sinai, on the **15th day of the 2nd month** after leaving Egypt | ITIN | S2E12 | NS |
-| E-16-02 | 2–3 | The whole congregation **murmurs** against Moses and Aaron: "Would that we had died by the hand of the LORD in Egypt, **when we sat by the flesh-pots (*sir ha-basar*), when we ate bread to the full**; you brought us into this wilderness to kill this whole assembly with hunger" | DIAL | S2E12 | NS |
-| E-16-03 | 4–5 | "**I will rain bread from heaven** for you; the people shall go out and gather **a day's portion every day**, that I may **prove them** whether they walk in My Torah; on the **sixth day** they shall prepare what they bring in, and **it shall be twice as much**" | DIAL, LAW | S2E12 | NS |
-| E-16-04 | 6–7 | Moses and Aaron: "**At evening** you shall know the LORD brought you out of Egypt; **in the morning** you shall see the glory of the LORD… what are we that you murmur against us?" | DIAL | S2E12 | NS |
-| E-16-05 | 8 | Moses: "When the LORD gives you **flesh in the evening** and **bread in the morning to the full**… **what are we? Your murmurings are not against us, but against the LORD**" | DIAL | S2E12 | NS |
-| E-16-06 | 9–10 | Moses to Aaron: "Say to all the congregation: 'Come near before the LORD'"; as Aaron speaks, they look toward the wilderness; **the glory of the LORD appears in the cloud** | NARR, DIAL | S2E12 | NS |
-| E-16-07 | 11–12 | "I have heard the murmurings; speak to them: '**At dusk you shall eat flesh, in the morning be filled with bread**; you shall know I am the LORD your God'" | DIAL | S2E12 | NS |
-| E-16-08 | 13 | At evening **quails (*slav*)** come up and cover the camp; in the morning **a layer of dew** round about the camp | NARR | S2E12 | NS |
-| E-16-09 | 14 | When the dew is gone up, on the face of the wilderness **a fine, flake-like thing (*dak mechuspas*)**, fine as **hoar-frost** on the ground | NARR | S2E12 | NS |
-| E-16-10 | 15 | Israel sees it: "**What is it? (*Man hu*)**", for they knew not what it was; Moses: "It is the bread the LORD has given you to eat" | DIAL | S2E12 | NS |
-| E-16-11 | 16 | "Gather of it every man according to his eating, **an omer a head (*omer la-gulgolet*)**, according to the number of your souls; take every man for those in his tent" | LAW, MEAS | S2E12 | NS |
-| E-16-12 | 17–18 | They gather, some more, some less; when measured by the omer, **he who gathered much had nothing over, he who gathered little had no lack**; each gathered according to his eating | NARR | S2E12 | NS |
-| E-16-13 | 19–20 | Moses: "**Let no man leave of it till the morning**"; some leave of it; **it breeds worms and stinks**; Moses is wroth with them **[T]** (Dathan and Abiram) | DIAL, NARR | S2E12 | NS |
-| E-16-14 | 21 | They gather it **morning by morning**; when the **sun grows hot, it melts** | NARR | S2E12 | NS |
-| E-16-15 | 22 | On the sixth day they gather **twice as much bread, two omers for one**; the rulers of the congregation come and tell Moses | NARR | S2E12 | NS |
-| E-16-16 | 23 | "This is what the LORD has spoken: **Tomorrow is a solemn rest (*shabbaton*), a holy Shabbat to the LORD**; **bake what you will bake, boil what you will boil**; what remains over lay up to be kept until the morning" | DIAL, LAW | S2E12 | NS |
-| E-16-17 | 24 | They lay it up till the morning as Moses bade; **it did not stink, nor was there any worm** | NARR | S2E12 | NS |
-| E-16-18 | 25–26 | Moses: "**Eat that today**, for today is a Shabbat to the LORD; today you shall not find it in the field; **six days you shall gather it; on the seventh day, the Shabbat, there shall be none**" | DIAL, LAW | S2E12 | NS |
-| E-16-19 | 27 | On the seventh day **some of the people go out to gather, and find none** | NARR | S2E12 | NS |
-| E-16-20 | 28–29 | "**How long do you refuse to keep My commandments and My laws?** See, the LORD has given you the Shabbat; therefore He gives you on the sixth day **bread for two days**; **abide every man in his place; let no man go out of his place on the seventh day**" (*techum Shabbat* **[T]**) | DIAL, LAW | S2E12 | NS |
-| E-16-21 | 30 | So the people **rested on the seventh day** | NARR | S2E12 | NS |
-| E-16-22 | 31 | The house of Israel calls it **manna (*man*)**: like **coriander seed, white**; its taste like **wafers made with honey (*tzapichit bi-dvash*)** | NARR | S2E12 | NS |
-| E-16-23 | 32 | Moses: "This is the thing the LORD commanded: **let an omerful of it be kept throughout your generations**, that they may see the bread I fed you with in the wilderness" | DIAL, LAW | S2E12 | NS |
-| E-16-24 | 33 | Moses to Aaron: "Take **a jar (*tzintzenet*)**, put an omerful of manna therein, **lay it up before the LORD**, to be kept throughout your generations" | DIAL | S2E12 | NS |
-| E-16-25 | 34 | As the LORD commanded, Aaron lays it up **before the Testimony** to be kept (anticipating the Ark) | NARR | S2E12 | NS |
-| E-16-26 | 35 | Israel ate the manna **forty years**, until they came to a **land inhabited**; ate the manna until they came to the **borders of the land of Canaan** | NARR | S2E12 | NS |
-| E-16-27 | 36 | "Now an **omer is the tenth part of an ephah**" | MEAS | S2E12 | NS |
+| E-16-01 | 1 | They journey from Elim; all the congregation comes to the **wilderness of Sin**, between Elim and Sinai, on the **15th day of the 2nd month** after leaving Egypt | ITIN | S2E12 | C |
+| E-16-02 | 2–3 | The whole congregation **murmurs** against Moses and Aaron: "Would that we had died by the hand of the LORD in Egypt, **when we sat by the flesh-pots (*sir ha-basar*), when we ate bread to the full**; you brought us into this wilderness to kill this whole assembly with hunger" | DIAL | S2E12 | C |
+| E-16-03 | 4–5 | "**I will rain bread from heaven** for you; the people shall go out and gather **a day's portion every day**, that I may **prove them** whether they walk in My Torah; on the **sixth day** they shall prepare what they bring in, and **it shall be twice as much**" | DIAL, LAW | S2E12 | C |
+| E-16-04 | 6–7 | Moses and Aaron: "**At evening** you shall know the LORD brought you out of Egypt; **in the morning** you shall see the glory of the LORD… what are we that you murmur against us?" | DIAL | S2E12 | C |
+| E-16-05 | 8 | Moses: "When the LORD gives you **flesh in the evening** and **bread in the morning to the full**… **what are we? Your murmurings are not against us, but against the LORD**" | DIAL | S2E12 | C |
+| E-16-06 | 9–10 | Moses to Aaron: "Say to all the congregation: 'Come near before the LORD'"; as Aaron speaks, they look toward the wilderness; **the glory of the LORD appears in the cloud** | NARR, DIAL | S2E12 | C |
+| E-16-07 | 11–12 | "I have heard the murmurings; speak to them: '**At dusk you shall eat flesh, in the morning be filled with bread**; you shall know I am the LORD your God'" | DIAL | S2E12 | C |
+| E-16-08 | 13 | At evening **quails (*slav*)** come up and cover the camp; in the morning **a layer of dew** round about the camp | NARR | S2E12 | C |
+| E-16-09 | 14 | When the dew is gone up, on the face of the wilderness **a fine, flake-like thing (*dak mechuspas*)**, fine as **hoar-frost** on the ground | NARR | S2E12 | C |
+| E-16-10 | 15 | Israel sees it: "**What is it? (*Man hu*)**", for they knew not what it was; Moses: "It is the bread the LORD has given you to eat" | DIAL | S2E12 | C |
+| E-16-11 | 16 | "Gather of it every man according to his eating, **an omer a head (*omer la-gulgolet*)**, according to the number of your souls; take every man for those in his tent" | LAW, MEAS | S2E12 | C |
+| E-16-12 | 17–18 | They gather, some more, some less; when measured by the omer, **he who gathered much had nothing over, he who gathered little had no lack**; each gathered according to his eating | NARR | S2E12 | C |
+| E-16-13 | 19–20 | Moses: "**Let no man leave of it till the morning**"; some leave of it; **it breeds worms and stinks**; Moses is wroth with them **[T]** (Dathan and Abiram) | DIAL, NARR | S2E12 | C |
+| E-16-14 | 21 | They gather it **morning by morning**; when the **sun grows hot, it melts** | NARR | S2E12 | C |
+| E-16-15 | 22 | On the sixth day they gather **twice as much bread, two omers for one**; the rulers of the congregation come and tell Moses | NARR | S2E12 | C |
+| E-16-16 | 23 | "This is what the LORD has spoken: **Tomorrow is a solemn rest (*shabbaton*), a holy Shabbat to the LORD**; **bake what you will bake, boil what you will boil**; what remains over lay up to be kept until the morning" | DIAL, LAW | S2E12 | C |
+| E-16-17 | 24 | They lay it up till the morning as Moses bade; **it did not stink, nor was there any worm** | NARR | S2E12 | C |
+| E-16-18 | 25–26 | Moses: "**Eat that today**, for today is a Shabbat to the LORD; today you shall not find it in the field; **six days you shall gather it; on the seventh day, the Shabbat, there shall be none**" | DIAL, LAW | S2E12 | C |
+| E-16-19 | 27 | On the seventh day **some of the people go out to gather, and find none** | NARR | S2E12 | C |
+| E-16-20 | 28–29 | "**How long do you refuse to keep My commandments and My laws?** See, the LORD has given you the Shabbat; therefore He gives you on the sixth day **bread for two days**; **abide every man in his place; let no man go out of his place on the seventh day**" (*techum Shabbat* **[T]**) | DIAL, LAW | S2E12 | C |
+| E-16-21 | 30 | So the people **rested on the seventh day** | NARR | S2E12 | C |
+| E-16-22 | 31 | The house of Israel calls it **manna (*man*)**: like **coriander seed, white**; its taste like **wafers made with honey (*tzapichit bi-dvash*)** | NARR | S2E12 | C |
+| E-16-23 | 32 | Moses: "This is the thing the LORD commanded: **let an omerful of it be kept throughout your generations**, that they may see the bread I fed you with in the wilderness" | DIAL, LAW | S2E12 | C |
+| E-16-24 | 33 | Moses to Aaron: "Take **a jar (*tzintzenet*)**, put an omerful of manna therein, **lay it up before the LORD**, to be kept throughout your generations" | DIAL | S2E12 | C |
+| E-16-25 | 34 | As the LORD commanded, Aaron lays it up **before the Testimony** to be kept (anticipating the Ark) | NARR | S2E12 | C |
+| E-16-26 | 35 | Israel ate the manna **forty years**, until they came to a **land inhabited**; ate the manna until they came to the **borders of the land of Canaan** | NARR | S2E12 | C |
+| E-16-27 | 36 | "Now an **omer is the tenth part of an ephah**" | MEAS | S2E12 | C |
 
 ### Exodus 17 (1–16)
 | ID | Vv. | Content | Tags | Ep | St |
