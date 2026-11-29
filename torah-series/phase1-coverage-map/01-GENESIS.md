@@ -941,26 +941,26 @@
 ### Genesis 49 (1–33): Jacob's Blessings of the Twelve Tribes
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-49-01 | 1–2 | Jacob calls his sons: "Gather, that I may tell you what shall befall you in the **end of days** **[T]** (he wished to reveal the end, and the Shekhinah departed); assemble and hear, sons of Jacob; listen to Israel your father" | DIAL, PROPH | S1E37 | NS |
-| G-49-02 | 3–4 | **Reuben**: "my firstborn, my might, first of my strength, excellency of dignity and power; **unstable as water**, you shall not excel; because you went up to your father's bed, then defiled it, he went up to my couch" | POEM, PROPH | S1E37 | NS |
-| G-49-03 | 5–7 | **Simeon and Levi**: "brothers; **weapons of violence** their swords (*mecheroteihem* **[U]**); into their council let my soul not come… in their anger they slew men, in self-will hamstrung oxen; **cursed be their anger**, for it was fierce, their wrath, for it was cruel; I will **divide them in Jacob and scatter them in Israel**" | POEM, CURSE | S1E37 | NS |
-| G-49-04 | 8 | **Judah**: "your brothers shall **praise** you; your hand on the neck of your enemies; your father's sons shall bow to you" | POEM, BLESS | S1E37 | NS |
-| G-49-05 | 9 | "**A lion's whelp is Judah**; from the prey, my son, you have gone up; he stoops, couches as a lion, as a lioness; who shall rouse him?" | POEM | S1E37 | NS |
-| G-49-06 | 10 | "**The scepter shall not depart from Judah**, nor the ruler's staff from between his feet, **until Shiloh comes** **[U][T]** (traditionally the Messiah); to him the obedience of peoples" | POEM, PROPH | S1E37 | NS |
-| G-49-07 | 11–12 | "Binding his foal to the vine, his donkey's colt to the choice vine; he washes his garments in wine, his robe in the blood of grapes; eyes red with wine, teeth white with milk" | POEM | S1E37 | NS |
-| G-49-08 | 13 | **Zebulun** "shall dwell at the **shore of the seas**; a haven for ships; his flank upon **Sidon**" **[T]** (supports Issachar's Torah study) | POEM | S1E37 | NS |
-| G-49-09 | 14–15 | **Issachar** "a **strong-boned donkey**, couching between the sheepfolds; saw rest was good, the land pleasant; bowed his shoulder to bear, became a servant under tribute" | POEM | S1E37 | NS |
-| G-49-10 | 16–17 | **Dan** "shall **judge** his people, as one of the tribes of Israel; a **serpent by the way**, a viper by the path, biting the horse's heels so its rider falls backward" **[T]** (Samson) | POEM | S1E37 | NS |
-| G-49-11 | 18 | "**For Your salvation I wait, O LORD** (*Lishuatcha kiviti Adonai*)" | POEM | S1E37 | NS |
-| G-49-12 | 19 | **Gad**: "a **troop** shall troop upon him, but he shall troop upon their heel" | POEM | S1E37 | NS |
-| G-49-13 | 20 | **Asher**: "his bread shall be **rich (fat)**; he shall yield **royal dainties**" | POEM | S1E37 | NS |
-| G-49-14 | 21 | **Naphtali**: "a **hind let loose**; he gives **goodly words**" | POEM | S1E37 | NS |
-| G-49-15 | 22–24 | **Joseph**: "a **fruitful vine (*ben porat*)**, a fruitful bough by a spring; branches run over the wall; **archers** harassed him, shot at him, hated him; but his bow abode in strength, the arms of his hands made supple by the hands of the **Mighty One of Jacob**, from there the **Shepherd, the Stone of Israel**" | POEM | S1E37 | NS |
-| G-49-16 | 25–26 | "By the God of your father who helps you, by **Shaddai** who blesses you: blessings of heaven above, blessings of the deep below, **blessings of the breasts and of the womb**; your father's blessings surpass those of my progenitors to the utmost bound of the everlasting hills; on the head of Joseph, on the crown of the **prince (*nezir*) among his brothers**" | POEM, BLESS | S1E37 | NS |
-| G-49-17 | 27 | **Benjamin** "a **ravenous wolf**; in the morning he devours the prey, at evening divides the spoil" | POEM | S1E37 | NS |
-| G-49-18 | 28 | "All these are the **twelve tribes of Israel**"; what their father spoke, blessing each according to his blessing | NARR | S1E37 | NS |
-| G-49-19 | 29–32 | Charge: "I am gathered to my people; bury me with my fathers in the **cave in the field of Ephron the Hittite**, the cave in the field of **Machpelah** before Mamre, which Abraham bought… there they buried **Abraham and Sarah**; there **Isaac and Rebekah**; there **I buried Leah**; the field and cave purchased from the children of Heth" | DIAL | S1E37 | NS |
-| G-49-20 | 33 | Jacob finishes charging his sons; **gathers his feet into the bed**; breathes his last; gathered to his people **[T]** ("Jacob our father did not die") | DEATH | S1E37 | NS |
+| G-49-01 | 1–2 | Jacob calls his sons: "Gather, that I may tell you what shall befall you in the **end of days** **[T]** (he wished to reveal the end, and the Shekhinah departed); assemble and hear, sons of Jacob; listen to Israel your father" | DIAL, PROPH | S1E37 | C |
+| G-49-02 | 3–4 | **Reuben**: "my firstborn, my might, first of my strength, excellency of dignity and power; **unstable as water**, you shall not excel; because you went up to your father's bed, then defiled it, he went up to my couch" | POEM, PROPH | S1E37 | C |
+| G-49-03 | 5–7 | **Simeon and Levi**: "brothers; **weapons of violence** their swords (*mecheroteihem* **[U]**); into their council let my soul not come… in their anger they slew men, in self-will hamstrung oxen; **cursed be their anger**, for it was fierce, their wrath, for it was cruel; I will **divide them in Jacob and scatter them in Israel**" | POEM, CURSE | S1E37 | C |
+| G-49-04 | 8 | **Judah**: "your brothers shall **praise** you; your hand on the neck of your enemies; your father's sons shall bow to you" | POEM, BLESS | S1E37 | C |
+| G-49-05 | 9 | "**A lion's whelp is Judah**; from the prey, my son, you have gone up; he stoops, couches as a lion, as a lioness; who shall rouse him?" | POEM | S1E37 | C |
+| G-49-06 | 10 | "**The scepter shall not depart from Judah**, nor the ruler's staff from between his feet, **until Shiloh comes** **[U][T]** (traditionally the Messiah); to him the obedience of peoples" | POEM, PROPH | S1E37 | C |
+| G-49-07 | 11–12 | "Binding his foal to the vine, his donkey's colt to the choice vine; he washes his garments in wine, his robe in the blood of grapes; eyes red with wine, teeth white with milk" | POEM | S1E37 | C |
+| G-49-08 | 13 | **Zebulun** "shall dwell at the **shore of the seas**; a haven for ships; his flank upon **Sidon**" **[T]** (supports Issachar's Torah study) | POEM | S1E37 | C |
+| G-49-09 | 14–15 | **Issachar** "a **strong-boned donkey**, couching between the sheepfolds; saw rest was good, the land pleasant; bowed his shoulder to bear, became a servant under tribute" | POEM | S1E37 | C |
+| G-49-10 | 16–17 | **Dan** "shall **judge** his people, as one of the tribes of Israel; a **serpent by the way**, a viper by the path, biting the horse's heels so its rider falls backward" **[T]** (Samson) | POEM | S1E37 | C |
+| G-49-11 | 18 | "**For Your salvation I wait, O LORD** (*Lishuatcha kiviti Adonai*)" | POEM | S1E37 | C |
+| G-49-12 | 19 | **Gad**: "a **troop** shall troop upon him, but he shall troop upon their heel" | POEM | S1E37 | C |
+| G-49-13 | 20 | **Asher**: "his bread shall be **rich (fat)**; he shall yield **royal dainties**" | POEM | S1E37 | C |
+| G-49-14 | 21 | **Naphtali**: "a **hind let loose**; he gives **goodly words**" | POEM | S1E37 | C |
+| G-49-15 | 22–24 | **Joseph**: "a **fruitful vine (*ben porat*)**, a fruitful bough by a spring; branches run over the wall; **archers** harassed him, shot at him, hated him; but his bow abode in strength, the arms of his hands made supple by the hands of the **Mighty One of Jacob**, from there the **Shepherd, the Stone of Israel**" | POEM | S1E37 | C |
+| G-49-16 | 25–26 | "By the God of your father who helps you, by **Shaddai** who blesses you: blessings of heaven above, blessings of the deep below, **blessings of the breasts and of the womb**; your father's blessings surpass those of my progenitors to the utmost bound of the everlasting hills; on the head of Joseph, on the crown of the **prince (*nezir*) among his brothers**" | POEM, BLESS | S1E37 | C |
+| G-49-17 | 27 | **Benjamin** "a **ravenous wolf**; in the morning he devours the prey, at evening divides the spoil" | POEM | S1E37 | C |
+| G-49-18 | 28 | "All these are the **twelve tribes of Israel**"; what their father spoke, blessing each according to his blessing | NARR | S1E37 | C |
+| G-49-19 | 29–32 | Charge: "I am gathered to my people; bury me with my fathers in the **cave in the field of Ephron the Hittite**, the cave in the field of **Machpelah** before Mamre, which Abraham bought… there they buried **Abraham and Sarah**; there **Isaac and Rebekah**; there **I buried Leah**; the field and cave purchased from the children of Heth" | DIAL | S1E37 | C |
+| G-49-20 | 33 | Jacob finishes charging his sons; **gathers his feet into the bed**; breathes his last; gathered to his people **[T]** ("Jacob our father did not die") | DEATH | S1E37 | C |
 
 ### Genesis 50 (1–26)
 | ID | Vv. | Content | Tags | Ep | St |
