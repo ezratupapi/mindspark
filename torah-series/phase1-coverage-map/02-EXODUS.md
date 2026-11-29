@@ -782,62 +782,62 @@
 ### Exodus 29 (1–46): Consecration of the Priests
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-29-01 | 1 | "This is the thing you shall do to them **to hallow them**: take **one young bullock** and **two rams without blemish**" | OFFR | S2E22 | NS |
-| E-29-02 | 2 | "**Unleavened bread (*lechem matzot*)**, **unleavened cakes mixed with oil (*chalot matzot belulot ba-shemen*)**, **unleavened wafers spread with oil (*rekikei matzot meshuchim*)**; **of fine wheat flour**" | OFFR, MEAS | S2E22 | NS |
-| E-29-03 | 3 | Put them **into one basket (*sal echad*)**; bring them in the basket with the bullock and the two rams | OFFR | S2E22 | NS |
-| E-29-04 | 4 | Bring Aaron and his sons **to the door of the Tent of Meeting**; **wash them with water** (immersion **[T]**) | OFFR | S2E22 | NS |
-| E-29-05 | 5 | **Dress Aaron**: tunic, **robe of the ephod**, **ephod**, **breastplate**; gird him with **the band of the ephod** | NARR | S2E22 | NS |
-| E-29-06 | 6 | Set **the mitre** upon his head; put **the holy crown (*nezer ha-kodesh*)** (the Tzitz) upon the mitre | NARR | S2E22 | NS |
-| E-29-07 | 7 | Take **the anointing oil (*shemen ha-mishchah*)**, **pour it upon his head**, anoint him | OFFR | S2E22 | NS |
-| E-29-08 | 8–9 | Bring his sons; put **tunics** on them; gird them with **sashes**, Aaron and his sons; bind **headdresses** on them; **the priesthood shall be theirs by a perpetual statute**; **consecrate Aaron and his sons** | NARR, LAW | S2E22 | NS |
-| E-29-09 | 10 | Bring the bullock before the Tent; **Aaron and his sons lay their hands upon the head of the bullock (*semichah*)** | OFFR | S2E22 | NS |
-| E-29-10 | 11 | **Slaughter the bullock** before the LORD at the door of the Tent | OFFR | S2E22 | NS |
-| E-29-11 | 12 | Take of the blood, **put it upon the horns of the altar with your finger**; **pour all the rest at the base (*yesod*) of the altar** | OFFR | S2E22 | NS |
-| E-29-12 | 13 | Take **all the fat covering the inwards**, **the lobe (*yoteret*) above the liver**, **the two kidneys and the fat upon them**; **burn them on the altar** | OFFR | S2E22 | NS |
-| E-29-13 | 14 | **The flesh, skin and dung of the bullock burn with fire outside the camp**; it is **a sin offering (*chatat*)** | OFFR | S2E22 | NS |
-| E-29-14 | 15 | Take **the first ram**; Aaron and sons **lay their hands** upon its head | OFFR | S2E22 | NS |
-| E-29-15 | 16 | Slaughter it; take its blood, **dash it round about against the altar** | OFFR | S2E22 | NS |
-| E-29-16 | 17 | **Cut the ram into its pieces**; **wash its inwards and legs**; put them with its pieces and head | OFFR | S2E22 | NS |
-| E-29-17 | 18 | **Burn the whole ram upon the altar**; a **burnt offering (*olah*)**, a **sweet savor (*re'ach nicho'ach*)**, a **fire offering (*isheh*)** to the LORD | OFFR | S2E22 | NS |
-| E-29-18 | 19 | Take **the other ram** (**ram of consecration, *eil ha-milu'im***); Aaron and sons lay their hands on its head | OFFR | S2E22 | NS |
-| E-29-19 | 20 | Slaughter it; take of its blood, put it **upon the tip of the right ear (*tenuch ozen*)** of Aaron and his sons, **upon the thumb of their right hand**, **upon the great toe of their right foot**; dash the blood round about the altar | OFFR | S2E22 | NS |
-| E-29-20 | 21 | Take of the **blood upon the altar** and of **the anointing oil**; **sprinkle it upon Aaron and his garments**, and upon his sons and their garments; he and his garments **hallowed** | OFFR | S2E22 | NS |
-| E-29-21 | 22 | Take of the ram **the fat**, **the fat tail (*alyah*)**, the fat covering the inwards, the lobe of the liver, the two kidneys and their fat, **and the right thigh (*shok ha-yamin*)**; for it is **a ram of consecration** | OFFR | S2E22 | NS |
-| E-29-22 | 23 | **One loaf of bread (*kikar lechem*), one cake of oiled bread (*chalat lechem shemen*), one wafer (*rakik*)** out of the basket | OFFR | S2E22 | NS |
-| E-29-23 | 24 | Put all **upon the hands of Aaron and his sons**; **wave them for a wave offering (*tenufah*)** before the LORD | OFFR | S2E22 | NS |
-| E-29-24 | 25 | Take them from their hands; **burn them upon the altar upon the burnt offering**, a sweet savor | OFFR | S2E22 | NS |
-| E-29-25 | 26 | Take **the breast (*chazeh*) of Aaron's ram of consecration**; wave it; **it shall be your (Moses') portion** | OFFR | S2E22 | NS |
-| E-29-26 | 27–28 | Sanctify **the breast of the wave offering and the thigh of the heave offering (*shok ha-terumah*)**; **it shall be for Aaron and his sons as a due forever** from Israel, from their **peace offerings (*shelamim*)** | LAW, OFFR | S2E22 | NS |
-| E-29-27 | 29–30 | **The holy garments of Aaron shall be for his sons after him**, to be anointed and consecrated in them; **seven days** shall the son who is priest in his stead put them on | LAW | S2E22 | NS |
-| E-29-28 | 31 | Take the ram of consecration; **boil its flesh in a holy place** | OFFR | S2E22 | NS |
-| E-29-29 | 32 | **Aaron and his sons eat the flesh of the ram and the bread in the basket**, at the door of the Tent of Meeting | OFFR | S2E22 | NS |
-| E-29-30 | 33 | They eat those things **wherewith atonement was made**; **a stranger (*zar*, non-priest) shall not eat**, because they are holy | LAW | S2E22 | NS |
-| E-29-31 | 34 | **If aught of the flesh or bread remain until the morning, burn the remainder with fire**; it shall not be eaten | LAW | S2E22 | NS |
-| E-29-32 | 35 | "**Seven days shall you consecrate them**" | LAW | S2E22 | NS |
-| E-29-33 | 36 | **Every day a bullock for a sin offering** for atonement; **cleanse the altar (*ve-chiteta*)** when you make atonement for it; **anoint it to sanctify it** | OFFR | S2E22 | NS |
-| E-29-34 | 37 | **Seven days** atone for the altar and sanctify it; the altar shall be **most holy (*kodesh kodashim*)**; **whatever touches the altar shall be holy** | LAW | S2E22 | NS |
-| E-29-35 | 38 | **The Daily Offering (*Tamid*)**: "**Two lambs of the first year, day by day, continually**" | OFFR | S2E22 | NS |
-| E-29-36 | 39 | "**One lamb in the morning, the other lamb at dusk**" | OFFR | S2E22 | NS |
-| E-29-37 | 40 | With the one lamb **a tenth part (of an ephah) of fine flour**, mingled with **a fourth part of a hin of beaten oil**; **a fourth of a hin of wine** for a drink offering | OFFR, MEAS | S2E22 | NS |
-| E-29-38 | 41 | The other lamb at dusk, with the **same meal offering and drink offering** as the morning | OFFR | S2E22 | NS |
-| E-29-39 | 42 | "**A continual burnt offering throughout your generations** at the door of the Tent of Meeting, **where I will meet with you, to speak there with you**" | LAW | S2E22 | NS |
-| E-29-40 | 43 | "There I will meet with Israel; **the Tent shall be sanctified by My glory**" | DIAL | S2E22 | NS |
-| E-29-41 | 44 | "**I will sanctify the Tent of Meeting and the altar; Aaron and his sons I will sanctify** to minister to Me" | DIAL | S2E22 | NS |
-| E-29-42 | 45–46 | "**I will dwell among the children of Israel, and will be their God**; they shall know that **I am the LORD their God who brought them out of Egypt, that I may dwell among them**" | DIAL | S2E22 | NS |
+| E-29-01 | 1 | "This is the thing you shall do to them **to hallow them**: take **one young bullock** and **two rams without blemish**" | OFFR | S2E22 | C |
+| E-29-02 | 2 | "**Unleavened bread (*lechem matzot*)**, **unleavened cakes mixed with oil (*chalot matzot belulot ba-shemen*)**, **unleavened wafers spread with oil (*rekikei matzot meshuchim*)**; **of fine wheat flour**" | OFFR, MEAS | S2E22 | C |
+| E-29-03 | 3 | Put them **into one basket (*sal echad*)**; bring them in the basket with the bullock and the two rams | OFFR | S2E22 | C |
+| E-29-04 | 4 | Bring Aaron and his sons **to the door of the Tent of Meeting**; **wash them with water** (immersion **[T]**) | OFFR | S2E22 | C |
+| E-29-05 | 5 | **Dress Aaron**: tunic, **robe of the ephod**, **ephod**, **breastplate**; gird him with **the band of the ephod** | NARR | S2E22 | C |
+| E-29-06 | 6 | Set **the mitre** upon his head; put **the holy crown (*nezer ha-kodesh*)** (the Tzitz) upon the mitre | NARR | S2E22 | C |
+| E-29-07 | 7 | Take **the anointing oil (*shemen ha-mishchah*)**, **pour it upon his head**, anoint him | OFFR | S2E22 | C |
+| E-29-08 | 8–9 | Bring his sons; put **tunics** on them; gird them with **sashes**, Aaron and his sons; bind **headdresses** on them; **the priesthood shall be theirs by a perpetual statute**; **consecrate Aaron and his sons** | NARR, LAW | S2E22 | C |
+| E-29-09 | 10 | Bring the bullock before the Tent; **Aaron and his sons lay their hands upon the head of the bullock (*semichah*)** | OFFR | S2E22 | C |
+| E-29-10 | 11 | **Slaughter the bullock** before the LORD at the door of the Tent | OFFR | S2E22 | C |
+| E-29-11 | 12 | Take of the blood, **put it upon the horns of the altar with your finger**; **pour all the rest at the base (*yesod*) of the altar** | OFFR | S2E22 | C |
+| E-29-12 | 13 | Take **all the fat covering the inwards**, **the lobe (*yoteret*) above the liver**, **the two kidneys and the fat upon them**; **burn them on the altar** | OFFR | S2E22 | C |
+| E-29-13 | 14 | **The flesh, skin and dung of the bullock burn with fire outside the camp**; it is **a sin offering (*chatat*)** | OFFR | S2E22 | C |
+| E-29-14 | 15 | Take **the first ram**; Aaron and sons **lay their hands** upon its head | OFFR | S2E22 | C |
+| E-29-15 | 16 | Slaughter it; take its blood, **dash it round about against the altar** | OFFR | S2E22 | C |
+| E-29-16 | 17 | **Cut the ram into its pieces**; **wash its inwards and legs**; put them with its pieces and head | OFFR | S2E22 | C |
+| E-29-17 | 18 | **Burn the whole ram upon the altar**; a **burnt offering (*olah*)**, a **sweet savor (*re'ach nicho'ach*)**, a **fire offering (*isheh*)** to the LORD | OFFR | S2E22 | C |
+| E-29-18 | 19 | Take **the other ram** (**ram of consecration, *eil ha-milu'im***); Aaron and sons lay their hands on its head | OFFR | S2E22 | C |
+| E-29-19 | 20 | Slaughter it; take of its blood, put it **upon the tip of the right ear (*tenuch ozen*)** of Aaron and his sons, **upon the thumb of their right hand**, **upon the great toe of their right foot**; dash the blood round about the altar | OFFR | S2E22 | C |
+| E-29-20 | 21 | Take of the **blood upon the altar** and of **the anointing oil**; **sprinkle it upon Aaron and his garments**, and upon his sons and their garments; he and his garments **hallowed** | OFFR | S2E22 | C |
+| E-29-21 | 22 | Take of the ram **the fat**, **the fat tail (*alyah*)**, the fat covering the inwards, the lobe of the liver, the two kidneys and their fat, **and the right thigh (*shok ha-yamin*)**; for it is **a ram of consecration** | OFFR | S2E22 | C |
+| E-29-22 | 23 | **One loaf of bread (*kikar lechem*), one cake of oiled bread (*chalat lechem shemen*), one wafer (*rakik*)** out of the basket | OFFR | S2E22 | C |
+| E-29-23 | 24 | Put all **upon the hands of Aaron and his sons**; **wave them for a wave offering (*tenufah*)** before the LORD | OFFR | S2E22 | C |
+| E-29-24 | 25 | Take them from their hands; **burn them upon the altar upon the burnt offering**, a sweet savor | OFFR | S2E22 | C |
+| E-29-25 | 26 | Take **the breast (*chazeh*) of Aaron's ram of consecration**; wave it; **it shall be your (Moses') portion** | OFFR | S2E22 | C |
+| E-29-26 | 27–28 | Sanctify **the breast of the wave offering and the thigh of the heave offering (*shok ha-terumah*)**; **it shall be for Aaron and his sons as a due forever** from Israel, from their **peace offerings (*shelamim*)** | LAW, OFFR | S2E22 | C |
+| E-29-27 | 29–30 | **The holy garments of Aaron shall be for his sons after him**, to be anointed and consecrated in them; **seven days** shall the son who is priest in his stead put them on | LAW | S2E22 | C |
+| E-29-28 | 31 | Take the ram of consecration; **boil its flesh in a holy place** | OFFR | S2E22 | C |
+| E-29-29 | 32 | **Aaron and his sons eat the flesh of the ram and the bread in the basket**, at the door of the Tent of Meeting | OFFR | S2E22 | C |
+| E-29-30 | 33 | They eat those things **wherewith atonement was made**; **a stranger (*zar*, non-priest) shall not eat**, because they are holy | LAW | S2E22 | C |
+| E-29-31 | 34 | **If aught of the flesh or bread remain until the morning, burn the remainder with fire**; it shall not be eaten | LAW | S2E22 | C |
+| E-29-32 | 35 | "**Seven days shall you consecrate them**" | LAW | S2E22 | C |
+| E-29-33 | 36 | **Every day a bullock for a sin offering** for atonement; **cleanse the altar (*ve-chiteta*)** when you make atonement for it; **anoint it to sanctify it** | OFFR | S2E22 | C |
+| E-29-34 | 37 | **Seven days** atone for the altar and sanctify it; the altar shall be **most holy (*kodesh kodashim*)**; **whatever touches the altar shall be holy** | LAW | S2E22 | C |
+| E-29-35 | 38 | **The Daily Offering (*Tamid*)**: "**Two lambs of the first year, day by day, continually**" | OFFR | S2E22 | C |
+| E-29-36 | 39 | "**One lamb in the morning, the other lamb at dusk**" | OFFR | S2E22 | C |
+| E-29-37 | 40 | With the one lamb **a tenth part (of an ephah) of fine flour**, mingled with **a fourth part of a hin of beaten oil**; **a fourth of a hin of wine** for a drink offering | OFFR, MEAS | S2E22 | C |
+| E-29-38 | 41 | The other lamb at dusk, with the **same meal offering and drink offering** as the morning | OFFR | S2E22 | C |
+| E-29-39 | 42 | "**A continual burnt offering throughout your generations** at the door of the Tent of Meeting, **where I will meet with you, to speak there with you**" | LAW | S2E22 | C |
+| E-29-40 | 43 | "There I will meet with Israel; **the Tent shall be sanctified by My glory**" | DIAL | S2E22 | C |
+| E-29-41 | 44 | "**I will sanctify the Tent of Meeting and the altar; Aaron and his sons I will sanctify** to minister to Me" | DIAL | S2E22 | C |
+| E-29-42 | 45–46 | "**I will dwell among the children of Israel, and will be their God**; they shall know that **I am the LORD their God who brought them out of Egypt, that I may dwell among them**" | DIAL | S2E22 | C |
 
 ### Exodus 30:1–10: Altar of Incense
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-30-01 | 1 | **The Incense Altar (*Mizbach ha-Ketoret*)**: **of acacia wood**, an altar **to burn incense upon** | MEAS | S2E22 | NS |
-| E-30-02 | 2 | **A cubit long, a cubit broad, foursquare; two cubits high**; its **horns of one piece with it** | MEAS | S2E22 | NS |
-| E-30-03 | 3 | Overlay with **pure gold**: its **top (*gago*)**, its **sides round about**, its horns; **a crown of gold round about** | MEAS | S2E22 | NS |
-| E-30-04 | 4 | **Two golden rings under its crown**, on its two sides, **for holders for poles** | MEAS | S2E22 | NS |
-| E-30-05 | 5 | **Poles of acacia, overlaid with gold** | MEAS | S2E22 | NS |
-| E-30-06 | 6 | Put it **before the veil by the Ark of the Testimony**, before the ark-cover, **where I will meet with you** | LAW | S2E22 | NS |
-| E-30-07 | 7 | **Aaron shall burn sweet incense every morning, when he dresses the lamps (*be-heitivo et ha-nerot*)** | LAW, OFFR | S2E22 | NS |
-| E-30-08 | 8 | **When Aaron lights the lamps at dusk**, he shall burn it; **perpetual incense (*ketoret tamid*)** throughout your generations | LAW, OFFR | S2E22 | NS |
-| E-30-09 | 9 | "**You shall offer no strange incense (*ketoret zarah*) thereon, nor burnt offering, nor meal offering; nor pour drink offering thereon**" | LAW | S2E22 | NS |
-| E-30-10 | 10 | "**Aaron shall make atonement upon its horns once in the year** with the blood of the sin offering of atonement (Yom Kippur); it is **most holy** to the LORD" | LAW | S2E22 | NS |
+| E-30-01 | 1 | **The Incense Altar (*Mizbach ha-Ketoret*)**: **of acacia wood**, an altar **to burn incense upon** | MEAS | S2E22 | C |
+| E-30-02 | 2 | **A cubit long, a cubit broad, foursquare; two cubits high**; its **horns of one piece with it** | MEAS | S2E22 | C |
+| E-30-03 | 3 | Overlay with **pure gold**: its **top (*gago*)**, its **sides round about**, its horns; **a crown of gold round about** | MEAS | S2E22 | C |
+| E-30-04 | 4 | **Two golden rings under its crown**, on its two sides, **for holders for poles** | MEAS | S2E22 | C |
+| E-30-05 | 5 | **Poles of acacia, overlaid with gold** | MEAS | S2E22 | C |
+| E-30-06 | 6 | Put it **before the veil by the Ark of the Testimony**, before the ark-cover, **where I will meet with you** | LAW | S2E22 | C |
+| E-30-07 | 7 | **Aaron shall burn sweet incense every morning, when he dresses the lamps (*be-heitivo et ha-nerot*)** | LAW, OFFR | S2E22 | C |
+| E-30-08 | 8 | **When Aaron lights the lamps at dusk**, he shall burn it; **perpetual incense (*ketoret tamid*)** throughout your generations | LAW, OFFR | S2E22 | C |
+| E-30-09 | 9 | "**You shall offer no strange incense (*ketoret zarah*) thereon, nor burnt offering, nor meal offering; nor pour drink offering thereon**" | LAW | S2E22 | C |
+| E-30-10 | 10 | "**Aaron shall make atonement upon its horns once in the year** with the blood of the sin offering of atonement (Yom Kippur); it is **most holy** to the LORD" | LAW | S2E22 | C |
 
 ## PARASHAT KI TISA (30:11–34:35)
 
