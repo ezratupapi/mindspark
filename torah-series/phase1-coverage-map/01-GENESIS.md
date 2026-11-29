@@ -915,28 +915,28 @@
 ### Genesis 47:28–31
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-47-20 | 28 | Jacob lives in Egypt **17 years**; his life **147 years** | NARR | S1E36 | NS |
-| G-47-21 | 29–30 | The time draws near for Israel to die; calls Joseph: "Put your hand under my thigh; deal with me in **kindness and truth (*chesed ve-emet*)**; **do not bury me in Egypt**; let me lie with my fathers; carry me out of Egypt and bury me in their burying place"; "I will do as you say" | DIAL | S1E36 | NS |
-| G-47-22 | 31 | "**Swear to me**"; he swears; Israel **bows upon the head of the bed** **[T]** | DIAL, NARR | S1E36 | NS |
+| G-47-20 | 28 | Jacob lives in Egypt **17 years**; his life **147 years** | NARR | S1E36 | C |
+| G-47-21 | 29–30 | The time draws near for Israel to die; calls Joseph: "Put your hand under my thigh; deal with me in **kindness and truth (*chesed ve-emet*)**; **do not bury me in Egypt**; let me lie with my fathers; carry me out of Egypt and bury me in their burying place"; "I will do as you say" | DIAL | S1E36 | C |
+| G-47-22 | 31 | "**Swear to me**"; he swears; Israel **bows upon the head of the bed** **[T]** | DIAL, NARR | S1E36 | C |
 
 ### Genesis 48 (1–22): Blessing of Ephraim and Manasseh
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-48-01 | 1 | After these things Joseph is told, "**Your father is ill**" (the first illness recorded **[T]**); takes **Manasseh and Ephraim** | NARR | S1E36 | NS |
-| G-48-02 | 2 | Jacob told: "Your son Joseph comes"; Israel **strengthens himself, sits up on the bed** | NARR | S1E36 | NS |
-| G-48-03 | 3–4 | "El Shaddai appeared to me at **Luz** in Canaan, blessed me: 'I will make you fruitful… an assembly of peoples… this land to your seed for an everlasting possession'" | DIAL | S1E36 | NS |
-| G-48-04 | 5–6 | "Your two sons born in Egypt before I came are mine: **Ephraim and Manasseh, as Reuben and Simeon, shall be mine**; children born after them yours, called by their brothers' names in their inheritance" | DIAL, LAW | S1E36 | NS |
-| G-48-05 | 7 | "As for me, when I came from Paddan, **Rachel died** by me in Canaan on the way, a stretch from Ephrath; **I buried her there** on the way to Ephrath, that is Bethlehem" **[T]** (apology for not burying her in Machpelah) | DIAL | S1E36 | NS |
-| G-48-06 | 8–9 | Israel sees Joseph's sons: "**Who are these?**" "My sons whom God gave me here"; "Bring them to me that I may bless them" | DIAL | S1E36 | NS |
-| G-48-07 | 10–11 | Israel's eyes dim with age; cannot see; brings them near; **kisses and embraces** them; "**I never thought to see your face, and God has let me see your seed also**" | DIAL | S1E36 | NS |
-| G-48-08 | 12 | Joseph takes them from between his knees; bows with his face to the earth | NARR | S1E36 | NS |
-| G-48-09 | 13–14 | Joseph places **Ephraim on his right toward Israel's left**, **Manasseh on his left toward Israel's right**; Israel stretches out his **right hand on Ephraim's head** (the younger), **left on Manasseh's**, **crossing his hands knowingly (*sikel et yadav*)**, though Manasseh is firstborn | NARR | S1E36 | NS |
-| G-48-10 | 15–16 | He blesses Joseph: "The God before whom my fathers walked, Abraham and Isaac, the God who has **shepherded me** all my life to this day; **the angel who redeemed me from all evil, bless the lads (*Ha-mal'ach ha-go'el*)**; let my name be named in them, and my fathers' names; let them **grow like fish** into a multitude in the midst of the earth" | BLESS, POEM | S1E36 | NS |
-| G-48-11 | 17–18 | Joseph sees the right hand on Ephraim; displeased; holds up his father's hand to move it to Manasseh: "**Not so, my father**; this is the firstborn; put your right hand on his head" | DIAL | S1E36 | NS |
-| G-48-12 | 19 | Father refuses: "**I know, my son, I know**; he also shall become a people and be great; but his **younger brother shall be greater**, his seed a fullness of nations" | DIAL, PROPH | S1E36 | NS |
-| G-48-13 | 20 | He blesses them that day: "**By you Israel will bless, saying: 'God make you as Ephraim and as Manasseh'**"; sets Ephraim before Manasseh **[T]** (the Friday-night blessing of sons) | BLESS | S1E36 | NS |
-| G-48-14 | 21 | To Joseph: "Behold, I die; **God will be with you and bring you back** to the land of your fathers" | DIAL, PROPH | S1E36 | NS |
-| G-48-15 | 22 | "I give you **one portion (*shechem echad*)** above your brothers, which I took from the hand of the Amorite **with my sword and my bow**" **[U][T]** | DIAL | S1E36 | NS |
+| G-48-01 | 1 | After these things Joseph is told, "**Your father is ill**" (the first illness recorded **[T]**); takes **Manasseh and Ephraim** | NARR | S1E36 | C |
+| G-48-02 | 2 | Jacob told: "Your son Joseph comes"; Israel **strengthens himself, sits up on the bed** | NARR | S1E36 | C |
+| G-48-03 | 3–4 | "El Shaddai appeared to me at **Luz** in Canaan, blessed me: 'I will make you fruitful… an assembly of peoples… this land to your seed for an everlasting possession'" | DIAL | S1E36 | C |
+| G-48-04 | 5–6 | "Your two sons born in Egypt before I came are mine: **Ephraim and Manasseh, as Reuben and Simeon, shall be mine**; children born after them yours, called by their brothers' names in their inheritance" | DIAL, LAW | S1E36 | C |
+| G-48-05 | 7 | "As for me, when I came from Paddan, **Rachel died** by me in Canaan on the way, a stretch from Ephrath; **I buried her there** on the way to Ephrath, that is Bethlehem" **[T]** (apology for not burying her in Machpelah) | DIAL | S1E36 | C |
+| G-48-06 | 8–9 | Israel sees Joseph's sons: "**Who are these?**" "My sons whom God gave me here"; "Bring them to me that I may bless them" | DIAL | S1E36 | C |
+| G-48-07 | 10–11 | Israel's eyes dim with age; cannot see; brings them near; **kisses and embraces** them; "**I never thought to see your face, and God has let me see your seed also**" | DIAL | S1E36 | C |
+| G-48-08 | 12 | Joseph takes them from between his knees; bows with his face to the earth | NARR | S1E36 | C |
+| G-48-09 | 13–14 | Joseph places **Ephraim on his right toward Israel's left**, **Manasseh on his left toward Israel's right**; Israel stretches out his **right hand on Ephraim's head** (the younger), **left on Manasseh's**, **crossing his hands knowingly (*sikel et yadav*)**, though Manasseh is firstborn | NARR | S1E36 | C |
+| G-48-10 | 15–16 | He blesses Joseph: "The God before whom my fathers walked, Abraham and Isaac, the God who has **shepherded me** all my life to this day; **the angel who redeemed me from all evil, bless the lads (*Ha-mal'ach ha-go'el*)**; let my name be named in them, and my fathers' names; let them **grow like fish** into a multitude in the midst of the earth" | BLESS, POEM | S1E36 | C |
+| G-48-11 | 17–18 | Joseph sees the right hand on Ephraim; displeased; holds up his father's hand to move it to Manasseh: "**Not so, my father**; this is the firstborn; put your right hand on his head" | DIAL | S1E36 | C |
+| G-48-12 | 19 | Father refuses: "**I know, my son, I know**; he also shall become a people and be great; but his **younger brother shall be greater**, his seed a fullness of nations" | DIAL, PROPH | S1E36 | C |
+| G-48-13 | 20 | He blesses them that day: "**By you Israel will bless, saying: 'God make you as Ephraim and as Manasseh'**"; sets Ephraim before Manasseh **[T]** (the Friday-night blessing of sons) | BLESS | S1E36 | C |
+| G-48-14 | 21 | To Joseph: "Behold, I die; **God will be with you and bring you back** to the land of your fathers" | DIAL, PROPH | S1E36 | C |
+| G-48-15 | 22 | "I give you **one portion (*shechem echad*)** above your brothers, which I took from the hand of the Amorite **with my sword and my bow**" **[U][T]** | DIAL | S1E36 | C |
 
 ### Genesis 49 (1–33): Jacob's Blessings of the Twelve Tribes
 | ID | Vv. | Content | Tags | Ep | St |
