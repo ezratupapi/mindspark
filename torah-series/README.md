@@ -9,4 +9,4 @@
 | 5. Screenplays: rest of Genesis | COMPLETE | `screenplays/season-1-genesis/` |
 | 6. Screenplays: Exodus → Deuteronomy | IN PROGRESS | `screenplays/` |
 
-Coverage tracker: 658 NOT STARTED · 0 IN PROGRESS · **3,968 COMPLETED** (screenplays through S5E07).
+Coverage tracker: 622 NOT STARTED · 0 IN PROGRESS · **4,004 COMPLETED** (screenplays through S5E08).

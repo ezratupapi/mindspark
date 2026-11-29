@@ -357,46 +357,46 @@
 | D-10-09 | 9 | "**Wherefore Levi has no portion nor inheritance with his brethren; the LORD is his inheritance, according as the LORD your God spoke unto him**" | LAW | S5E07 | C |
 | D-10-10 | 10 | "**Now I stayed in the mount, as at the first time, forty days and forty nights; and the LORD hearkened unto me that time also; the LORD would not destroy you**" | DIAL | S5E07 | C |
 | D-10-11 | 11 | "**The LORD said unto me: Arise, go before the people, causing them to set forward, that they may go in and possess the land, which I swore unto their fathers to give unto them**" | DIAL | S5E07 | C |
-| D-10-12 | 12 | "**And now, Israel, what does the LORD your God require of you, but to fear the LORD your God, to walk in all His ways, and to love Him, and to serve the LORD your God with all your heart and with all your soul**" **[T]** ("Is fear a small thing? For Moses, yes"; *mah* read as *me'ah*, 100 blessings a day) | DIAL | S5E08 | NS |
-| D-10-13 | 13 | "**To keep for your good the commandments of the LORD, and His statutes, which I command you this day**" | DIAL | S5E08 | NS |
-| D-10-14 | 14 | "**Behold, unto the LORD your God belongs the heaven, and the heaven of heavens, the earth, with all that therein is**" | DIAL | S5E08 | NS |
-| D-10-15 | 15 | "**Only the LORD had a delight in your fathers to love them, and He chose their seed after them, even you, above all peoples, as it is this day**" | DIAL | S5E08 | NS |
-| D-10-16 | 16 | "**Circumcise therefore the foreskin of your heart, and be no more stiff-necked**" | DIAL | S5E08 | NS |
-| D-10-17 | 17 | "**For the LORD your God, He is God of gods, and Lord of lords, the great God, the mighty, and the awesome (*ha-gadol ha-gibor ve-ha-nora*), who regards not persons, nor takes bribe**" (in the Amidah **[T]**) | DIAL | S5E08 | NS |
-| D-10-18 | 18 | "**He does execute justice for the fatherless and widow, and loves the stranger, in giving him food and raiment**" | DIAL | S5E08 | NS |
-| D-10-19 | 19 | "**Love you therefore the stranger; for you were strangers in the land of Egypt**" (a separate commandment to love the convert **[T]**) | LAW | S5E08 | NS |
-| D-10-20 | 20 | "**You shall fear the LORD your God; Him shall you serve; and to Him shall you cleave (*u-vo tidbak*), and by His name shall you swear**" **[T]** (cleave to Torah scholars) | LAW | S5E08 | NS |
-| D-10-21 | 21 | "**He is your glory, and He is your God, that has done for you these great and awesome things, which your eyes have seen**" | DIAL | S5E08 | NS |
-| D-10-22 | 22 | "**Your fathers went down into Egypt with threescore and ten persons; and now the LORD your God has made you as the stars of heaven for multitude**" | DIAL | S5E08 | NS |
+| D-10-12 | 12 | "**And now, Israel, what does the LORD your God require of you, but to fear the LORD your God, to walk in all His ways, and to love Him, and to serve the LORD your God with all your heart and with all your soul**" **[T]** ("Is fear a small thing? For Moses, yes"; *mah* read as *me'ah*, 100 blessings a day) | DIAL | S5E08 | C |
+| D-10-13 | 13 | "**To keep for your good the commandments of the LORD, and His statutes, which I command you this day**" | DIAL | S5E08 | C |
+| D-10-14 | 14 | "**Behold, unto the LORD your God belongs the heaven, and the heaven of heavens, the earth, with all that therein is**" | DIAL | S5E08 | C |
+| D-10-15 | 15 | "**Only the LORD had a delight in your fathers to love them, and He chose their seed after them, even you, above all peoples, as it is this day**" | DIAL | S5E08 | C |
+| D-10-16 | 16 | "**Circumcise therefore the foreskin of your heart, and be no more stiff-necked**" | DIAL | S5E08 | C |
+| D-10-17 | 17 | "**For the LORD your God, He is God of gods, and Lord of lords, the great God, the mighty, and the awesome (*ha-gadol ha-gibor ve-ha-nora*), who regards not persons, nor takes bribe**" (in the Amidah **[T]**) | DIAL | S5E08 | C |
+| D-10-18 | 18 | "**He does execute justice for the fatherless and widow, and loves the stranger, in giving him food and raiment**" | DIAL | S5E08 | C |
+| D-10-19 | 19 | "**Love you therefore the stranger; for you were strangers in the land of Egypt**" (a separate commandment to love the convert **[T]**) | LAW | S5E08 | C |
+| D-10-20 | 20 | "**You shall fear the LORD your God; Him shall you serve; and to Him shall you cleave (*u-vo tidbak*), and by His name shall you swear**" **[T]** (cleave to Torah scholars) | LAW | S5E08 | C |
+| D-10-21 | 21 | "**He is your glory, and He is your God, that has done for you these great and awesome things, which your eyes have seen**" | DIAL | S5E08 | C |
+| D-10-22 | 22 | "**Your fathers went down into Egypt with threescore and ten persons; and now the LORD your God has made you as the stars of heaven for multitude**" | DIAL | S5E08 | C |
 
 ### Deuteronomy 11:1–25
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-11-01 | 1 | "**Therefore you shall love the LORD your God, and keep His charge, and His statutes, and His ordinances, and His commandments, always**" | LAW | S5E08 | NS |
-| D-11-02 | 2 | "**Know you this day: for I speak not with your children that have not known, and that have not seen the chastisement of the LORD your God, His greatness, His mighty hand, and His outstretched arm**" | DIAL | S5E08 | NS |
-| D-11-03 | 3 | "**His signs, and His works, which He did in the midst of Egypt unto Pharaoh the king of Egypt, and unto all his land**" | DIAL | S5E08 | NS |
-| D-11-04 | 4 | "**What He did unto the army of Egypt, unto their horses, and to their chariots; how He made the water of the Reed Sea to overflow them as they pursued after you, and how the LORD has destroyed them unto this day**" | DIAL | S5E08 | NS |
-| D-11-05 | 5 | "**What He did unto you in the wilderness, until you came unto this place**" | DIAL | S5E08 | NS |
-| D-11-06 | 6 | "**What He did unto Dathan and Abiram, the sons of Eliab, the son of Reuben; how the earth opened her mouth, and swallowed them up, and their households, and their tents, and every living substance that followed them, in the midst of all Israel**" (Korah himself unnamed **[T]**: honor for his repentant sons) | DIAL | S5E08 | NS |
-| D-11-07 | 7 | "**For your eyes have seen all the great work of the LORD which He did**" | DIAL | S5E08 | NS |
-| D-11-08 | 8 | "**Therefore shall you keep all the commandment which I command you this day, that you may be strong, and go in and possess the land, whither you go over to possess it**" | LAW | S5E08 | NS |
-| D-11-09 | 9 | "**That you may prolong your days upon the land, which the LORD swore unto your fathers to give unto them and to their seed, a land flowing with milk and honey**" | DIAL | S5E08 | NS |
-| D-11-10 | 10 | "**For the land, whither you go in to possess it, is not as the land of Egypt, from whence you came out, where you did sow your seed, and did water it with your foot, as a garden of herbs**" | DIAL | S5E08 | NS |
-| D-11-11 | 11 | "**But the land, whither you go over to possess it, is a land of hills and valleys, and drinks water as the rain of heaven comes down**" | DIAL | S5E08 | NS |
-| D-11-12 | 12 | "**A land which the LORD your God cares for (*doresh otah*); the eyes of the LORD your God are always upon it, from the beginning of the year even unto the end of the year**" | DIAL | S5E08 | NS |
-| D-11-13 | 13 | **Second paragraph of the Shema**: "**It shall come to pass, if you shall hearken diligently unto My commandments which I command you this day, to love the LORD your God, and to serve Him with all your heart and with all your soul**" (service of the heart is prayer **[T]**) | LAW | S5E08 | NS |
-| D-11-14 | 14 | "**That I will give the rain of your land in its season, the former rain (*yoreh*) and the latter rain (*malkosh*), that you may gather in your grain, and your wine, and your oil**" | BLESS | S5E08 | NS |
-| D-11-15 | 15 | "**I will give grass in your fields for your cattle, and you shall eat and be satisfied**" (feed animals before eating yourself **[T]**) | BLESS | S5E08 | NS |
-| D-11-16 | 16 | "**Take heed to yourselves, lest your heart be deceived, and you turn aside, and serve other gods, and worship them**" | LAW | S5E08 | NS |
-| D-11-17 | 17 | "**And the anger of the LORD be kindled against you, and He shut up the heaven, so that there shall be no rain, and the ground shall not yield her fruit; and you perish quickly from off the good land which the LORD gives you**" | CURSE | S5E08 | NS |
-| D-11-18 | 18 | "**Therefore shall you lay up these My words in your heart and in your soul; and you shall bind them for a sign upon your hand, and they shall be for frontlets between your eyes**" (even in exile **[T]**) | LAW | S5E08 | NS |
-| D-11-19 | 19 | "**You shall teach them your children, talking of them, when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up**" | LAW | S5E08 | NS |
-| D-11-20 | 20 | "**You shall write them upon the door-posts of your house, and upon your gates**" | LAW | S5E08 | NS |
-| D-11-21 | 21 | "**That your days may be multiplied, and the days of your children, upon the land which the LORD swore unto your fathers to give them, as the days of the heavens above the earth**" | BLESS | S5E08 | NS |
-| D-11-22 | 22 | "**For if you shall diligently keep all this commandment which I command you, to do it, to love the LORD your God, to walk in all His ways, and to cleave unto Him**" (walking in His ways: "as He is merciful, be merciful" **[T]**) | LAW | S5E08 | NS |
-| D-11-23 | 23 | "**Then will the LORD drive out all these nations from before you, and you shall dispossess nations greater and mightier than yourselves**" | BLESS | S5E08 | NS |
-| D-11-24 | 24 | "**Every place whereon the sole of your foot shall tread shall be yours: from the wilderness, and Lebanon, from the river, the river Euphrates, even unto the hinder sea shall be your border**" | BLESS, ITIN | S5E08 | NS |
-| D-11-25 | 25 | "**There shall no man be able to stand against you: the LORD your God shall lay the fear of you and the dread of you upon all the land that you shall tread upon, as He has spoken unto you**" | BLESS | S5E08 | NS |
+| D-11-01 | 1 | "**Therefore you shall love the LORD your God, and keep His charge, and His statutes, and His ordinances, and His commandments, always**" | LAW | S5E08 | C |
+| D-11-02 | 2 | "**Know you this day: for I speak not with your children that have not known, and that have not seen the chastisement of the LORD your God, His greatness, His mighty hand, and His outstretched arm**" | DIAL | S5E08 | C |
+| D-11-03 | 3 | "**His signs, and His works, which He did in the midst of Egypt unto Pharaoh the king of Egypt, and unto all his land**" | DIAL | S5E08 | C |
+| D-11-04 | 4 | "**What He did unto the army of Egypt, unto their horses, and to their chariots; how He made the water of the Reed Sea to overflow them as they pursued after you, and how the LORD has destroyed them unto this day**" | DIAL | S5E08 | C |
+| D-11-05 | 5 | "**What He did unto you in the wilderness, until you came unto this place**" | DIAL | S5E08 | C |
+| D-11-06 | 6 | "**What He did unto Dathan and Abiram, the sons of Eliab, the son of Reuben; how the earth opened her mouth, and swallowed them up, and their households, and their tents, and every living substance that followed them, in the midst of all Israel**" (Korah himself unnamed **[T]**: honor for his repentant sons) | DIAL | S5E08 | C |
+| D-11-07 | 7 | "**For your eyes have seen all the great work of the LORD which He did**" | DIAL | S5E08 | C |
+| D-11-08 | 8 | "**Therefore shall you keep all the commandment which I command you this day, that you may be strong, and go in and possess the land, whither you go over to possess it**" | LAW | S5E08 | C |
+| D-11-09 | 9 | "**That you may prolong your days upon the land, which the LORD swore unto your fathers to give unto them and to their seed, a land flowing with milk and honey**" | DIAL | S5E08 | C |
+| D-11-10 | 10 | "**For the land, whither you go in to possess it, is not as the land of Egypt, from whence you came out, where you did sow your seed, and did water it with your foot, as a garden of herbs**" | DIAL | S5E08 | C |
+| D-11-11 | 11 | "**But the land, whither you go over to possess it, is a land of hills and valleys, and drinks water as the rain of heaven comes down**" | DIAL | S5E08 | C |
+| D-11-12 | 12 | "**A land which the LORD your God cares for (*doresh otah*); the eyes of the LORD your God are always upon it, from the beginning of the year even unto the end of the year**" | DIAL | S5E08 | C |
+| D-11-13 | 13 | **Second paragraph of the Shema**: "**It shall come to pass, if you shall hearken diligently unto My commandments which I command you this day, to love the LORD your God, and to serve Him with all your heart and with all your soul**" (service of the heart is prayer **[T]**) | LAW | S5E08 | C |
+| D-11-14 | 14 | "**That I will give the rain of your land in its season, the former rain (*yoreh*) and the latter rain (*malkosh*), that you may gather in your grain, and your wine, and your oil**" | BLESS | S5E08 | C |
+| D-11-15 | 15 | "**I will give grass in your fields for your cattle, and you shall eat and be satisfied**" (feed animals before eating yourself **[T]**) | BLESS | S5E08 | C |
+| D-11-16 | 16 | "**Take heed to yourselves, lest your heart be deceived, and you turn aside, and serve other gods, and worship them**" | LAW | S5E08 | C |
+| D-11-17 | 17 | "**And the anger of the LORD be kindled against you, and He shut up the heaven, so that there shall be no rain, and the ground shall not yield her fruit; and you perish quickly from off the good land which the LORD gives you**" | CURSE | S5E08 | C |
+| D-11-18 | 18 | "**Therefore shall you lay up these My words in your heart and in your soul; and you shall bind them for a sign upon your hand, and they shall be for frontlets between your eyes**" (even in exile **[T]**) | LAW | S5E08 | C |
+| D-11-19 | 19 | "**You shall teach them your children, talking of them, when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up**" | LAW | S5E08 | C |
+| D-11-20 | 20 | "**You shall write them upon the door-posts of your house, and upon your gates**" | LAW | S5E08 | C |
+| D-11-21 | 21 | "**That your days may be multiplied, and the days of your children, upon the land which the LORD swore unto your fathers to give them, as the days of the heavens above the earth**" | BLESS | S5E08 | C |
+| D-11-22 | 22 | "**For if you shall diligently keep all this commandment which I command you, to do it, to love the LORD your God, to walk in all His ways, and to cleave unto Him**" (walking in His ways: "as He is merciful, be merciful" **[T]**) | LAW | S5E08 | C |
+| D-11-23 | 23 | "**Then will the LORD drive out all these nations from before you, and you shall dispossess nations greater and mightier than yourselves**" | BLESS | S5E08 | C |
+| D-11-24 | 24 | "**Every place whereon the sole of your foot shall tread shall be yours: from the wilderness, and Lebanon, from the river, the river Euphrates, even unto the hinder sea shall be your border**" | BLESS, ITIN | S5E08 | C |
+| D-11-25 | 25 | "**There shall no man be able to stand against you: the LORD your God shall lay the fear of you and the dread of you upon all the land that you shall tread upon, as He has spoken unto you**" | BLESS | S5E08 | C |
 
 ## PARASHAT RE'EH (11:26–16:17)
 

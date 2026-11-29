@@ -77,7 +77,7 @@ Each item's **Ep** column reads `TBD` until Phase 3 assigns it to an episode.
 | Exodus | 1,003 | 0 | 0 | 1,003 |
 | Leviticus | 804 | 0 | 0 | 804 |
 | Numbers | 1,123 | 0 | 0 | 1,123 |
-| Deuteronomy | 957 | 658 | 0 | 299 |
-| **Total** | **4,626** | **658** | **0** | **3,968** |
+| Deuteronomy | 957 | 622 | 0 | 335 |
+| **Total** | **4,626** | **622** | **0** | **4,004** |
 
-**Production position:** Phases 1–3 are COMPLETE. Screenplays have been written through **S5E07**. Next: S5E08 (Deuteronomy 10:12).
+**Production position:** Phases 1–3 are COMPLETE. Screenplays have been written through **S5E08**. Next: S5E09 (Deuteronomy 11:26).
