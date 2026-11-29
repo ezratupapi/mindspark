@@ -978,59 +978,59 @@
 ### Numbers 28 (1–31): the Offerings of the Calendar (*Musafim*)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-28-01 | 1–2 | "**My food which is presented unto Me for offerings made by fire, of a sweet savor unto Me, shall you observe to offer unto Me in its due season**" **[T]** (collected from the half-shekel tax; *ma'amadot*: delegations of Israelites stood by their offerings) | LAW | S4E23 | NS |
-| N-28-02 | 3 | **The daily (*Tamid*)**: "**He-lambs of the first year without blemish, two day by day, for a continual burnt offering**" | OFFR | S4E23 | NS |
-| N-28-03 | 4 | "**The one lamb shall you offer in the morning, and the other lamb shall you offer at dusk**" | OFFR | S4E23 | NS |
-| N-28-04 | 5 | "**The tenth part of an ephah of fine flour for a meal offering, mingled with the fourth part of a hin of beaten oil**" | OFFR, MEAS | S4E23 | NS |
-| N-28-05 | 6 | "**It is a continual burnt offering, which was offered in Mount Sinai, for a sweet savor**" | OFFR | S4E23 | NS |
-| N-28-06 | 7 | "**Its drink offering the fourth part of a hin for the one lamb; in the holy place shall you pour out a drink offering of strong drink (*shechar*) unto the LORD**" | OFFR, MEAS | S4E23 | NS |
-| N-28-07 | 8 | "**The other lamb shall you present at dusk; as the meal offering of the morning, and as its drink offering**" | OFFR | S4E23 | NS |
-| N-28-08 | 9 | **Shabbat**: "**On the Sabbath day two he-lambs of the first year without blemish, and two tenth parts of an ephah of fine flour for a meal offering, mingled with oil, and its drink offering**" | OFFR, MEAS | S4E23 | NS |
-| N-28-09 | 10 | "**This is the burnt offering of every Sabbath, beside the continual burnt offering, and its drink offering**" (the Shabbat Musaf **[T]**) | OFFR | S4E23 | NS |
-| N-28-10 | 11 | **Rosh Chodesh (New Moon)**: "**In your new moons you shall present a burnt offering unto the LORD: two young bullocks, and one ram, seven he-lambs of the first year without blemish**" | OFFR | S4E23 | NS |
-| N-28-11 | 12 | "**Three tenth parts of an ephah of fine flour for a meal offering, mingled with oil, for each bullock; two tenth parts for the one ram**" | OFFR, MEAS | S4E23 | NS |
-| N-28-12 | 13 | "**A several tenth part of fine flour mingled with oil for a meal offering unto every lamb**" | OFFR, MEAS | S4E23 | NS |
-| N-28-13 | 14 | "**Their drink offerings shall be half a hin of wine for a bullock, the third part of a hin for the ram, the fourth part of a hin for a lamb**; this is the burnt offering of every new moon throughout the months of the year" | OFFR, MEAS | S4E23 | NS |
-| N-28-14 | 15 | "**One he-goat for a sin offering unto the LORD**" **[T]** ("a sin offering for Me", for diminishing the moon) | OFFR | S4E23 | NS |
-| N-28-15 | 16 | **Pesach**: "**In the first month, on the fourteenth day of the month, is the LORD's Passover**" | LAW | S4E23 | NS |
-| N-28-16 | 17 | "**On the fifteenth day of this month shall be a feast; seven days shall unleavened bread be eaten**" | LAW | S4E23 | NS |
-| N-28-17 | 18 | "**In the first day shall be a holy convocation; you shall do no manner of servile work**" | LAW | S4E23 | NS |
-| N-28-18 | 19 | "**You shall present a fire offering, a burnt offering: two young bullocks, and one ram, and seven he-lambs of the first year; they shall be unto you without blemish**" | OFFR | S4E23 | NS |
-| N-28-19 | 20–21 | "**Their meal offering, fine flour mingled with oil: three tenth parts for a bullock, two tenth parts for the ram; a several tenth part for every lamb of the seven lambs**" | OFFR, MEAS | S4E23 | NS |
-| N-28-20 | 22 | "**One he-goat for a sin offering, to make atonement for you**" | OFFR | S4E23 | NS |
-| N-28-21 | 23 | "**You shall offer these beside the burnt offering of the morning, which is for a continual burnt offering**" | OFFR | S4E23 | NS |
-| N-28-22 | 24 | "**After this manner you shall offer daily, for seven days, the food of the offering made by fire**" | OFFR | S4E23 | NS |
-| N-28-23 | 25 | "**On the seventh day you shall have a holy convocation; you shall do no manner of servile work**" | LAW | S4E23 | NS |
-| N-28-24 | 26 | **Shavuot**: "**In the day of the first-fruits (*Yom ha-Bikkurim*), when you bring a new meal offering unto the LORD in your feast of weeks, you shall have a holy convocation; no servile work**" | LAW | S4E23 | NS |
-| N-28-25 | 27 | "**A burnt offering for a sweet savor: two young bullocks, one ram, seven he-lambs of the first year**" | OFFR | S4E23 | NS |
-| N-28-26 | 28–29 | "**Their meal offering, fine flour mingled with oil: three tenth parts for each bullock, two tenth parts for the one ram, a several tenth part for every lamb**" | OFFR, MEAS | S4E23 | NS |
-| N-28-27 | 30 | "**One he-goat, to make atonement for you**" | OFFR | S4E23 | NS |
-| N-28-28 | 31 | "**Beside the continual burnt offering, and its meal offering, you shall offer them; they shall be unto you without blemish, and their drink offerings**" | OFFR | S4E23 | NS |
+| N-28-01 | 1–2 | "**My food which is presented unto Me for offerings made by fire, of a sweet savor unto Me, shall you observe to offer unto Me in its due season**" **[T]** (collected from the half-shekel tax; *ma'amadot*: delegations of Israelites stood by their offerings) | LAW | S4E23 | C |
+| N-28-02 | 3 | **The daily (*Tamid*)**: "**He-lambs of the first year without blemish, two day by day, for a continual burnt offering**" | OFFR | S4E23 | C |
+| N-28-03 | 4 | "**The one lamb shall you offer in the morning, and the other lamb shall you offer at dusk**" | OFFR | S4E23 | C |
+| N-28-04 | 5 | "**The tenth part of an ephah of fine flour for a meal offering, mingled with the fourth part of a hin of beaten oil**" | OFFR, MEAS | S4E23 | C |
+| N-28-05 | 6 | "**It is a continual burnt offering, which was offered in Mount Sinai, for a sweet savor**" | OFFR | S4E23 | C |
+| N-28-06 | 7 | "**Its drink offering the fourth part of a hin for the one lamb; in the holy place shall you pour out a drink offering of strong drink (*shechar*) unto the LORD**" | OFFR, MEAS | S4E23 | C |
+| N-28-07 | 8 | "**The other lamb shall you present at dusk; as the meal offering of the morning, and as its drink offering**" | OFFR | S4E23 | C |
+| N-28-08 | 9 | **Shabbat**: "**On the Sabbath day two he-lambs of the first year without blemish, and two tenth parts of an ephah of fine flour for a meal offering, mingled with oil, and its drink offering**" | OFFR, MEAS | S4E23 | C |
+| N-28-09 | 10 | "**This is the burnt offering of every Sabbath, beside the continual burnt offering, and its drink offering**" (the Shabbat Musaf **[T]**) | OFFR | S4E23 | C |
+| N-28-10 | 11 | **Rosh Chodesh (New Moon)**: "**In your new moons you shall present a burnt offering unto the LORD: two young bullocks, and one ram, seven he-lambs of the first year without blemish**" | OFFR | S4E23 | C |
+| N-28-11 | 12 | "**Three tenth parts of an ephah of fine flour for a meal offering, mingled with oil, for each bullock; two tenth parts for the one ram**" | OFFR, MEAS | S4E23 | C |
+| N-28-12 | 13 | "**A several tenth part of fine flour mingled with oil for a meal offering unto every lamb**" | OFFR, MEAS | S4E23 | C |
+| N-28-13 | 14 | "**Their drink offerings shall be half a hin of wine for a bullock, the third part of a hin for the ram, the fourth part of a hin for a lamb**; this is the burnt offering of every new moon throughout the months of the year" | OFFR, MEAS | S4E23 | C |
+| N-28-14 | 15 | "**One he-goat for a sin offering unto the LORD**" **[T]** ("a sin offering for Me", for diminishing the moon) | OFFR | S4E23 | C |
+| N-28-15 | 16 | **Pesach**: "**In the first month, on the fourteenth day of the month, is the LORD's Passover**" | LAW | S4E23 | C |
+| N-28-16 | 17 | "**On the fifteenth day of this month shall be a feast; seven days shall unleavened bread be eaten**" | LAW | S4E23 | C |
+| N-28-17 | 18 | "**In the first day shall be a holy convocation; you shall do no manner of servile work**" | LAW | S4E23 | C |
+| N-28-18 | 19 | "**You shall present a fire offering, a burnt offering: two young bullocks, and one ram, and seven he-lambs of the first year; they shall be unto you without blemish**" | OFFR | S4E23 | C |
+| N-28-19 | 20–21 | "**Their meal offering, fine flour mingled with oil: three tenth parts for a bullock, two tenth parts for the ram; a several tenth part for every lamb of the seven lambs**" | OFFR, MEAS | S4E23 | C |
+| N-28-20 | 22 | "**One he-goat for a sin offering, to make atonement for you**" | OFFR | S4E23 | C |
+| N-28-21 | 23 | "**You shall offer these beside the burnt offering of the morning, which is for a continual burnt offering**" | OFFR | S4E23 | C |
+| N-28-22 | 24 | "**After this manner you shall offer daily, for seven days, the food of the offering made by fire**" | OFFR | S4E23 | C |
+| N-28-23 | 25 | "**On the seventh day you shall have a holy convocation; you shall do no manner of servile work**" | LAW | S4E23 | C |
+| N-28-24 | 26 | **Shavuot**: "**In the day of the first-fruits (*Yom ha-Bikkurim*), when you bring a new meal offering unto the LORD in your feast of weeks, you shall have a holy convocation; no servile work**" | LAW | S4E23 | C |
+| N-28-25 | 27 | "**A burnt offering for a sweet savor: two young bullocks, one ram, seven he-lambs of the first year**" | OFFR | S4E23 | C |
+| N-28-26 | 28–29 | "**Their meal offering, fine flour mingled with oil: three tenth parts for each bullock, two tenth parts for the one ram, a several tenth part for every lamb**" | OFFR, MEAS | S4E23 | C |
+| N-28-27 | 30 | "**One he-goat, to make atonement for you**" | OFFR | S4E23 | C |
+| N-28-28 | 31 | "**Beside the continual burnt offering, and its meal offering, you shall offer them; they shall be unto you without blemish, and their drink offerings**" | OFFR | S4E23 | C |
 
 ### Numbers 29 (1–39) and 30:1 [Eng 29:40]: the Fall Festivals
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-29-01 | 1 | **Rosh Hashanah**: "**In the seventh month, on the first day of the month, you shall have a holy convocation; no servile work; it is a day of blowing the horn (*Yom Teruah*) unto you**" | LAW | S4E23 | NS |
-| N-29-02 | 2 | "**A burnt offering: one young bullock, one ram, seven he-lambs of the first year without blemish**" | OFFR | S4E23 | NS |
-| N-29-03 | 3–4 | "**Their meal offering, fine flour mingled with oil: three tenth parts for the bullock, two for the ram, one for every lamb of the seven**" | OFFR, MEAS | S4E23 | NS |
-| N-29-04 | 5 | "**One he-goat for a sin offering, to make atonement for you**" | OFFR | S4E23 | NS |
-| N-29-05 | 6 | "**Beside the burnt offering of the new moon, and its meal offering, and the continual burnt offering and its meal offering, and their drink offerings, according unto their ordinance**" (Rosh Hashanah is also a new moon **[T]**) | OFFR | S4E23 | NS |
-| N-29-06 | 7 | **Yom Kippur**: "**On the tenth day of this seventh month you shall have a holy convocation; and you shall afflict your souls; you shall do no manner of work**" | LAW | S4E23 | NS |
-| N-29-07 | 8 | "**A burnt offering: one young bullock, one ram, seven he-lambs of the first year; they shall be unto you without blemish**" | OFFR | S4E23 | NS |
-| N-29-08 | 9–10 | "**Their meal offering: three tenth parts for the bullock, two for the one ram, a several tenth part for every lamb**" | OFFR, MEAS | S4E23 | NS |
-| N-29-09 | 11 | "**One he-goat for a sin offering; beside the sin offering of atonement (the Lev 16 rite), and the continual burnt offering**" | OFFR | S4E23 | NS |
-| N-29-10 | 12 | **Sukkot**: "**On the fifteenth day of the seventh month you shall have a holy convocation; no servile work; you shall keep a feast unto the LORD seven days**" | LAW | S4E23 | NS |
-| N-29-11 | 13–16 | **Day 1**: "**thirteen young bullocks, two rams, fourteen he-lambs of the first year**"; meal offerings: **3/10 per bullock, 2/10 per ram, 1/10 per lamb**; **one he-goat** for a sin offering; beside the Tamid **[T]** (the 70 bullocks over the week for the 70 nations of the world) | OFFR, MEAS | S4E23 | NS |
-| N-29-12 | 17–19 | **Day 2**: **twelve bullocks, two rams, fourteen lambs**; meal and drink offerings **by their number, according to the ordinance**; one he-goat; beside the Tamid (*ve-niskeihem*, extra *mem* **[T]**: one of the hints to water libation) | OFFR | S4E23 | NS |
-| N-29-13 | 20–22 | **Day 3**: **eleven bullocks, two rams, fourteen lambs**; offerings by their number; one he-goat; beside the Tamid | OFFR | S4E23 | NS |
-| N-29-14 | 23–25 | **Day 4**: **ten bullocks, two rams, fourteen lambs**; offerings by their number; one he-goat; beside the Tamid | OFFR | S4E23 | NS |
-| N-29-15 | 26–28 | **Day 5**: **nine bullocks, two rams, fourteen lambs**; offerings by their number; one he-goat; beside the Tamid | OFFR | S4E23 | NS |
-| N-29-16 | 29–31 | **Day 6**: **eight bullocks, two rams, fourteen lambs**; offerings by their number; one he-goat; beside the Tamid (*u-nesacheha*, extra *yod* **[T]**) | OFFR | S4E23 | NS |
-| N-29-17 | 32–34 | **Day 7 (Hoshana Rabbah **[T]**)**: **seven bullocks, two rams, fourteen lambs**; offerings by their number; one he-goat; beside the Tamid (*ke-mishpatam*, extra *mem* **[T]**; the letters *mem-yod-mem* spell *mayim*, "water") | OFFR | S4E23 | NS |
-| N-29-18 | 35 | **Shemini Atzeret**: "**On the eighth day you shall have a solemn assembly (*atzeret*); no servile work**" | LAW | S4E23 | NS |
-| N-29-19 | 36–38 | "**A burnt offering: one bullock, one ram, seven he-lambs of the first year without blemish**"; offerings by their number; **one he-goat**; beside the Tamid **[T]** (a single bullock for Israel alone: an intimate meal after the guests leave) | OFFR | S4E23 | NS |
-| N-29-20 | 39 | "**These you shall offer unto the LORD in your appointed seasons, beside your vows, and your freewill offerings, whether they be your burnt offerings, meal offerings, drink offerings, or peace offerings**" | LAW | S4E23 | NS |
-| N-30-01 | 30:1 [Eng 29:40] | **Moses told the children of Israel according to all that the LORD commanded Moses** | NARR | S4E23 | NS |
+| N-29-01 | 1 | **Rosh Hashanah**: "**In the seventh month, on the first day of the month, you shall have a holy convocation; no servile work; it is a day of blowing the horn (*Yom Teruah*) unto you**" | LAW | S4E23 | C |
+| N-29-02 | 2 | "**A burnt offering: one young bullock, one ram, seven he-lambs of the first year without blemish**" | OFFR | S4E23 | C |
+| N-29-03 | 3–4 | "**Their meal offering, fine flour mingled with oil: three tenth parts for the bullock, two for the ram, one for every lamb of the seven**" | OFFR, MEAS | S4E23 | C |
+| N-29-04 | 5 | "**One he-goat for a sin offering, to make atonement for you**" | OFFR | S4E23 | C |
+| N-29-05 | 6 | "**Beside the burnt offering of the new moon, and its meal offering, and the continual burnt offering and its meal offering, and their drink offerings, according unto their ordinance**" (Rosh Hashanah is also a new moon **[T]**) | OFFR | S4E23 | C |
+| N-29-06 | 7 | **Yom Kippur**: "**On the tenth day of this seventh month you shall have a holy convocation; and you shall afflict your souls; you shall do no manner of work**" | LAW | S4E23 | C |
+| N-29-07 | 8 | "**A burnt offering: one young bullock, one ram, seven he-lambs of the first year; they shall be unto you without blemish**" | OFFR | S4E23 | C |
+| N-29-08 | 9–10 | "**Their meal offering: three tenth parts for the bullock, two for the one ram, a several tenth part for every lamb**" | OFFR, MEAS | S4E23 | C |
+| N-29-09 | 11 | "**One he-goat for a sin offering; beside the sin offering of atonement (the Lev 16 rite), and the continual burnt offering**" | OFFR | S4E23 | C |
+| N-29-10 | 12 | **Sukkot**: "**On the fifteenth day of the seventh month you shall have a holy convocation; no servile work; you shall keep a feast unto the LORD seven days**" | LAW | S4E23 | C |
+| N-29-11 | 13–16 | **Day 1**: "**thirteen young bullocks, two rams, fourteen he-lambs of the first year**"; meal offerings: **3/10 per bullock, 2/10 per ram, 1/10 per lamb**; **one he-goat** for a sin offering; beside the Tamid **[T]** (the 70 bullocks over the week for the 70 nations of the world) | OFFR, MEAS | S4E23 | C |
+| N-29-12 | 17–19 | **Day 2**: **twelve bullocks, two rams, fourteen lambs**; meal and drink offerings **by their number, according to the ordinance**; one he-goat; beside the Tamid (*ve-niskeihem*, extra *mem* **[T]**: one of the hints to water libation) | OFFR | S4E23 | C |
+| N-29-13 | 20–22 | **Day 3**: **eleven bullocks, two rams, fourteen lambs**; offerings by their number; one he-goat; beside the Tamid | OFFR | S4E23 | C |
+| N-29-14 | 23–25 | **Day 4**: **ten bullocks, two rams, fourteen lambs**; offerings by their number; one he-goat; beside the Tamid | OFFR | S4E23 | C |
+| N-29-15 | 26–28 | **Day 5**: **nine bullocks, two rams, fourteen lambs**; offerings by their number; one he-goat; beside the Tamid | OFFR | S4E23 | C |
+| N-29-16 | 29–31 | **Day 6**: **eight bullocks, two rams, fourteen lambs**; offerings by their number; one he-goat; beside the Tamid (*u-nesacheha*, extra *yod* **[T]**) | OFFR | S4E23 | C |
+| N-29-17 | 32–34 | **Day 7 (Hoshana Rabbah **[T]**)**: **seven bullocks, two rams, fourteen lambs**; offerings by their number; one he-goat; beside the Tamid (*ke-mishpatam*, extra *mem* **[T]**; the letters *mem-yod-mem* spell *mayim*, "water") | OFFR | S4E23 | C |
+| N-29-18 | 35 | **Shemini Atzeret**: "**On the eighth day you shall have a solemn assembly (*atzeret*); no servile work**" | LAW | S4E23 | C |
+| N-29-19 | 36–38 | "**A burnt offering: one bullock, one ram, seven he-lambs of the first year without blemish**"; offerings by their number; **one he-goat**; beside the Tamid **[T]** (a single bullock for Israel alone: an intimate meal after the guests leave) | OFFR | S4E23 | C |
+| N-29-20 | 39 | "**These you shall offer unto the LORD in your appointed seasons, beside your vows, and your freewill offerings, whether they be your burnt offerings, meal offerings, drink offerings, or peace offerings**" | LAW | S4E23 | C |
+| N-30-01 | 30:1 [Eng 29:40] | **Moses told the children of Israel according to all that the LORD commanded Moses** | NARR | S4E23 | C |
 
 ## PARASHAT MATOT (30:2–32:42)
 
