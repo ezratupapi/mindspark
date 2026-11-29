@@ -764,26 +764,26 @@
 ### Genesis 42 (1–38)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-42-01 | 1–2 | Jacob sees there is grain (*shever*) in Egypt: "**Why do you look at one another?** I have heard there is grain in Egypt; go down and buy, that we may live and not die" | DIAL | S1E32 | NS |
-| G-42-02 | 3–4 | **Ten brothers** go down; **Benjamin** not sent: "Lest harm (*ason*) befall him" | NARR, DIAL | S1E32 | NS |
-| G-42-03 | 5 | The sons of Israel come to buy **among those who came**; famine in Canaan | NARR | S1E32 | NS |
-| G-42-04 | 6 | Joseph the governor (*shalit*) sells to all the people; his brothers come and **bow to him, faces to the earth** (dream fulfilled) | NARR | S1E32 | NS |
-| G-42-05 | 7–8 | Joseph sees and **recognizes them**; makes himself strange; speaks roughly: "Where do you come from?" "From Canaan to buy food"; Joseph knew them, they did not know him | DIAL | S1E32 | NS |
-| G-42-06 | 9 | Joseph remembers the dreams: "**You are spies**; to see the nakedness of the land you have come" | DIAL | S1E32 | NS |
-| G-42-07 | 10–13 | "No, my lord… we are all one man's sons; honest men"; "No, to see the nakedness…"; "We your servants are **twelve brothers**, sons of one man in Canaan; the **youngest is with our father today, and one is no more**" | DIAL | S1E32 | NS |
-| G-42-08 | 14–16 | "That is what I said: you are spies; by this you shall be tested: **by the life of Pharaoh**, you shall not leave unless your youngest brother comes; send one to fetch him; the rest stay bound" | DIAL | S1E32 | NS |
-| G-42-09 | 17 | Puts them all in custody **three days** | NARR | S1E32 | NS |
-| G-42-10 | 18–20 | Third day: "Do this and live; **I fear God**; if honest, let **one** brother be bound in prison; the rest carry grain for the famine of your houses; bring your youngest; your words verified; you shall not die"; they agree | DIAL | S1E32 | NS |
-| G-42-11 | 21 | To one another: "**We are truly guilty concerning our brother**; we saw the distress of his soul when he pleaded and we would not hear; therefore this distress has come upon us" | DIAL | S1E32 | NS |
-| G-42-12 | 22 | Reuben: "Did I not tell you, 'Do not sin against the child'? You would not hear; now **his blood is required**" | DIAL | S1E32 | NS |
-| G-42-13 | 23–24 | They do not know Joseph understands, for the **interpreter (*melitz*)** is between them **[T]** (Manasseh); he turns aside and **weeps**; returns; takes **Simeon**, binds him before their eyes | NARR | S1E32 | NS |
-| G-42-14 | 25 | Joseph commands their vessels filled with grain, **each man's money restored to his sack**, provisions for the way | NARR | S1E32 | NS |
-| G-42-15 | 26–28 | They load donkeys and depart; at the **lodging place (*malon*)** one opens his sack for fodder, sees his money in the mouth of his bag: "My money is restored!"; hearts fail; trembling: "**What is this that God has done to us?**" | NARR, DIAL | S1E32 | NS |
-| G-42-16 | 29–34 | They come to Jacob in Canaan; recount all: "The man, lord of the land, spoke roughly… took us for spies… twelve brothers… leave one with me… bring your youngest… then you may trade in the land" | DIAL | S1E32 | NS |
-| G-42-17 | 35 | Emptying their sacks, **each man's bundle of money** in his sack; they and their father see and are afraid | NARR | S1E32 | NS |
-| G-42-18 | 36 | Jacob: "**Me you have bereaved**: Joseph is not, Simeon is not, and you would take Benjamin; upon me are all these things" | DIAL | S1E32 | NS |
-| G-42-19 | 37 | Reuben: "**Slay my two sons** if I do not bring him back; put him in my hand; I will return him to you" | DIAL | S1E32 | NS |
-| G-42-20 | 38 | Jacob: "**My son shall not go down with you**; his brother is dead and he alone is left; if harm befalls him on the way, you will bring down my gray hairs in sorrow to Sheol" | DIAL | S1E32 | NS |
+| G-42-01 | 1–2 | Jacob sees there is grain (*shever*) in Egypt: "**Why do you look at one another?** I have heard there is grain in Egypt; go down and buy, that we may live and not die" | DIAL | S1E32 | C |
+| G-42-02 | 3–4 | **Ten brothers** go down; **Benjamin** not sent: "Lest harm (*ason*) befall him" | NARR, DIAL | S1E32 | C |
+| G-42-03 | 5 | The sons of Israel come to buy **among those who came**; famine in Canaan | NARR | S1E32 | C |
+| G-42-04 | 6 | Joseph the governor (*shalit*) sells to all the people; his brothers come and **bow to him, faces to the earth** (dream fulfilled) | NARR | S1E32 | C |
+| G-42-05 | 7–8 | Joseph sees and **recognizes them**; makes himself strange; speaks roughly: "Where do you come from?" "From Canaan to buy food"; Joseph knew them, they did not know him | DIAL | S1E32 | C |
+| G-42-06 | 9 | Joseph remembers the dreams: "**You are spies**; to see the nakedness of the land you have come" | DIAL | S1E32 | C |
+| G-42-07 | 10–13 | "No, my lord… we are all one man's sons; honest men"; "No, to see the nakedness…"; "We your servants are **twelve brothers**, sons of one man in Canaan; the **youngest is with our father today, and one is no more**" | DIAL | S1E32 | C |
+| G-42-08 | 14–16 | "That is what I said: you are spies; by this you shall be tested: **by the life of Pharaoh**, you shall not leave unless your youngest brother comes; send one to fetch him; the rest stay bound" | DIAL | S1E32 | C |
+| G-42-09 | 17 | Puts them all in custody **three days** | NARR | S1E32 | C |
+| G-42-10 | 18–20 | Third day: "Do this and live; **I fear God**; if honest, let **one** brother be bound in prison; the rest carry grain for the famine of your houses; bring your youngest; your words verified; you shall not die"; they agree | DIAL | S1E32 | C |
+| G-42-11 | 21 | To one another: "**We are truly guilty concerning our brother**; we saw the distress of his soul when he pleaded and we would not hear; therefore this distress has come upon us" | DIAL | S1E32 | C |
+| G-42-12 | 22 | Reuben: "Did I not tell you, 'Do not sin against the child'? You would not hear; now **his blood is required**" | DIAL | S1E32 | C |
+| G-42-13 | 23–24 | They do not know Joseph understands, for the **interpreter (*melitz*)** is between them **[T]** (Manasseh); he turns aside and **weeps**; returns; takes **Simeon**, binds him before their eyes | NARR | S1E32 | C |
+| G-42-14 | 25 | Joseph commands their vessels filled with grain, **each man's money restored to his sack**, provisions for the way | NARR | S1E32 | C |
+| G-42-15 | 26–28 | They load donkeys and depart; at the **lodging place (*malon*)** one opens his sack for fodder, sees his money in the mouth of his bag: "My money is restored!"; hearts fail; trembling: "**What is this that God has done to us?**" | NARR, DIAL | S1E32 | C |
+| G-42-16 | 29–34 | They come to Jacob in Canaan; recount all: "The man, lord of the land, spoke roughly… took us for spies… twelve brothers… leave one with me… bring your youngest… then you may trade in the land" | DIAL | S1E32 | C |
+| G-42-17 | 35 | Emptying their sacks, **each man's bundle of money** in his sack; they and their father see and are afraid | NARR | S1E32 | C |
+| G-42-18 | 36 | Jacob: "**Me you have bereaved**: Joseph is not, Simeon is not, and you would take Benjamin; upon me are all these things" | DIAL | S1E32 | C |
+| G-42-19 | 37 | Reuben: "**Slay my two sons** if I do not bring him back; put him in my hand; I will return him to you" | DIAL | S1E32 | C |
+| G-42-20 | 38 | Jacob: "**My son shall not go down with you**; his brother is dead and he alone is left; if harm befalls him on the way, you will bring down my gray hairs in sorrow to Sheol" | DIAL | S1E32 | C |
 
 ### Genesis 43 (1–34)
 | ID | Vv. | Content | Tags | Ep | St |
