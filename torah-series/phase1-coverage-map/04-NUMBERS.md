@@ -1037,50 +1037,50 @@
 ### Numbers 30:2–17 [Eng 30:1–16]: Vows
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-30-02 | 2 [1] | **Moses spoke unto the heads of the tribes (*rashei ha-matot*)** **[T]** (annulment of vows by an expert or a court of three): "**This is the thing which the LORD has commanded**" | LAW | S4E24 | NS |
-| N-30-03 | 3 [2] | "**When a man vows a vow (*neder*) unto the LORD, or swears an oath (*shevuah*) to bind his soul with a bond (*issar*), he shall not break his word (*lo yachel devaro*); he shall do according to all that proceeds out of his mouth**" | LAW | S4E24 | NS |
-| N-30-04 | 4 [3] | **A daughter in her father's house**: "**When a woman vows a vow unto the LORD, and binds herself by a bond, being in her father's house, in her youth**" | LAW | S4E24 | NS |
-| N-30-05 | 5 [4] | "**Her father hears her vow, or her bond, and holds his peace at her; then all her vows shall stand**" | LAW | S4E24 | NS |
-| N-30-06 | 6 [5] | "**If her father disallow her (*heni*) in the day that he hears, none of her vows shall stand; the LORD will forgive her, because her father disallowed her**" | LAW | S4E24 | NS |
-| N-30-07 | 7 [6] | **A betrothed woman**: "**If she be married to a husband, while her vows are upon her, or the clear utterance of her lips**" | LAW | S4E24 | NS |
-| N-30-08 | 8 [7] | "**Her husband hear it, whatsoever day it be that he hears it, and hold his peace at her; then her vows shall stand**" | LAW | S4E24 | NS |
-| N-30-09 | 9 [8] | "**If her husband disallow her in the day that he hears it, then he shall make void her vow; the LORD will forgive her**" | LAW | S4E24 | NS |
-| N-30-10 | 10 [9] | **Widow or divorcee**: "**The vow of a widow, or of her that is divorced, even every thing wherewith she has bound her soul, shall stand against her**" | LAW | S4E24 | NS |
-| N-30-11 | 11 [10] | **A married woman**: "**If she vowed in her husband's house, or bound her soul by a bond with an oath**" | LAW | S4E24 | NS |
-| N-30-12 | 12 [11] | "**Her husband heard it, and held his peace at her, and disallowed her not, then all her vows shall stand**" | LAW | S4E24 | NS |
-| N-30-13 | 13 [12] | "**If her husband make them null and void in the day that he hears them… they shall not stand; her husband has made them void; the LORD will forgive her**" | LAW | S4E24 | NS |
-| N-30-14 | 14 [13] | "**Every vow, and every binding oath to afflict the soul (*le-anot nefesh*), her husband may let it stand, or her husband may make it void**" **[T]** (vows of self-denial, or affecting their relationship) | LAW | S4E24 | NS |
-| N-30-15 | 15 [14] | "**If her husband altogether hold his peace at her from day to day, then he causes all her vows to stand… because he held his peace at her in the day that he heard them**" | LAW | S4E24 | NS |
-| N-30-16 | 16 [15] | "**If he shall make them null and void after that he has heard them, then he shall bear her iniquity**" | LAW | S4E24 | NS |
-| N-30-17 | 17 [16] | "**These are the statutes, which the LORD commanded Moses, between a man and his wife, between a father and his daughter, being in her youth, in her father's house**" | LAW | S4E24 | NS |
+| N-30-02 | 2 [1] | **Moses spoke unto the heads of the tribes (*rashei ha-matot*)** **[T]** (annulment of vows by an expert or a court of three): "**This is the thing which the LORD has commanded**" | LAW | S4E24 | C |
+| N-30-03 | 3 [2] | "**When a man vows a vow (*neder*) unto the LORD, or swears an oath (*shevuah*) to bind his soul with a bond (*issar*), he shall not break his word (*lo yachel devaro*); he shall do according to all that proceeds out of his mouth**" | LAW | S4E24 | C |
+| N-30-04 | 4 [3] | **A daughter in her father's house**: "**When a woman vows a vow unto the LORD, and binds herself by a bond, being in her father's house, in her youth**" | LAW | S4E24 | C |
+| N-30-05 | 5 [4] | "**Her father hears her vow, or her bond, and holds his peace at her; then all her vows shall stand**" | LAW | S4E24 | C |
+| N-30-06 | 6 [5] | "**If her father disallow her (*heni*) in the day that he hears, none of her vows shall stand; the LORD will forgive her, because her father disallowed her**" | LAW | S4E24 | C |
+| N-30-07 | 7 [6] | **A betrothed woman**: "**If she be married to a husband, while her vows are upon her, or the clear utterance of her lips**" | LAW | S4E24 | C |
+| N-30-08 | 8 [7] | "**Her husband hear it, whatsoever day it be that he hears it, and hold his peace at her; then her vows shall stand**" | LAW | S4E24 | C |
+| N-30-09 | 9 [8] | "**If her husband disallow her in the day that he hears it, then he shall make void her vow; the LORD will forgive her**" | LAW | S4E24 | C |
+| N-30-10 | 10 [9] | **Widow or divorcee**: "**The vow of a widow, or of her that is divorced, even every thing wherewith she has bound her soul, shall stand against her**" | LAW | S4E24 | C |
+| N-30-11 | 11 [10] | **A married woman**: "**If she vowed in her husband's house, or bound her soul by a bond with an oath**" | LAW | S4E24 | C |
+| N-30-12 | 12 [11] | "**Her husband heard it, and held his peace at her, and disallowed her not, then all her vows shall stand**" | LAW | S4E24 | C |
+| N-30-13 | 13 [12] | "**If her husband make them null and void in the day that he hears them… they shall not stand; her husband has made them void; the LORD will forgive her**" | LAW | S4E24 | C |
+| N-30-14 | 14 [13] | "**Every vow, and every binding oath to afflict the soul (*le-anot nefesh*), her husband may let it stand, or her husband may make it void**" **[T]** (vows of self-denial, or affecting their relationship) | LAW | S4E24 | C |
+| N-30-15 | 15 [14] | "**If her husband altogether hold his peace at her from day to day, then he causes all her vows to stand… because he held his peace at her in the day that he heard them**" | LAW | S4E24 | C |
+| N-30-16 | 16 [15] | "**If he shall make them null and void after that he has heard them, then he shall bear her iniquity**" | LAW | S4E24 | C |
+| N-30-17 | 17 [16] | "**These are the statutes, which the LORD commanded Moses, between a man and his wife, between a father and his daughter, being in her youth, in her father's house**" | LAW | S4E24 | C |
 
 ### Numbers 31 (1–54): War against Midian **[S]**
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-31-01 | 1–2 | "**Avenge the children of Israel of the Midianites; afterward shall you be gathered unto your people**" (Moses does not delay, though his death follows **[T]**) | DIAL | S4E24 | NS |
-| N-31-02 | 3 | Moses: "**Arm men from among you for the war, that they may go against Midian, to execute the LORD's vengeance on Midian**" | DIAL | S4E24 | NS |
-| N-31-03 | 4 | "**Of every tribe a thousand, throughout all the tribes of Israel, shall you send to the war**" | DIAL | S4E24 | NS |
-| N-31-04 | 5 | **There were delivered out of the thousands of Israel, a thousand of every tribe, 12,000 armed for war** (plus 12,000 in prayer, and 12,000 to guard supplies **[T]**) | CENS | S4E24 | NS |
-| N-31-05 | 6 | **Moses sent them, a thousand of every tribe, to the war, them and Phinehas the son of Eleazar the priest, to the war, with the holy vessels** (the Ark, or the Tzitz **[T]**) **and the trumpets for the alarm in his hand** | NARR | S4E24 | NS |
-| N-31-06 | 7 | **They warred against Midian, as the LORD commanded Moses; and they slew every male** | NARR | S4E24 | NS |
-| N-31-07 | 8a | **They slew the kings of Midian with the rest of their slain: Evi, and Rekem, and Zur, and Hur, and Reba, the five kings of Midian** | NARR, LIST | S4E24 | NS |
-| N-31-08 | 8b | **Balaam also the son of Beor they slew with the sword** **[T]** (flying by sorcery; Phinehas shows the Tzitz and he falls) | NARR, DEATH | S4E24 | NS |
-| N-31-09 | 9 | **The children of Israel took captive the women of Midian and their little ones; all their cattle, all their flocks, all their goods, they took for a prey** | NARR | S4E24 | NS |
-| N-31-10 | 10 | **All their cities in the places wherein they dwelt, and all their encampments (*tirotam*), they burnt with fire** | NARR | S4E24 | NS |
-| N-31-11 | 11 | **They took all the spoil, and all the prey, both of man and of beast** | NARR | S4E24 | NS |
-| N-31-12 | 12 | **They brought the captives, the prey, and the spoil unto Moses, Eleazar the priest, and the congregation of the children of Israel, unto the camp, unto the plains of Moab, which are by the Jordan at Jericho** | NARR | S4E24 | NS |
-| N-31-13 | 13 | **Moses, Eleazar the priest, and all the princes of the congregation went forth to meet them without the camp** | NARR | S4E24 | NS |
-| N-31-14 | 14 | **Moses was wroth with the officers of the host, the captains of thousands and the captains of hundreds, who came from the service of the war** | NARR | S4E24 | NS |
-| N-31-15 | 15 | Moses: "**Have you saved all the women alive?**" | DIAL | S4E24 | NS |
-| N-31-16 | 16 | "**Behold, these caused the children of Israel, through the counsel of Balaam, to revolt so as to break faith with the LORD in the matter of Peor, and so the plague was among the congregation of the LORD**" | DIAL | S4E24 | NS |
-| N-31-17 | 17–18 | **Moses' judgment on the captives: those involved in the seduction to be put to death; the young girls to be kept alive** **[S]** (presented soberly and without depiction; the screenplay will name the moral difficulty and the traditional commentary that frames this as judgment for the specific sin of Peor, not a general law of war) | DIAL | S4E24 | NS |
-| N-31-18 | 19 | "**Encamp without the camp seven days; whosoever has killed any person, and whosoever has touched any slain, purify yourselves on the third day and on the seventh day, you and your captives**" | DIAL, LAW | S4E24 | NS |
-| N-31-19 | 20 | "**As to every garment, and all that is made of skin, and all work of goats' hair, and all things made of wood, you shall purify**" | LAW | S4E24 | NS |
-| N-31-20 | 21 | **Eleazar the priest** **[T]** (Moses forgot this law out of anger): "**This is the statute of the law which the LORD has commanded Moses**" | DIAL | S4E24 | NS |
-| N-31-21 | 22 | "**Howbeit the gold, and the silver, the brass, the iron, the tin, and the lead**" | LAW, LIST | S4E24 | NS |
-| N-31-22 | 23a | "**Every thing that may abide the fire, you shall make to go through the fire, and it shall be clean; nevertheless it shall be purified with the water of sprinkling**" **[T]** (*kashering* by fire, *libun*, and *tevilat kelim*: immersing vessels from non-Jews) | LAW | S4E24 | NS |
-| N-31-23 | 23b | "**All that abides not the fire you shall make to go through the water**" (*hag'alah*: purging in boiling water **[T]**) | LAW | S4E24 | NS |
-| N-31-24 | 24 | "**You shall wash your clothes on the seventh day, and you shall be clean, and afterward you may come into the camp**" | LAW | S4E24 | NS |
+| N-31-01 | 1–2 | "**Avenge the children of Israel of the Midianites; afterward shall you be gathered unto your people**" (Moses does not delay, though his death follows **[T]**) | DIAL | S4E24 | C |
+| N-31-02 | 3 | Moses: "**Arm men from among you for the war, that they may go against Midian, to execute the LORD's vengeance on Midian**" | DIAL | S4E24 | C |
+| N-31-03 | 4 | "**Of every tribe a thousand, throughout all the tribes of Israel, shall you send to the war**" | DIAL | S4E24 | C |
+| N-31-04 | 5 | **There were delivered out of the thousands of Israel, a thousand of every tribe, 12,000 armed for war** (plus 12,000 in prayer, and 12,000 to guard supplies **[T]**) | CENS | S4E24 | C |
+| N-31-05 | 6 | **Moses sent them, a thousand of every tribe, to the war, them and Phinehas the son of Eleazar the priest, to the war, with the holy vessels** (the Ark, or the Tzitz **[T]**) **and the trumpets for the alarm in his hand** | NARR | S4E24 | C |
+| N-31-06 | 7 | **They warred against Midian, as the LORD commanded Moses; and they slew every male** | NARR | S4E24 | C |
+| N-31-07 | 8a | **They slew the kings of Midian with the rest of their slain: Evi, and Rekem, and Zur, and Hur, and Reba, the five kings of Midian** | NARR, LIST | S4E24 | C |
+| N-31-08 | 8b | **Balaam also the son of Beor they slew with the sword** **[T]** (flying by sorcery; Phinehas shows the Tzitz and he falls) | NARR, DEATH | S4E24 | C |
+| N-31-09 | 9 | **The children of Israel took captive the women of Midian and their little ones; all their cattle, all their flocks, all their goods, they took for a prey** | NARR | S4E24 | C |
+| N-31-10 | 10 | **All their cities in the places wherein they dwelt, and all their encampments (*tirotam*), they burnt with fire** | NARR | S4E24 | C |
+| N-31-11 | 11 | **They took all the spoil, and all the prey, both of man and of beast** | NARR | S4E24 | C |
+| N-31-12 | 12 | **They brought the captives, the prey, and the spoil unto Moses, Eleazar the priest, and the congregation of the children of Israel, unto the camp, unto the plains of Moab, which are by the Jordan at Jericho** | NARR | S4E24 | C |
+| N-31-13 | 13 | **Moses, Eleazar the priest, and all the princes of the congregation went forth to meet them without the camp** | NARR | S4E24 | C |
+| N-31-14 | 14 | **Moses was wroth with the officers of the host, the captains of thousands and the captains of hundreds, who came from the service of the war** | NARR | S4E24 | C |
+| N-31-15 | 15 | Moses: "**Have you saved all the women alive?**" | DIAL | S4E24 | C |
+| N-31-16 | 16 | "**Behold, these caused the children of Israel, through the counsel of Balaam, to revolt so as to break faith with the LORD in the matter of Peor, and so the plague was among the congregation of the LORD**" | DIAL | S4E24 | C |
+| N-31-17 | 17–18 | **Moses' judgment on the captives: those involved in the seduction to be put to death; the young girls to be kept alive** **[S]** (presented soberly and without depiction; the screenplay will name the moral difficulty and the traditional commentary that frames this as judgment for the specific sin of Peor, not a general law of war) | DIAL | S4E24 | C |
+| N-31-18 | 19 | "**Encamp without the camp seven days; whosoever has killed any person, and whosoever has touched any slain, purify yourselves on the third day and on the seventh day, you and your captives**" | DIAL, LAW | S4E24 | C |
+| N-31-19 | 20 | "**As to every garment, and all that is made of skin, and all work of goats' hair, and all things made of wood, you shall purify**" | LAW | S4E24 | C |
+| N-31-20 | 21 | **Eleazar the priest** **[T]** (Moses forgot this law out of anger): "**This is the statute of the law which the LORD has commanded Moses**" | DIAL | S4E24 | C |
+| N-31-21 | 22 | "**Howbeit the gold, and the silver, the brass, the iron, the tin, and the lead**" | LAW, LIST | S4E24 | C |
+| N-31-22 | 23a | "**Every thing that may abide the fire, you shall make to go through the fire, and it shall be clean; nevertheless it shall be purified with the water of sprinkling**" **[T]** (*kashering* by fire, *libun*, and *tevilat kelim*: immersing vessels from non-Jews) | LAW | S4E24 | C |
+| N-31-23 | 23b | "**All that abides not the fire you shall make to go through the water**" (*hag'alah*: purging in boiling water **[T]**) | LAW | S4E24 | C |
+| N-31-24 | 24 | "**You shall wash your clothes on the seventh day, and you shall be clean, and afterward you may come into the camp**" | LAW | S4E24 | C |
 | N-31-25 | 25–26 | "**Take the sum of the prey that was taken, both of man and of beast, you, and Eleazar the priest, and the heads of the fathers' houses**" | DIAL | S4E25 | NS |
 | N-31-26 | 27 | "**Divide the prey into two parts: between the men skilled in war, that went out to battle, and all the congregation**" | LAW | S4E25 | NS |
 | N-31-27 | 28–29 | "**Levy a tribute (*mechas*) unto the LORD of the men of war: one soul of five hundred, of the persons, and of the beeves, and of the donkeys, and of the flocks; take it of their half, and give it unto Eleazar the priest, as a portion set apart for the LORD**" | LAW, MEAS | S4E25 | NS |
