@@ -343,59 +343,59 @@
 ### Leviticus 12 (1–8): Childbirth
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-12-01 | 1–2 | "**If a woman conceives and bears a male, she shall be unclean seven days; as in the days of the impurity of her sickness (*niddah*)** she shall be unclean" | LAW | S3E08 | NS |
-| L-12-02 | 3 | "**On the eighth day the flesh of his foreskin shall be circumcised**" (overrides Shabbat **[T]**) | LAW | S3E08 | NS |
-| L-12-03 | 4 | "**She shall continue in the blood of purification thirty-three days**; **she shall touch no hallowed thing, nor come into the sanctuary**, until the days of her purifying are fulfilled" | LAW | S3E08 | NS |
-| L-12-04 | 5 | "**If she bears a female, she shall be unclean two weeks**, as in her impurity; **she shall continue in the blood of purification sixty-six days**" | LAW | S3E08 | NS |
-| L-12-05 | 6 | When the days are fulfilled, **for a son or for a daughter**, she brings **a yearling lamb for a burnt offering, and a young pigeon or a turtledove for a sin offering**, to the door of the Tent, to the priest | OFFR | S3E08 | NS |
-| L-12-06 | 7 | He offers it; atonement; **she shall be cleansed from the fountain of her blood**; "this is the law for her who bears, whether a male or a female" | LAW | S3E08 | NS |
-| L-12-07 | 8 | "**If her means suffice not for a lamb, she shall take two turtledoves or two young pigeons: one for a burnt offering, the other for a sin offering**"; clean | OFFR | S3E08 | NS |
+| L-12-01 | 1–2 | "**If a woman conceives and bears a male, she shall be unclean seven days; as in the days of the impurity of her sickness (*niddah*)** she shall be unclean" | LAW | S3E08 | C |
+| L-12-02 | 3 | "**On the eighth day the flesh of his foreskin shall be circumcised**" (overrides Shabbat **[T]**) | LAW | S3E08 | C |
+| L-12-03 | 4 | "**She shall continue in the blood of purification thirty-three days**; **she shall touch no hallowed thing, nor come into the sanctuary**, until the days of her purifying are fulfilled" | LAW | S3E08 | C |
+| L-12-04 | 5 | "**If she bears a female, she shall be unclean two weeks**, as in her impurity; **she shall continue in the blood of purification sixty-six days**" | LAW | S3E08 | C |
+| L-12-05 | 6 | When the days are fulfilled, **for a son or for a daughter**, she brings **a yearling lamb for a burnt offering, and a young pigeon or a turtledove for a sin offering**, to the door of the Tent, to the priest | OFFR | S3E08 | C |
+| L-12-06 | 7 | He offers it; atonement; **she shall be cleansed from the fountain of her blood**; "this is the law for her who bears, whether a male or a female" | LAW | S3E08 | C |
+| L-12-07 | 8 | "**If her means suffice not for a lamb, she shall take two turtledoves or two young pigeons: one for a burnt offering, the other for a sin offering**"; clean | OFFR | S3E08 | C |
 
 ### Leviticus 13 (1–59): *Tzara'at* of the Skin and of Garments
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-13-01 | 1–2 | **The LORD speaks to Moses and Aaron**: when a man has in the skin of his flesh **a rising (*se'et*), a scab (*sapachat*), or a bright spot (*baheret*)**, and it becomes **the plague of *tzara'at*** **[U][T]** (a spiritual affliction, not leprosy/Hansen's disease; tied to *lashon hara*, evil speech), **he shall be brought to Aaron the priest, or to one of his sons** | LAW | S3E08 | NS |
-| L-13-02 | 3 | **Diagnosis**: the priest looks; **if the hair in the plague has turned white**, and **the appearance is deeper than the skin**: **it is tzara'at**; the priest **pronounces him unclean** | LAW | S3E08 | NS |
-| L-13-03 | 4 | **If the bright spot is white, not deeper than the skin, hair not turned white**: **the priest shuts him up (*hesgir*) seven days** | LAW | S3E08 | NS |
-| L-13-04 | 5 | **Seventh day**: if **the plague stays (has not spread, *pasah*)**: **shut up another seven days** | LAW | S3E08 | NS |
-| L-13-05 | 6 | **Seventh day again**: if **the plague is dim (*kehah*)** and has not spread: **clean; it is a scab; he washes his clothes and is clean** | LAW | S3E08 | NS |
-| L-13-06 | 7–8 | **But if the scab spreads in the skin after he was shown to the priest for his cleansing**: shown again; if it has spread: **unclean; it is tzara'at** | LAW | S3E08 | NS |
-| L-13-07 | 9–10 | **Raw flesh (*michyat basar chai*)**: brought to the priest; **if a white rising, hair turned white, and quick raw flesh in the rising** | LAW | S3E08 | NS |
-| L-13-08 | 11 | "**It is an old tzara'at (*tzara'at noshenet*) in the skin**; unclean; **he shall not shut him up, for he is unclean**" | LAW | S3E08 | NS |
-| L-13-09 | 12–13 | **If the tzara'at covers all the skin from head to foot**, as far as the priest sees: **he shall pronounce him clean; it is all turned white; he is clean** | LAW | S3E08 | NS |
-| L-13-10 | 14–15 | "**On the day raw flesh appears in him, he shall be unclean**; the priest looks on the raw flesh: unclean; raw flesh is unclean; it is tzara'at" | LAW | S3E08 | NS |
-| L-13-11 | 16–17 | "**If the raw flesh turns again and is changed to white**, he comes to the priest; **clean**" | LAW | S3E08 | NS |
-| L-13-12 | 18–20 | **The healed boil (*shechin*)**: in its place **a white rising or a reddish-white bright spot**: if lower than the skin, hair turned white: **unclean; tzara'at broken out in the boil** | LAW | S3E08 | NS |
-| L-13-13 | 21 | If no white hair, not lower, but dim: **shut up seven days** | LAW | S3E08 | NS |
-| L-13-14 | 22 | **If it spreads: unclean**; it is a plague | LAW | S3E08 | NS |
-| L-13-15 | 23 | **If the bright spot stays in its place and spreads not: it is the scar of the boil (*tzarevet ha-shechin*); clean** | LAW | S3E08 | NS |
-| L-13-16 | 24–25 | **The burn (*michvat esh*)**: the quick flesh of the burn becomes a bright spot, reddish-white or white; if hair turned white and deeper than the skin: **tzara'at broken out in the burn; unclean** | LAW | S3E08 | NS |
-| L-13-17 | 26 | If no white hair, not lower, but dim: **shut up seven days** | LAW | S3E08 | NS |
-| L-13-18 | 27 | **Seventh day: if spread, unclean** | LAW | S3E08 | NS |
-| L-13-19 | 28 | **If it stays and spreads not, but is dim: the rising of the burn; clean; the scar of the burn** | LAW | S3E08 | NS |
-| L-13-20 | 29–30 | **The scall (*netek*), in head or beard**, man or woman: if deeper than the skin, **thin yellow hair (*se'ar tzahov dak*)** in it: **unclean; it is netek, tzara'at of the head or beard** | LAW | S3E08 | NS |
-| L-13-21 | 31 | If not deeper and **no black hair** in it: **shut up seven days** | LAW | S3E08 | NS |
-| L-13-22 | 32–33 | **Seventh day**: if not spread, no yellow hair, not deeper: **he shall be shaven, but the scall he shall not shave**; shut up another seven days | LAW | S3E08 | NS |
-| L-13-23 | 34 | **Seventh day**: if not spread, not deeper: **clean; he washes his clothes** | LAW | S3E08 | NS |
-| L-13-24 | 35–36 | "**But if the scall spread in the skin after his cleansing**: the priest **need not seek for the yellow hair; he is unclean**" | LAW | S3E08 | NS |
-| L-13-25 | 37 | "**If the scall stays, and black hair has grown up therein: the scall is healed; he is clean**" | LAW | S3E08 | NS |
-| L-13-26 | 38–39 | **White spots (*behakot*)**: **dull-white bright spots (*bohak*)**: **a tetter (*bohak*) broken out in the skin; clean** | LAW | S3E08 | NS |
-| L-13-27 | 40 | **Baldness at the back (*kere'ach*)**: "**If a man's hair is fallen off his head, he is bald; yet he is clean**" | LAW | S3E08 | NS |
-| L-13-28 | 41 | **Forehead-baldness (*gibe'ach*)**: hair fallen from the front: **forehead-bald; clean** | LAW | S3E08 | NS |
-| L-13-29 | 42–44 | **But if a reddish-white plague** in the bald head or forehead: **tzara'at breaking out**; the rising like tzara'at in the skin: **he is a man with tzara'at, unclean; his plague is in his head** | LAW | S3E08 | NS |
-| L-13-30 | 45 | **The *metzora* (one with tzara'at)**: "**His clothes shall be rent, the hair of his head go loose, he shall cover his upper lip (*al safam ya'teh*), and shall cry: 'Unclean, unclean! (*Tamei, tamei!*)'**" **[T]** (to warn others and to ask for their prayers) | LAW | S3E08 | NS |
-| L-13-31 | 46 | "**All the days the plague is in him he shall be unclean; he shall dwell alone (*badad yeshev*); outside the camp shall his dwelling be**" **[T]** (he separated others through slander, so he is separated) | LAW | S3E08 | NS |
-| L-13-32 | 47 | **Tzara'at of garments**: "**When the plague is in a garment, wool or linen**" | LAW | S3E08 | NS |
-| L-13-33 | 48 | "**In the warp (*shti*) or the woof (*erev*)**, of linen or wool; **in a skin, or anything made of skin**" | LAW | S3E08 | NS |
-| L-13-34 | 49 | "**If the plague is greenish (*yerakrak*) or reddish (*adamdam*)**: it is the plague of tzara'at; shown to the priest" | LAW | S3E08 | NS |
-| L-13-35 | 50 | **The priest shuts up the plague seven days** | LAW | S3E08 | NS |
-| L-13-36 | 51–52 | **Seventh day: if spread: a malignant tzara'at (*tzara'at mam'eret*); unclean; burn the garment**, warp or woof, wool or linen, or skin | LAW | S3E08 | NS |
-| L-13-37 | 53–54 | **If not spread: wash the thing**; shut up another seven days | LAW | S3E08 | NS |
-| L-13-38 | 55 | **After washing: if the plague has not changed its color, though not spread: unclean; burn it**; "it is a fret, whether bare within or without" | LAW | S3E08 | NS |
-| L-13-39 | 56 | **If dim after washing: tear it out (*kara*) of the garment**, skin, warp or woof | LAW | S3E08 | NS |
-| L-13-40 | 57 | "**If it appears still in the garment: it is breaking out; burn it with fire**" | LAW | S3E08 | NS |
-| L-13-41 | 58 | "**If washed and the plague departed: washed a second time, and clean**" | LAW | S3E08 | NS |
-| L-13-42 | 59 | "**This is the law of the plague of tzara'at in a garment of wool or linen, warp or woof, or anything of skin**, to pronounce it clean or unclean" | LAW | S3E08 | NS |
+| L-13-01 | 1–2 | **The LORD speaks to Moses and Aaron**: when a man has in the skin of his flesh **a rising (*se'et*), a scab (*sapachat*), or a bright spot (*baheret*)**, and it becomes **the plague of *tzara'at*** **[U][T]** (a spiritual affliction, not leprosy/Hansen's disease; tied to *lashon hara*, evil speech), **he shall be brought to Aaron the priest, or to one of his sons** | LAW | S3E08 | C |
+| L-13-02 | 3 | **Diagnosis**: the priest looks; **if the hair in the plague has turned white**, and **the appearance is deeper than the skin**: **it is tzara'at**; the priest **pronounces him unclean** | LAW | S3E08 | C |
+| L-13-03 | 4 | **If the bright spot is white, not deeper than the skin, hair not turned white**: **the priest shuts him up (*hesgir*) seven days** | LAW | S3E08 | C |
+| L-13-04 | 5 | **Seventh day**: if **the plague stays (has not spread, *pasah*)**: **shut up another seven days** | LAW | S3E08 | C |
+| L-13-05 | 6 | **Seventh day again**: if **the plague is dim (*kehah*)** and has not spread: **clean; it is a scab; he washes his clothes and is clean** | LAW | S3E08 | C |
+| L-13-06 | 7–8 | **But if the scab spreads in the skin after he was shown to the priest for his cleansing**: shown again; if it has spread: **unclean; it is tzara'at** | LAW | S3E08 | C |
+| L-13-07 | 9–10 | **Raw flesh (*michyat basar chai*)**: brought to the priest; **if a white rising, hair turned white, and quick raw flesh in the rising** | LAW | S3E08 | C |
+| L-13-08 | 11 | "**It is an old tzara'at (*tzara'at noshenet*) in the skin**; unclean; **he shall not shut him up, for he is unclean**" | LAW | S3E08 | C |
+| L-13-09 | 12–13 | **If the tzara'at covers all the skin from head to foot**, as far as the priest sees: **he shall pronounce him clean; it is all turned white; he is clean** | LAW | S3E08 | C |
+| L-13-10 | 14–15 | "**On the day raw flesh appears in him, he shall be unclean**; the priest looks on the raw flesh: unclean; raw flesh is unclean; it is tzara'at" | LAW | S3E08 | C |
+| L-13-11 | 16–17 | "**If the raw flesh turns again and is changed to white**, he comes to the priest; **clean**" | LAW | S3E08 | C |
+| L-13-12 | 18–20 | **The healed boil (*shechin*)**: in its place **a white rising or a reddish-white bright spot**: if lower than the skin, hair turned white: **unclean; tzara'at broken out in the boil** | LAW | S3E08 | C |
+| L-13-13 | 21 | If no white hair, not lower, but dim: **shut up seven days** | LAW | S3E08 | C |
+| L-13-14 | 22 | **If it spreads: unclean**; it is a plague | LAW | S3E08 | C |
+| L-13-15 | 23 | **If the bright spot stays in its place and spreads not: it is the scar of the boil (*tzarevet ha-shechin*); clean** | LAW | S3E08 | C |
+| L-13-16 | 24–25 | **The burn (*michvat esh*)**: the quick flesh of the burn becomes a bright spot, reddish-white or white; if hair turned white and deeper than the skin: **tzara'at broken out in the burn; unclean** | LAW | S3E08 | C |
+| L-13-17 | 26 | If no white hair, not lower, but dim: **shut up seven days** | LAW | S3E08 | C |
+| L-13-18 | 27 | **Seventh day: if spread, unclean** | LAW | S3E08 | C |
+| L-13-19 | 28 | **If it stays and spreads not, but is dim: the rising of the burn; clean; the scar of the burn** | LAW | S3E08 | C |
+| L-13-20 | 29–30 | **The scall (*netek*), in head or beard**, man or woman: if deeper than the skin, **thin yellow hair (*se'ar tzahov dak*)** in it: **unclean; it is netek, tzara'at of the head or beard** | LAW | S3E08 | C |
+| L-13-21 | 31 | If not deeper and **no black hair** in it: **shut up seven days** | LAW | S3E08 | C |
+| L-13-22 | 32–33 | **Seventh day**: if not spread, no yellow hair, not deeper: **he shall be shaven, but the scall he shall not shave**; shut up another seven days | LAW | S3E08 | C |
+| L-13-23 | 34 | **Seventh day**: if not spread, not deeper: **clean; he washes his clothes** | LAW | S3E08 | C |
+| L-13-24 | 35–36 | "**But if the scall spread in the skin after his cleansing**: the priest **need not seek for the yellow hair; he is unclean**" | LAW | S3E08 | C |
+| L-13-25 | 37 | "**If the scall stays, and black hair has grown up therein: the scall is healed; he is clean**" | LAW | S3E08 | C |
+| L-13-26 | 38–39 | **White spots (*behakot*)**: **dull-white bright spots (*bohak*)**: **a tetter (*bohak*) broken out in the skin; clean** | LAW | S3E08 | C |
+| L-13-27 | 40 | **Baldness at the back (*kere'ach*)**: "**If a man's hair is fallen off his head, he is bald; yet he is clean**" | LAW | S3E08 | C |
+| L-13-28 | 41 | **Forehead-baldness (*gibe'ach*)**: hair fallen from the front: **forehead-bald; clean** | LAW | S3E08 | C |
+| L-13-29 | 42–44 | **But if a reddish-white plague** in the bald head or forehead: **tzara'at breaking out**; the rising like tzara'at in the skin: **he is a man with tzara'at, unclean; his plague is in his head** | LAW | S3E08 | C |
+| L-13-30 | 45 | **The *metzora* (one with tzara'at)**: "**His clothes shall be rent, the hair of his head go loose, he shall cover his upper lip (*al safam ya'teh*), and shall cry: 'Unclean, unclean! (*Tamei, tamei!*)'**" **[T]** (to warn others and to ask for their prayers) | LAW | S3E08 | C |
+| L-13-31 | 46 | "**All the days the plague is in him he shall be unclean; he shall dwell alone (*badad yeshev*); outside the camp shall his dwelling be**" **[T]** (he separated others through slander, so he is separated) | LAW | S3E08 | C |
+| L-13-32 | 47 | **Tzara'at of garments**: "**When the plague is in a garment, wool or linen**" | LAW | S3E08 | C |
+| L-13-33 | 48 | "**In the warp (*shti*) or the woof (*erev*)**, of linen or wool; **in a skin, or anything made of skin**" | LAW | S3E08 | C |
+| L-13-34 | 49 | "**If the plague is greenish (*yerakrak*) or reddish (*adamdam*)**: it is the plague of tzara'at; shown to the priest" | LAW | S3E08 | C |
+| L-13-35 | 50 | **The priest shuts up the plague seven days** | LAW | S3E08 | C |
+| L-13-36 | 51–52 | **Seventh day: if spread: a malignant tzara'at (*tzara'at mam'eret*); unclean; burn the garment**, warp or woof, wool or linen, or skin | LAW | S3E08 | C |
+| L-13-37 | 53–54 | **If not spread: wash the thing**; shut up another seven days | LAW | S3E08 | C |
+| L-13-38 | 55 | **After washing: if the plague has not changed its color, though not spread: unclean; burn it**; "it is a fret, whether bare within or without" | LAW | S3E08 | C |
+| L-13-39 | 56 | **If dim after washing: tear it out (*kara*) of the garment**, skin, warp or woof | LAW | S3E08 | C |
+| L-13-40 | 57 | "**If it appears still in the garment: it is breaking out; burn it with fire**" | LAW | S3E08 | C |
+| L-13-41 | 58 | "**If washed and the plague departed: washed a second time, and clean**" | LAW | S3E08 | C |
+| L-13-42 | 59 | "**This is the law of the plague of tzara'at in a garment of wool or linen, warp or woof, or anything of skin**, to pronounce it clean or unclean" | LAW | S3E08 | C |
 
 ## PARASHAT METZORA (14:1–15:33)
 
