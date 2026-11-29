@@ -641,39 +641,39 @@
 ### Deuteronomy 20 (1–20): Laws of War
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-20-01 | 1 | "**When you go forth to battle against your enemies, and see horses, and chariots, and a people more than you, you shall not be afraid of them; for the LORD your God is with you, who brought you up out of the land of Egypt**" | LAW | S5E14 | NS |
-| D-20-02 | 2 | "**When you draw nigh unto the battle, the priest shall approach and speak unto the people**" (the *Kohen Mashuach Milchamah*, the priest anointed for war **[T]**) | LAW | S5E14 | NS |
-| D-20-03 | 3 | "**Hear, O Israel, you draw nigh this day unto battle against your enemies; let not your heart faint; fear not, nor be alarmed, neither be you affrighted at them**" (four expressions for four terrors: shields clashing, horses neighing, shouting, horns **[T]**) | DIAL | S5E14 | NS |
-| D-20-04 | 4 | "**For the LORD your God is He that goes with you, to fight for you against your enemies, to save you**" | DIAL | S5E14 | NS |
-| D-20-05 | 5 | **The officers' exemptions**: "**What man is there that has built a new house, and has not dedicated it? Let him go and return to his house, lest he die in the battle, and another man dedicate it**" | DIAL, LAW | S5E14 | NS |
-| D-20-06 | 6 | "**What man is there that has planted a vineyard, and has not used the fruit thereof? Let him go and return unto his house, lest he die in the battle, and another man use the fruit thereof**" | DIAL, LAW | S5E14 | NS |
-| D-20-07 | 7 | "**What man is there that has betrothed a wife, and has not taken her? Let him go and return unto his house, lest he die in the battle, and another man take her**" | DIAL, LAW | S5E14 | NS |
-| D-20-08 | 8 | "**What man is there that is fearful and faint-hearted? Let him go and return unto his house, lest his brethren's heart melt as his heart**" (afraid of his sins **[T]**, so the others can leave without shame) | DIAL, LAW | S5E14 | NS |
-| D-20-09 | 9 | "**When the officers have made an end of speaking unto the people, captains of hosts shall be appointed at the head of the people**" | LAW | S5E14 | NS |
-| D-20-10 | 10 | **Offering peace**: "**When you draw nigh unto a city to fight against it, then proclaim peace unto it**" | LAW | S5E14 | NS |
-| D-20-11 | 11 | "**If it make you answer of peace, and open unto you, then all the people that are found therein shall become tributary unto you, and shall serve you**" | LAW | S5E14 | NS |
-| D-20-12 | 12 | "**If it will make no peace with you, but will make war against you, then you shall besiege it**" (leaving one side open for flight **[T]**) | LAW | S5E14 | NS |
-| D-20-13 | 13 | "**When the LORD your God delivers it into your hand, you shall smite every male thereof with the edge of the sword**" **[S]** | LAW | S5E14 | NS |
-| D-20-14 | 14 | "**But the women, and the little ones, and the cattle, and all that is in the city, even all the spoil thereof, shall you take for a prey unto yourself**" | LAW | S5E14 | NS |
-| D-20-15 | 15 | "**Thus shall you do unto all the cities which are very far off from you, which are not of the cities of these nations**" | LAW | S5E14 | NS |
-| D-20-16 | 16 | "**Howbeit of the cities of these peoples, that the LORD your God gives you for an inheritance, you shall save alive nothing that breathes**" **[S]** | LAW | S5E14 | NS |
-| D-20-17 | 17 | "**But you shall utterly destroy them: the Hittite, and the Amorite, the Canaanite, and the Perizzite, the Hivite, and the Jebusite; as the LORD your God has commanded you**" (the Girgashites, who left, are absent **[T]**) | LAW, LIST | S5E14 | NS |
-| D-20-18 | 18 | "**That they teach you not to do after all their abominations, which they have done unto their gods, and so you sin against the LORD your God**" (if they repent they may stay **[T]**) | LAW | S5E14 | NS |
-| D-20-19 | 19 | **Do not destroy fruit trees (*bal tashchit*)**: "**When you shall besiege a city a long time… you shall not destroy the trees thereof by wielding an axe against them; for you may eat of them, but you shall not cut them down; for is the tree of the field man, that it should be besieged of you?**" (the general prohibition of wanton destruction **[T]**) | LAW | S5E14 | NS |
-| D-20-20 | 20 | "**Only the trees of which you know that they are not trees for food, them you may destroy and cut down, that you may build bulwarks against the city that makes war with you, until it fall**" | LAW | S5E14 | NS |
+| D-20-01 | 1 | "**When you go forth to battle against your enemies, and see horses, and chariots, and a people more than you, you shall not be afraid of them; for the LORD your God is with you, who brought you up out of the land of Egypt**" | LAW | S5E14 | C |
+| D-20-02 | 2 | "**When you draw nigh unto the battle, the priest shall approach and speak unto the people**" (the *Kohen Mashuach Milchamah*, the priest anointed for war **[T]**) | LAW | S5E14 | C |
+| D-20-03 | 3 | "**Hear, O Israel, you draw nigh this day unto battle against your enemies; let not your heart faint; fear not, nor be alarmed, neither be you affrighted at them**" (four expressions for four terrors: shields clashing, horses neighing, shouting, horns **[T]**) | DIAL | S5E14 | C |
+| D-20-04 | 4 | "**For the LORD your God is He that goes with you, to fight for you against your enemies, to save you**" | DIAL | S5E14 | C |
+| D-20-05 | 5 | **The officers' exemptions**: "**What man is there that has built a new house, and has not dedicated it? Let him go and return to his house, lest he die in the battle, and another man dedicate it**" | DIAL, LAW | S5E14 | C |
+| D-20-06 | 6 | "**What man is there that has planted a vineyard, and has not used the fruit thereof? Let him go and return unto his house, lest he die in the battle, and another man use the fruit thereof**" | DIAL, LAW | S5E14 | C |
+| D-20-07 | 7 | "**What man is there that has betrothed a wife, and has not taken her? Let him go and return unto his house, lest he die in the battle, and another man take her**" | DIAL, LAW | S5E14 | C |
+| D-20-08 | 8 | "**What man is there that is fearful and faint-hearted? Let him go and return unto his house, lest his brethren's heart melt as his heart**" (afraid of his sins **[T]**, so the others can leave without shame) | DIAL, LAW | S5E14 | C |
+| D-20-09 | 9 | "**When the officers have made an end of speaking unto the people, captains of hosts shall be appointed at the head of the people**" | LAW | S5E14 | C |
+| D-20-10 | 10 | **Offering peace**: "**When you draw nigh unto a city to fight against it, then proclaim peace unto it**" | LAW | S5E14 | C |
+| D-20-11 | 11 | "**If it make you answer of peace, and open unto you, then all the people that are found therein shall become tributary unto you, and shall serve you**" | LAW | S5E14 | C |
+| D-20-12 | 12 | "**If it will make no peace with you, but will make war against you, then you shall besiege it**" (leaving one side open for flight **[T]**) | LAW | S5E14 | C |
+| D-20-13 | 13 | "**When the LORD your God delivers it into your hand, you shall smite every male thereof with the edge of the sword**" **[S]** | LAW | S5E14 | C |
+| D-20-14 | 14 | "**But the women, and the little ones, and the cattle, and all that is in the city, even all the spoil thereof, shall you take for a prey unto yourself**" | LAW | S5E14 | C |
+| D-20-15 | 15 | "**Thus shall you do unto all the cities which are very far off from you, which are not of the cities of these nations**" | LAW | S5E14 | C |
+| D-20-16 | 16 | "**Howbeit of the cities of these peoples, that the LORD your God gives you for an inheritance, you shall save alive nothing that breathes**" **[S]** | LAW | S5E14 | C |
+| D-20-17 | 17 | "**But you shall utterly destroy them: the Hittite, and the Amorite, the Canaanite, and the Perizzite, the Hivite, and the Jebusite; as the LORD your God has commanded you**" (the Girgashites, who left, are absent **[T]**) | LAW, LIST | S5E14 | C |
+| D-20-18 | 18 | "**That they teach you not to do after all their abominations, which they have done unto their gods, and so you sin against the LORD your God**" (if they repent they may stay **[T]**) | LAW | S5E14 | C |
+| D-20-19 | 19 | **Do not destroy fruit trees (*bal tashchit*)**: "**When you shall besiege a city a long time… you shall not destroy the trees thereof by wielding an axe against them; for you may eat of them, but you shall not cut them down; for is the tree of the field man, that it should be besieged of you?**" (the general prohibition of wanton destruction **[T]**) | LAW | S5E14 | C |
+| D-20-20 | 20 | "**Only the trees of which you know that they are not trees for food, them you may destroy and cut down, that you may build bulwarks against the city that makes war with you, until it fall**" | LAW | S5E14 | C |
 
 ### Deuteronomy 21:1–9: the Broken-Necked Heifer (*Eglah Arufah*)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-21-01 | 1 | "**If one be found slain in the land… lying in the field, and it be not known who has smitten him**" | LAW | S5E14 | NS |
-| D-21-02 | 2 | "**Then your elders and your judges shall come forth, and they shall measure unto the cities which are round about him that is slain**" (from the Great Sanhedrin **[T]**) | LAW | S5E14 | NS |
-| D-21-03 | 3 | "**It shall be, that the city which is nearest unto the slain man, even the elders of that city shall take a heifer of the herd, which has not been wrought with, and which has not drawn in the yoke**" | LAW | S5E14 | NS |
-| D-21-04 | 4 | "**The elders of that city shall bring down the heifer unto a rough valley (*nachal eitan*), which may neither be plowed nor sown, and shall break the heifer's neck there in the valley**" | LAW | S5E14 | NS |
-| D-21-05 | 5 | "**The priests the sons of Levi shall come near, for them the LORD your God has chosen to minister unto Him, and to bless in the name of the LORD; and according to their word shall every controversy and every stroke be**" | LAW | S5E14 | NS |
-| D-21-06 | 6 | "**All the elders of that city, who are nearest unto the slain man, shall wash their hands over the heifer whose neck was broken in the valley**" | LAW | S5E14 | NS |
-| D-21-07 | 7 | "**They shall speak and say: Our hands have not shed this blood, neither have our eyes seen it**" **[T]** ("Could the elders be suspected? We did not see him and send him off without food or escort") | DIAL, LAW | S5E14 | NS |
-| D-21-08 | 8 | "**Forgive, O LORD, Your people Israel, whom You have redeemed, and suffer not innocent blood to remain in the midst of Your people Israel**" (said by the priests **[T]**); "**the blood shall be forgiven them**" | DIAL | S5E14 | NS |
-| D-21-09 | 9 | "**So shall you put away the innocent blood from the midst of you, when you shall do that which is right in the eyes of the LORD**" (if the murderer is found later, he is still tried **[T]**) | LAW | S5E14 | NS |
+| D-21-01 | 1 | "**If one be found slain in the land… lying in the field, and it be not known who has smitten him**" | LAW | S5E14 | C |
+| D-21-02 | 2 | "**Then your elders and your judges shall come forth, and they shall measure unto the cities which are round about him that is slain**" (from the Great Sanhedrin **[T]**) | LAW | S5E14 | C |
+| D-21-03 | 3 | "**It shall be, that the city which is nearest unto the slain man, even the elders of that city shall take a heifer of the herd, which has not been wrought with, and which has not drawn in the yoke**" | LAW | S5E14 | C |
+| D-21-04 | 4 | "**The elders of that city shall bring down the heifer unto a rough valley (*nachal eitan*), which may neither be plowed nor sown, and shall break the heifer's neck there in the valley**" | LAW | S5E14 | C |
+| D-21-05 | 5 | "**The priests the sons of Levi shall come near, for them the LORD your God has chosen to minister unto Him, and to bless in the name of the LORD; and according to their word shall every controversy and every stroke be**" | LAW | S5E14 | C |
+| D-21-06 | 6 | "**All the elders of that city, who are nearest unto the slain man, shall wash their hands over the heifer whose neck was broken in the valley**" | LAW | S5E14 | C |
+| D-21-07 | 7 | "**They shall speak and say: Our hands have not shed this blood, neither have our eyes seen it**" **[T]** ("Could the elders be suspected? We did not see him and send him off without food or escort") | DIAL, LAW | S5E14 | C |
+| D-21-08 | 8 | "**Forgive, O LORD, Your people Israel, whom You have redeemed, and suffer not innocent blood to remain in the midst of Your people Israel**" (said by the priests **[T]**); "**the blood shall be forgiven them**" | DIAL | S5E14 | C |
+| D-21-09 | 9 | "**So shall you put away the innocent blood from the midst of you, when you shall do that which is right in the eyes of the LORD**" (if the murderer is found later, he is still tried **[T]**) | LAW | S5E14 | C |
 
 ## PARASHAT KI TEITZEI (21:10–25:19): 74 Commandments **[T]**
 
