@@ -829,34 +829,34 @@
 ### Genesis 44:18–34: Judah's Plea
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-44-12 | 18 | Judah **draws near (*vayigash*)**: "O my lord, let your servant speak a word in my lord's ears; let not your anger burn, for **you are like Pharaoh**" | DIAL | S1E34 | NS |
-| G-44-13 | 19–23 | Recap: "My lord asked: 'Have you a father or a brother?'; we said: 'We have an old father and a **child of his old age**, a little one; his brother is dead; he alone is left of his mother; **his father loves him**'; you said: 'Bring him down… unless he comes you shall not see my face'" | DIAL | S1E34 | NS |
-| G-44-14 | 24–29 | "We told our father; he said: 'Go again'; we said: 'We cannot go down unless our youngest is with us'; your servant my father said: 'You know **my wife bore me two sons**; one went out from me and I said, surely he is torn in pieces; I have not seen him since; if you take this one too and harm befalls him, you bring down my gray hairs in **evil** to Sheol'" | DIAL | S1E34 | NS |
-| G-44-15 | 30–31 | "Now when I come to my father and the lad is not with us, seeing **his soul is bound up with the lad's soul**, when he sees the lad is not with us he will die" | DIAL | S1E34 | NS |
-| G-44-16 | 32 | "Your servant became **surety** for the lad to my father: 'If I bring him not, I shall bear the blame to my father forever'" | DIAL | S1E34 | NS |
-| G-44-17 | 33–34 | "**Let your servant remain instead of the lad** as my lord's slave; let the lad go up with his brothers; **for how shall I go up to my father if the lad is not with me**, lest I see the evil that shall come upon my father?" | DIAL | S1E34 | NS |
+| G-44-12 | 18 | Judah **draws near (*vayigash*)**: "O my lord, let your servant speak a word in my lord's ears; let not your anger burn, for **you are like Pharaoh**" | DIAL | S1E34 | C |
+| G-44-13 | 19–23 | Recap: "My lord asked: 'Have you a father or a brother?'; we said: 'We have an old father and a **child of his old age**, a little one; his brother is dead; he alone is left of his mother; **his father loves him**'; you said: 'Bring him down… unless he comes you shall not see my face'" | DIAL | S1E34 | C |
+| G-44-14 | 24–29 | "We told our father; he said: 'Go again'; we said: 'We cannot go down unless our youngest is with us'; your servant my father said: 'You know **my wife bore me two sons**; one went out from me and I said, surely he is torn in pieces; I have not seen him since; if you take this one too and harm befalls him, you bring down my gray hairs in **evil** to Sheol'" | DIAL | S1E34 | C |
+| G-44-15 | 30–31 | "Now when I come to my father and the lad is not with us, seeing **his soul is bound up with the lad's soul**, when he sees the lad is not with us he will die" | DIAL | S1E34 | C |
+| G-44-16 | 32 | "Your servant became **surety** for the lad to my father: 'If I bring him not, I shall bear the blame to my father forever'" | DIAL | S1E34 | C |
+| G-44-17 | 33–34 | "**Let your servant remain instead of the lad** as my lord's slave; let the lad go up with his brothers; **for how shall I go up to my father if the lad is not with me**, lest I see the evil that shall come upon my father?" | DIAL | S1E34 | C |
 
 ### Genesis 45 (1–28): "I Am Joseph"
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-45-01 | 1 | Joseph cannot restrain himself before all who stand by: "**Have every man go out from me!**"; no one stands with him while he makes himself known | DIAL | S1E34 | NS |
-| G-45-02 | 2 | He **weeps aloud**; the Egyptians hear, and the house of Pharaoh hears | NARR | S1E34 | NS |
-| G-45-03 | 3 | "**I am Joseph. Is my father still alive?**"; brothers cannot answer, terrified (*nivhalu*) at his presence | DIAL | S1E34 | NS |
-| G-45-04 | 4–5 | "**Come near to me**"; they come near; "I am Joseph your brother, whom you sold into Egypt; now do not be grieved or angry with yourselves… **God sent me before you to preserve life**" | DIAL | S1E34 | NS |
-| G-45-05 | 6–8 | "These **two years** of famine; **five more** with no plowing or harvest; God sent me to preserve a **remnant (*she'erit*)**… **it was not you who sent me here, but God**; He made me **a father to Pharaoh**, lord of all his house, ruler over all Egypt" | DIAL | S1E34 | NS |
-| G-45-06 | 9–11 | "Hurry, go up to my father: 'Thus says your son Joseph: God made me lord of all Egypt; come down, do not tarry; dwell in the land of **Goshen**, near me, you, children, grandchildren, flocks, herds, all you have; I will sustain you, for **five years of famine** remain, lest you come to poverty'" | DIAL | S1E34 | NS |
-| G-45-07 | 12–13 | "Your eyes see, and my brother Benjamin's, that **it is my mouth that speaks to you** **[T]** (in Hebrew); tell my father of all my glory in Egypt; hurry and bring my father down" | DIAL | S1E34 | NS |
-| G-45-08 | 14 | Falls on Benjamin's neck and weeps; Benjamin weeps on his neck **[T]** (the destroyed Temples and Mishkan of Shiloh) | NARR | S1E34 | NS |
-| G-45-09 | 15 | Kisses all his brothers and weeps on them; **afterward his brothers spoke with him** | NARR | S1E34 | NS |
-| G-45-10 | 16 | The report reaches Pharaoh's house: "Joseph's brothers have come"; pleases Pharaoh and his servants | NARR | S1E34 | NS |
-| G-45-11 | 17–20 | Pharaoh: "Load your beasts, go to Canaan; take your father and households; I will give you **the good of the land of Egypt**, the fat of the land; take **wagons (*agalot*)** from Egypt for your little ones and wives; **do not regret your belongings**, for the good of all Egypt is yours" | DIAL | S1E34 | NS |
-| G-45-12 | 21 | The sons of Israel do so; Joseph gives them wagons by Pharaoh's word and provision for the way | NARR | S1E34 | NS |
-| G-45-13 | 22 | To each a **change of garments**; to Benjamin **300 pieces of silver** and **five changes of garments** | NARR, MEAS | S1E34 | NS |
-| G-45-14 | 23 | To his father: **ten donkeys** laden with the good things of Egypt; **ten she-donkeys** laden with grain, bread and food for the way **[T]** (aged wine) | NARR, MEAS | S1E34 | NS |
-| G-45-15 | 24 | Sends his brothers away: "**Do not quarrel (*al tirgezu*) on the way**" | DIAL | S1E34 | NS |
-| G-45-16 | 25–26 | They come to Jacob in Canaan: "**Joseph is still alive**, and he is ruler over all the land of Egypt"; his heart grows numb (*vayafag*); he does not believe them | DIAL | S1E34 | NS |
-| G-45-17 | 27 | They tell him all Joseph's words; he sees **the wagons** Joseph sent **[T]** (*agalot* recalling the *eglah arufah* they last studied); **the spirit of Jacob revives** | NARR | S1E34 | NS |
-| G-45-18 | 28 | Israel: "**Enough (*rav*)! Joseph my son is still alive; I will go and see him before I die**" | DIAL | S1E34 | NS |
+| G-45-01 | 1 | Joseph cannot restrain himself before all who stand by: "**Have every man go out from me!**"; no one stands with him while he makes himself known | DIAL | S1E34 | C |
+| G-45-02 | 2 | He **weeps aloud**; the Egyptians hear, and the house of Pharaoh hears | NARR | S1E34 | C |
+| G-45-03 | 3 | "**I am Joseph. Is my father still alive?**"; brothers cannot answer, terrified (*nivhalu*) at his presence | DIAL | S1E34 | C |
+| G-45-04 | 4–5 | "**Come near to me**"; they come near; "I am Joseph your brother, whom you sold into Egypt; now do not be grieved or angry with yourselves… **God sent me before you to preserve life**" | DIAL | S1E34 | C |
+| G-45-05 | 6–8 | "These **two years** of famine; **five more** with no plowing or harvest; God sent me to preserve a **remnant (*she'erit*)**… **it was not you who sent me here, but God**; He made me **a father to Pharaoh**, lord of all his house, ruler over all Egypt" | DIAL | S1E34 | C |
+| G-45-06 | 9–11 | "Hurry, go up to my father: 'Thus says your son Joseph: God made me lord of all Egypt; come down, do not tarry; dwell in the land of **Goshen**, near me, you, children, grandchildren, flocks, herds, all you have; I will sustain you, for **five years of famine** remain, lest you come to poverty'" | DIAL | S1E34 | C |
+| G-45-07 | 12–13 | "Your eyes see, and my brother Benjamin's, that **it is my mouth that speaks to you** **[T]** (in Hebrew); tell my father of all my glory in Egypt; hurry and bring my father down" | DIAL | S1E34 | C |
+| G-45-08 | 14 | Falls on Benjamin's neck and weeps; Benjamin weeps on his neck **[T]** (the destroyed Temples and Mishkan of Shiloh) | NARR | S1E34 | C |
+| G-45-09 | 15 | Kisses all his brothers and weeps on them; **afterward his brothers spoke with him** | NARR | S1E34 | C |
+| G-45-10 | 16 | The report reaches Pharaoh's house: "Joseph's brothers have come"; pleases Pharaoh and his servants | NARR | S1E34 | C |
+| G-45-11 | 17–20 | Pharaoh: "Load your beasts, go to Canaan; take your father and households; I will give you **the good of the land of Egypt**, the fat of the land; take **wagons (*agalot*)** from Egypt for your little ones and wives; **do not regret your belongings**, for the good of all Egypt is yours" | DIAL | S1E34 | C |
+| G-45-12 | 21 | The sons of Israel do so; Joseph gives them wagons by Pharaoh's word and provision for the way | NARR | S1E34 | C |
+| G-45-13 | 22 | To each a **change of garments**; to Benjamin **300 pieces of silver** and **five changes of garments** | NARR, MEAS | S1E34 | C |
+| G-45-14 | 23 | To his father: **ten donkeys** laden with the good things of Egypt; **ten she-donkeys** laden with grain, bread and food for the way **[T]** (aged wine) | NARR, MEAS | S1E34 | C |
+| G-45-15 | 24 | Sends his brothers away: "**Do not quarrel (*al tirgezu*) on the way**" | DIAL | S1E34 | C |
+| G-45-16 | 25–26 | They come to Jacob in Canaan: "**Joseph is still alive**, and he is ruler over all the land of Egypt"; his heart grows numb (*vayafag*); he does not believe them | DIAL | S1E34 | C |
+| G-45-17 | 27 | They tell him all Joseph's words; he sees **the wagons** Joseph sent **[T]** (*agalot* recalling the *eglah arufah* they last studied); **the spirit of Jacob revives** | NARR | S1E34 | C |
+| G-45-18 | 28 | Israel: "**Enough (*rav*)! Joseph my son is still alive; I will go and see him before I die**" | DIAL | S1E34 | C |
 
 ### Genesis 46 (1–34): Descent to Egypt, the Seventy Souls
 | ID | Vv. | Content | Tags | Ep | St |
