@@ -744,54 +744,54 @@
 ### Numbers 22:1
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-22-01 | 1 | **The children of Israel journeyed, and pitched in the plains of Moab (*Arvot Mo'av*) beyond the Jordan at Jericho** | ITIN | S4E18 | NS |
+| N-22-01 | 1 | **The children of Israel journeyed, and pitched in the plains of Moab (*Arvot Mo'av*) beyond the Jordan at Jericho** | ITIN | S4E18 | C |
 
 ## PARASHAT BALAK (22:2–25:9)
 
 ### Numbers 22:2–41: Balak and Balaam
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-22-02 | 2 | **Balak the son of Zippor saw all that Israel had done to the Amorites** | NARR | S4E18 | NS |
-| N-22-03 | 3 | **Moab was sore afraid of the people, because they were many; Moab was overcome with dread (*vayakotz*) because of the children of Israel** | NARR | S4E18 | NS |
-| N-22-04 | 4a | **Moab said unto the elders of Midian**: "**Now will this multitude lick up all that is round about us, as the ox licks up the grass of the field**" **[T]** (old enemies unite) | DIAL | S4E18 | NS |
-| N-22-05 | 4b | **Balak the son of Zippor was king of Moab at that time** **[T]** (a Midianite prince made king for the emergency) | NARR | S4E18 | NS |
-| N-22-06 | 5a | **He sent messengers unto Balaam the son of Beor, to Pethor, which is by the River (Euphrates), to the land of the children of his people** | NARR, ITIN | S4E18 | NS |
-| N-22-07 | 5b | "**Behold, there is a people come out from Egypt; behold, they cover the face (*ein*) of the earth, and they abide over against me**" | DIAL | S4E18 | NS |
-| N-22-08 | 6 | "**Come now therefore, I pray you, curse me this people; for they are too mighty for me; perhaps I shall prevail, that we may smite them, and that I may drive them out of the land; for I know that he whom you bless is blessed, and he whom you curse is cursed**" | DIAL | S4E18 | NS |
-| N-22-09 | 7 | **The elders of Moab and the elders of Midian departed with the rewards of divination (*kesamim*) in their hand; they came unto Balaam, and spoke unto him the words of Balak** | NARR | S4E18 | NS |
-| N-22-10 | 8 | Balaam: "**Lodge here this night, and I will bring you back word, as the LORD may speak unto me**"; **the princes of Moab abode with Balaam** **[T]** (those of Midian left) | DIAL | S4E18 | NS |
-| N-22-11 | 9 | **God came unto Balaam**: "**What men are these with you?**" **[T]** (Balaam: "Even He doesn't know everything") | DIAL | S4E18 | NS |
-| N-22-12 | 10–11 | Balaam: "**Balak the son of Zippor, king of Moab, has sent unto me: Behold the people that is come out of Egypt, it covers the face of the earth; now, come curse me them; perhaps I shall be able to fight against them, and shall drive them out**" | DIAL | S4E18 | NS |
-| N-22-13 | 12 | God: "**You shall not go with them; you shall not curse the people; for they are blessed**" | DIAL | S4E18 | NS |
-| N-22-14 | 13 | **Balaam rose up in the morning, and said unto the princes of Balak: "Get you into your land; for the LORD refuses to give me leave to go with you"** (implying "with higher dignitaries" **[T]**) | DIAL | S4E18 | NS |
-| N-22-15 | 14 | **The princes of Moab rose up, went unto Balak, and said: "Balaam refuses to come with us"** | DIAL | S4E18 | NS |
-| N-22-16 | 15 | **Balak sent yet again princes, more, and more honorable than they** | NARR | S4E18 | NS |
-| N-22-17 | 16 | "**Thus says Balak the son of Zippor: Let nothing, I pray you, hinder you from coming unto me**" | DIAL | S4E18 | NS |
-| N-22-18 | 17 | "**For I will promote you unto very great honor, and whatsoever you say unto me I will do; come therefore, I pray you, curse me this people**" | DIAL | S4E18 | NS |
-| N-22-19 | 18 | Balaam: "**If Balak would give me his house full of silver and gold, I cannot go beyond the word of the LORD my God, to do any thing, small or great**" **[T]** (revealing his greed: a house full of silver) | DIAL | S4E18 | NS |
-| N-22-20 | 19 | "**Now therefore, I pray you, tarry you also here this night, that I may know what the LORD will speak unto me more**" | DIAL | S4E18 | NS |
-| N-22-21 | 20 | **God came unto Balaam at night**: "**If the men are come to call you, rise up, go with them; but only the word which I speak unto you, that shall you do**" **[T]** ("In the way a man wishes to go, he is led") | DIAL | S4E18 | NS |
-| N-22-22 | 21 | **Balaam rose up in the morning, and saddled his she-donkey (*atono*), and went with the princes of Moab** **[T]** (saddled it himself out of eagerness: "hatred disregards dignity", vs Abraham's love at the Akedah) | NARR | S4E18 | NS |
-| N-22-23 | 22 | **God's anger was kindled because he went; the angel of the LORD placed himself in the way for an adversary (*le-satan*) against him**; he was riding upon his donkey, **and his two servants were with him** | NARR | S4E18 | NS |
-| N-22-24 | 23 | **The donkey saw the angel of the LORD standing in the way, with his sword drawn in his hand; the donkey turned aside out of the way, and went into the field; Balaam smote the donkey, to turn her into the way** | NARR | S4E18 | NS |
-| N-22-25 | 24 | **The angel of the LORD stood in a hollow way between the vineyards, a fence on this side, and a fence on that side** | NARR | S4E18 | NS |
-| N-22-26 | 25 | **The donkey saw the angel of the LORD, and she thrust herself unto the wall, and crushed Balaam's foot against the wall; he smote her again** | NARR | S4E18 | NS |
-| N-22-27 | 26 | **The angel of the LORD went further, and stood in a narrow place, where was no way to turn either to the right hand or to the left** | NARR | S4E18 | NS |
-| N-22-28 | 27 | **The donkey saw the angel of the LORD, and she lay down under Balaam; Balaam's anger was kindled, and he smote the donkey with his staff** | NARR | S4E18 | NS |
-| N-22-29 | 28 | **The LORD opened the mouth of the donkey** **[T]** (one of the ten things created at twilight before the first Shabbat), **and she said unto Balaam: "What have I done unto you, that you have smitten me these three times (*shalosh regalim*)?"** **[T]** (hinting at the three pilgrim festivals of the nation he seeks to curse) | DIAL | S4E18 | NS |
-| N-22-30 | 29 | Balaam: "**Because you have mocked me; I would there were a sword in my hand, for now I had killed you**" **[T]** (the man who would kill a nation with words needs a sword for a donkey) | DIAL | S4E18 | NS |
-| N-22-31 | 30 | **The donkey**: "**Am not I your donkey, upon which you have ridden all your life long unto this day? Was I ever wont to do so unto you?**"; Balaam: "**Nay**" | DIAL | S4E18 | NS |
-| N-22-32 | 31 | **The LORD opened the eyes of Balaam, and he saw the angel of the LORD standing in the way, with his sword drawn in his hand; he bowed his head, and fell on his face** | NARR | S4E18 | NS |
-| N-22-33 | 32 | The angel: "**Wherefore have you smitten your donkey these three times? Behold, I am come forth for an adversary, because your way is contrary (*yarat*) unto me**" | DIAL | S4E18 | NS |
-| N-22-34 | 33 | "**The donkey saw me, and turned aside before me these three times; unless she had turned aside from me, surely now I had even slain you, and saved her alive**" (the donkey is later slain so it will not be honored **[T]**) | DIAL | S4E18 | NS |
-| N-22-35 | 34 | Balaam: "**I have sinned; for I knew not that you stood in the way against me; now therefore, if it displease you, I will get me back**" | DIAL | S4E18 | NS |
-| N-22-36 | 35 | The angel: "**Go with the men; but only the word that I shall speak unto you, that you shall speak**"; **Balaam went with the princes of Balak** | DIAL | S4E18 | NS |
-| N-22-37 | 36 | **When Balak heard that Balaam was come, he went out to meet him unto Ir-Moab, which is on the border of the Arnon, which is in the utmost part of the border** | NARR, ITIN | S4E18 | NS |
-| N-22-38 | 37 | Balak: "**Did I not earnestly send unto you to call you? Wherefore came you not unto me? Am I not able indeed to promote you to honor?**" | DIAL | S4E18 | NS |
-| N-22-39 | 38 | Balaam: "**Lo, I am come unto you; have I now any power at all to speak any thing? The word that God puts in my mouth, that shall I speak**" | DIAL | S4E18 | NS |
-| N-22-40 | 39 | **Balaam went with Balak, and they came unto Kiriath-huzoth (city of streets)** | ITIN | S4E18 | NS |
-| N-22-41 | 40 | **Balak sacrificed oxen and sheep, and sent to Balaam, and to the princes that were with him** **[T]** (a meager welcome feast) | OFFR | S4E18 | NS |
-| N-22-42 | 41 | **In the morning Balak took Balaam, and brought him up into Bamoth-baal (high places of Baal), and he saw from there the utmost part of the people** | NARR, ITIN | S4E18 | NS |
+| N-22-02 | 2 | **Balak the son of Zippor saw all that Israel had done to the Amorites** | NARR | S4E18 | C |
+| N-22-03 | 3 | **Moab was sore afraid of the people, because they were many; Moab was overcome with dread (*vayakotz*) because of the children of Israel** | NARR | S4E18 | C |
+| N-22-04 | 4a | **Moab said unto the elders of Midian**: "**Now will this multitude lick up all that is round about us, as the ox licks up the grass of the field**" **[T]** (old enemies unite) | DIAL | S4E18 | C |
+| N-22-05 | 4b | **Balak the son of Zippor was king of Moab at that time** **[T]** (a Midianite prince made king for the emergency) | NARR | S4E18 | C |
+| N-22-06 | 5a | **He sent messengers unto Balaam the son of Beor, to Pethor, which is by the River (Euphrates), to the land of the children of his people** | NARR, ITIN | S4E18 | C |
+| N-22-07 | 5b | "**Behold, there is a people come out from Egypt; behold, they cover the face (*ein*) of the earth, and they abide over against me**" | DIAL | S4E18 | C |
+| N-22-08 | 6 | "**Come now therefore, I pray you, curse me this people; for they are too mighty for me; perhaps I shall prevail, that we may smite them, and that I may drive them out of the land; for I know that he whom you bless is blessed, and he whom you curse is cursed**" | DIAL | S4E18 | C |
+| N-22-09 | 7 | **The elders of Moab and the elders of Midian departed with the rewards of divination (*kesamim*) in their hand; they came unto Balaam, and spoke unto him the words of Balak** | NARR | S4E18 | C |
+| N-22-10 | 8 | Balaam: "**Lodge here this night, and I will bring you back word, as the LORD may speak unto me**"; **the princes of Moab abode with Balaam** **[T]** (those of Midian left) | DIAL | S4E18 | C |
+| N-22-11 | 9 | **God came unto Balaam**: "**What men are these with you?**" **[T]** (Balaam: "Even He doesn't know everything") | DIAL | S4E18 | C |
+| N-22-12 | 10–11 | Balaam: "**Balak the son of Zippor, king of Moab, has sent unto me: Behold the people that is come out of Egypt, it covers the face of the earth; now, come curse me them; perhaps I shall be able to fight against them, and shall drive them out**" | DIAL | S4E18 | C |
+| N-22-13 | 12 | God: "**You shall not go with them; you shall not curse the people; for they are blessed**" | DIAL | S4E18 | C |
+| N-22-14 | 13 | **Balaam rose up in the morning, and said unto the princes of Balak: "Get you into your land; for the LORD refuses to give me leave to go with you"** (implying "with higher dignitaries" **[T]**) | DIAL | S4E18 | C |
+| N-22-15 | 14 | **The princes of Moab rose up, went unto Balak, and said: "Balaam refuses to come with us"** | DIAL | S4E18 | C |
+| N-22-16 | 15 | **Balak sent yet again princes, more, and more honorable than they** | NARR | S4E18 | C |
+| N-22-17 | 16 | "**Thus says Balak the son of Zippor: Let nothing, I pray you, hinder you from coming unto me**" | DIAL | S4E18 | C |
+| N-22-18 | 17 | "**For I will promote you unto very great honor, and whatsoever you say unto me I will do; come therefore, I pray you, curse me this people**" | DIAL | S4E18 | C |
+| N-22-19 | 18 | Balaam: "**If Balak would give me his house full of silver and gold, I cannot go beyond the word of the LORD my God, to do any thing, small or great**" **[T]** (revealing his greed: a house full of silver) | DIAL | S4E18 | C |
+| N-22-20 | 19 | "**Now therefore, I pray you, tarry you also here this night, that I may know what the LORD will speak unto me more**" | DIAL | S4E18 | C |
+| N-22-21 | 20 | **God came unto Balaam at night**: "**If the men are come to call you, rise up, go with them; but only the word which I speak unto you, that shall you do**" **[T]** ("In the way a man wishes to go, he is led") | DIAL | S4E18 | C |
+| N-22-22 | 21 | **Balaam rose up in the morning, and saddled his she-donkey (*atono*), and went with the princes of Moab** **[T]** (saddled it himself out of eagerness: "hatred disregards dignity", vs Abraham's love at the Akedah) | NARR | S4E18 | C |
+| N-22-23 | 22 | **God's anger was kindled because he went; the angel of the LORD placed himself in the way for an adversary (*le-satan*) against him**; he was riding upon his donkey, **and his two servants were with him** | NARR | S4E18 | C |
+| N-22-24 | 23 | **The donkey saw the angel of the LORD standing in the way, with his sword drawn in his hand; the donkey turned aside out of the way, and went into the field; Balaam smote the donkey, to turn her into the way** | NARR | S4E18 | C |
+| N-22-25 | 24 | **The angel of the LORD stood in a hollow way between the vineyards, a fence on this side, and a fence on that side** | NARR | S4E18 | C |
+| N-22-26 | 25 | **The donkey saw the angel of the LORD, and she thrust herself unto the wall, and crushed Balaam's foot against the wall; he smote her again** | NARR | S4E18 | C |
+| N-22-27 | 26 | **The angel of the LORD went further, and stood in a narrow place, where was no way to turn either to the right hand or to the left** | NARR | S4E18 | C |
+| N-22-28 | 27 | **The donkey saw the angel of the LORD, and she lay down under Balaam; Balaam's anger was kindled, and he smote the donkey with his staff** | NARR | S4E18 | C |
+| N-22-29 | 28 | **The LORD opened the mouth of the donkey** **[T]** (one of the ten things created at twilight before the first Shabbat), **and she said unto Balaam: "What have I done unto you, that you have smitten me these three times (*shalosh regalim*)?"** **[T]** (hinting at the three pilgrim festivals of the nation he seeks to curse) | DIAL | S4E18 | C |
+| N-22-30 | 29 | Balaam: "**Because you have mocked me; I would there were a sword in my hand, for now I had killed you**" **[T]** (the man who would kill a nation with words needs a sword for a donkey) | DIAL | S4E18 | C |
+| N-22-31 | 30 | **The donkey**: "**Am not I your donkey, upon which you have ridden all your life long unto this day? Was I ever wont to do so unto you?**"; Balaam: "**Nay**" | DIAL | S4E18 | C |
+| N-22-32 | 31 | **The LORD opened the eyes of Balaam, and he saw the angel of the LORD standing in the way, with his sword drawn in his hand; he bowed his head, and fell on his face** | NARR | S4E18 | C |
+| N-22-33 | 32 | The angel: "**Wherefore have you smitten your donkey these three times? Behold, I am come forth for an adversary, because your way is contrary (*yarat*) unto me**" | DIAL | S4E18 | C |
+| N-22-34 | 33 | "**The donkey saw me, and turned aside before me these three times; unless she had turned aside from me, surely now I had even slain you, and saved her alive**" (the donkey is later slain so it will not be honored **[T]**) | DIAL | S4E18 | C |
+| N-22-35 | 34 | Balaam: "**I have sinned; for I knew not that you stood in the way against me; now therefore, if it displease you, I will get me back**" | DIAL | S4E18 | C |
+| N-22-36 | 35 | The angel: "**Go with the men; but only the word that I shall speak unto you, that you shall speak**"; **Balaam went with the princes of Balak** | DIAL | S4E18 | C |
+| N-22-37 | 36 | **When Balak heard that Balaam was come, he went out to meet him unto Ir-Moab, which is on the border of the Arnon, which is in the utmost part of the border** | NARR, ITIN | S4E18 | C |
+| N-22-38 | 37 | Balak: "**Did I not earnestly send unto you to call you? Wherefore came you not unto me? Am I not able indeed to promote you to honor?**" | DIAL | S4E18 | C |
+| N-22-39 | 38 | Balaam: "**Lo, I am come unto you; have I now any power at all to speak any thing? The word that God puts in my mouth, that shall I speak**" | DIAL | S4E18 | C |
+| N-22-40 | 39 | **Balaam went with Balak, and they came unto Kiriath-huzoth (city of streets)** | ITIN | S4E18 | C |
+| N-22-41 | 40 | **Balak sacrificed oxen and sheep, and sent to Balaam, and to the princes that were with him** **[T]** (a meager welcome feast) | OFFR | S4E18 | C |
+| N-22-42 | 41 | **In the morning Balak took Balaam, and brought him up into Bamoth-baal (high places of Baal), and he saw from there the utmost part of the people** | NARR, ITIN | S4E18 | C |
 
 ### Numbers 23 (1–30): First and Second Oracles
 | ID | Vv. | Content | Tags | Ep | St |
