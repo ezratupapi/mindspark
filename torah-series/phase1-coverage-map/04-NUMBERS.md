@@ -121,46 +121,46 @@
 ### Numbers 4:1–20: the Kohathites
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-04-01 | 1–3 | "**Take the sum of the sons of Kohath from among the sons of Levi… from thirty years old and upward even until fifty years old**, all that enter upon the service (*la-tzava*) to do work in the Tent of Meeting" | LAW, CENS | S4E04 | NS |
-| N-04-02 | 4 | "**This is the service of the sons of Kohath: the most holy things (*kodesh ha-kodashim*)**" | LAW | S4E04 | NS |
-| N-04-03 | 5 | **The Ark**: when the camp sets forward, **Aaron and his sons take down the veil of the screen and cover the Ark of the Testimony with it** | LAW | S4E04 | NS |
-| N-04-04 | 6 | "**Put thereon a covering of tachash skin; spread over it a cloth all of blue (*kelil tekhelet*); put in its poles**" | LAW, MEAS | S4E04 | NS |
-| N-04-05 | 7 | **The Table of Showbread**: "**Spread a cloth of blue; put thereon the dishes, pans, bowls, jars; the continual bread (*lechem ha-tamid*) shall remain thereon**" | LAW, MEAS | S4E04 | NS |
-| N-04-06 | 8 | "**Spread upon them a cloth of scarlet; cover it with a covering of tachash skin; put in its poles**" | LAW, MEAS | S4E04 | NS |
-| N-04-07 | 9 | **The Menorah**: "**A cloth of blue to cover the Menorah of light, its lamps, tongs, snuff-dishes, all its oil vessels**" | LAW, MEAS | S4E04 | NS |
-| N-04-08 | 10 | "**Put it and all its vessels within a covering of tachash skin; put it upon a bar (*mot*)**" | LAW, MEAS | S4E04 | NS |
-| N-04-09 | 11 | **The Golden Altar**: "**Spread a cloth of blue; cover it with tachash skin; put in its poles**" | LAW, MEAS | S4E04 | NS |
-| N-04-10 | 12 | **The vessels of ministry**: "**Put them in a cloth of blue, cover with tachash skin, put them on a bar**" | LAW, MEAS | S4E04 | NS |
-| N-04-11 | 13 | **The Bronze Altar**: "**Take away the ashes (*ve-dishnu*) from the altar, spread a purple cloth (*beged argaman*) thereon**" **[T]** (the heavenly fire crouched under a copper cover like a lion) | LAW, MEAS | S4E04 | NS |
-| N-04-12 | 14 | "**Put upon it all its vessels: fire-pans, flesh-hooks, shovels, basins; spread a covering of tachash skin; put in its poles**" | LAW, MEAS | S4E04 | NS |
-| N-04-13 | 15a | "**When Aaron and his sons have made an end of covering the sanctuary and all its furniture, as the camp is to set forward, after that the sons of Kohath shall come to bear them**" | LAW | S4E04 | NS |
-| N-04-14 | 15b | "**But they shall not touch the holy things, lest they die**; these things are the burden of the sons of Kohath in the Tent of Meeting" | LAW | S4E04 | NS |
-| N-04-15 | 16 | "**The charge of Eleazar son of Aaron the priest: the oil for the light, the sweet incense, the continual meal offering, the anointing oil**; the charge of all the Mishkan and all therein" **[T]** (Eleazar personally carried these) | LAW | S4E04 | NS |
-| N-04-16 | 17–18 | To Moses and Aaron: "**Cut not off the tribe of the families of the Kohathites from among the Levites**" | LAW | S4E04 | NS |
-| N-04-17 | 19 | "**Thus do unto them, that they may live and not die, when they approach the most holy things: Aaron and his sons shall go in, and appoint them every one to his service and to his burden**" | LAW | S4E04 | NS |
-| N-04-18 | 20 | "**But they shall not go in to see the holy things even for a moment (*ke-vala*), lest they die**" | LAW | S4E04 | NS |
+| N-04-01 | 1–3 | "**Take the sum of the sons of Kohath from among the sons of Levi… from thirty years old and upward even until fifty years old**, all that enter upon the service (*la-tzava*) to do work in the Tent of Meeting" | LAW, CENS | S4E04 | C |
+| N-04-02 | 4 | "**This is the service of the sons of Kohath: the most holy things (*kodesh ha-kodashim*)**" | LAW | S4E04 | C |
+| N-04-03 | 5 | **The Ark**: when the camp sets forward, **Aaron and his sons take down the veil of the screen and cover the Ark of the Testimony with it** | LAW | S4E04 | C |
+| N-04-04 | 6 | "**Put thereon a covering of tachash skin; spread over it a cloth all of blue (*kelil tekhelet*); put in its poles**" | LAW, MEAS | S4E04 | C |
+| N-04-05 | 7 | **The Table of Showbread**: "**Spread a cloth of blue; put thereon the dishes, pans, bowls, jars; the continual bread (*lechem ha-tamid*) shall remain thereon**" | LAW, MEAS | S4E04 | C |
+| N-04-06 | 8 | "**Spread upon them a cloth of scarlet; cover it with a covering of tachash skin; put in its poles**" | LAW, MEAS | S4E04 | C |
+| N-04-07 | 9 | **The Menorah**: "**A cloth of blue to cover the Menorah of light, its lamps, tongs, snuff-dishes, all its oil vessels**" | LAW, MEAS | S4E04 | C |
+| N-04-08 | 10 | "**Put it and all its vessels within a covering of tachash skin; put it upon a bar (*mot*)**" | LAW, MEAS | S4E04 | C |
+| N-04-09 | 11 | **The Golden Altar**: "**Spread a cloth of blue; cover it with tachash skin; put in its poles**" | LAW, MEAS | S4E04 | C |
+| N-04-10 | 12 | **The vessels of ministry**: "**Put them in a cloth of blue, cover with tachash skin, put them on a bar**" | LAW, MEAS | S4E04 | C |
+| N-04-11 | 13 | **The Bronze Altar**: "**Take away the ashes (*ve-dishnu*) from the altar, spread a purple cloth (*beged argaman*) thereon**" **[T]** (the heavenly fire crouched under a copper cover like a lion) | LAW, MEAS | S4E04 | C |
+| N-04-12 | 14 | "**Put upon it all its vessels: fire-pans, flesh-hooks, shovels, basins; spread a covering of tachash skin; put in its poles**" | LAW, MEAS | S4E04 | C |
+| N-04-13 | 15a | "**When Aaron and his sons have made an end of covering the sanctuary and all its furniture, as the camp is to set forward, after that the sons of Kohath shall come to bear them**" | LAW | S4E04 | C |
+| N-04-14 | 15b | "**But they shall not touch the holy things, lest they die**; these things are the burden of the sons of Kohath in the Tent of Meeting" | LAW | S4E04 | C |
+| N-04-15 | 16 | "**The charge of Eleazar son of Aaron the priest: the oil for the light, the sweet incense, the continual meal offering, the anointing oil**; the charge of all the Mishkan and all therein" **[T]** (Eleazar personally carried these) | LAW | S4E04 | C |
+| N-04-16 | 17–18 | To Moses and Aaron: "**Cut not off the tribe of the families of the Kohathites from among the Levites**" | LAW | S4E04 | C |
+| N-04-17 | 19 | "**Thus do unto them, that they may live and not die, when they approach the most holy things: Aaron and his sons shall go in, and appoint them every one to his service and to his burden**" | LAW | S4E04 | C |
+| N-04-18 | 20 | "**But they shall not go in to see the holy things even for a moment (*ke-vala*), lest they die**" | LAW | S4E04 | C |
 
 ## PARASHAT NASO (4:21–7:89)
 
 ### Numbers 4:21–49: Gershonites and Merarites; the Levite Census
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-04-19 | 21–23 | "**Take the sum of the sons of Gershon also (*Naso*)**, by their fathers' houses, by families; **from thirty years old and upward until fifty**, all that enter in to wait upon the service" | LAW, CENS | S4E04 | NS |
-| N-04-20 | 24 | "**This is the service of the families of the Gershonites, in serving and in bearing burdens**" | LAW | S4E04 | NS |
-| N-04-21 | 25 | "**They shall bear the curtains of the Mishkan, the Tent of Meeting, its covering, the covering of tachash skin above, the screen for the door of the Tent**" | LAW, LIST | S4E04 | NS |
-| N-04-22 | 26 | "**The hangings of the court, the screen for the court gate, round about the Mishkan and altar, their cords, all the instruments of their service**" | LAW, LIST | S4E04 | NS |
-| N-04-23 | 27 | "**At the commandment of Aaron and his sons shall be all the service of the sons of the Gershonites**; appoint unto them in charge all their burden" | LAW | S4E04 | NS |
-| N-04-24 | 28 | "**Their charge shall be under the hand of Ithamar son of Aaron the priest**" | LAW | S4E04 | NS |
-| N-04-25 | 29–30 | "**The sons of Merari: number them… from thirty to fifty**" | LAW, CENS | S4E04 | NS |
-| N-04-26 | 31 | "**The charge of their burden: the boards of the Mishkan, its bars, pillars, sockets**" | LAW, LIST | S4E04 | NS |
-| N-04-27 | 32a | "**The pillars of the court round about, their sockets, pegs, cords, with all their instruments**" | LAW, LIST | S4E04 | NS |
-| N-04-28 | 32b | "**By name you shall appoint the instruments of the charge of their burden**" | LAW | S4E04 | NS |
-| N-04-29 | 33 | "**This is the service of the families of the sons of Merari… under the hand of Ithamar son of Aaron the priest**" | LAW | S4E04 | NS |
-| N-04-30 | 34–37 | Moses, Aaron and the princes number **the Kohathites aged 30 to 50: 2,750** | CENS | S4E04 | NS |
-| N-04-31 | 38–41 | **Gershonites aged 30 to 50: 2,630** | CENS | S4E04 | NS |
-| N-04-32 | 42–45 | **Merarites aged 30 to 50: 3,200** | CENS | S4E04 | NS |
-| N-04-33 | 46–48 | **All the Levites aged 30 to 50 who entered to do the work of service and burden: 8,580** | CENS | S4E04 | NS |
-| N-04-34 | 49 | **According to the commandment of the LORD by the hand of Moses they were appointed, every one to his service and to his burden** | NARR | S4E04 | NS |
+| N-04-19 | 21–23 | "**Take the sum of the sons of Gershon also (*Naso*)**, by their fathers' houses, by families; **from thirty years old and upward until fifty**, all that enter in to wait upon the service" | LAW, CENS | S4E04 | C |
+| N-04-20 | 24 | "**This is the service of the families of the Gershonites, in serving and in bearing burdens**" | LAW | S4E04 | C |
+| N-04-21 | 25 | "**They shall bear the curtains of the Mishkan, the Tent of Meeting, its covering, the covering of tachash skin above, the screen for the door of the Tent**" | LAW, LIST | S4E04 | C |
+| N-04-22 | 26 | "**The hangings of the court, the screen for the court gate, round about the Mishkan and altar, their cords, all the instruments of their service**" | LAW, LIST | S4E04 | C |
+| N-04-23 | 27 | "**At the commandment of Aaron and his sons shall be all the service of the sons of the Gershonites**; appoint unto them in charge all their burden" | LAW | S4E04 | C |
+| N-04-24 | 28 | "**Their charge shall be under the hand of Ithamar son of Aaron the priest**" | LAW | S4E04 | C |
+| N-04-25 | 29–30 | "**The sons of Merari: number them… from thirty to fifty**" | LAW, CENS | S4E04 | C |
+| N-04-26 | 31 | "**The charge of their burden: the boards of the Mishkan, its bars, pillars, sockets**" | LAW, LIST | S4E04 | C |
+| N-04-27 | 32a | "**The pillars of the court round about, their sockets, pegs, cords, with all their instruments**" | LAW, LIST | S4E04 | C |
+| N-04-28 | 32b | "**By name you shall appoint the instruments of the charge of their burden**" | LAW | S4E04 | C |
+| N-04-29 | 33 | "**This is the service of the families of the sons of Merari… under the hand of Ithamar son of Aaron the priest**" | LAW | S4E04 | C |
+| N-04-30 | 34–37 | Moses, Aaron and the princes number **the Kohathites aged 30 to 50: 2,750** | CENS | S4E04 | C |
+| N-04-31 | 38–41 | **Gershonites aged 30 to 50: 2,630** | CENS | S4E04 | C |
+| N-04-32 | 42–45 | **Merarites aged 30 to 50: 3,200** | CENS | S4E04 | C |
+| N-04-33 | 46–48 | **All the Levites aged 30 to 50 who entered to do the work of service and burden: 8,580** | CENS | S4E04 | C |
+| N-04-34 | 49 | **According to the commandment of the LORD by the hand of Moses they were appointed, every one to his service and to his burden** | NARR | S4E04 | C |
 
 ### Numbers 5 (1–31)
 | ID | Vv. | Content | Tags | Ep | St |
