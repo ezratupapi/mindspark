@@ -671,59 +671,59 @@
 ### Exodus 26 (1–37)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-26-01 | 1 | **The Mishkan proper**: **ten curtains (*yeri'ot*)** of **fine twined linen, blue, purple and scarlet**, with **cherubim, the work of the skilled weaver (*ma'aseh choshev*)** | MEAS | S2E20 | NS |
-| E-26-02 | 2 | Each curtain **28 cubits long, 4 cubits broad**; all one measure | MEAS | S2E20 | NS |
-| E-26-03 | 3 | **Five curtains coupled together**, and the other five coupled together | MEAS | S2E20 | NS |
-| E-26-04 | 4–5 | **Loops (*lula'ot*) of blue** on the edge of the outermost curtain of each set; **fifty loops** on each; loops **opposite one another** | MEAS | S2E20 | NS |
-| E-26-05 | 6 | **Fifty clasps (*kerasim*) of gold**; couple the curtains together with the clasps; **the Mishkan shall be one** | MEAS | S2E20 | NS |
-| E-26-06 | 7 | **The Tent (*Ohel*) over the Mishkan**: curtains of **goats' hair**; **eleven curtains** | MEAS | S2E20 | NS |
-| E-26-07 | 8 | Each **30 cubits long, 4 broad**; the eleven of one measure | MEAS | S2E20 | NS |
-| E-26-08 | 9 | Couple **five by themselves and six by themselves**; **double over the sixth curtain in the forefront** of the tent | MEAS | S2E20 | NS |
-| E-26-09 | 10–11 | **Fifty loops** on each set's edge; **fifty clasps of bronze**; couple the tent to be one | MEAS | S2E20 | NS |
-| E-26-10 | 12 | The **overhang (*serach ha-odef*)**: **the half curtain that remains shall hang over the back** of the Mishkan | MEAS | S2E20 | NS |
-| E-26-11 | 13 | **The cubit on one side and the cubit on the other** of the excess length hangs over the sides, to cover it | MEAS | S2E20 | NS |
-| E-26-12 | 14 | **A covering of rams' skins dyed red**, and **a covering of tachash skins above** | MEAS | S2E20 | NS |
-| E-26-13 | 15 | **The Boards (*kerashim*)**: of acacia, **standing up** | MEAS | S2E20 | NS |
-| E-26-14 | 16 | Each board **10 cubits long, 1½ cubits broad** | MEAS | S2E20 | NS |
-| E-26-15 | 17 | **Two tenons (*yadot*)** in each board, **joined one to another (*meshulavot*)** | MEAS | S2E20 | NS |
-| E-26-16 | 18 | **Twenty boards for the south side** | MEAS | S2E20 | NS |
-| E-26-17 | 19 | **Forty sockets (*adanim*) of silver** under the twenty boards: **two sockets under each board** for its two tenons | MEAS | S2E20 | NS |
-| E-26-18 | 20–21 | **North side: twenty boards**, **forty silver sockets**, two under each | MEAS | S2E20 | NS |
-| E-26-19 | 22 | **Rear (west): six boards** | MEAS | S2E20 | NS |
-| E-26-20 | 23–24 | **Two boards for the corners** at the rear; **coupled (*to'amim*) beneath and joined to the top into one ring (*taba'at*)** | MEAS | S2E20 | NS |
-| E-26-21 | 25 | **Eight boards** (west) with **sixteen silver sockets** | MEAS | S2E20 | NS |
-| E-26-22 | 26–27 | **Bars (*brichim*) of acacia**: **five for the boards of one side**, **five for the other side**, **five for the rear westward** | MEAS | S2E20 | NS |
-| E-26-23 | 28 | "**The middle bar (*ha-briach ha-tichon*) in the midst of the boards shall pass through from end to end**" **[T]** (miraculously bending around three walls) | MEAS | S2E20 | NS |
-| E-26-24 | 29 | Overlay the boards with gold; **rings of gold** as holders for the bars; overlay the bars with gold | MEAS | S2E20 | NS |
-| E-26-25 | 30 | "**Rear up the Mishkan according to its fashion (*ke-mishpato*), as you were shown in the mount**" | LAW | S2E20 | NS |
-| E-26-26 | 31 | **The Parochet (veil)**: **blue, purple, scarlet, fine twined linen**; **cherubim**, skilled work | MEAS | S2E20 | NS |
-| E-26-27 | 32 | Hung **on four pillars of acacia overlaid with gold**, their **hooks (*vavim*) of gold**, upon **four sockets of silver** | MEAS | S2E20 | NS |
-| E-26-28 | 33 | Hang the veil **under the clasps**; bring in **the Ark of the Testimony** within the veil; the veil divides **between the holy place and the Holy of Holies (*Kodesh ha-Kodashim*)** | MEAS, LAW | S2E20 | NS |
-| E-26-29 | 34 | Put **the ark-cover upon the Ark of the Testimony** in the Holy of Holies | LAW | S2E20 | NS |
-| E-26-30 | 35 | **The Table outside the veil** on the **north side**; **the Menorah over against the table on the south side** | MEAS | S2E20 | NS |
-| E-26-31 | 36 | **The Screen (*masach*)** for the door of the Tent: blue, purple, scarlet, fine twined linen, **the work of the embroiderer (*ma'aseh roke'ach*)** | MEAS | S2E20 | NS |
-| E-26-32 | 37 | **Five pillars of acacia overlaid with gold**, hooks of gold; **five sockets of bronze** | MEAS | S2E20 | NS |
+| E-26-01 | 1 | **The Mishkan proper**: **ten curtains (*yeri'ot*)** of **fine twined linen, blue, purple and scarlet**, with **cherubim, the work of the skilled weaver (*ma'aseh choshev*)** | MEAS | S2E20 | C |
+| E-26-02 | 2 | Each curtain **28 cubits long, 4 cubits broad**; all one measure | MEAS | S2E20 | C |
+| E-26-03 | 3 | **Five curtains coupled together**, and the other five coupled together | MEAS | S2E20 | C |
+| E-26-04 | 4–5 | **Loops (*lula'ot*) of blue** on the edge of the outermost curtain of each set; **fifty loops** on each; loops **opposite one another** | MEAS | S2E20 | C |
+| E-26-05 | 6 | **Fifty clasps (*kerasim*) of gold**; couple the curtains together with the clasps; **the Mishkan shall be one** | MEAS | S2E20 | C |
+| E-26-06 | 7 | **The Tent (*Ohel*) over the Mishkan**: curtains of **goats' hair**; **eleven curtains** | MEAS | S2E20 | C |
+| E-26-07 | 8 | Each **30 cubits long, 4 broad**; the eleven of one measure | MEAS | S2E20 | C |
+| E-26-08 | 9 | Couple **five by themselves and six by themselves**; **double over the sixth curtain in the forefront** of the tent | MEAS | S2E20 | C |
+| E-26-09 | 10–11 | **Fifty loops** on each set's edge; **fifty clasps of bronze**; couple the tent to be one | MEAS | S2E20 | C |
+| E-26-10 | 12 | The **overhang (*serach ha-odef*)**: **the half curtain that remains shall hang over the back** of the Mishkan | MEAS | S2E20 | C |
+| E-26-11 | 13 | **The cubit on one side and the cubit on the other** of the excess length hangs over the sides, to cover it | MEAS | S2E20 | C |
+| E-26-12 | 14 | **A covering of rams' skins dyed red**, and **a covering of tachash skins above** | MEAS | S2E20 | C |
+| E-26-13 | 15 | **The Boards (*kerashim*)**: of acacia, **standing up** | MEAS | S2E20 | C |
+| E-26-14 | 16 | Each board **10 cubits long, 1½ cubits broad** | MEAS | S2E20 | C |
+| E-26-15 | 17 | **Two tenons (*yadot*)** in each board, **joined one to another (*meshulavot*)** | MEAS | S2E20 | C |
+| E-26-16 | 18 | **Twenty boards for the south side** | MEAS | S2E20 | C |
+| E-26-17 | 19 | **Forty sockets (*adanim*) of silver** under the twenty boards: **two sockets under each board** for its two tenons | MEAS | S2E20 | C |
+| E-26-18 | 20–21 | **North side: twenty boards**, **forty silver sockets**, two under each | MEAS | S2E20 | C |
+| E-26-19 | 22 | **Rear (west): six boards** | MEAS | S2E20 | C |
+| E-26-20 | 23–24 | **Two boards for the corners** at the rear; **coupled (*to'amim*) beneath and joined to the top into one ring (*taba'at*)** | MEAS | S2E20 | C |
+| E-26-21 | 25 | **Eight boards** (west) with **sixteen silver sockets** | MEAS | S2E20 | C |
+| E-26-22 | 26–27 | **Bars (*brichim*) of acacia**: **five for the boards of one side**, **five for the other side**, **five for the rear westward** | MEAS | S2E20 | C |
+| E-26-23 | 28 | "**The middle bar (*ha-briach ha-tichon*) in the midst of the boards shall pass through from end to end**" **[T]** (miraculously bending around three walls) | MEAS | S2E20 | C |
+| E-26-24 | 29 | Overlay the boards with gold; **rings of gold** as holders for the bars; overlay the bars with gold | MEAS | S2E20 | C |
+| E-26-25 | 30 | "**Rear up the Mishkan according to its fashion (*ke-mishpato*), as you were shown in the mount**" | LAW | S2E20 | C |
+| E-26-26 | 31 | **The Parochet (veil)**: **blue, purple, scarlet, fine twined linen**; **cherubim**, skilled work | MEAS | S2E20 | C |
+| E-26-27 | 32 | Hung **on four pillars of acacia overlaid with gold**, their **hooks (*vavim*) of gold**, upon **four sockets of silver** | MEAS | S2E20 | C |
+| E-26-28 | 33 | Hang the veil **under the clasps**; bring in **the Ark of the Testimony** within the veil; the veil divides **between the holy place and the Holy of Holies (*Kodesh ha-Kodashim*)** | MEAS, LAW | S2E20 | C |
+| E-26-29 | 34 | Put **the ark-cover upon the Ark of the Testimony** in the Holy of Holies | LAW | S2E20 | C |
+| E-26-30 | 35 | **The Table outside the veil** on the **north side**; **the Menorah over against the table on the south side** | MEAS | S2E20 | C |
+| E-26-31 | 36 | **The Screen (*masach*)** for the door of the Tent: blue, purple, scarlet, fine twined linen, **the work of the embroiderer (*ma'aseh roke'ach*)** | MEAS | S2E20 | C |
+| E-26-32 | 37 | **Five pillars of acacia overlaid with gold**, hooks of gold; **five sockets of bronze** | MEAS | S2E20 | C |
 
 ### Exodus 27:1–19
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-27-01 | 1 | **The Altar (*Mizbe'ach*)**: acacia wood; **5 cubits long, 5 broad, foursquare; 3 cubits high** **[T]** (Rabbi Yehudah vs Rabbi Yose on 10 cubits) | MEAS | S2E20 | NS |
-| E-27-02 | 2 | **Horns (*karnot*)** on its four corners, **of one piece with it**; overlaid **with bronze** | MEAS | S2E20 | NS |
-| E-27-03 | 3 | Its **pots (*sirot*)** to take away ashes, **shovels (*ya'im*)**, **basins (*mizrakot*)**, **flesh-hooks (*mizlegot*)**, **fire-pans (*machtot*)**; all of bronze | MEAS | S2E20 | NS |
-| E-27-04 | 4–5 | **A grating (*michbar*) of network of bronze**; **four bronze rings** at its four corners; put it **under the ledge (*karkov*) of the altar beneath**, reaching **halfway up** the altar | MEAS | S2E20 | NS |
-| E-27-05 | 6–7 | **Poles of acacia overlaid with bronze**; put into the rings; on the two sides of the altar when carrying it | MEAS | S2E20 | NS |
-| E-27-06 | 8 | "**Hollow with planks (*nevuv luchot*)** you shall make it; as it has been shown you in the mount" **[T]** (filled with earth when encamped) | MEAS | S2E20 | NS |
-| E-27-07 | 9 | **The Courtyard (*Chatzer*)**: **south side, hangings (*kela'im*) of fine twined linen, 100 cubits long** | MEAS | S2E20 | NS |
-| E-27-08 | 10 | **Twenty pillars, twenty sockets of bronze**; **hooks (*vavim*) and fillets/bands (*chashukim*) of silver** | MEAS | S2E20 | NS |
-| E-27-09 | 11 | **North side: 100 cubits** of hangings; twenty pillars, twenty bronze sockets; silver hooks and bands | MEAS | S2E20 | NS |
-| E-27-10 | 12 | **West side: hangings of 50 cubits**; **ten pillars, ten sockets** | MEAS | S2E20 | NS |
-| E-27-11 | 13 | **East side: 50 cubits** | MEAS | S2E20 | NS |
-| E-27-12 | 14 | Hangings on one side (of the gate) **15 cubits**; **three pillars, three sockets** | MEAS | S2E20 | NS |
-| E-27-13 | 15 | The other side **15 cubits**; three pillars, three sockets | MEAS | S2E20 | NS |
-| E-27-14 | 16 | **The Gate of the court**: **a screen of 20 cubits**, blue, purple, scarlet, fine twined linen, **embroiderer's work**; **four pillars, four sockets** | MEAS | S2E20 | NS |
-| E-27-15 | 17 | All the court pillars **banded (*mechushakim*) with silver**; **hooks of silver**; **sockets of bronze** | MEAS | S2E20 | NS |
-| E-27-16 | 18 | Court dimensions: **100 cubits long, 50 broad everywhere (*chamishim ba-chamishim*), 5 cubits high**, fine twined linen, sockets of bronze | MEAS | S2E20 | NS |
-| E-27-17 | 19 | **All the vessels of the Mishkan for all its service, its pegs (*yetedot*), and all the pegs of the court, of bronze** | MEAS | S2E20 | NS |
+| E-27-01 | 1 | **The Altar (*Mizbe'ach*)**: acacia wood; **5 cubits long, 5 broad, foursquare; 3 cubits high** **[T]** (Rabbi Yehudah vs Rabbi Yose on 10 cubits) | MEAS | S2E20 | C |
+| E-27-02 | 2 | **Horns (*karnot*)** on its four corners, **of one piece with it**; overlaid **with bronze** | MEAS | S2E20 | C |
+| E-27-03 | 3 | Its **pots (*sirot*)** to take away ashes, **shovels (*ya'im*)**, **basins (*mizrakot*)**, **flesh-hooks (*mizlegot*)**, **fire-pans (*machtot*)**; all of bronze | MEAS | S2E20 | C |
+| E-27-04 | 4–5 | **A grating (*michbar*) of network of bronze**; **four bronze rings** at its four corners; put it **under the ledge (*karkov*) of the altar beneath**, reaching **halfway up** the altar | MEAS | S2E20 | C |
+| E-27-05 | 6–7 | **Poles of acacia overlaid with bronze**; put into the rings; on the two sides of the altar when carrying it | MEAS | S2E20 | C |
+| E-27-06 | 8 | "**Hollow with planks (*nevuv luchot*)** you shall make it; as it has been shown you in the mount" **[T]** (filled with earth when encamped) | MEAS | S2E20 | C |
+| E-27-07 | 9 | **The Courtyard (*Chatzer*)**: **south side, hangings (*kela'im*) of fine twined linen, 100 cubits long** | MEAS | S2E20 | C |
+| E-27-08 | 10 | **Twenty pillars, twenty sockets of bronze**; **hooks (*vavim*) and fillets/bands (*chashukim*) of silver** | MEAS | S2E20 | C |
+| E-27-09 | 11 | **North side: 100 cubits** of hangings; twenty pillars, twenty bronze sockets; silver hooks and bands | MEAS | S2E20 | C |
+| E-27-10 | 12 | **West side: hangings of 50 cubits**; **ten pillars, ten sockets** | MEAS | S2E20 | C |
+| E-27-11 | 13 | **East side: 50 cubits** | MEAS | S2E20 | C |
+| E-27-12 | 14 | Hangings on one side (of the gate) **15 cubits**; **three pillars, three sockets** | MEAS | S2E20 | C |
+| E-27-13 | 15 | The other side **15 cubits**; three pillars, three sockets | MEAS | S2E20 | C |
+| E-27-14 | 16 | **The Gate of the court**: **a screen of 20 cubits**, blue, purple, scarlet, fine twined linen, **embroiderer's work**; **four pillars, four sockets** | MEAS | S2E20 | C |
+| E-27-15 | 17 | All the court pillars **banded (*mechushakim*) with silver**; **hooks of silver**; **sockets of bronze** | MEAS | S2E20 | C |
+| E-27-16 | 18 | Court dimensions: **100 cubits long, 50 broad everywhere (*chamishim ba-chamishim*), 5 cubits high**, fine twined linen, sockets of bronze | MEAS | S2E20 | C |
+| E-27-17 | 19 | **All the vessels of the Mishkan for all its service, its pegs (*yetedot*), and all the pegs of the court, of bronze** | MEAS | S2E20 | C |
 
 ## PARASHAT TETZAVEH (27:20–30:10)
 
