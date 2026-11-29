@@ -8,44 +8,44 @@
 ### Numbers 1 (1–54): the First Census
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-01-01 | 1 | **In the wilderness of Sinai, in the Tent of Meeting, on the first day of the second month, in the second year** after the Exodus | NARR | S4E01 | NS |
-| N-01-02 | 2–3 | "**Take the sum of all the congregation… by their families, by their fathers' houses, according to the number of names, every male, by their polls; from twenty years old and upward, all able to go forth to war (*kol yotzei tzava*)**; you and Aaron shall number them by their hosts" **[T]** (counted through half-shekels, not heads) | LAW, CENS | S4E01 | NS |
-| N-01-03 | 4 | "**With you there shall be a man of every tribe, every one head of his fathers' house**" | LAW | S4E01 | NS |
-| N-01-04 | 5 | **Reuben: Elizur son of Shedeur** | LIST | S4E01 | NS |
-| N-01-05 | 6 | **Simeon: Shelumiel son of Zurishaddai** | LIST | S4E01 | NS |
-| N-01-06 | 7 | **Judah: Nahshon son of Amminadab** | LIST | S4E01 | NS |
-| N-01-07 | 8 | **Issachar: Nethanel son of Zuar** | LIST | S4E01 | NS |
-| N-01-08 | 9 | **Zebulun: Eliab son of Helon** | LIST | S4E01 | NS |
-| N-01-09 | 10 | **Joseph: Ephraim: Elishama son of Ammihud; Manasseh: Gamaliel son of Pedahzur** | LIST | S4E01 | NS |
-| N-01-10 | 11 | **Benjamin: Abidan son of Gideoni** | LIST | S4E01 | NS |
-| N-01-11 | 12 | **Dan: Ahiezer son of Ammishaddai** | LIST | S4E01 | NS |
-| N-01-12 | 13 | **Asher: Pagiel son of Ochran** | LIST | S4E01 | NS |
-| N-01-13 | 14 | **Gad: Eliasaph son of Deuel** | LIST | S4E01 | NS |
-| N-01-14 | 15 | **Naphtali: Ahira son of Enan** | LIST | S4E01 | NS |
-| N-01-15 | 16 | "**These were the elect of the congregation, the princes of the tribes of their fathers; the heads of the thousands of Israel**" | NARR | S4E01 | NS |
-| N-01-16 | 17–18 | Moses and Aaron take these men **pointed out by name**; assemble all the congregation **on the first day of the second month**; **they declared their pedigrees (*vayityaldu*) after their families** | NARR | S4E01 | NS |
-| N-01-17 | 19 | "**As the LORD commanded Moses, so he numbered them in the wilderness of Sinai**" | NARR | S4E01 | NS |
-| N-01-18 | 20–21 | **Reuben**, Israel's firstborn: **46,500** | CENS | S4E01 | NS |
-| N-01-19 | 22–23 | **Simeon: 59,300** | CENS | S4E01 | NS |
-| N-01-20 | 24–25 | **Gad: 45,650** | CENS | S4E01 | NS |
-| N-01-21 | 26–27 | **Judah: 74,600** | CENS | S4E01 | NS |
-| N-01-22 | 28–29 | **Issachar: 54,400** | CENS | S4E01 | NS |
-| N-01-23 | 30–31 | **Zebulun: 57,400** | CENS | S4E01 | NS |
-| N-01-24 | 32–33 | **Joseph, Ephraim: 40,500** | CENS | S4E01 | NS |
-| N-01-25 | 34–35 | **Manasseh: 32,200** | CENS | S4E01 | NS |
-| N-01-26 | 36–37 | **Benjamin: 35,400** | CENS | S4E01 | NS |
-| N-01-27 | 38–39 | **Dan: 62,700** | CENS | S4E01 | NS |
-| N-01-28 | 40–41 | **Asher: 41,500** | CENS | S4E01 | NS |
-| N-01-29 | 42–43 | **Naphtali: 53,400** | CENS | S4E01 | NS |
-| N-01-30 | 44–46 | "**These are they that were numbered, which Moses and Aaron numbered, and the princes of Israel, twelve men**"; **total: 603,550** | CENS | S4E01 | NS |
-| N-01-31 | 47 | "**But the Levites after the tribe of their fathers were not numbered among them**" | NARR | S4E01 | NS |
-| N-01-32 | 48–49 | "**Only the tribe of Levi you shall not number, neither shall you take the sum of them among the children of Israel**" **[T]** (the King's legion counted separately; spared the decree of death in the wilderness) | LAW | S4E01 | NS |
-| N-01-33 | 50 | "**Appoint the Levites over the Mishkan of the Testimony, over all its furniture; they shall bear the Mishkan, minister unto it, and encamp round about it**" | LAW | S4E01 | NS |
-| N-01-34 | 51a | "**When the Mishkan sets forward, the Levites shall take it down; when it is to be pitched, the Levites shall set it up**" | LAW | S4E01 | NS |
-| N-01-35 | 51b | "**The common man (*zar*) that draws near shall be put to death**" | LAW | S4E01 | NS |
-| N-01-36 | 52 | "**The children of Israel shall pitch their tents, every man by his own camp, and every man by his own standard (*diglo*), according to their hosts**" | LAW | S4E01 | NS |
-| N-01-37 | 53 | "**The Levites shall pitch round about the Mishkan of the Testimony, that there be no wrath upon the congregation; the Levites shall keep the charge**" | LAW | S4E01 | NS |
-| N-01-38 | 54 | **Thus did the children of Israel; according to all the LORD commanded Moses, so did they** | NARR | S4E01 | NS |
+| N-01-01 | 1 | **In the wilderness of Sinai, in the Tent of Meeting, on the first day of the second month, in the second year** after the Exodus | NARR | S4E01 | C |
+| N-01-02 | 2–3 | "**Take the sum of all the congregation… by their families, by their fathers' houses, according to the number of names, every male, by their polls; from twenty years old and upward, all able to go forth to war (*kol yotzei tzava*)**; you and Aaron shall number them by their hosts" **[T]** (counted through half-shekels, not heads) | LAW, CENS | S4E01 | C |
+| N-01-03 | 4 | "**With you there shall be a man of every tribe, every one head of his fathers' house**" | LAW | S4E01 | C |
+| N-01-04 | 5 | **Reuben: Elizur son of Shedeur** | LIST | S4E01 | C |
+| N-01-05 | 6 | **Simeon: Shelumiel son of Zurishaddai** | LIST | S4E01 | C |
+| N-01-06 | 7 | **Judah: Nahshon son of Amminadab** | LIST | S4E01 | C |
+| N-01-07 | 8 | **Issachar: Nethanel son of Zuar** | LIST | S4E01 | C |
+| N-01-08 | 9 | **Zebulun: Eliab son of Helon** | LIST | S4E01 | C |
+| N-01-09 | 10 | **Joseph: Ephraim: Elishama son of Ammihud; Manasseh: Gamaliel son of Pedahzur** | LIST | S4E01 | C |
+| N-01-10 | 11 | **Benjamin: Abidan son of Gideoni** | LIST | S4E01 | C |
+| N-01-11 | 12 | **Dan: Ahiezer son of Ammishaddai** | LIST | S4E01 | C |
+| N-01-12 | 13 | **Asher: Pagiel son of Ochran** | LIST | S4E01 | C |
+| N-01-13 | 14 | **Gad: Eliasaph son of Deuel** | LIST | S4E01 | C |
+| N-01-14 | 15 | **Naphtali: Ahira son of Enan** | LIST | S4E01 | C |
+| N-01-15 | 16 | "**These were the elect of the congregation, the princes of the tribes of their fathers; the heads of the thousands of Israel**" | NARR | S4E01 | C |
+| N-01-16 | 17–18 | Moses and Aaron take these men **pointed out by name**; assemble all the congregation **on the first day of the second month**; **they declared their pedigrees (*vayityaldu*) after their families** | NARR | S4E01 | C |
+| N-01-17 | 19 | "**As the LORD commanded Moses, so he numbered them in the wilderness of Sinai**" | NARR | S4E01 | C |
+| N-01-18 | 20–21 | **Reuben**, Israel's firstborn: **46,500** | CENS | S4E01 | C |
+| N-01-19 | 22–23 | **Simeon: 59,300** | CENS | S4E01 | C |
+| N-01-20 | 24–25 | **Gad: 45,650** | CENS | S4E01 | C |
+| N-01-21 | 26–27 | **Judah: 74,600** | CENS | S4E01 | C |
+| N-01-22 | 28–29 | **Issachar: 54,400** | CENS | S4E01 | C |
+| N-01-23 | 30–31 | **Zebulun: 57,400** | CENS | S4E01 | C |
+| N-01-24 | 32–33 | **Joseph, Ephraim: 40,500** | CENS | S4E01 | C |
+| N-01-25 | 34–35 | **Manasseh: 32,200** | CENS | S4E01 | C |
+| N-01-26 | 36–37 | **Benjamin: 35,400** | CENS | S4E01 | C |
+| N-01-27 | 38–39 | **Dan: 62,700** | CENS | S4E01 | C |
+| N-01-28 | 40–41 | **Asher: 41,500** | CENS | S4E01 | C |
+| N-01-29 | 42–43 | **Naphtali: 53,400** | CENS | S4E01 | C |
+| N-01-30 | 44–46 | "**These are they that were numbered, which Moses and Aaron numbered, and the princes of Israel, twelve men**"; **total: 603,550** | CENS | S4E01 | C |
+| N-01-31 | 47 | "**But the Levites after the tribe of their fathers were not numbered among them**" | NARR | S4E01 | C |
+| N-01-32 | 48–49 | "**Only the tribe of Levi you shall not number, neither shall you take the sum of them among the children of Israel**" **[T]** (the King's legion counted separately; spared the decree of death in the wilderness) | LAW | S4E01 | C |
+| N-01-33 | 50 | "**Appoint the Levites over the Mishkan of the Testimony, over all its furniture; they shall bear the Mishkan, minister unto it, and encamp round about it**" | LAW | S4E01 | C |
+| N-01-34 | 51a | "**When the Mishkan sets forward, the Levites shall take it down; when it is to be pitched, the Levites shall set it up**" | LAW | S4E01 | C |
+| N-01-35 | 51b | "**The common man (*zar*) that draws near shall be put to death**" | LAW | S4E01 | C |
+| N-01-36 | 52 | "**The children of Israel shall pitch their tents, every man by his own camp, and every man by his own standard (*diglo*), according to their hosts**" | LAW | S4E01 | C |
+| N-01-37 | 53 | "**The Levites shall pitch round about the Mishkan of the Testimony, that there be no wrath upon the congregation; the Levites shall keep the charge**" | LAW | S4E01 | C |
+| N-01-38 | 54 | **Thus did the children of Israel; according to all the LORD commanded Moses, so did they** | NARR | S4E01 | C |
 
 ### Numbers 2 (1–34): Arrangement of the Camp
 | ID | Vv. | Content | Tags | Ep | St |
