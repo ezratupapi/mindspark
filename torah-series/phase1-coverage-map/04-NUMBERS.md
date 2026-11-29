@@ -225,40 +225,40 @@
 ### Numbers 7 (1–89): Dedication Gifts of the Princes
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-07-01 | 1 | **On the day Moses finished setting up (*kallot*) the Mishkan, anointed and sanctified it and all its furniture, the altar and all its vessels** **[T]** (*kallot* / *kallah*, a bride entering the canopy) | NARR | S4E07 | NS |
-| N-07-02 | 2 | **The princes of Israel, heads of their fathers' houses, the princes of the tribes, who were over them that were numbered, offered** **[T]** (eager this time, after their late gift in Ex 35) | NARR | S4E07 | NS |
-| N-07-03 | 3 | **Six covered wagons (*eglot tzav*) and twelve oxen: a wagon for every two princes, and for each one an ox**; presented before the Mishkan | MEAS, CENS | S4E07 | NS |
-| N-07-04 | 4–5 | "**Take it of them, that they may be to do the service of the Tent of Meeting; give them unto the Levites, to every man according to his service**" | DIAL, LAW | S4E07 | NS |
-| N-07-05 | 6 | **Moses took the wagons and the oxen, and gave them unto the Levites** | NARR | S4E07 | NS |
-| N-07-06 | 7 | **Two wagons and four oxen to the sons of Gershon**, according to their service | MEAS | S4E07 | NS |
-| N-07-07 | 8 | **Four wagons and eight oxen to the sons of Merari**, according to their service, **under the hand of Ithamar** | MEAS | S4E07 | NS |
-| N-07-08 | 9 | "**But unto the sons of Kohath he gave none, because the service of the holy things belonged unto them; they bore them upon their shoulders**" | LAW | S4E07 | NS |
-| N-07-09 | 10 | **The princes brought their offering for the dedication of the altar (*chanukat ha-mizbe'ach*)** in the day that it was anointed | NARR | S4E07 | NS |
-| N-07-10 | 11 | "**They shall present their offering, each prince on his day (*nasi echad la-yom*)**, for the dedication of the altar" | LAW | S4E07 | NS |
-| N-07-11 | 12 | **DAY 1: Nahshon son of Amminadab, of the tribe of Judah** **[T]** (no title "prince" given: humility) | NARR | S4E07 | NS |
-| N-07-12 | 13 | **The standard gift**: **one silver dish (*ka'arah*) weighing 130 shekels; one silver basin (*mizrak*) of 70 shekels**, after the sanctuary shekel; **both full of fine flour mingled with oil for a meal offering** | OFFR, MEAS | S4E07 | NS |
-| N-07-13 | 14 | **One golden pan/spoon (*kaf*) of 10 shekels, full of incense** | OFFR, MEAS | S4E07 | NS |
-| N-07-14 | 15 | **One young bullock, one ram, one he-lamb of the first year, for a burnt offering** | OFFR | S4E07 | NS |
-| N-07-15 | 16 | **One male goat for a sin offering** | OFFR | S4E07 | NS |
-| N-07-16 | 17 | **For the peace offerings: two oxen, five rams, five he-goats, five he-lambs of the first year**; this was the offering of Nahshon son of Amminadab | OFFR | S4E07 | NS |
-| N-07-17 | 18–23 | **DAY 2: Nethanel son of Zuar, prince of Issachar**: identical gift, item by item (the same verses repeated in the text, as each prince's offering is filmed as its own day and ceremony **[T]**; Midrash: each prince had a distinct meaning in mind) | OFFR | S4E07 | NS |
-| N-07-18 | 24–29 | **DAY 3: Eliab son of Helon, prince of the children of Zebulun**: identical gift | OFFR | S4E07 | NS |
-| N-07-19 | 30–35 | **DAY 4: Elizur son of Shedeur, prince of the children of Reuben**: identical gift | OFFR | S4E07 | NS |
-| N-07-20 | 36–41 | **DAY 5: Shelumiel son of Zurishaddai, prince of the children of Simeon**: identical gift | OFFR | S4E07 | NS |
-| N-07-21 | 42–47 | **DAY 6: Eliasaph son of Deuel, prince of the children of Gad**: identical gift | OFFR | S4E07 | NS |
-| N-07-22 | 48–53 | **DAY 7 (a Shabbat **[T]**): Elishama son of Ammihud, prince of the children of Ephraim**: identical gift | OFFR | S4E07 | NS |
-| N-07-23 | 54–59 | **DAY 8: Gamaliel son of Pedahzur, prince of the children of Manasseh**: identical gift | OFFR | S4E07 | NS |
-| N-07-24 | 60–65 | **DAY 9: Abidan son of Gideoni, prince of the children of Benjamin**: identical gift | OFFR | S4E07 | NS |
-| N-07-25 | 66–71 | **DAY 10: Ahiezer son of Ammishaddai, prince of the children of Dan**: identical gift | OFFR | S4E07 | NS |
-| N-07-26 | 72–77 | **DAY 11: Pagiel son of Ochran, prince of the children of Asher**: identical gift | OFFR | S4E07 | NS |
-| N-07-27 | 78–83 | **DAY 12: Ahira son of Enan, prince of the children of Naphtali**: identical gift | OFFR | S4E07 | NS |
-| N-07-28 | 84 | **Summary of the dedication**: **twelve silver dishes, twelve silver basins, twelve golden pans** | MEAS, CENS | S4E07 | NS |
-| N-07-29 | 85 | **Each dish 130 shekels, each basin 70; all the silver of the vessels 2,400 shekels** | MEAS | S4E07 | NS |
-| N-07-30 | 86 | **Twelve golden pans full of incense, 10 shekels apiece; all the gold of the pans 120 shekels** | MEAS | S4E07 | NS |
-| N-07-31 | 87 | **Burnt offerings: 12 bullocks, 12 rams, 12 he-lambs of the first year, with their meal offerings; 12 male goats for sin offerings** | CENS | S4E07 | NS |
-| N-07-32 | 88a | **Peace offerings: 24 bullocks, 60 rams, 60 he-goats, 60 he-lambs of the first year** | CENS | S4E07 | NS |
-| N-07-33 | 88b | "**This was the dedication of the altar, after that it was anointed**" | NARR | S4E07 | NS |
-| N-07-34 | 89 | "**When Moses went into the Tent of Meeting that He might speak with him, then he heard the Voice speaking unto him from above the ark-cover that was upon the Ark of the Testimony, from between the two cherubim; and He spoke unto him**" **[T]** (*midaber*: the Voice speaking to Itself, Moses overhearing) | NARR | S4E07 | NS |
+| N-07-01 | 1 | **On the day Moses finished setting up (*kallot*) the Mishkan, anointed and sanctified it and all its furniture, the altar and all its vessels** **[T]** (*kallot* / *kallah*, a bride entering the canopy) | NARR | S4E07 | C |
+| N-07-02 | 2 | **The princes of Israel, heads of their fathers' houses, the princes of the tribes, who were over them that were numbered, offered** **[T]** (eager this time, after their late gift in Ex 35) | NARR | S4E07 | C |
+| N-07-03 | 3 | **Six covered wagons (*eglot tzav*) and twelve oxen: a wagon for every two princes, and for each one an ox**; presented before the Mishkan | MEAS, CENS | S4E07 | C |
+| N-07-04 | 4–5 | "**Take it of them, that they may be to do the service of the Tent of Meeting; give them unto the Levites, to every man according to his service**" | DIAL, LAW | S4E07 | C |
+| N-07-05 | 6 | **Moses took the wagons and the oxen, and gave them unto the Levites** | NARR | S4E07 | C |
+| N-07-06 | 7 | **Two wagons and four oxen to the sons of Gershon**, according to their service | MEAS | S4E07 | C |
+| N-07-07 | 8 | **Four wagons and eight oxen to the sons of Merari**, according to their service, **under the hand of Ithamar** | MEAS | S4E07 | C |
+| N-07-08 | 9 | "**But unto the sons of Kohath he gave none, because the service of the holy things belonged unto them; they bore them upon their shoulders**" | LAW | S4E07 | C |
+| N-07-09 | 10 | **The princes brought their offering for the dedication of the altar (*chanukat ha-mizbe'ach*)** in the day that it was anointed | NARR | S4E07 | C |
+| N-07-10 | 11 | "**They shall present their offering, each prince on his day (*nasi echad la-yom*)**, for the dedication of the altar" | LAW | S4E07 | C |
+| N-07-11 | 12 | **DAY 1: Nahshon son of Amminadab, of the tribe of Judah** **[T]** (no title "prince" given: humility) | NARR | S4E07 | C |
+| N-07-12 | 13 | **The standard gift**: **one silver dish (*ka'arah*) weighing 130 shekels; one silver basin (*mizrak*) of 70 shekels**, after the sanctuary shekel; **both full of fine flour mingled with oil for a meal offering** | OFFR, MEAS | S4E07 | C |
+| N-07-13 | 14 | **One golden pan/spoon (*kaf*) of 10 shekels, full of incense** | OFFR, MEAS | S4E07 | C |
+| N-07-14 | 15 | **One young bullock, one ram, one he-lamb of the first year, for a burnt offering** | OFFR | S4E07 | C |
+| N-07-15 | 16 | **One male goat for a sin offering** | OFFR | S4E07 | C |
+| N-07-16 | 17 | **For the peace offerings: two oxen, five rams, five he-goats, five he-lambs of the first year**; this was the offering of Nahshon son of Amminadab | OFFR | S4E07 | C |
+| N-07-17 | 18–23 | **DAY 2: Nethanel son of Zuar, prince of Issachar**: identical gift, item by item (the same verses repeated in the text, as each prince's offering is filmed as its own day and ceremony **[T]**; Midrash: each prince had a distinct meaning in mind) | OFFR | S4E07 | C |
+| N-07-18 | 24–29 | **DAY 3: Eliab son of Helon, prince of the children of Zebulun**: identical gift | OFFR | S4E07 | C |
+| N-07-19 | 30–35 | **DAY 4: Elizur son of Shedeur, prince of the children of Reuben**: identical gift | OFFR | S4E07 | C |
+| N-07-20 | 36–41 | **DAY 5: Shelumiel son of Zurishaddai, prince of the children of Simeon**: identical gift | OFFR | S4E07 | C |
+| N-07-21 | 42–47 | **DAY 6: Eliasaph son of Deuel, prince of the children of Gad**: identical gift | OFFR | S4E07 | C |
+| N-07-22 | 48–53 | **DAY 7 (a Shabbat **[T]**): Elishama son of Ammihud, prince of the children of Ephraim**: identical gift | OFFR | S4E07 | C |
+| N-07-23 | 54–59 | **DAY 8: Gamaliel son of Pedahzur, prince of the children of Manasseh**: identical gift | OFFR | S4E07 | C |
+| N-07-24 | 60–65 | **DAY 9: Abidan son of Gideoni, prince of the children of Benjamin**: identical gift | OFFR | S4E07 | C |
+| N-07-25 | 66–71 | **DAY 10: Ahiezer son of Ammishaddai, prince of the children of Dan**: identical gift | OFFR | S4E07 | C |
+| N-07-26 | 72–77 | **DAY 11: Pagiel son of Ochran, prince of the children of Asher**: identical gift | OFFR | S4E07 | C |
+| N-07-27 | 78–83 | **DAY 12: Ahira son of Enan, prince of the children of Naphtali**: identical gift | OFFR | S4E07 | C |
+| N-07-28 | 84 | **Summary of the dedication**: **twelve silver dishes, twelve silver basins, twelve golden pans** | MEAS, CENS | S4E07 | C |
+| N-07-29 | 85 | **Each dish 130 shekels, each basin 70; all the silver of the vessels 2,400 shekels** | MEAS | S4E07 | C |
+| N-07-30 | 86 | **Twelve golden pans full of incense, 10 shekels apiece; all the gold of the pans 120 shekels** | MEAS | S4E07 | C |
+| N-07-31 | 87 | **Burnt offerings: 12 bullocks, 12 rams, 12 he-lambs of the first year, with their meal offerings; 12 male goats for sin offerings** | CENS | S4E07 | C |
+| N-07-32 | 88a | **Peace offerings: 24 bullocks, 60 rams, 60 he-goats, 60 he-lambs of the first year** | CENS | S4E07 | C |
+| N-07-33 | 88b | "**This was the dedication of the altar, after that it was anointed**" | NARR | S4E07 | C |
+| N-07-34 | 89 | "**When Moses went into the Tent of Meeting that He might speak with him, then he heard the Voice speaking unto him from above the ark-cover that was upon the Ark of the Testimony, from between the two cherubim; and He spoke unto him**" **[T]** (*midaber*: the Voice speaking to Itself, Moses overhearing) | NARR | S4E07 | C |
 
 ## PARASHAT BEHA'ALOTECHA (8:1–12:16)
 
