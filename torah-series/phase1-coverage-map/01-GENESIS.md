@@ -788,41 +788,41 @@
 ### Genesis 43 (1–34)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-43-01 | 1–2 | The famine is heavy; when they have eaten the grain, father: "Go again, buy us a little food" | DIAL | S1E33 | NS |
-| G-43-02 | 3–5 | Judah: "The man solemnly warned us: '**You shall not see my face unless your brother is with you**'; if you send him we go; if not, we do not" | DIAL | S1E33 | NS |
-| G-43-03 | 6–7 | Israel: "Why did you treat me so ill, telling the man you had another brother?"; "The man asked closely of us and our kindred: 'Is your father alive? Have you a brother?'… could we know he would say, 'Bring your brother down'?" | DIAL | S1E33 | NS |
-| G-43-04 | 8–10 | Judah: "Send the lad with me… that we live and not die, we, you and our little ones; **I will be surety for him (*anochi e'ervenu*)**; from my hand require him; if I do not bring him back I will bear the blame forever; had we not lingered we would have returned twice by now" | DIAL | S1E33 | NS |
-| G-43-05 | 11 | Israel: "If it must be so, do this: take of the **choice fruits of the land** (*zimrat ha-aretz*) in your vessels as a gift: a little **balm**, a little **honey**, **gum**, **ladanum**, **pistachio nuts** and **almonds**" **[U]** | DIAL, LIST | S1E33 | NS |
-| G-43-06 | 12–13 | "Take **double money**; the money returned in your sacks carry back, perhaps an oversight; take your brother; arise, go again to the man" | DIAL | S1E33 | NS |
-| G-43-07 | 14 | "**El Shaddai** give you mercy before the man, that he release your other brother and Benjamin; as for me, **if I am bereaved, I am bereaved**" | DIAL | S1E33 | NS |
-| G-43-08 | 15 | The men take the gift, double money, and Benjamin; rise, go down to Egypt, stand before Joseph | NARR | S1E33 | NS |
-| G-43-09 | 16–17 | Joseph sees Benjamin with them; to his **steward (*asher al beito*)**: "Bring the men home, slaughter and prepare; they dine with me at **noon**"; the man does so | DIAL | S1E33 | NS |
-| G-43-10 | 18 | The men are afraid, brought into Joseph's house: "Because of the money… to seek occasion against us, fall upon us, take us as slaves, and our donkeys" | DIAL | S1E33 | NS |
-| G-43-11 | 19–22 | At the door they speak to the steward: "We came down the first time… at the lodging we opened our sacks… each man's money in full weight… we have brought it back, and other money; we do not know who put it" | DIAL | S1E33 | NS |
-| G-43-12 | 23 | "**Peace be to you; fear not; your God and your father's God gave you treasure in your sacks**; I had your money"; brings **Simeon** out to them | DIAL | S1E33 | NS |
-| G-43-13 | 24–25 | Brings them into Joseph's house; water; they **wash their feet**; fodder for donkeys; they make ready the gift for Joseph's coming at noon, having heard they would eat bread there | NARR | S1E33 | NS |
-| G-43-14 | 26 | Joseph comes home; they bring the gift into the house; **bow to the earth** | NARR | S1E33 | NS |
-| G-43-15 | 27–28 | He asks of their welfare: "**Is your father well, the old man of whom you spoke? Is he still alive?**"; "Your servant our father is well, still alive"; they bow and prostrate | DIAL | S1E33 | NS |
-| G-43-16 | 29 | Sees Benjamin, **his mother's son**: "Is this your youngest brother of whom you spoke?"; "**God be gracious to you, my son**" | DIAL | S1E33 | NS |
-| G-43-17 | 30–31 | Joseph hurries; his compassion yearns for his brother; seeks where to weep; enters his **chamber** and weeps there; **washes his face**, comes out, restrains himself: "Serve the bread" | NARR, DIAL | S1E33 | NS |
-| G-43-18 | 32 | They serve him **by himself**, them by themselves, the Egyptians eating with him by themselves, "for the Egyptians could not eat bread with the Hebrews; that is an abomination to Egypt" | NARR | S1E33 | NS |
-| G-43-19 | 33 | They sit before him, **firstborn by birthright, youngest by youth**; the men **marvel** at one another | NARR | S1E33 | NS |
-| G-43-20 | 34 | Portions sent from before him; **Benjamin's portion five times** any of theirs; they drink and are merry with him | NARR | S1E33 | NS |
+| G-43-01 | 1–2 | The famine is heavy; when they have eaten the grain, father: "Go again, buy us a little food" | DIAL | S1E33 | C |
+| G-43-02 | 3–5 | Judah: "The man solemnly warned us: '**You shall not see my face unless your brother is with you**'; if you send him we go; if not, we do not" | DIAL | S1E33 | C |
+| G-43-03 | 6–7 | Israel: "Why did you treat me so ill, telling the man you had another brother?"; "The man asked closely of us and our kindred: 'Is your father alive? Have you a brother?'… could we know he would say, 'Bring your brother down'?" | DIAL | S1E33 | C |
+| G-43-04 | 8–10 | Judah: "Send the lad with me… that we live and not die, we, you and our little ones; **I will be surety for him (*anochi e'ervenu*)**; from my hand require him; if I do not bring him back I will bear the blame forever; had we not lingered we would have returned twice by now" | DIAL | S1E33 | C |
+| G-43-05 | 11 | Israel: "If it must be so, do this: take of the **choice fruits of the land** (*zimrat ha-aretz*) in your vessels as a gift: a little **balm**, a little **honey**, **gum**, **ladanum**, **pistachio nuts** and **almonds**" **[U]** | DIAL, LIST | S1E33 | C |
+| G-43-06 | 12–13 | "Take **double money**; the money returned in your sacks carry back, perhaps an oversight; take your brother; arise, go again to the man" | DIAL | S1E33 | C |
+| G-43-07 | 14 | "**El Shaddai** give you mercy before the man, that he release your other brother and Benjamin; as for me, **if I am bereaved, I am bereaved**" | DIAL | S1E33 | C |
+| G-43-08 | 15 | The men take the gift, double money, and Benjamin; rise, go down to Egypt, stand before Joseph | NARR | S1E33 | C |
+| G-43-09 | 16–17 | Joseph sees Benjamin with them; to his **steward (*asher al beito*)**: "Bring the men home, slaughter and prepare; they dine with me at **noon**"; the man does so | DIAL | S1E33 | C |
+| G-43-10 | 18 | The men are afraid, brought into Joseph's house: "Because of the money… to seek occasion against us, fall upon us, take us as slaves, and our donkeys" | DIAL | S1E33 | C |
+| G-43-11 | 19–22 | At the door they speak to the steward: "We came down the first time… at the lodging we opened our sacks… each man's money in full weight… we have brought it back, and other money; we do not know who put it" | DIAL | S1E33 | C |
+| G-43-12 | 23 | "**Peace be to you; fear not; your God and your father's God gave you treasure in your sacks**; I had your money"; brings **Simeon** out to them | DIAL | S1E33 | C |
+| G-43-13 | 24–25 | Brings them into Joseph's house; water; they **wash their feet**; fodder for donkeys; they make ready the gift for Joseph's coming at noon, having heard they would eat bread there | NARR | S1E33 | C |
+| G-43-14 | 26 | Joseph comes home; they bring the gift into the house; **bow to the earth** | NARR | S1E33 | C |
+| G-43-15 | 27–28 | He asks of their welfare: "**Is your father well, the old man of whom you spoke? Is he still alive?**"; "Your servant our father is well, still alive"; they bow and prostrate | DIAL | S1E33 | C |
+| G-43-16 | 29 | Sees Benjamin, **his mother's son**: "Is this your youngest brother of whom you spoke?"; "**God be gracious to you, my son**" | DIAL | S1E33 | C |
+| G-43-17 | 30–31 | Joseph hurries; his compassion yearns for his brother; seeks where to weep; enters his **chamber** and weeps there; **washes his face**, comes out, restrains himself: "Serve the bread" | NARR, DIAL | S1E33 | C |
+| G-43-18 | 32 | They serve him **by himself**, them by themselves, the Egyptians eating with him by themselves, "for the Egyptians could not eat bread with the Hebrews; that is an abomination to Egypt" | NARR | S1E33 | C |
+| G-43-19 | 33 | They sit before him, **firstborn by birthright, youngest by youth**; the men **marvel** at one another | NARR | S1E33 | C |
+| G-43-20 | 34 | Portions sent from before him; **Benjamin's portion five times** any of theirs; they drink and are merry with him | NARR | S1E33 | C |
 
 ### Genesis 44:1–17
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-44-01 | 1–2 | Joseph to the steward: "Fill the men's sacks with as much as they can carry; each man's money in his sack's mouth; **my cup, the silver goblet (*gevia*)**, in the youngest's sack with his grain money"; he does so | DIAL | S1E33 | NS |
-| G-44-02 | 3 | At first light the men are sent away with their donkeys | NARR | S1E33 | NS |
-| G-44-03 | 4–6 | Not far from the city, Joseph: "Pursue the men; say, '**Why have you repaid evil for good?** Is not this the cup my lord drinks from, by which he indeed divines? You have done evil'"; he overtakes and speaks these words | DIAL | S1E33 | NS |
-| G-44-04 | 7–9 | "Why does my lord speak such words? **Far be it** from your servants! The money we found we brought back from Canaan; how then would we steal silver or gold? **With whomever it is found, let him die**, and we will be my lord's slaves" | DIAL | S1E33 | NS |
-| G-44-05 | 10 | "Let it be as you say: he with whom it is found shall be my slave; the rest blameless" | DIAL | S1E33 | NS |
-| G-44-06 | 11–12 | They hurry down each sack to the ground, open each; he searches, **beginning with the eldest, ending with the youngest**; the cup found in **Benjamin's sack** | NARR | S1E33 | NS |
-| G-44-07 | 13 | They **rend their clothes**; each loads his donkey; return to the city | NARR | S1E33 | NS |
-| G-44-08 | 14 | Judah and his brothers come to Joseph's house, still there; **fall before him on the ground** | NARR | S1E33 | NS |
-| G-44-09 | 15 | "What deed is this? Did you not know a man like me **can indeed divine**?" | DIAL | S1E33 | NS |
-| G-44-10 | 16 | Judah: "What shall we say to my lord? How justify ourselves? **God has found out the iniquity of your servants**; we are my lord's slaves, we and he with whom the cup is found" | DIAL | S1E33 | NS |
-| G-44-11 | 17 | "Far be it from me; the man in whose hand the cup was found shall be my slave; **you go up in peace to your father**" | DIAL | S1E33 | NS |
+| G-44-01 | 1–2 | Joseph to the steward: "Fill the men's sacks with as much as they can carry; each man's money in his sack's mouth; **my cup, the silver goblet (*gevia*)**, in the youngest's sack with his grain money"; he does so | DIAL | S1E33 | C |
+| G-44-02 | 3 | At first light the men are sent away with their donkeys | NARR | S1E33 | C |
+| G-44-03 | 4–6 | Not far from the city, Joseph: "Pursue the men; say, '**Why have you repaid evil for good?** Is not this the cup my lord drinks from, by which he indeed divines? You have done evil'"; he overtakes and speaks these words | DIAL | S1E33 | C |
+| G-44-04 | 7–9 | "Why does my lord speak such words? **Far be it** from your servants! The money we found we brought back from Canaan; how then would we steal silver or gold? **With whomever it is found, let him die**, and we will be my lord's slaves" | DIAL | S1E33 | C |
+| G-44-05 | 10 | "Let it be as you say: he with whom it is found shall be my slave; the rest blameless" | DIAL | S1E33 | C |
+| G-44-06 | 11–12 | They hurry down each sack to the ground, open each; he searches, **beginning with the eldest, ending with the youngest**; the cup found in **Benjamin's sack** | NARR | S1E33 | C |
+| G-44-07 | 13 | They **rend their clothes**; each loads his donkey; return to the city | NARR | S1E33 | C |
+| G-44-08 | 14 | Judah and his brothers come to Joseph's house, still there; **fall before him on the ground** | NARR | S1E33 | C |
+| G-44-09 | 15 | "What deed is this? Did you not know a man like me **can indeed divine**?" | DIAL | S1E33 | C |
+| G-44-10 | 16 | Judah: "What shall we say to my lord? How justify ourselves? **God has found out the iniquity of your servants**; we are my lord's slaves, we and he with whom the cup is found" | DIAL | S1E33 | C |
+| G-44-11 | 17 | "Far be it from me; the man in whose hand the cup was found shall be my slave; **you go up in peace to your father**" | DIAL | S1E33 | C |
 
 ## PARASHAT VAYIGASH (44:18–47:27)
 
