@@ -887,42 +887,42 @@
 ### Exodus 32 (1–35): the Golden Calf
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-32-01 | 1 | The people see that **Moses delays (*boshesh*) to come down** **[T]** (miscounted the 40th day; the Satan shows a vision of his bier); gather to Aaron: "**Up, make us gods who shall go before us; for as for this Moses, the man who brought us up from Egypt, we know not what has become of him**" | DIAL | S2E24 | NS |
-| E-32-02 | 2 | Aaron: "**Break off the golden rings in the ears of your wives, your sons, and your daughters**, and bring them to me" **[T]** (stalling; the women refused) | DIAL | S2E24 | NS |
-| E-32-03 | 3 | **All the people break off the golden rings in their ears** and bring them to Aaron | NARR | S2E24 | NS |
-| E-32-04 | 4a | He receives it from their hand, **fashions it with a graving tool (*cheret*)** (or **in a bag** **[U]**); makes it **a molten calf (*egel masechah*)** **[T]** (the *erev rav* and the magicians produce it) | NARR | S2E24 | NS |
-| E-32-05 | 4b | They say: "**These are your gods, O Israel, who brought you up out of the land of Egypt**" | DIAL | S2E24 | NS |
-| E-32-06 | 5a | Aaron sees, **builds an altar before it** **[T]** (Hur killed for resisting; Aaron builds slowly) | NARR | S2E24 | NS |
-| E-32-07 | 5b | Aaron proclaims: "**Tomorrow shall be a feast to the LORD**" | DIAL | S2E24 | NS |
-| E-32-08 | 6 | They **rise up early on the morrow**, offer **burnt offerings**, bring **peace offerings**; **the people sit down to eat and drink, and rise up to make merry (*le-tzachek*)** **[S]** | NARR | S2E24 | NS |
-| E-32-09 | 7–8 | The LORD to Moses: "**Go, get down; for your people, whom you brought up out of Egypt, have dealt corruptly**; they have **turned aside quickly** out of the way I commanded; made a molten calf, worshipped it, sacrificed, said: 'These are your gods, O Israel'" | DIAL | S2E24 | NS |
-| E-32-10 | 9 | "**I have seen this people, and behold, it is a stiff-necked people (*am kesheh oref*)**" | DIAL | S2E24 | NS |
-| E-32-11 | 10 | "**Now therefore let Me alone (*hanicha li*)**, that My wrath may wax hot against them, and I may consume them; **and I will make of you a great nation**" **[T]** ("let Me alone" hints to Moses that he may pray) | DIAL | S2E24 | NS |
-| E-32-12 | 11 | **Moses besought (*vaychal*) the LORD his God**: "**LORD, why does Your wrath wax hot against Your people, whom You have brought forth out of Egypt with great power and a mighty hand?**" | DIAL | S2E24 | NS |
-| E-32-13 | 12 | "**Why should the Egyptians speak, saying: 'For evil did He bring them forth, to slay them in the mountains'**? Turn from Your fierce wrath, and **repent of this evil** against Your people" | DIAL | S2E24 | NS |
-| E-32-14 | 13 | "**Remember Abraham, Isaac and Israel, Your servants**, to whom You swore by Your own self: 'I will multiply your seed as the stars… all this land I will give'" | DIAL | S2E24 | NS |
-| E-32-15 | 14 | **The LORD repented of the evil (*vayinachem*)** which He said He would do to His people | NARR | S2E24 | NS |
-| E-32-16 | 15 | Moses turns, goes down from the mount, **the two tablets of the Testimony in his hand**; **tablets written on both their sides; on the one side and on the other were they written** **[T]** (letters miraculously legible through the stone) | NARR | S2E24 | NS |
-| E-32-17 | 16 | "**The tablets were the work of God, and the writing was the writing of God, graven (*charut*) upon the tablets**" **[T]** (*charut* / *cheirut*, freedom) | NARR | S2E24 | NS |
-| E-32-18 | 17 | **Joshua** hears the noise of the people as they shout: "**There is a noise of war in the camp**" | DIAL | S2E24 | NS |
-| E-32-19 | 18 | Moses: "**It is not the voice of them that shout for mastery, neither the voice of them that cry for being overcome, but the noise of them that sing (*kol anot*) do I hear**" | DIAL | S2E24 | NS |
-| E-32-20 | 19 | As he comes near the camp, **he sees the calf and the dancing (*mecholot*)**; Moses' anger waxes hot; **he casts the tablets out of his hands, and breaks them beneath the mount** **[T]** (God later says "*yishar kochacha*, well done, for breaking them") | NARR | S2E24 | NS |
-| E-32-21 | 20 | He takes the calf, **burns it with fire, grinds it to powder, strews it upon the water, makes the children of Israel drink of it** **[T]** (a test like the sotah's water) | NARR | S2E24 | NS |
-| E-32-22 | 21 | Moses to Aaron: "**What did this people do to you, that you have brought a great sin upon them?**" | DIAL | S2E24 | NS |
-| E-32-23 | 22 | Aaron: "**Let not the anger of my lord wax hot; you know the people, that they are set on evil (*be-ra hu*)**" | DIAL | S2E24 | NS |
-| E-32-24 | 23 | "They said to me: 'Make us gods… as for this Moses… we know not what is become of him'" | DIAL | S2E24 | NS |
-| E-32-25 | 24 | "I said to them: 'Whoever has any gold, let them break it off'; they gave it me; **I cast it into the fire, and there came out this calf**" | DIAL | S2E24 | NS |
-| E-32-26 | 25 | Moses sees **the people were broken loose (*parua*)**, for Aaron had **let them loose for a derision (*le-shimtzah*) among their enemies** | NARR | S2E24 | NS |
-| E-32-27 | 26 | Moses stands **in the gate of the camp**: "**Whoever is on the LORD's side, come to me (*Mi la-Adonai elai*)**"; **all the sons of Levi gather themselves to him** | DIAL | S2E24 | NS |
-| E-32-28 | 27 | "Thus says the LORD, God of Israel: '**Put every man his sword upon his thigh, go to and fro from gate to gate** throughout the camp, slay every man his brother, companion, neighbor'" **[S][T]** (those who worshipped before witnesses with warning) | DIAL | S2E24 | NS |
-| E-32-29 | 28 | The sons of Levi do according to the word of Moses; **there fell of the people that day about 3,000 men** **[S]** | NARR, CENS, DEATH | S2E24 | NS |
-| E-32-30 | 29 | Moses: "**Consecrate yourselves today to the LORD (*mil'u yedchem*)**, for every man against his son and brother, that He may **bestow a blessing upon you this day**" | DIAL | S2E24 | NS |
-| E-32-31 | 30 | **On the morrow** Moses to the people: "**You have sinned a great sin**; now I will go up to the LORD; **perhaps I shall make atonement for your sin**" | DIAL | S2E24 | NS |
-| E-32-32 | 31 | Moses returns to the LORD: "**Oh, this people have sinned a great sin, and have made them gods of gold**" | DIAL | S2E24 | NS |
-| E-32-33 | 32 | "**Yet now, if You will forgive their sin; and if not, blot me, I pray, out of Your book which You have written**" | DIAL | S2E24 | NS |
-| E-32-34 | 33 | "**Whoever has sinned against Me, him will I blot out of My book**" | DIAL | S2E24 | NS |
-| E-32-35 | 34 | "Now go, **lead the people to the place of which I have spoken**; **My angel shall go before you**; nevertheless **in the day when I visit, I will visit their sin upon them**" **[T]** (every punishment carries an "ounce" of the Calf) | DIAL | S2E24 | NS |
-| E-32-36 | 35 | **The LORD smote the people**, because they made the calf which Aaron made **[T]** (plague for those who worshipped without warning) | NARR | S2E24 | NS |
+| E-32-01 | 1 | The people see that **Moses delays (*boshesh*) to come down** **[T]** (miscounted the 40th day; the Satan shows a vision of his bier); gather to Aaron: "**Up, make us gods who shall go before us; for as for this Moses, the man who brought us up from Egypt, we know not what has become of him**" | DIAL | S2E24 | C |
+| E-32-02 | 2 | Aaron: "**Break off the golden rings in the ears of your wives, your sons, and your daughters**, and bring them to me" **[T]** (stalling; the women refused) | DIAL | S2E24 | C |
+| E-32-03 | 3 | **All the people break off the golden rings in their ears** and bring them to Aaron | NARR | S2E24 | C |
+| E-32-04 | 4a | He receives it from their hand, **fashions it with a graving tool (*cheret*)** (or **in a bag** **[U]**); makes it **a molten calf (*egel masechah*)** **[T]** (the *erev rav* and the magicians produce it) | NARR | S2E24 | C |
+| E-32-05 | 4b | They say: "**These are your gods, O Israel, who brought you up out of the land of Egypt**" | DIAL | S2E24 | C |
+| E-32-06 | 5a | Aaron sees, **builds an altar before it** **[T]** (Hur killed for resisting; Aaron builds slowly) | NARR | S2E24 | C |
+| E-32-07 | 5b | Aaron proclaims: "**Tomorrow shall be a feast to the LORD**" | DIAL | S2E24 | C |
+| E-32-08 | 6 | They **rise up early on the morrow**, offer **burnt offerings**, bring **peace offerings**; **the people sit down to eat and drink, and rise up to make merry (*le-tzachek*)** **[S]** | NARR | S2E24 | C |
+| E-32-09 | 7–8 | The LORD to Moses: "**Go, get down; for your people, whom you brought up out of Egypt, have dealt corruptly**; they have **turned aside quickly** out of the way I commanded; made a molten calf, worshipped it, sacrificed, said: 'These are your gods, O Israel'" | DIAL | S2E24 | C |
+| E-32-10 | 9 | "**I have seen this people, and behold, it is a stiff-necked people (*am kesheh oref*)**" | DIAL | S2E24 | C |
+| E-32-11 | 10 | "**Now therefore let Me alone (*hanicha li*)**, that My wrath may wax hot against them, and I may consume them; **and I will make of you a great nation**" **[T]** ("let Me alone" hints to Moses that he may pray) | DIAL | S2E24 | C |
+| E-32-12 | 11 | **Moses besought (*vaychal*) the LORD his God**: "**LORD, why does Your wrath wax hot against Your people, whom You have brought forth out of Egypt with great power and a mighty hand?**" | DIAL | S2E24 | C |
+| E-32-13 | 12 | "**Why should the Egyptians speak, saying: 'For evil did He bring them forth, to slay them in the mountains'**? Turn from Your fierce wrath, and **repent of this evil** against Your people" | DIAL | S2E24 | C |
+| E-32-14 | 13 | "**Remember Abraham, Isaac and Israel, Your servants**, to whom You swore by Your own self: 'I will multiply your seed as the stars… all this land I will give'" | DIAL | S2E24 | C |
+| E-32-15 | 14 | **The LORD repented of the evil (*vayinachem*)** which He said He would do to His people | NARR | S2E24 | C |
+| E-32-16 | 15 | Moses turns, goes down from the mount, **the two tablets of the Testimony in his hand**; **tablets written on both their sides; on the one side and on the other were they written** **[T]** (letters miraculously legible through the stone) | NARR | S2E24 | C |
+| E-32-17 | 16 | "**The tablets were the work of God, and the writing was the writing of God, graven (*charut*) upon the tablets**" **[T]** (*charut* / *cheirut*, freedom) | NARR | S2E24 | C |
+| E-32-18 | 17 | **Joshua** hears the noise of the people as they shout: "**There is a noise of war in the camp**" | DIAL | S2E24 | C |
+| E-32-19 | 18 | Moses: "**It is not the voice of them that shout for mastery, neither the voice of them that cry for being overcome, but the noise of them that sing (*kol anot*) do I hear**" | DIAL | S2E24 | C |
+| E-32-20 | 19 | As he comes near the camp, **he sees the calf and the dancing (*mecholot*)**; Moses' anger waxes hot; **he casts the tablets out of his hands, and breaks them beneath the mount** **[T]** (God later says "*yishar kochacha*, well done, for breaking them") | NARR | S2E24 | C |
+| E-32-21 | 20 | He takes the calf, **burns it with fire, grinds it to powder, strews it upon the water, makes the children of Israel drink of it** **[T]** (a test like the sotah's water) | NARR | S2E24 | C |
+| E-32-22 | 21 | Moses to Aaron: "**What did this people do to you, that you have brought a great sin upon them?**" | DIAL | S2E24 | C |
+| E-32-23 | 22 | Aaron: "**Let not the anger of my lord wax hot; you know the people, that they are set on evil (*be-ra hu*)**" | DIAL | S2E24 | C |
+| E-32-24 | 23 | "They said to me: 'Make us gods… as for this Moses… we know not what is become of him'" | DIAL | S2E24 | C |
+| E-32-25 | 24 | "I said to them: 'Whoever has any gold, let them break it off'; they gave it me; **I cast it into the fire, and there came out this calf**" | DIAL | S2E24 | C |
+| E-32-26 | 25 | Moses sees **the people were broken loose (*parua*)**, for Aaron had **let them loose for a derision (*le-shimtzah*) among their enemies** | NARR | S2E24 | C |
+| E-32-27 | 26 | Moses stands **in the gate of the camp**: "**Whoever is on the LORD's side, come to me (*Mi la-Adonai elai*)**"; **all the sons of Levi gather themselves to him** | DIAL | S2E24 | C |
+| E-32-28 | 27 | "Thus says the LORD, God of Israel: '**Put every man his sword upon his thigh, go to and fro from gate to gate** throughout the camp, slay every man his brother, companion, neighbor'" **[S][T]** (those who worshipped before witnesses with warning) | DIAL | S2E24 | C |
+| E-32-29 | 28 | The sons of Levi do according to the word of Moses; **there fell of the people that day about 3,000 men** **[S]** | NARR, CENS, DEATH | S2E24 | C |
+| E-32-30 | 29 | Moses: "**Consecrate yourselves today to the LORD (*mil'u yedchem*)**, for every man against his son and brother, that He may **bestow a blessing upon you this day**" | DIAL | S2E24 | C |
+| E-32-31 | 30 | **On the morrow** Moses to the people: "**You have sinned a great sin**; now I will go up to the LORD; **perhaps I shall make atonement for your sin**" | DIAL | S2E24 | C |
+| E-32-32 | 31 | Moses returns to the LORD: "**Oh, this people have sinned a great sin, and have made them gods of gold**" | DIAL | S2E24 | C |
+| E-32-33 | 32 | "**Yet now, if You will forgive their sin; and if not, blot me, I pray, out of Your book which You have written**" | DIAL | S2E24 | C |
+| E-32-34 | 33 | "**Whoever has sinned against Me, him will I blot out of My book**" | DIAL | S2E24 | C |
+| E-32-35 | 34 | "Now go, **lead the people to the place of which I have spoken**; **My angel shall go before you**; nevertheless **in the day when I visit, I will visit their sin upon them**" **[T]** (every punishment carries an "ounce" of the Calf) | DIAL | S2E24 | C |
+| E-32-36 | 35 | **The LORD smote the people**, because they made the calf which Aaron made **[T]** (plague for those who worshipped without warning) | NARR | S2E24 | C |
 
 ### Exodus 33 (1–23)
 | ID | Vv. | Content | Tags | Ep | St |
