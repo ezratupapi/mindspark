@@ -953,27 +953,27 @@
 ### Numbers 27 (1–23): Daughters of Zelophehad; Joshua Appointed
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-27-01 | 1 | **Then drew near the daughters of Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, of the families of Manasseh the son of Joseph; their names: Mahlah, Noa, Hoglah, Milcah, Tirzah** **[T]** (wise, expounders, righteous; loved the land as Joseph did) | NARR, GEN | S4E22 | NS |
-| N-27-02 | 2 | **They stood before Moses, and before Eleazar the priest, and before the princes and all the congregation, at the door of the Tent of Meeting** | NARR | S4E22 | NS |
-| N-27-03 | 3 | "**Our father died in the wilderness, and he was not among the company of them that gathered themselves together against the LORD in the company of Korah, but he died in his own sin; and he had no sons**" | DIAL | S4E22 | NS |
-| N-27-04 | 4 | "**Why should the name of our father be done away from among his family, because he had no son? Give unto us a possession among the brethren of our father**" | DIAL | S4E22 | NS |
-| N-27-05 | 5 | **Moses brought their cause before the LORD** (the *nun* of *mishpatan* enlarged in the scroll **[T]**; Moses "forgot" the law to let them merit its revelation) | NARR | S4E22 | NS |
-| N-27-06 | 6–7 | "**The daughters of Zelophehad speak right (*ken*); you shall surely give them a possession of an inheritance among their father's brethren; you shall cause the inheritance of their father to pass unto them**" | DIAL | S4E22 | NS |
-| N-27-07 | 8 | **Laws of inheritance**: "**If a man die, and have no son, then you shall cause his inheritance to pass unto his daughter**" | LAW | S4E22 | NS |
-| N-27-08 | 9 | "**If he have no daughter, then you shall give his inheritance unto his brethren**" | LAW | S4E22 | NS |
-| N-27-09 | 10 | "**If he have no brethren, then you shall give his inheritance unto his father's brethren**" | LAW | S4E22 | NS |
-| N-27-10 | 11 | "**If his father have no brethren, then you shall give his inheritance unto his kinsman that is next to him of his family, and he shall possess it; it shall be unto the children of Israel a statute of judgment (*chukat mishpat*)**" | LAW | S4E22 | NS |
-| N-27-11 | 12 | "**Get you up into this mountain of Abarim, and behold the land which I have given unto the children of Israel**" **[T]** (Moses rejoiced on entering Sihon's land, thinking the vow was annulled) | DIAL | S4E22 | NS |
-| N-27-12 | 13 | "**When you have seen it, you also shall be gathered unto your people, as Aaron your brother was gathered**" | DIAL | S4E22 | NS |
-| N-27-13 | 14 | "**Because you rebelled against My commandment in the wilderness of Zin, in the strife of the congregation, to sanctify Me at the waters before their eyes**"; **these are the waters of Meribath-kadesh in the wilderness of Zin** | DIAL | S4E22 | NS |
-| N-27-14 | 15–16 | **Moses spoke unto the LORD**: "**Let the LORD, the God of the spirits of all flesh, set a man over the congregation**" **[T]** ("You know the spirit of each; appoint one who can bear each according to his spirit") | DIAL | S4E22 | NS |
-| N-27-15 | 17 | "**Who may go out before them, and who may come in before them, and who may lead them out, and who may bring them in; that the congregation of the LORD be not as sheep which have no shepherd**" | DIAL | S4E22 | NS |
-| N-27-16 | 18 | "**Take Joshua the son of Nun, a man in whom is spirit, and lay your hand upon him**" **[T]** ("He who guards the fig tree eats its fruit": Joshua who set up and folded the benches of the study hall) | DIAL | S4E22 | NS |
-| N-27-17 | 19 | "**Set him before Eleazar the priest, and before all the congregation; and give him a charge in their sight**" | DIAL | S4E22 | NS |
-| N-27-18 | 20 | "**You shall put of your honor (*mi-hodecha*) upon him, that all the congregation of the children of Israel may hearken**" **[T]** ("of your honor", not all: Moses' face like the sun, Joshua's like the moon) | DIAL | S4E22 | NS |
-| N-27-19 | 21 | "**He shall stand before Eleazar the priest, who shall inquire for him by the judgment of the Urim before the LORD; at his word shall they go out, and at his word they shall come in, both he, and all the children of Israel with him, even all the congregation**" | DIAL | S4E22 | NS |
-| N-27-20 | 22 | **Moses did as the LORD commanded him; he took Joshua, set him before Eleazar the priest, and before all the congregation** | NARR | S4E22 | NS |
-| N-27-21 | 23 | **He laid his hands (plural) upon him, and gave him a charge, as the LORD spoke by the hand of Moses** **[T]** (generously, with both hands, though commanded one; origin of *semichah* ordination) | NARR | S4E22 | NS |
+| N-27-01 | 1 | **Then drew near the daughters of Zelophehad, the son of Hepher, the son of Gilead, the son of Machir, the son of Manasseh, of the families of Manasseh the son of Joseph; their names: Mahlah, Noa, Hoglah, Milcah, Tirzah** **[T]** (wise, expounders, righteous; loved the land as Joseph did) | NARR, GEN | S4E22 | C |
+| N-27-02 | 2 | **They stood before Moses, and before Eleazar the priest, and before the princes and all the congregation, at the door of the Tent of Meeting** | NARR | S4E22 | C |
+| N-27-03 | 3 | "**Our father died in the wilderness, and he was not among the company of them that gathered themselves together against the LORD in the company of Korah, but he died in his own sin; and he had no sons**" | DIAL | S4E22 | C |
+| N-27-04 | 4 | "**Why should the name of our father be done away from among his family, because he had no son? Give unto us a possession among the brethren of our father**" | DIAL | S4E22 | C |
+| N-27-05 | 5 | **Moses brought their cause before the LORD** (the *nun* of *mishpatan* enlarged in the scroll **[T]**; Moses "forgot" the law to let them merit its revelation) | NARR | S4E22 | C |
+| N-27-06 | 6–7 | "**The daughters of Zelophehad speak right (*ken*); you shall surely give them a possession of an inheritance among their father's brethren; you shall cause the inheritance of their father to pass unto them**" | DIAL | S4E22 | C |
+| N-27-07 | 8 | **Laws of inheritance**: "**If a man die, and have no son, then you shall cause his inheritance to pass unto his daughter**" | LAW | S4E22 | C |
+| N-27-08 | 9 | "**If he have no daughter, then you shall give his inheritance unto his brethren**" | LAW | S4E22 | C |
+| N-27-09 | 10 | "**If he have no brethren, then you shall give his inheritance unto his father's brethren**" | LAW | S4E22 | C |
+| N-27-10 | 11 | "**If his father have no brethren, then you shall give his inheritance unto his kinsman that is next to him of his family, and he shall possess it; it shall be unto the children of Israel a statute of judgment (*chukat mishpat*)**" | LAW | S4E22 | C |
+| N-27-11 | 12 | "**Get you up into this mountain of Abarim, and behold the land which I have given unto the children of Israel**" **[T]** (Moses rejoiced on entering Sihon's land, thinking the vow was annulled) | DIAL | S4E22 | C |
+| N-27-12 | 13 | "**When you have seen it, you also shall be gathered unto your people, as Aaron your brother was gathered**" | DIAL | S4E22 | C |
+| N-27-13 | 14 | "**Because you rebelled against My commandment in the wilderness of Zin, in the strife of the congregation, to sanctify Me at the waters before their eyes**"; **these are the waters of Meribath-kadesh in the wilderness of Zin** | DIAL | S4E22 | C |
+| N-27-14 | 15–16 | **Moses spoke unto the LORD**: "**Let the LORD, the God of the spirits of all flesh, set a man over the congregation**" **[T]** ("You know the spirit of each; appoint one who can bear each according to his spirit") | DIAL | S4E22 | C |
+| N-27-15 | 17 | "**Who may go out before them, and who may come in before them, and who may lead them out, and who may bring them in; that the congregation of the LORD be not as sheep which have no shepherd**" | DIAL | S4E22 | C |
+| N-27-16 | 18 | "**Take Joshua the son of Nun, a man in whom is spirit, and lay your hand upon him**" **[T]** ("He who guards the fig tree eats its fruit": Joshua who set up and folded the benches of the study hall) | DIAL | S4E22 | C |
+| N-27-17 | 19 | "**Set him before Eleazar the priest, and before all the congregation; and give him a charge in their sight**" | DIAL | S4E22 | C |
+| N-27-18 | 20 | "**You shall put of your honor (*mi-hodecha*) upon him, that all the congregation of the children of Israel may hearken**" **[T]** ("of your honor", not all: Moses' face like the sun, Joshua's like the moon) | DIAL | S4E22 | C |
+| N-27-19 | 21 | "**He shall stand before Eleazar the priest, who shall inquire for him by the judgment of the Urim before the LORD; at his word shall they go out, and at his word they shall come in, both he, and all the children of Israel with him, even all the congregation**" | DIAL | S4E22 | C |
+| N-27-20 | 22 | **Moses did as the LORD commanded him; he took Joshua, set him before Eleazar the priest, and before all the congregation** | NARR | S4E22 | C |
+| N-27-21 | 23 | **He laid his hands (plural) upon him, and gave him a charge, as the LORD spoke by the hand of Moses** **[T]** (generously, with both hands, though commanded one; origin of *semichah* ordination) | NARR | S4E22 | C |
 
 ### Numbers 28 (1–31): the Offerings of the Calendar (*Musafim*)
 | ID | Vv. | Content | Tags | Ep | St |
