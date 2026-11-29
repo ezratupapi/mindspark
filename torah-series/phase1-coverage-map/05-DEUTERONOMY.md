@@ -270,45 +270,45 @@
 ### Deuteronomy 7:12–26
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-07-12 | 12 | "**And it shall come to pass, because (*eikev*) you hearken to these ordinances** **[T]** (*eikev*, "heel": the "minor" mitzvot people trample on), **and keep, and do them, that the LORD your God shall keep with you the covenant and the mercy which He swore unto your fathers**" | BLESS | S5E06 | NS |
-| D-07-13 | 13 | "**He will love you, and bless you, and multiply you; He will also bless the fruit of your body and the fruit of your land, your grain and your wine and your oil, the increase of your kine and the young of your flock**" | BLESS | S5E06 | NS |
-| D-07-14 | 14 | "**You shall be blessed above all peoples; there shall not be male or female barren among you, or among your cattle**" | BLESS | S5E06 | NS |
-| D-07-15 | 15 | "**The LORD will take away from you all sickness; and He will put none of the evil diseases of Egypt, which you know, upon you, but will lay them upon all them that hate you**" | BLESS | S5E06 | NS |
-| D-07-16 | 16 | "**You shall consume all the peoples that the LORD your God shall deliver unto you; your eye shall not pity them; neither shall you serve their gods; for that will be a snare unto you**" | LAW | S5E06 | NS |
-| D-07-17 | 17 | "**If you shall say in your heart: These nations are more than I; how can I dispossess them?**" | DIAL | S5E06 | NS |
-| D-07-18 | 18 | "**You shall not be afraid of them; you shall well remember what the LORD your God did unto Pharaoh, and unto all Egypt**" | DIAL | S5E06 | NS |
-| D-07-19 | 19 | "**The great trials which your eyes saw, and the signs, and the wonders, and the mighty hand, and the outstretched arm, whereby the LORD your God brought you out; so shall the LORD your God do unto all the peoples of whom you are afraid**" | DIAL | S5E06 | NS |
-| D-07-20 | 20 | "**Moreover the LORD your God will send the hornet (*tzir'ah*) among them, until they that are left, and they that hide themselves, perish from before you**" **[U]** | DIAL | S5E06 | NS |
-| D-07-21 | 21 | "**You shall not be affrighted at them; for the LORD your God is in the midst of you, a God great and awesome**" | DIAL | S5E06 | NS |
-| D-07-22 | 22 | "**The LORD your God will cast out those nations before you by little and little (*me'at me'at*); you may not consume them quickly, lest the beasts of the field increase upon you**" | DIAL | S5E06 | NS |
-| D-07-23 | 23 | "**But the LORD your God shall deliver them up before you, and shall discomfit them with a great discomfiture, until they be destroyed**" | DIAL | S5E06 | NS |
-| D-07-24 | 24 | "**He shall deliver their kings into your hand, and you shall make their name to perish from under heaven; there shall no man be able to stand against you, until you have destroyed them**" | DIAL | S5E06 | NS |
-| D-07-25 | 25 | "**The graven images of their gods shall you burn with fire; you shall not covet the silver or the gold that is on them, nor take it unto you, lest you be snared therein; for it is an abomination to the LORD your God**" | LAW | S5E06 | NS |
-| D-07-26 | 26 | "**You shall not bring an abomination into your house, and be accursed (*cherem*) like unto it; you shall utterly detest it, and you shall utterly abhor it; for it is a devoted thing**" | LAW | S5E06 | NS |
+| D-07-12 | 12 | "**And it shall come to pass, because (*eikev*) you hearken to these ordinances** **[T]** (*eikev*, "heel": the "minor" mitzvot people trample on), **and keep, and do them, that the LORD your God shall keep with you the covenant and the mercy which He swore unto your fathers**" | BLESS | S5E06 | C |
+| D-07-13 | 13 | "**He will love you, and bless you, and multiply you; He will also bless the fruit of your body and the fruit of your land, your grain and your wine and your oil, the increase of your kine and the young of your flock**" | BLESS | S5E06 | C |
+| D-07-14 | 14 | "**You shall be blessed above all peoples; there shall not be male or female barren among you, or among your cattle**" | BLESS | S5E06 | C |
+| D-07-15 | 15 | "**The LORD will take away from you all sickness; and He will put none of the evil diseases of Egypt, which you know, upon you, but will lay them upon all them that hate you**" | BLESS | S5E06 | C |
+| D-07-16 | 16 | "**You shall consume all the peoples that the LORD your God shall deliver unto you; your eye shall not pity them; neither shall you serve their gods; for that will be a snare unto you**" | LAW | S5E06 | C |
+| D-07-17 | 17 | "**If you shall say in your heart: These nations are more than I; how can I dispossess them?**" | DIAL | S5E06 | C |
+| D-07-18 | 18 | "**You shall not be afraid of them; you shall well remember what the LORD your God did unto Pharaoh, and unto all Egypt**" | DIAL | S5E06 | C |
+| D-07-19 | 19 | "**The great trials which your eyes saw, and the signs, and the wonders, and the mighty hand, and the outstretched arm, whereby the LORD your God brought you out; so shall the LORD your God do unto all the peoples of whom you are afraid**" | DIAL | S5E06 | C |
+| D-07-20 | 20 | "**Moreover the LORD your God will send the hornet (*tzir'ah*) among them, until they that are left, and they that hide themselves, perish from before you**" **[U]** | DIAL | S5E06 | C |
+| D-07-21 | 21 | "**You shall not be affrighted at them; for the LORD your God is in the midst of you, a God great and awesome**" | DIAL | S5E06 | C |
+| D-07-22 | 22 | "**The LORD your God will cast out those nations before you by little and little (*me'at me'at*); you may not consume them quickly, lest the beasts of the field increase upon you**" | DIAL | S5E06 | C |
+| D-07-23 | 23 | "**But the LORD your God shall deliver them up before you, and shall discomfit them with a great discomfiture, until they be destroyed**" | DIAL | S5E06 | C |
+| D-07-24 | 24 | "**He shall deliver their kings into your hand, and you shall make their name to perish from under heaven; there shall no man be able to stand against you, until you have destroyed them**" | DIAL | S5E06 | C |
+| D-07-25 | 25 | "**The graven images of their gods shall you burn with fire; you shall not covet the silver or the gold that is on them, nor take it unto you, lest you be snared therein; for it is an abomination to the LORD your God**" | LAW | S5E06 | C |
+| D-07-26 | 26 | "**You shall not bring an abomination into your house, and be accursed (*cherem*) like unto it; you shall utterly detest it, and you shall utterly abhor it; for it is a devoted thing**" | LAW | S5E06 | C |
 
 ### Deuteronomy 8 (1–20)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-08-01 | 1 | "**All the commandment which I command you this day shall you observe to do, that you may live, and multiply, and go in and possess the land**" ("all": whoever begins a mitzvah, finish it **[T]**: Joseph's bones) | LAW | S5E06 | NS |
-| D-08-02 | 2 | "**You shall remember all the way which the LORD your God has led you these forty years in the wilderness, that He might afflict you, to prove you, to know what was in your heart, whether you would keep His commandments, or not**" | DIAL | S5E06 | NS |
-| D-08-03 | 3 | "**He afflicted you, and suffered you to hunger, and fed you with manna, which you knew not, neither did your fathers know; that He might make you know that man does not live by bread only, but by every thing that proceeds out of the mouth of the LORD does man live**" | DIAL | S5E06 | NS |
-| D-08-04 | 4 | "**Your raiment waxed not old upon you, neither did your foot swell, these forty years**" **[T]** (clothes grew with the children; the clouds laundered them) | DIAL | S5E06 | NS |
-| D-08-05 | 5 | "**You shall consider in your heart, that, as a man chastens his son, so the LORD your God chastens you**" | DIAL | S5E06 | NS |
-| D-08-06 | 6 | "**You shall keep the commandments of the LORD your God, to walk in His ways, and to fear Him**" | LAW | S5E06 | NS |
-| D-08-07 | 7 | "**For the LORD your God brings you into a good land, a land of brooks of water, of fountains and depths, springing forth in valleys and hills**" | DIAL | S5E06 | NS |
-| D-08-08 | 8 | "**A land of wheat and barley, and vines and fig-trees and pomegranates; a land of olive-trees and honey**" (the **Seven Species**, *shivat ha-minim*; honey = dates **[T]**; blessings recited in this order) | DIAL, LIST | S5E06 | NS |
-| D-08-09 | 9 | "**A land wherein you shall eat bread without scarceness, you shall not lack any thing in it; a land whose stones are iron, and out of whose hills you may dig brass**" (callback filming: the land's resources) | DIAL | S5E06 | NS |
-| D-08-10 | 10 | "**And you shall eat and be satisfied, and bless the LORD your God for the good land which He has given you**" (*Birkat Ha-Mazon*, Grace after Meals: a Torah commandment **[T]**) | LAW | S5E06 | NS |
-| D-08-11 | 11 | "**Beware lest you forget the LORD your God, in not keeping His commandments, and His ordinances, and His statutes, which I command you this day**" | LAW | S5E06 | NS |
-| D-08-12 | 12 | "**Lest when you have eaten and are satisfied, and have built goodly houses, and dwelt therein**" | DIAL | S5E06 | NS |
-| D-08-13 | 13 | "**And when your herds and your flocks multiply, and your silver and your gold is multiplied, and all that you have is multiplied**" | DIAL | S5E06 | NS |
-| D-08-14 | 14 | "**Then your heart be lifted up, and you forget the LORD your God, who brought you forth out of the land of Egypt, out of the house of bondage**" (*ve-ram levavecha*: source of the prohibition of arrogance **[T]**) | DIAL | S5E06 | NS |
-| D-08-15 | 15 | "**Who led you through the great and dreadful wilderness, wherein were serpents, fiery serpents, and scorpions, and thirsty ground where was no water; who brought you forth water out of the rock of flint**" | DIAL | S5E06 | NS |
-| D-08-16 | 16 | "**Who fed you in the wilderness with manna, which your fathers knew not, that He might afflict you, and that He might prove you, to do you good at your latter end**" | DIAL | S5E06 | NS |
-| D-08-17 | 17 | "**And you say in your heart: My power and the might of my hand has gotten me this wealth (*Kochi ve-otzem yadi*)**" | DIAL | S5E06 | NS |
-| D-08-18 | 18 | "**But you shall remember the LORD your God, for it is He that gives you power to get wealth, that He may establish His covenant which He swore unto your fathers, as it is this day**" | DIAL | S5E06 | NS |
-| D-08-19 | 19 | "**And it shall be, if you shall forget the LORD your God, and walk after other gods, and serve them, and worship them, I forewarn you this day that you shall surely perish**" | CURSE | S5E06 | NS |
-| D-08-20 | 20 | "**As the nations that the LORD makes to perish before you, so shall you perish; because you would not hearken unto the voice of the LORD your God**" | CURSE | S5E06 | NS |
+| D-08-01 | 1 | "**All the commandment which I command you this day shall you observe to do, that you may live, and multiply, and go in and possess the land**" ("all": whoever begins a mitzvah, finish it **[T]**: Joseph's bones) | LAW | S5E06 | C |
+| D-08-02 | 2 | "**You shall remember all the way which the LORD your God has led you these forty years in the wilderness, that He might afflict you, to prove you, to know what was in your heart, whether you would keep His commandments, or not**" | DIAL | S5E06 | C |
+| D-08-03 | 3 | "**He afflicted you, and suffered you to hunger, and fed you with manna, which you knew not, neither did your fathers know; that He might make you know that man does not live by bread only, but by every thing that proceeds out of the mouth of the LORD does man live**" | DIAL | S5E06 | C |
+| D-08-04 | 4 | "**Your raiment waxed not old upon you, neither did your foot swell, these forty years**" **[T]** (clothes grew with the children; the clouds laundered them) | DIAL | S5E06 | C |
+| D-08-05 | 5 | "**You shall consider in your heart, that, as a man chastens his son, so the LORD your God chastens you**" | DIAL | S5E06 | C |
+| D-08-06 | 6 | "**You shall keep the commandments of the LORD your God, to walk in His ways, and to fear Him**" | LAW | S5E06 | C |
+| D-08-07 | 7 | "**For the LORD your God brings you into a good land, a land of brooks of water, of fountains and depths, springing forth in valleys and hills**" | DIAL | S5E06 | C |
+| D-08-08 | 8 | "**A land of wheat and barley, and vines and fig-trees and pomegranates; a land of olive-trees and honey**" (the **Seven Species**, *shivat ha-minim*; honey = dates **[T]**; blessings recited in this order) | DIAL, LIST | S5E06 | C |
+| D-08-09 | 9 | "**A land wherein you shall eat bread without scarceness, you shall not lack any thing in it; a land whose stones are iron, and out of whose hills you may dig brass**" (callback filming: the land's resources) | DIAL | S5E06 | C |
+| D-08-10 | 10 | "**And you shall eat and be satisfied, and bless the LORD your God for the good land which He has given you**" (*Birkat Ha-Mazon*, Grace after Meals: a Torah commandment **[T]**) | LAW | S5E06 | C |
+| D-08-11 | 11 | "**Beware lest you forget the LORD your God, in not keeping His commandments, and His ordinances, and His statutes, which I command you this day**" | LAW | S5E06 | C |
+| D-08-12 | 12 | "**Lest when you have eaten and are satisfied, and have built goodly houses, and dwelt therein**" | DIAL | S5E06 | C |
+| D-08-13 | 13 | "**And when your herds and your flocks multiply, and your silver and your gold is multiplied, and all that you have is multiplied**" | DIAL | S5E06 | C |
+| D-08-14 | 14 | "**Then your heart be lifted up, and you forget the LORD your God, who brought you forth out of the land of Egypt, out of the house of bondage**" (*ve-ram levavecha*: source of the prohibition of arrogance **[T]**) | DIAL | S5E06 | C |
+| D-08-15 | 15 | "**Who led you through the great and dreadful wilderness, wherein were serpents, fiery serpents, and scorpions, and thirsty ground where was no water; who brought you forth water out of the rock of flint**" | DIAL | S5E06 | C |
+| D-08-16 | 16 | "**Who fed you in the wilderness with manna, which your fathers knew not, that He might afflict you, and that He might prove you, to do you good at your latter end**" | DIAL | S5E06 | C |
+| D-08-17 | 17 | "**And you say in your heart: My power and the might of my hand has gotten me this wealth (*Kochi ve-otzem yadi*)**" | DIAL | S5E06 | C |
+| D-08-18 | 18 | "**But you shall remember the LORD your God, for it is He that gives you power to get wealth, that He may establish His covenant which He swore unto your fathers, as it is this day**" | DIAL | S5E06 | C |
+| D-08-19 | 19 | "**And it shall be, if you shall forget the LORD your God, and walk after other gods, and serve them, and worship them, I forewarn you this day that you shall surely perish**" | CURSE | S5E06 | C |
+| D-08-20 | 20 | "**As the nations that the LORD makes to perish before you, so shall you perish; because you would not hearken unto the voice of the LORD your God**" | CURSE | S5E06 | C |
 
 ### Deuteronomy 9 (1–29): Not for Your Righteousness
 | ID | Vv. | Content | Tags | Ep | St |
