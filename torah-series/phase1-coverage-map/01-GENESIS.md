@@ -491,34 +491,34 @@
 | G-29-12 | 26–27 | "It is not done so in our place, to give the younger before the firstborn; fulfill **this one's week**, and we will give you the other also for another seven years" | DIAL | S1E21 | C |
 | G-29-13 | 28–29 | Jacob does so; fulfills the week; Laban gives him Rachel; gives his handmaid **Bilhah** to Rachel | NARR | S1E21 | C |
 | G-29-14 | 30 | Jacob loves Rachel more than Leah; serves **seven more years** | NARR | S1E21 | C |
-| G-29-15 | 31–32 | The LORD sees Leah is "hated" (less loved); opens her womb; Rachel barren; Leah bears **Reuben**: "The LORD has seen my affliction; now my husband will love me" | GEN, DIAL | S1E22 | NS |
-| G-29-16 | 33 | **Simeon**: "The LORD has heard that I am hated" | GEN, DIAL | S1E22 | NS |
-| G-29-17 | 34 | **Levi**: "Now my husband will be joined (*yilaveh*) to me, for I have borne him three sons" | GEN, DIAL | S1E22 | NS |
-| G-29-18 | 35 | **Judah**: "This time I will **praise** (*odeh*) the LORD"; she ceases bearing | GEN, DIAL | S1E22 | NS |
+| G-29-15 | 31–32 | The LORD sees Leah is "hated" (less loved); opens her womb; Rachel barren; Leah bears **Reuben**: "The LORD has seen my affliction; now my husband will love me" | GEN, DIAL | S1E22 | C |
+| G-29-16 | 33 | **Simeon**: "The LORD has heard that I am hated" | GEN, DIAL | S1E22 | C |
+| G-29-17 | 34 | **Levi**: "Now my husband will be joined (*yilaveh*) to me, for I have borne him three sons" | GEN, DIAL | S1E22 | C |
+| G-29-18 | 35 | **Judah**: "This time I will **praise** (*odeh*) the LORD"; she ceases bearing | GEN, DIAL | S1E22 | C |
 
 ### Genesis 30 (1–43)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-30-01 | 1–2 | Rachel envies her sister: "Give me children, or else I die!"; Jacob's anger: "Am I in God's place, who has withheld from you the fruit of the womb?" | DIAL | S1E22 | NS |
-| G-30-02 | 3–4 | "Here is my maid Bilhah; go in to her, that she bear upon my knees, that I too be built up through her"; Bilhah given as wife | DIAL | S1E22 | NS |
-| G-30-03 | 5–6 | Bilhah bears **Dan**: "God has judged me (*danani*) and heard my voice" | GEN, DIAL | S1E22 | NS |
-| G-30-04 | 7–8 | Bilhah bears **Naphtali**: "Mighty wrestlings (*naftulei*) I have wrestled with my sister and prevailed" | GEN, DIAL | S1E22 | NS |
-| G-30-05 | 9–11 | Leah stops bearing; gives **Zilpah** to Jacob; Zilpah bears **Gad**: "Good fortune has come (*ba gad*)" | GEN, DIAL | S1E22 | NS |
-| G-30-06 | 12–13 | Zilpah bears **Asher**: "Happy am I (*be-oshri*), for daughters will call me happy" | GEN, DIAL | S1E22 | NS |
-| G-30-07 | 14–15 | Wheat harvest: **Reuben** finds **mandrakes (*duda'im*)** **[U]** in the field, brings them to Leah; Rachel: "Give me some of your son's mandrakes"; Leah: "Is it a small thing that you took my husband…?"; Rachel: "He shall lie with you tonight for your son's mandrakes" | DIAL | S1E22 | NS |
-| G-30-08 | 16 | Jacob comes from the field at evening; Leah goes out: "You must come in to me, for I have hired you with my son's mandrakes" | DIAL | S1E22 | NS |
-| G-30-09 | 17–18 | God hearkens to Leah; she bears a fifth son, **Issachar**: "God has given my hire (*sechari*), because I gave my maid to my husband" | GEN, DIAL | S1E22 | NS |
-| G-30-10 | 19–20 | Sixth son, **Zebulun**: "God has endowed me a good dowry; now my husband will dwell (*yizbeleni*) with me" | GEN, DIAL | S1E22 | NS |
-| G-30-11 | 21 | Afterward she bears a daughter, **Dinah** | GEN | S1E22 | NS |
-| G-30-12 | 22–24 | God remembers Rachel, hearkens, opens her womb; she bears a son: "God has taken away (*asaf*) my reproach"; names him **Joseph**: "May the LORD add (*yosef*) to me another son" | GEN, DIAL | S1E22 | NS |
-| G-30-13 | 25–26 | After Joseph's birth: "Send me away to my place and my land; give me my wives and children for whom I served" | DIAL | S1E22 | NS |
-| G-30-14 | 27–28 | Laban: "I have learned by **divination (*nichashti*)** that the LORD blessed me for your sake; name your wages" | DIAL | S1E22 | NS |
-| G-30-15 | 29–30 | "You know how I served you… you had little before I came; it has increased abundantly; when shall I provide for my own house?" | DIAL | S1E22 | NS |
-| G-30-16 | 31–33 | "Give me nothing… remove every **speckled and spotted** sheep, every **dark (*chum*)** lamb, and spotted and speckled goats; that shall be my wages; my righteousness will answer for me" | DIAL | S1E22 | NS |
-| G-30-17 | 34–36 | "Let it be as you say"; that day Laban removes the streaked and spotted he-goats, speckled she-goats, every one with white, every dark lamb; gives them to his sons; sets **three days' journey** between himself and Jacob; Jacob feeds the rest of Laban's flock | NARR, DIAL | S1E22 | NS |
-| G-30-18 | 37–39 | Jacob takes fresh rods of **poplar (*livneh*), almond (*luz*), plane (*armon*)** **[U]**; peels white streaks; sets them in the **watering troughs**; the flocks conceive before the rods and bear streaked, speckled and spotted | NARR | S1E22 | NS |
-| G-30-19 | 40–42 | Separates the lambs; faces the flock toward the streaked and dark; keeps his own flocks apart; rods only before the **stronger** animals, not the feeble; feeble go to Laban, strong to Jacob | NARR | S1E22 | NS |
-| G-30-20 | 43 | The man grows exceedingly; many flocks, maidservants, menservants, camels, donkeys | NARR | S1E22 | NS |
+| G-30-01 | 1–2 | Rachel envies her sister: "Give me children, or else I die!"; Jacob's anger: "Am I in God's place, who has withheld from you the fruit of the womb?" | DIAL | S1E22 | C |
+| G-30-02 | 3–4 | "Here is my maid Bilhah; go in to her, that she bear upon my knees, that I too be built up through her"; Bilhah given as wife | DIAL | S1E22 | C |
+| G-30-03 | 5–6 | Bilhah bears **Dan**: "God has judged me (*danani*) and heard my voice" | GEN, DIAL | S1E22 | C |
+| G-30-04 | 7–8 | Bilhah bears **Naphtali**: "Mighty wrestlings (*naftulei*) I have wrestled with my sister and prevailed" | GEN, DIAL | S1E22 | C |
+| G-30-05 | 9–11 | Leah stops bearing; gives **Zilpah** to Jacob; Zilpah bears **Gad**: "Good fortune has come (*ba gad*)" | GEN, DIAL | S1E22 | C |
+| G-30-06 | 12–13 | Zilpah bears **Asher**: "Happy am I (*be-oshri*), for daughters will call me happy" | GEN, DIAL | S1E22 | C |
+| G-30-07 | 14–15 | Wheat harvest: **Reuben** finds **mandrakes (*duda'im*)** **[U]** in the field, brings them to Leah; Rachel: "Give me some of your son's mandrakes"; Leah: "Is it a small thing that you took my husband…?"; Rachel: "He shall lie with you tonight for your son's mandrakes" | DIAL | S1E22 | C |
+| G-30-08 | 16 | Jacob comes from the field at evening; Leah goes out: "You must come in to me, for I have hired you with my son's mandrakes" | DIAL | S1E22 | C |
+| G-30-09 | 17–18 | God hearkens to Leah; she bears a fifth son, **Issachar**: "God has given my hire (*sechari*), because I gave my maid to my husband" | GEN, DIAL | S1E22 | C |
+| G-30-10 | 19–20 | Sixth son, **Zebulun**: "God has endowed me a good dowry; now my husband will dwell (*yizbeleni*) with me" | GEN, DIAL | S1E22 | C |
+| G-30-11 | 21 | Afterward she bears a daughter, **Dinah** | GEN | S1E22 | C |
+| G-30-12 | 22–24 | God remembers Rachel, hearkens, opens her womb; she bears a son: "God has taken away (*asaf*) my reproach"; names him **Joseph**: "May the LORD add (*yosef*) to me another son" | GEN, DIAL | S1E22 | C |
+| G-30-13 | 25–26 | After Joseph's birth: "Send me away to my place and my land; give me my wives and children for whom I served" | DIAL | S1E22 | C |
+| G-30-14 | 27–28 | Laban: "I have learned by **divination (*nichashti*)** that the LORD blessed me for your sake; name your wages" | DIAL | S1E22 | C |
+| G-30-15 | 29–30 | "You know how I served you… you had little before I came; it has increased abundantly; when shall I provide for my own house?" | DIAL | S1E22 | C |
+| G-30-16 | 31–33 | "Give me nothing… remove every **speckled and spotted** sheep, every **dark (*chum*)** lamb, and spotted and speckled goats; that shall be my wages; my righteousness will answer for me" | DIAL | S1E22 | C |
+| G-30-17 | 34–36 | "Let it be as you say"; that day Laban removes the streaked and spotted he-goats, speckled she-goats, every one with white, every dark lamb; gives them to his sons; sets **three days' journey** between himself and Jacob; Jacob feeds the rest of Laban's flock | NARR, DIAL | S1E22 | C |
+| G-30-18 | 37–39 | Jacob takes fresh rods of **poplar (*livneh*), almond (*luz*), plane (*armon*)** **[U]**; peels white streaks; sets them in the **watering troughs**; the flocks conceive before the rods and bear streaked, speckled and spotted | NARR | S1E22 | C |
+| G-30-19 | 40–42 | Separates the lambs; faces the flock toward the streaked and dark; keeps his own flocks apart; rods only before the **stronger** animals, not the feeble; feeble go to Laban, strong to Jacob | NARR | S1E22 | C |
+| G-30-20 | 43 | The man grows exceedingly; many flocks, maidservants, menservants, camels, donkeys | NARR | S1E22 | C |
 
 ### Genesis 31 (1–54) and 32:1
 | ID | Vv. | Content | Tags | Ep | St |
