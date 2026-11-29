@@ -727,45 +727,45 @@
 ### Leviticus 23 (1–44): the Appointed Times (*Mo'adim*)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-23-01 | 1–2 | "**The appointed seasons (*mo'adei*) of the LORD, which you shall proclaim (*tikre'u*) to be holy convocations, even these are My appointed seasons**" **[T]** (the court proclaims the new moon; "even if you err") | LAW | S3E16 | NS |
-| L-23-02 | 3 | **Shabbat**: "**Six days shall work be done; but on the seventh day is a Shabbat of solemn rest, a holy convocation; you shall do no manner of work; it is a Shabbat to the LORD in all your dwellings**" | LAW | S3E16 | NS |
-| L-23-03 | 4 | "**These are the appointed seasons of the LORD, holy convocations, which you shall proclaim in their appointed season**" | LAW | S3E16 | NS |
-| L-23-04 | 5 | **Pesach**: "**In the first month, on the fourteenth day of the month at dusk, is the LORD's Passover**" | LAW | S3E16 | NS |
-| L-23-05 | 6 | **Matzot**: "**On the fifteenth day of the same month is the feast of unleavened bread to the LORD; seven days you shall eat matzot**" | LAW | S3E16 | NS |
-| L-23-06 | 7 | "**In the first day a holy convocation; no manner of servile work (*melechet avodah*)**" | LAW | S3E16 | NS |
-| L-23-07 | 8 | "**You shall bring a fire offering seven days; in the seventh day a holy convocation; no servile work**" | LAW | S3E16 | NS |
-| L-23-08 | 9–10 | **The Omer**: "**When you come into the land and reap its harvest, you shall bring the sheaf (*omer*) of the first fruits of your harvest to the priest**" | LAW | S3E16 | NS |
-| L-23-09 | 11 | "**He shall wave the sheaf before the LORD, to be accepted for you; on the morrow after the Sabbath (*mi-mochorat ha-Shabbat*) the priest shall wave it**" **[T]** (Pharisees vs Boethusians: "Sabbath" = first day of Pesach; harvested on the night of 16 Nisan) | LAW | S3E16 | NS |
-| L-23-10 | 12 | "**In the day when you wave the sheaf, you shall offer a he-lamb without blemish of the first year for a burnt offering**" | OFFR | S3E16 | NS |
-| L-23-11 | 13 | "**Its meal offering two tenth parts of an ephah of fine flour mixed with oil**… **its drink offering of wine, the fourth part of a hin**" | OFFR, MEAS | S3E16 | NS |
-| L-23-12 | 14 | "**You shall eat neither bread, nor parched grain (*kali*), nor fresh ears (*karmel*), until this selfsame day**, until you have brought the offering of your God" (*chadash* **[T]**) | LAW | S3E16 | NS |
-| L-23-13 | 15 | **Counting the Omer (*Sefirat ha-Omer*)**: "**You shall count from the morrow after the Sabbath, from the day you brought the sheaf of the waving; seven complete weeks (*sheva shabbatot temimot*)**" | LAW | S3E16 | NS |
-| L-23-14 | 16 | "**Even unto the morrow after the seventh week shall you number fifty days; and you shall present a new meal offering (*minchah chadashah*)**" | LAW | S3E16 | NS |
-| L-23-15 | 17 | **Shavuot**: "**Out of your dwellings two wave-loaves (*shtei ha-lechem*) of two tenth parts of an ephah; of fine flour, baked with leaven, for first fruits**" | OFFR, MEAS | S3E16 | NS |
-| L-23-16 | 18 | "**With the bread: seven lambs without blemish of the first year, one young bullock, and two rams**: a burnt offering, with their meal offering and drink offerings" | OFFR | S3E16 | NS |
-| L-23-17 | 19 | "**One he-goat for a sin offering, and two he-lambs of the first year for a sacrifice of peace offerings**" | OFFR | S3E16 | NS |
-| L-23-18 | 20 | "**The priest waves them with the bread of the first fruits**… with the two lambs; holy to the LORD for the priest" | OFFR | S3E16 | NS |
-| L-23-19 | 21 | "**You shall make proclamation on the selfsame day; a holy convocation; no servile work**; a statute forever in all your dwellings" | LAW | S3E16 | NS |
-| L-23-20 | 22 | "**When you reap the harvest of your land, you shall not wholly reap the corner of your field, neither gather the gleaning; leave them for the poor and for the stranger**" (repeated in the midst of the festivals **[T]**: as if he built the Temple) | LAW | S3E16 | NS |
-| L-23-21 | 23–24 | **Rosh Hashanah**: "**In the seventh month, on the first day of the month, shall be a solemn rest (*shabbaton*) to you, a memorial proclaimed with the blast of horns (*zichron teruah*), a holy convocation**" | LAW | S3E16 | NS |
-| L-23-22 | 25 | "**You shall do no servile work; you shall bring a fire offering to the LORD**" | LAW | S3E16 | NS |
-| L-23-23 | 26–27 | **Yom Kippur**: "**On the tenth day of this seventh month is the Day of Atonement (*Yom ha-Kippurim*); a holy convocation; you shall afflict your souls; you shall bring a fire offering**" | LAW | S3E16 | NS |
-| L-23-24 | 28 | "**You shall do no manner of work in that same day; for it is a day of atonement, to make atonement for you before the LORD your God**" | LAW | S3E16 | NS |
-| L-23-25 | 29 | "**Whatever soul it be that shall not be afflicted in that same day, he shall be cut off from his people**" | LAW | S3E16 | NS |
-| L-23-26 | 30 | "**Whatever soul does any manner of work in that same day, that soul will I destroy (*ve-ha'avadti*) from among his people**" | LAW | S3E16 | NS |
-| L-23-27 | 31–32 | "**You shall do no manner of work**; a statute forever; **a Shabbat of solemn rest; you shall afflict your souls; in the ninth day of the month at evening, from evening to evening (*me-erev ad erev*), shall you keep your Sabbath**" **[T]** (eating on the 9th counts as fasting on the 9th and 10th) | LAW | S3E16 | NS |
-| L-23-28 | 33–34 | **Sukkot**: "**On the fifteenth day of this seventh month is the feast of tabernacles (*Chag ha-Sukkot*) for seven days to the LORD**" | LAW | S3E16 | NS |
-| L-23-29 | 35 | "**On the first day a holy convocation; no servile work**" | LAW | S3E16 | NS |
-| L-23-30 | 36 | "**Seven days you shall bring a fire offering; on the eighth day a holy convocation (*Shemini Atzeret*); it is a day of solemn assembly (*atzeret*); no servile work**" **[T]** ("your departure is difficult for Me; stay one more day") | LAW | S3E16 | NS |
-| L-23-31 | 37 | "**These are the appointed seasons of the LORD**… to bring a fire offering, **a burnt offering, a meal offering, a sacrifice, and drink offerings, each on its own day**" | LAW | S3E16 | NS |
-| L-23-32 | 38 | "**Beside the Shabbatot of the LORD, beside your gifts, beside all your vows, beside all your freewill offerings**" | LAW | S3E16 | NS |
-| L-23-33 | 39 | "**On the fifteenth day of the seventh month, when you have gathered in the fruits of the land, you shall keep the feast of the LORD seven days; on the first day a solemn rest, on the eighth day a solemn rest**" | LAW | S3E16 | NS |
-| L-23-34 | 40a | **The Four Species (*Arba Minim*)**: "**You shall take on the first day: the fruit of goodly trees (*pri etz hadar*, the etrog **[T]**), branches of palm trees (*kapot temarim*, the lulav), boughs of thick trees (*anaf etz avot*, the myrtle, hadas), and willows of the brook (*arvei nachal*, the aravah)**" | LAW | S3E16 | NS |
-| L-23-35 | 40b | "**You shall rejoice before the LORD your God seven days**" **[T]** (Simchat Beit ha-Sho'evah: whoever has not seen it has never seen joy) | LAW | S3E16 | NS |
-| L-23-36 | 41 | "**You shall keep it a feast to the LORD seven days in the year**; a statute forever; in the seventh month" | LAW | S3E16 | NS |
-| L-23-37 | 42 | "**You shall dwell in booths (*ba-sukkot teshvu*) seven days; all that are home-born in Israel shall dwell in booths**" | LAW | S3E16 | NS |
-| L-23-38 | 43 | "**That your generations may know that I made the children of Israel to dwell in booths, when I brought them out of the land of Egypt**" **[T]** (Clouds of Glory vs actual huts) | LAW | S3E16 | NS |
-| L-23-39 | 44 | **Moses declared to the children of Israel the appointed seasons of the LORD** **[T]** (each festival's laws taught in its season) | NARR | S3E16 | NS |
+| L-23-01 | 1–2 | "**The appointed seasons (*mo'adei*) of the LORD, which you shall proclaim (*tikre'u*) to be holy convocations, even these are My appointed seasons**" **[T]** (the court proclaims the new moon; "even if you err") | LAW | S3E16 | C |
+| L-23-02 | 3 | **Shabbat**: "**Six days shall work be done; but on the seventh day is a Shabbat of solemn rest, a holy convocation; you shall do no manner of work; it is a Shabbat to the LORD in all your dwellings**" | LAW | S3E16 | C |
+| L-23-03 | 4 | "**These are the appointed seasons of the LORD, holy convocations, which you shall proclaim in their appointed season**" | LAW | S3E16 | C |
+| L-23-04 | 5 | **Pesach**: "**In the first month, on the fourteenth day of the month at dusk, is the LORD's Passover**" | LAW | S3E16 | C |
+| L-23-05 | 6 | **Matzot**: "**On the fifteenth day of the same month is the feast of unleavened bread to the LORD; seven days you shall eat matzot**" | LAW | S3E16 | C |
+| L-23-06 | 7 | "**In the first day a holy convocation; no manner of servile work (*melechet avodah*)**" | LAW | S3E16 | C |
+| L-23-07 | 8 | "**You shall bring a fire offering seven days; in the seventh day a holy convocation; no servile work**" | LAW | S3E16 | C |
+| L-23-08 | 9–10 | **The Omer**: "**When you come into the land and reap its harvest, you shall bring the sheaf (*omer*) of the first fruits of your harvest to the priest**" | LAW | S3E16 | C |
+| L-23-09 | 11 | "**He shall wave the sheaf before the LORD, to be accepted for you; on the morrow after the Sabbath (*mi-mochorat ha-Shabbat*) the priest shall wave it**" **[T]** (Pharisees vs Boethusians: "Sabbath" = first day of Pesach; harvested on the night of 16 Nisan) | LAW | S3E16 | C |
+| L-23-10 | 12 | "**In the day when you wave the sheaf, you shall offer a he-lamb without blemish of the first year for a burnt offering**" | OFFR | S3E16 | C |
+| L-23-11 | 13 | "**Its meal offering two tenth parts of an ephah of fine flour mixed with oil**… **its drink offering of wine, the fourth part of a hin**" | OFFR, MEAS | S3E16 | C |
+| L-23-12 | 14 | "**You shall eat neither bread, nor parched grain (*kali*), nor fresh ears (*karmel*), until this selfsame day**, until you have brought the offering of your God" (*chadash* **[T]**) | LAW | S3E16 | C |
+| L-23-13 | 15 | **Counting the Omer (*Sefirat ha-Omer*)**: "**You shall count from the morrow after the Sabbath, from the day you brought the sheaf of the waving; seven complete weeks (*sheva shabbatot temimot*)**" | LAW | S3E16 | C |
+| L-23-14 | 16 | "**Even unto the morrow after the seventh week shall you number fifty days; and you shall present a new meal offering (*minchah chadashah*)**" | LAW | S3E16 | C |
+| L-23-15 | 17 | **Shavuot**: "**Out of your dwellings two wave-loaves (*shtei ha-lechem*) of two tenth parts of an ephah; of fine flour, baked with leaven, for first fruits**" | OFFR, MEAS | S3E16 | C |
+| L-23-16 | 18 | "**With the bread: seven lambs without blemish of the first year, one young bullock, and two rams**: a burnt offering, with their meal offering and drink offerings" | OFFR | S3E16 | C |
+| L-23-17 | 19 | "**One he-goat for a sin offering, and two he-lambs of the first year for a sacrifice of peace offerings**" | OFFR | S3E16 | C |
+| L-23-18 | 20 | "**The priest waves them with the bread of the first fruits**… with the two lambs; holy to the LORD for the priest" | OFFR | S3E16 | C |
+| L-23-19 | 21 | "**You shall make proclamation on the selfsame day; a holy convocation; no servile work**; a statute forever in all your dwellings" | LAW | S3E16 | C |
+| L-23-20 | 22 | "**When you reap the harvest of your land, you shall not wholly reap the corner of your field, neither gather the gleaning; leave them for the poor and for the stranger**" (repeated in the midst of the festivals **[T]**: as if he built the Temple) | LAW | S3E16 | C |
+| L-23-21 | 23–24 | **Rosh Hashanah**: "**In the seventh month, on the first day of the month, shall be a solemn rest (*shabbaton*) to you, a memorial proclaimed with the blast of horns (*zichron teruah*), a holy convocation**" | LAW | S3E16 | C |
+| L-23-22 | 25 | "**You shall do no servile work; you shall bring a fire offering to the LORD**" | LAW | S3E16 | C |
+| L-23-23 | 26–27 | **Yom Kippur**: "**On the tenth day of this seventh month is the Day of Atonement (*Yom ha-Kippurim*); a holy convocation; you shall afflict your souls; you shall bring a fire offering**" | LAW | S3E16 | C |
+| L-23-24 | 28 | "**You shall do no manner of work in that same day; for it is a day of atonement, to make atonement for you before the LORD your God**" | LAW | S3E16 | C |
+| L-23-25 | 29 | "**Whatever soul it be that shall not be afflicted in that same day, he shall be cut off from his people**" | LAW | S3E16 | C |
+| L-23-26 | 30 | "**Whatever soul does any manner of work in that same day, that soul will I destroy (*ve-ha'avadti*) from among his people**" | LAW | S3E16 | C |
+| L-23-27 | 31–32 | "**You shall do no manner of work**; a statute forever; **a Shabbat of solemn rest; you shall afflict your souls; in the ninth day of the month at evening, from evening to evening (*me-erev ad erev*), shall you keep your Sabbath**" **[T]** (eating on the 9th counts as fasting on the 9th and 10th) | LAW | S3E16 | C |
+| L-23-28 | 33–34 | **Sukkot**: "**On the fifteenth day of this seventh month is the feast of tabernacles (*Chag ha-Sukkot*) for seven days to the LORD**" | LAW | S3E16 | C |
+| L-23-29 | 35 | "**On the first day a holy convocation; no servile work**" | LAW | S3E16 | C |
+| L-23-30 | 36 | "**Seven days you shall bring a fire offering; on the eighth day a holy convocation (*Shemini Atzeret*); it is a day of solemn assembly (*atzeret*); no servile work**" **[T]** ("your departure is difficult for Me; stay one more day") | LAW | S3E16 | C |
+| L-23-31 | 37 | "**These are the appointed seasons of the LORD**… to bring a fire offering, **a burnt offering, a meal offering, a sacrifice, and drink offerings, each on its own day**" | LAW | S3E16 | C |
+| L-23-32 | 38 | "**Beside the Shabbatot of the LORD, beside your gifts, beside all your vows, beside all your freewill offerings**" | LAW | S3E16 | C |
+| L-23-33 | 39 | "**On the fifteenth day of the seventh month, when you have gathered in the fruits of the land, you shall keep the feast of the LORD seven days; on the first day a solemn rest, on the eighth day a solemn rest**" | LAW | S3E16 | C |
+| L-23-34 | 40a | **The Four Species (*Arba Minim*)**: "**You shall take on the first day: the fruit of goodly trees (*pri etz hadar*, the etrog **[T]**), branches of palm trees (*kapot temarim*, the lulav), boughs of thick trees (*anaf etz avot*, the myrtle, hadas), and willows of the brook (*arvei nachal*, the aravah)**" | LAW | S3E16 | C |
+| L-23-35 | 40b | "**You shall rejoice before the LORD your God seven days**" **[T]** (Simchat Beit ha-Sho'evah: whoever has not seen it has never seen joy) | LAW | S3E16 | C |
+| L-23-36 | 41 | "**You shall keep it a feast to the LORD seven days in the year**; a statute forever; in the seventh month" | LAW | S3E16 | C |
+| L-23-37 | 42 | "**You shall dwell in booths (*ba-sukkot teshvu*) seven days; all that are home-born in Israel shall dwell in booths**" | LAW | S3E16 | C |
+| L-23-38 | 43 | "**That your generations may know that I made the children of Israel to dwell in booths, when I brought them out of the land of Egypt**" **[T]** (Clouds of Glory vs actual huts) | LAW | S3E16 | C |
+| L-23-39 | 44 | **Moses declared to the children of Israel the appointed seasons of the LORD** **[T]** (each festival's laws taught in its season) | NARR | S3E16 | C |
 
 ### Leviticus 24 (1–23)
 | ID | Vv. | Content | Tags | Ep | St |
