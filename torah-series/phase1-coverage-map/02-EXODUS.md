@@ -844,45 +844,45 @@
 ### Exodus 30:11–38
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-30-11 | 11–12 | "**When you take the sum (*ki tisa et rosh*)** of Israel, then shall they give **every man a ransom for his soul (*kofer nafsho*)**… **that there be no plague** among them when you number them" | LAW | S2E23 | NS |
-| E-30-12 | 13 | "Every one who passes among them that are numbered: **half a shekel (*machatzit ha-shekel*)** after the **shekel of the sanctuary**; **the shekel is twenty gerahs**; half a shekel for an offering to the LORD" **[T]** (God shows Moses a fiery coin) | LAW, MEAS | S2E23 | NS |
-| E-30-13 | 14 | "Every one numbered, **from twenty years old and upward**" | LAW | S2E23 | NS |
-| E-30-14 | 15 | "**The rich shall not give more, and the poor shall not give less**, than the half shekel" | LAW | S2E23 | NS |
-| E-30-15 | 16 | "Take the atonement money; appoint it **for the service of the Tent of Meeting**; a memorial before the LORD, to make atonement for your souls" | LAW | S2E23 | NS |
-| E-30-16 | 17–18 | **The Laver (*Kiyor*)**: **of bronze**, its **base (*kano*) of bronze**, for washing; put it **between the Tent and the altar**; put water therein | MEAS | S2E23 | NS |
-| E-30-17 | 19 | **Aaron and his sons wash their hands and their feet** thereat **[T]** (right hand on right foot, simultaneously) | LAW | S2E23 | NS |
-| E-30-18 | 20–21 | When they go into the Tent, **they shall wash with water, that they die not**; or when they come near the altar to minister; **a statute forever** | LAW | S2E23 | NS |
-| E-30-19 | 22–23 | **The Anointing Oil**: "Take the **chief spices**: **flowing myrrh (*mor dror*) 500 shekels**; **sweet cinnamon (*kinnemon besem*) half so much, 250**; **sweet calamus (*keneh bosem*) 250**" **[U]** | MEAS | S2E23 | NS |
-| E-30-20 | 24 | "**Cassia (*kiddah*) 500**, after the sanctuary shekel; and **olive oil a hin**" | MEAS | S2E23 | NS |
-| E-30-21 | 25 | "Make it **a holy anointing oil**, a perfume compounded **after the art of the perfumer (*ma'aseh roke'ach*)**" | MEAS | S2E23 | NS |
-| E-30-22 | 26–28 | Anoint with it: **the Tent of Meeting, the Ark of the Testimony, the Table and all its vessels, the Menorah and its vessels, the Altar of Incense, the Altar of Burnt Offering and all its vessels, the Laver and its base** | LAW, LIST | S2E23 | NS |
-| E-30-23 | 29 | "Sanctify them, that they be most holy; **whatever touches them shall be holy**" | LAW | S2E23 | NS |
-| E-30-24 | 30 | "**Anoint Aaron and his sons**, sanctify them, that they minister to Me in the priest's office" | LAW | S2E23 | NS |
-| E-30-25 | 31–32 | "**This shall be a holy anointing oil to Me throughout your generations**; **upon the flesh of man (*adam*) it shall not be poured**; **neither shall you make any like it**, after its composition; it is holy" **[T]** (also for kings) | LAW | S2E23 | NS |
-| E-30-26 | 33 | "Whoever **compounds any like it**, or **puts any of it upon a stranger**, he shall be **cut off** from his people" | LAW | S2E23 | NS |
-| E-30-27 | 34 | **The Incense (*Ketoret*)**: "Take **sweet spices: stacte (*nataf*), onycha (*shechelet*), galbanum (*chelbenah*)**; **sweet spices with pure frankincense (*levonah zakah*)**; **of each a like weight**" **[U][T]** (11 spices total in the Talmud's recipe; galbanum's foul smell = sinners included) | MEAS | S2E23 | NS |
-| E-30-28 | 35 | "Make it **incense, a perfume after the art of the perfumer, seasoned with salt (*memulach*), pure and holy**" | MEAS | S2E23 | NS |
-| E-30-29 | 36 | "**Beat some of it very small**; put of it **before the Testimony in the Tent of Meeting, where I will meet with you**; it shall be **most holy**" | LAW | S2E23 | NS |
-| E-30-30 | 37–38 | "The incense **you shall not make for yourselves**, according to its composition; it shall be **holy for the LORD**; **whoever makes any like it, to smell thereof, shall be cut off**" | LAW | S2E23 | NS |
+| E-30-11 | 11–12 | "**When you take the sum (*ki tisa et rosh*)** of Israel, then shall they give **every man a ransom for his soul (*kofer nafsho*)**… **that there be no plague** among them when you number them" | LAW | S2E23 | C |
+| E-30-12 | 13 | "Every one who passes among them that are numbered: **half a shekel (*machatzit ha-shekel*)** after the **shekel of the sanctuary**; **the shekel is twenty gerahs**; half a shekel for an offering to the LORD" **[T]** (God shows Moses a fiery coin) | LAW, MEAS | S2E23 | C |
+| E-30-13 | 14 | "Every one numbered, **from twenty years old and upward**" | LAW | S2E23 | C |
+| E-30-14 | 15 | "**The rich shall not give more, and the poor shall not give less**, than the half shekel" | LAW | S2E23 | C |
+| E-30-15 | 16 | "Take the atonement money; appoint it **for the service of the Tent of Meeting**; a memorial before the LORD, to make atonement for your souls" | LAW | S2E23 | C |
+| E-30-16 | 17–18 | **The Laver (*Kiyor*)**: **of bronze**, its **base (*kano*) of bronze**, for washing; put it **between the Tent and the altar**; put water therein | MEAS | S2E23 | C |
+| E-30-17 | 19 | **Aaron and his sons wash their hands and their feet** thereat **[T]** (right hand on right foot, simultaneously) | LAW | S2E23 | C |
+| E-30-18 | 20–21 | When they go into the Tent, **they shall wash with water, that they die not**; or when they come near the altar to minister; **a statute forever** | LAW | S2E23 | C |
+| E-30-19 | 22–23 | **The Anointing Oil**: "Take the **chief spices**: **flowing myrrh (*mor dror*) 500 shekels**; **sweet cinnamon (*kinnemon besem*) half so much, 250**; **sweet calamus (*keneh bosem*) 250**" **[U]** | MEAS | S2E23 | C |
+| E-30-20 | 24 | "**Cassia (*kiddah*) 500**, after the sanctuary shekel; and **olive oil a hin**" | MEAS | S2E23 | C |
+| E-30-21 | 25 | "Make it **a holy anointing oil**, a perfume compounded **after the art of the perfumer (*ma'aseh roke'ach*)**" | MEAS | S2E23 | C |
+| E-30-22 | 26–28 | Anoint with it: **the Tent of Meeting, the Ark of the Testimony, the Table and all its vessels, the Menorah and its vessels, the Altar of Incense, the Altar of Burnt Offering and all its vessels, the Laver and its base** | LAW, LIST | S2E23 | C |
+| E-30-23 | 29 | "Sanctify them, that they be most holy; **whatever touches them shall be holy**" | LAW | S2E23 | C |
+| E-30-24 | 30 | "**Anoint Aaron and his sons**, sanctify them, that they minister to Me in the priest's office" | LAW | S2E23 | C |
+| E-30-25 | 31–32 | "**This shall be a holy anointing oil to Me throughout your generations**; **upon the flesh of man (*adam*) it shall not be poured**; **neither shall you make any like it**, after its composition; it is holy" **[T]** (also for kings) | LAW | S2E23 | C |
+| E-30-26 | 33 | "Whoever **compounds any like it**, or **puts any of it upon a stranger**, he shall be **cut off** from his people" | LAW | S2E23 | C |
+| E-30-27 | 34 | **The Incense (*Ketoret*)**: "Take **sweet spices: stacte (*nataf*), onycha (*shechelet*), galbanum (*chelbenah*)**; **sweet spices with pure frankincense (*levonah zakah*)**; **of each a like weight**" **[U][T]** (11 spices total in the Talmud's recipe; galbanum's foul smell = sinners included) | MEAS | S2E23 | C |
+| E-30-28 | 35 | "Make it **incense, a perfume after the art of the perfumer, seasoned with salt (*memulach*), pure and holy**" | MEAS | S2E23 | C |
+| E-30-29 | 36 | "**Beat some of it very small**; put of it **before the Testimony in the Tent of Meeting, where I will meet with you**; it shall be **most holy**" | LAW | S2E23 | C |
+| E-30-30 | 37–38 | "The incense **you shall not make for yourselves**, according to its composition; it shall be **holy for the LORD**; **whoever makes any like it, to smell thereof, shall be cut off**" | LAW | S2E23 | C |
 
 ### Exodus 31 (1–18)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-31-01 | 1–2 | "**See, I have called by name Bezalel son of Uri son of Hur, of the tribe of Judah**" **[T]** (Hur son of Miriam; Bezalel about 13 years old) | DIAL | S2E23 | NS |
-| E-31-02 | 3 | "I have **filled him with the spirit of God, in wisdom (*chochmah*), understanding (*tevunah*), knowledge (*da'at*)**, and in all manner of workmanship" | DIAL | S2E23 | NS |
-| E-31-03 | 4–5 | "**To devise skillful works (*lachshov machashavot*)**, to work in **gold, silver, bronze**; in **cutting stones for setting**, in **carving wood**" | DIAL | S2E23 | NS |
-| E-31-04 | 6 | "I have appointed with him **Oholiab son of Ahisamach, of the tribe of Dan**; in the hearts of **all the wise-hearted** I have put wisdom, that they may make all I commanded" **[T]** (the highest and lowest tribes together) | DIAL | S2E23 | NS |
-| E-31-05 | 7 | The list (1): **the Tent of Meeting, the Ark of the Testimony, the ark-cover upon it, all the furniture of the Tent** | LIST | S2E23 | NS |
-| E-31-06 | 8 | (2): **the Table and its vessels, the pure Menorah with all its vessels, the Altar of Incense** | LIST | S2E23 | NS |
-| E-31-07 | 9 | (3): **the Altar of Burnt Offering with all its vessels, the Laver and its base** | LIST | S2E23 | NS |
-| E-31-08 | 10 | (4): **the plaited/service garments (*bigdei ha-srad*)**, **the holy garments for Aaron the priest, the garments of his sons** | LIST | S2E23 | NS |
-| E-31-09 | 11 | (5): **the anointing oil, the incense of sweet spices for the holy place**; according to all I commanded | LIST | S2E23 | NS |
-| E-31-10 | 12–13 | "**Verily (*ach*) you shall keep My Shabbatot**; for it is **a sign between Me and you** throughout your generations, that you may know that **I am the LORD who sanctifies you**" **[T]** (*ach*: building the Mishkan does not override Shabbat; the 39 *melachot* derive from the Mishkan's labors) | LAW | S2E23 | NS |
-| E-31-11 | 14 | "Keep the Shabbat, for it is holy to you; **everyone who profanes it shall surely be put to death**; **whoever does any work therein, that soul shall be cut off**" | LAW | S2E23 | NS |
-| E-31-12 | 15 | "**Six days shall work be done; on the seventh day is a Shabbat of solemn rest (*Shabbat Shabbaton*), holy to the LORD**" | LAW | S2E23 | NS |
-| E-31-13 | 16 | "**The children of Israel shall keep the Shabbat (*Ve-shamru*)**, to observe the Shabbat throughout their generations, for **a perpetual covenant (*brit olam*)**" | LAW | S2E23 | NS |
-| E-31-14 | 17 | "**It is a sign between Me and the children of Israel forever**; for in six days the LORD made heaven and earth, and **on the seventh day He ceased from work and rested (*vayinafash*)**" | LAW | S2E23 | NS |
-| E-31-15 | 18 | When He finished speaking with him on Mount Sinai, **He gave Moses the two tablets of the Testimony (*luchot ha-edut*), tablets of stone, written with the finger of God** | NARR | S2E23 | NS |
+| E-31-01 | 1–2 | "**See, I have called by name Bezalel son of Uri son of Hur, of the tribe of Judah**" **[T]** (Hur son of Miriam; Bezalel about 13 years old) | DIAL | S2E23 | C |
+| E-31-02 | 3 | "I have **filled him with the spirit of God, in wisdom (*chochmah*), understanding (*tevunah*), knowledge (*da'at*)**, and in all manner of workmanship" | DIAL | S2E23 | C |
+| E-31-03 | 4–5 | "**To devise skillful works (*lachshov machashavot*)**, to work in **gold, silver, bronze**; in **cutting stones for setting**, in **carving wood**" | DIAL | S2E23 | C |
+| E-31-04 | 6 | "I have appointed with him **Oholiab son of Ahisamach, of the tribe of Dan**; in the hearts of **all the wise-hearted** I have put wisdom, that they may make all I commanded" **[T]** (the highest and lowest tribes together) | DIAL | S2E23 | C |
+| E-31-05 | 7 | The list (1): **the Tent of Meeting, the Ark of the Testimony, the ark-cover upon it, all the furniture of the Tent** | LIST | S2E23 | C |
+| E-31-06 | 8 | (2): **the Table and its vessels, the pure Menorah with all its vessels, the Altar of Incense** | LIST | S2E23 | C |
+| E-31-07 | 9 | (3): **the Altar of Burnt Offering with all its vessels, the Laver and its base** | LIST | S2E23 | C |
+| E-31-08 | 10 | (4): **the plaited/service garments (*bigdei ha-srad*)**, **the holy garments for Aaron the priest, the garments of his sons** | LIST | S2E23 | C |
+| E-31-09 | 11 | (5): **the anointing oil, the incense of sweet spices for the holy place**; according to all I commanded | LIST | S2E23 | C |
+| E-31-10 | 12–13 | "**Verily (*ach*) you shall keep My Shabbatot**; for it is **a sign between Me and you** throughout your generations, that you may know that **I am the LORD who sanctifies you**" **[T]** (*ach*: building the Mishkan does not override Shabbat; the 39 *melachot* derive from the Mishkan's labors) | LAW | S2E23 | C |
+| E-31-11 | 14 | "Keep the Shabbat, for it is holy to you; **everyone who profanes it shall surely be put to death**; **whoever does any work therein, that soul shall be cut off**" | LAW | S2E23 | C |
+| E-31-12 | 15 | "**Six days shall work be done; on the seventh day is a Shabbat of solemn rest (*Shabbat Shabbaton*), holy to the LORD**" | LAW | S2E23 | C |
+| E-31-13 | 16 | "**The children of Israel shall keep the Shabbat (*Ve-shamru*)**, to observe the Shabbat throughout their generations, for **a perpetual covenant (*brit olam*)**" | LAW | S2E23 | C |
+| E-31-14 | 17 | "**It is a sign between Me and the children of Israel forever**; for in six days the LORD made heaven and earth, and **on the seventh day He ceased from work and rested (*vayinafash*)**" | LAW | S2E23 | C |
+| E-31-15 | 18 | When He finished speaking with him on Mount Sinai, **He gave Moses the two tablets of the Testimony (*luchot ha-edut*), tablets of stone, written with the finger of God** | NARR | S2E23 | C |
 
 ### Exodus 32 (1–35): the Golden Calf
 | ID | Vv. | Content | Tags | Ep | St |
