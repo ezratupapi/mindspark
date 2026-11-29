@@ -590,53 +590,53 @@
 ### Deuteronomy 18 (1–22)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-18-01 | 1 | "**The priests the Levites, even all the tribe of Levi, shall have no portion nor inheritance with Israel; they shall eat the offerings of the LORD made by fire, and His inheritance**" | LAW | S5E13 | NS |
-| D-18-02 | 2 | "**They shall have no inheritance among their brethren; the LORD is their inheritance, as He has spoken unto them**" | LAW | S5E13 | NS |
-| D-18-03 | 3 | **Priestly dues from ordinary slaughter**: "**This shall be the priests' due from the people, from them that offer a sacrifice, whether it be ox or sheep, that they shall give unto the priest the shoulder (*zero'a*), and the two cheeks (*lechayayim*), and the maw (*kevah*)**" | LAW | S5E13 | NS |
-| D-18-04 | 4 | "**The first-fruits of your grain, of your wine, and of your oil, and the first of the fleece of your sheep (*reishit ha-gez*), shall you give him**" | LAW | S5E13 | NS |
-| D-18-05 | 5 | "**For the LORD your God has chosen him out of all your tribes, to stand to minister in the name of the LORD, him and his sons forever**" | LAW | S5E13 | NS |
-| D-18-06 | 6 | "**If a Levite come from any of your gates out of all Israel, where he sojourns, and come with all the desire of his soul unto the place which the LORD shall choose**" | LAW | S5E13 | NS |
-| D-18-07 | 7 | "**Then he shall minister in the name of the LORD his God, as all his brethren the Levites do, who stand there before the LORD**" | LAW | S5E13 | NS |
-| D-18-08 | 8 | "**They shall have like portions to eat, beside that which is his due according to the fathers' houses**" (the 24 priestly watches, *mishmarot* **[T]**) | LAW | S5E13 | NS |
-| D-18-09 | 9 | "**When you are come into the land which the LORD your God gives you, you shall not learn to do after the abominations of those nations**" | LAW | S5E13 | NS |
-| D-18-10 | 10 | "**There shall not be found among you any one that makes his son or his daughter to pass through the fire, one that uses divination (*kosem kesamim*), a soothsayer (*me'onen*), or an enchanter (*menachesh*), or a sorcerer (*mechashef*)**" **[U]** | LAW, LIST | S5E13 | NS |
-| D-18-11 | 11 | "**Or a charmer (*chover chaver*), or one that consults a ghost (*sho'el ov*) or a familiar spirit (*yidoni*), or a necromancer (*doresh el ha-metim*)**" **[U]** | LAW, LIST | S5E13 | NS |
-| D-18-12 | 12 | "**For whosoever does these things is an abomination unto the LORD; and because of these abominations the LORD your God is driving them out from before you**" | LAW | S5E13 | NS |
-| D-18-13 | 13 | "**You shall be wholehearted (*tamim tihyeh*) with the LORD your God**" **[T]** (walk with Him simply; do not seek to know the future) | LAW | S5E13 | NS |
-| D-18-14 | 14 | "**For these nations, that you are to dispossess, hearken unto soothsayers, and unto diviners; but as for you, the LORD your God has not suffered you so to do**" | LAW | S5E13 | NS |
-| D-18-15 | 15 | **The prophet**: "**A prophet will the LORD your God raise up unto you, from the midst of you, of your brethren, like unto me; unto him you shall hearken**" | LAW, PROPH | S5E13 | NS |
-| D-18-16 | 16 | "**According to all that you desired of the LORD your God in Horeb in the day of the assembly, saying: Let me not hear again the voice of the LORD my God, neither let me see this great fire any more, that I die not**" | DIAL | S5E13 | NS |
-| D-18-17 | 17 | "**The LORD said unto me: They have well said that which they have spoken**" | DIAL | S5E13 | NS |
-| D-18-18 | 18 | "**I will raise them up a prophet from among their brethren, like unto you; and I will put My words in his mouth, and he shall speak unto them all that I shall command him**" | DIAL, PROPH | S5E13 | NS |
-| D-18-19 | 19 | "**Whosoever will not hearken unto My words which he shall speak in My name, I will require it of him**" | LAW | S5E13 | NS |
-| D-18-20 | 20 | "**But the prophet, that shall speak a word presumptuously in My name, which I have not commanded him to speak, or that shall speak in the name of other gods, that same prophet shall die**" | LAW | S5E13 | NS |
-| D-18-21 | 21 | "**And if you say in your heart: How shall we know the word which the LORD has not spoken?**" | DIAL | S5E13 | NS |
-| D-18-22 | 22 | "**When a prophet speaks in the name of the LORD, if the thing follow not, nor come to pass, that is the thing which the LORD has not spoken; the prophet has spoken it presumptuously, you shall not be afraid of him**" (a prophecy of good must come true; one of punishment may be averted by repentance **[T]**: Jonah) | LAW | S5E13 | NS |
+| D-18-01 | 1 | "**The priests the Levites, even all the tribe of Levi, shall have no portion nor inheritance with Israel; they shall eat the offerings of the LORD made by fire, and His inheritance**" | LAW | S5E13 | C |
+| D-18-02 | 2 | "**They shall have no inheritance among their brethren; the LORD is their inheritance, as He has spoken unto them**" | LAW | S5E13 | C |
+| D-18-03 | 3 | **Priestly dues from ordinary slaughter**: "**This shall be the priests' due from the people, from them that offer a sacrifice, whether it be ox or sheep, that they shall give unto the priest the shoulder (*zero'a*), and the two cheeks (*lechayayim*), and the maw (*kevah*)**" | LAW | S5E13 | C |
+| D-18-04 | 4 | "**The first-fruits of your grain, of your wine, and of your oil, and the first of the fleece of your sheep (*reishit ha-gez*), shall you give him**" | LAW | S5E13 | C |
+| D-18-05 | 5 | "**For the LORD your God has chosen him out of all your tribes, to stand to minister in the name of the LORD, him and his sons forever**" | LAW | S5E13 | C |
+| D-18-06 | 6 | "**If a Levite come from any of your gates out of all Israel, where he sojourns, and come with all the desire of his soul unto the place which the LORD shall choose**" | LAW | S5E13 | C |
+| D-18-07 | 7 | "**Then he shall minister in the name of the LORD his God, as all his brethren the Levites do, who stand there before the LORD**" | LAW | S5E13 | C |
+| D-18-08 | 8 | "**They shall have like portions to eat, beside that which is his due according to the fathers' houses**" (the 24 priestly watches, *mishmarot* **[T]**) | LAW | S5E13 | C |
+| D-18-09 | 9 | "**When you are come into the land which the LORD your God gives you, you shall not learn to do after the abominations of those nations**" | LAW | S5E13 | C |
+| D-18-10 | 10 | "**There shall not be found among you any one that makes his son or his daughter to pass through the fire, one that uses divination (*kosem kesamim*), a soothsayer (*me'onen*), or an enchanter (*menachesh*), or a sorcerer (*mechashef*)**" **[U]** | LAW, LIST | S5E13 | C |
+| D-18-11 | 11 | "**Or a charmer (*chover chaver*), or one that consults a ghost (*sho'el ov*) or a familiar spirit (*yidoni*), or a necromancer (*doresh el ha-metim*)**" **[U]** | LAW, LIST | S5E13 | C |
+| D-18-12 | 12 | "**For whosoever does these things is an abomination unto the LORD; and because of these abominations the LORD your God is driving them out from before you**" | LAW | S5E13 | C |
+| D-18-13 | 13 | "**You shall be wholehearted (*tamim tihyeh*) with the LORD your God**" **[T]** (walk with Him simply; do not seek to know the future) | LAW | S5E13 | C |
+| D-18-14 | 14 | "**For these nations, that you are to dispossess, hearken unto soothsayers, and unto diviners; but as for you, the LORD your God has not suffered you so to do**" | LAW | S5E13 | C |
+| D-18-15 | 15 | **The prophet**: "**A prophet will the LORD your God raise up unto you, from the midst of you, of your brethren, like unto me; unto him you shall hearken**" | LAW, PROPH | S5E13 | C |
+| D-18-16 | 16 | "**According to all that you desired of the LORD your God in Horeb in the day of the assembly, saying: Let me not hear again the voice of the LORD my God, neither let me see this great fire any more, that I die not**" | DIAL | S5E13 | C |
+| D-18-17 | 17 | "**The LORD said unto me: They have well said that which they have spoken**" | DIAL | S5E13 | C |
+| D-18-18 | 18 | "**I will raise them up a prophet from among their brethren, like unto you; and I will put My words in his mouth, and he shall speak unto them all that I shall command him**" | DIAL, PROPH | S5E13 | C |
+| D-18-19 | 19 | "**Whosoever will not hearken unto My words which he shall speak in My name, I will require it of him**" | LAW | S5E13 | C |
+| D-18-20 | 20 | "**But the prophet, that shall speak a word presumptuously in My name, which I have not commanded him to speak, or that shall speak in the name of other gods, that same prophet shall die**" | LAW | S5E13 | C |
+| D-18-21 | 21 | "**And if you say in your heart: How shall we know the word which the LORD has not spoken?**" | DIAL | S5E13 | C |
+| D-18-22 | 22 | "**When a prophet speaks in the name of the LORD, if the thing follow not, nor come to pass, that is the thing which the LORD has not spoken; the prophet has spoken it presumptuously, you shall not be afraid of him**" (a prophecy of good must come true; one of punishment may be averted by repentance **[T]**: Jonah) | LAW | S5E13 | C |
 
 ### Deuteronomy 19 (1–21)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-19-01 | 1 | "**When the LORD your God shall cut off the nations, whose land the LORD your God gives you, and you succeed them, and dwell in their cities, and in their houses**" | LAW | S5E13 | NS |
-| D-19-02 | 2 | "**You shall separate three cities for you in the midst of your land**" | LAW | S5E13 | NS |
-| D-19-03 | 3 | "**You shall prepare you the way (*tachin lecha ha-derech*), and divide the borders of your land into three parts, that every manslayer may flee thither**" (signposts at crossroads reading "*Miklat, Miklat*" (Refuge, Refuge) **[T]**; roads 32 cubits wide) | LAW, MEAS | S5E13 | NS |
-| D-19-04 | 4 | "**This is the case of the manslayer, that shall flee thither and live: whoso kills his neighbor unawares, and hated him not in time past**" | LAW | S5E13 | NS |
-| D-19-05 | 5 | "**As when a man goes into the forest with his neighbor to hew wood, and his hand fetches a stroke with the axe to cut down the tree, and the head slips from the helve, and lights upon his neighbor, that he dies; he shall flee unto one of these cities and live**" (the axe-head case filmed as a scene **[D]**) | LAW | S5E13 | NS |
-| D-19-06 | 6 | "**Lest the avenger of blood pursue the manslayer, while his heart is hot, and overtake him, because the way is long, and smite him mortally; whereas he was not deserving of death, inasmuch as he hated him not in time past**" | LAW | S5E13 | NS |
-| D-19-07 | 7 | "**Wherefore I command you, saying: You shall separate three cities for you**" | LAW | S5E13 | NS |
-| D-19-08 | 8 | "**And if the LORD your God enlarge your border, as He has sworn unto your fathers, and give you all the land which He promised to give unto your fathers**" | LAW | S5E13 | NS |
-| D-19-09 | 9 | "**If you shall keep all this commandment to do it… to love the LORD your God, and to walk ever in His ways; then shall you add three cities more for you, beside these three**" (for the Messianic era: the lands of the Kenite, Kenizzite, Kadmonite **[T]**) | LAW, PROPH | S5E13 | NS |
-| D-19-10 | 10 | "**That innocent blood be not shed in the midst of your land… and so blood be upon you**" | LAW | S5E13 | NS |
-| D-19-11 | 11 | "**But if any man hate his neighbor, and lie in wait for him, and rise up against him, and smite him mortally that he die; and he flee into one of these cities**" | LAW | S5E13 | NS |
-| D-19-12 | 12 | "**Then the elders of his city shall send and fetch him thence, and deliver him into the hand of the avenger of blood, that he may die**" | LAW | S5E13 | NS |
-| D-19-13 | 13 | "**Your eye shall not pity him, but you shall put away the blood of the innocent from Israel, that it may go well with you**" | LAW | S5E13 | NS |
-| D-19-14 | 14 | **Moving landmarks (*hasagat gevul*)**: "**You shall not remove your neighbor's landmark, which they of old time have set, in your inheritance which you shall inherit, in the land that the LORD your God gives you to possess it**" (extended to unfair business competition **[T]**) | LAW | S5E13 | NS |
-| D-19-15 | 15 | **Witnesses**: "**One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sins; at the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be established**" | LAW | S5E13 | NS |
-| D-19-16 | 16 | **The plotting witness (*edim zomemim*)**: "**If an unrighteous witness rise up against any man to bear perverted witness against him**" | LAW | S5E13 | NS |
-| D-19-17 | 17 | "**Then both the men, between whom the controversy is, shall stand before the LORD, before the priests and the judges that shall be in those days**" | LAW | S5E13 | NS |
-| D-19-18 | 18 | "**The judges shall inquire diligently; and, behold, if the witness be a false witness, and has testified falsely against his brother**" | LAW | S5E13 | NS |
-| D-19-19 | 19 | "**Then shall you do unto him, as he had purposed to do unto his brother (*ka-asher zamam*)**; so shall you put away the evil from the midst of you" (only if the accused was not yet executed **[T]**) | LAW | S5E13 | NS |
-| D-19-20 | 20 | "**Those that remain shall hear, and fear, and shall henceforth commit no more any such evil in the midst of you**" | LAW | S5E13 | NS |
-| D-19-21 | 21 | "**Your eye shall not pity: life for life, eye for eye, tooth for tooth, hand for hand, foot for foot**" (monetary compensation in tradition **[T]**) | LAW | S5E13 | NS |
+| D-19-01 | 1 | "**When the LORD your God shall cut off the nations, whose land the LORD your God gives you, and you succeed them, and dwell in their cities, and in their houses**" | LAW | S5E13 | C |
+| D-19-02 | 2 | "**You shall separate three cities for you in the midst of your land**" | LAW | S5E13 | C |
+| D-19-03 | 3 | "**You shall prepare you the way (*tachin lecha ha-derech*), and divide the borders of your land into three parts, that every manslayer may flee thither**" (signposts at crossroads reading "*Miklat, Miklat*" (Refuge, Refuge) **[T]**; roads 32 cubits wide) | LAW, MEAS | S5E13 | C |
+| D-19-04 | 4 | "**This is the case of the manslayer, that shall flee thither and live: whoso kills his neighbor unawares, and hated him not in time past**" | LAW | S5E13 | C |
+| D-19-05 | 5 | "**As when a man goes into the forest with his neighbor to hew wood, and his hand fetches a stroke with the axe to cut down the tree, and the head slips from the helve, and lights upon his neighbor, that he dies; he shall flee unto one of these cities and live**" (the axe-head case filmed as a scene **[D]**) | LAW | S5E13 | C |
+| D-19-06 | 6 | "**Lest the avenger of blood pursue the manslayer, while his heart is hot, and overtake him, because the way is long, and smite him mortally; whereas he was not deserving of death, inasmuch as he hated him not in time past**" | LAW | S5E13 | C |
+| D-19-07 | 7 | "**Wherefore I command you, saying: You shall separate three cities for you**" | LAW | S5E13 | C |
+| D-19-08 | 8 | "**And if the LORD your God enlarge your border, as He has sworn unto your fathers, and give you all the land which He promised to give unto your fathers**" | LAW | S5E13 | C |
+| D-19-09 | 9 | "**If you shall keep all this commandment to do it… to love the LORD your God, and to walk ever in His ways; then shall you add three cities more for you, beside these three**" (for the Messianic era: the lands of the Kenite, Kenizzite, Kadmonite **[T]**) | LAW, PROPH | S5E13 | C |
+| D-19-10 | 10 | "**That innocent blood be not shed in the midst of your land… and so blood be upon you**" | LAW | S5E13 | C |
+| D-19-11 | 11 | "**But if any man hate his neighbor, and lie in wait for him, and rise up against him, and smite him mortally that he die; and he flee into one of these cities**" | LAW | S5E13 | C |
+| D-19-12 | 12 | "**Then the elders of his city shall send and fetch him thence, and deliver him into the hand of the avenger of blood, that he may die**" | LAW | S5E13 | C |
+| D-19-13 | 13 | "**Your eye shall not pity him, but you shall put away the blood of the innocent from Israel, that it may go well with you**" | LAW | S5E13 | C |
+| D-19-14 | 14 | **Moving landmarks (*hasagat gevul*)**: "**You shall not remove your neighbor's landmark, which they of old time have set, in your inheritance which you shall inherit, in the land that the LORD your God gives you to possess it**" (extended to unfair business competition **[T]**) | LAW | S5E13 | C |
+| D-19-15 | 15 | **Witnesses**: "**One witness shall not rise up against a man for any iniquity, or for any sin, in any sin that he sins; at the mouth of two witnesses, or at the mouth of three witnesses, shall a matter be established**" | LAW | S5E13 | C |
+| D-19-16 | 16 | **The plotting witness (*edim zomemim*)**: "**If an unrighteous witness rise up against any man to bear perverted witness against him**" | LAW | S5E13 | C |
+| D-19-17 | 17 | "**Then both the men, between whom the controversy is, shall stand before the LORD, before the priests and the judges that shall be in those days**" | LAW | S5E13 | C |
+| D-19-18 | 18 | "**The judges shall inquire diligently; and, behold, if the witness be a false witness, and has testified falsely against his brother**" | LAW | S5E13 | C |
+| D-19-19 | 19 | "**Then shall you do unto him, as he had purposed to do unto his brother (*ka-asher zamam*)**; so shall you put away the evil from the midst of you" (only if the accused was not yet executed **[T]**) | LAW | S5E13 | C |
+| D-19-20 | 20 | "**Those that remain shall hear, and fear, and shall henceforth commit no more any such evil in the midst of you**" | LAW | S5E13 | C |
+| D-19-21 | 21 | "**Your eye shall not pity: life for life, eye for eye, tooth for tooth, hand for hand, foot for foot**" (monetary compensation in tradition **[T]**) | LAW | S5E13 | C |
 
 ### Deuteronomy 20 (1–20): Laws of War
 | ID | Vv. | Content | Tags | Ep | St |
