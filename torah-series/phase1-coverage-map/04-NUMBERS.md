@@ -393,54 +393,54 @@
 ### Numbers 12 (1–16): Miriam and Aaron
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-12-01 | 1 | **Miriam and Aaron spoke against Moses because of the Cushite woman whom he had married; for he had married a Cushite woman** **[U][T]** (Zipporah, "beautiful as a Cushite"; Moses had separated from her to remain ready for prophecy; Miriam learned this from Zipporah's reaction to Eldad and Medad) | NARR | S4E11 | NS |
-| N-12-02 | 2 | "**Has the LORD indeed spoken only with Moses? Has He not spoken also with us?**" **and the LORD heard it** | DIAL | S4E11 | NS |
-| N-12-03 | 3 | "**Now the man Moses was very humble (*anav me'od*), above all the men that were upon the face of the earth**" | NARR | S4E11 | NS |
-| N-12-04 | 4 | **The LORD spoke suddenly (*pit'om*) unto Moses, Aaron, and Miriam: "Come out you three unto the Tent of Meeting"**; they three came out | DIAL | S4E11 | NS |
-| N-12-05 | 5 | **The LORD came down in a pillar of cloud, stood at the door of the Tent, called Aaron and Miriam; they both came forth** | NARR | S4E11 | NS |
-| N-12-06 | 6 | "**Hear now My words: if there be a prophet among you, I the LORD make Myself known unto him in a vision, I speak with him in a dream**" | DIAL | S4E11 | NS |
-| N-12-07 | 7 | "**My servant Moses is not so; he is trusted (*ne'eman*) in all My house**" | DIAL | S4E11 | NS |
-| N-12-08 | 8 | "**With him do I speak mouth to mouth, manifestly, and not in dark speeches (*chidot*); the similitude (*temunah*) of the LORD does he behold; wherefore then were you not afraid to speak against My servant, against Moses?**" | DIAL | S4E11 | NS |
-| N-12-09 | 9 | **The anger of the LORD was kindled against them; and He departed** | NARR | S4E11 | NS |
-| N-12-10 | 10 | **When the cloud was removed from over the Tent, behold, Miriam was tzara'at-stricken, white as snow (*metzora'at ka-shaleg*)**; Aaron looked upon Miriam, and behold, she was stricken | NARR | S4E11 | NS |
-| N-12-11 | 11 | Aaron to Moses: "**Oh my lord, lay not, I pray you, sin upon us, for that we have done foolishly, and for that we have sinned**" | DIAL | S4E11 | NS |
-| N-12-12 | 12 | "**Let her not, I pray, be as one dead, of whom the flesh is half consumed when he comes out of his mother's womb**" | DIAL | S4E11 | NS |
-| N-12-13 | 13 | **Moses cried unto the LORD: "Heal her now, O God, I beseech You (*El na refa na la*)"** (five words: the shortest prayer **[T]**) | DIAL | S4E11 | NS |
-| N-12-14 | 14 | "**If her father had but spit in her face, should she not hide in shame seven days? Let her be shut up without the camp seven days, and after that she shall be brought in again**" | DIAL | S4E11 | NS |
-| N-12-15 | 15 | **Miriam was shut up without the camp seven days; and the people journeyed not till Miriam was brought in again** **[T]** (repaid for waiting for Moses at the Nile) | NARR | S4E11 | NS |
-| N-12-16 | 16 | **Afterward the people journeyed from Hazeroth, and pitched in the wilderness of Paran** | ITIN | S4E11 | NS |
+| N-12-01 | 1 | **Miriam and Aaron spoke against Moses because of the Cushite woman whom he had married; for he had married a Cushite woman** **[U][T]** (Zipporah, "beautiful as a Cushite"; Moses had separated from her to remain ready for prophecy; Miriam learned this from Zipporah's reaction to Eldad and Medad) | NARR | S4E11 | C |
+| N-12-02 | 2 | "**Has the LORD indeed spoken only with Moses? Has He not spoken also with us?**" **and the LORD heard it** | DIAL | S4E11 | C |
+| N-12-03 | 3 | "**Now the man Moses was very humble (*anav me'od*), above all the men that were upon the face of the earth**" | NARR | S4E11 | C |
+| N-12-04 | 4 | **The LORD spoke suddenly (*pit'om*) unto Moses, Aaron, and Miriam: "Come out you three unto the Tent of Meeting"**; they three came out | DIAL | S4E11 | C |
+| N-12-05 | 5 | **The LORD came down in a pillar of cloud, stood at the door of the Tent, called Aaron and Miriam; they both came forth** | NARR | S4E11 | C |
+| N-12-06 | 6 | "**Hear now My words: if there be a prophet among you, I the LORD make Myself known unto him in a vision, I speak with him in a dream**" | DIAL | S4E11 | C |
+| N-12-07 | 7 | "**My servant Moses is not so; he is trusted (*ne'eman*) in all My house**" | DIAL | S4E11 | C |
+| N-12-08 | 8 | "**With him do I speak mouth to mouth, manifestly, and not in dark speeches (*chidot*); the similitude (*temunah*) of the LORD does he behold; wherefore then were you not afraid to speak against My servant, against Moses?**" | DIAL | S4E11 | C |
+| N-12-09 | 9 | **The anger of the LORD was kindled against them; and He departed** | NARR | S4E11 | C |
+| N-12-10 | 10 | **When the cloud was removed from over the Tent, behold, Miriam was tzara'at-stricken, white as snow (*metzora'at ka-shaleg*)**; Aaron looked upon Miriam, and behold, she was stricken | NARR | S4E11 | C |
+| N-12-11 | 11 | Aaron to Moses: "**Oh my lord, lay not, I pray you, sin upon us, for that we have done foolishly, and for that we have sinned**" | DIAL | S4E11 | C |
+| N-12-12 | 12 | "**Let her not, I pray, be as one dead, of whom the flesh is half consumed when he comes out of his mother's womb**" | DIAL | S4E11 | C |
+| N-12-13 | 13 | **Moses cried unto the LORD: "Heal her now, O God, I beseech You (*El na refa na la*)"** (five words: the shortest prayer **[T]**) | DIAL | S4E11 | C |
+| N-12-14 | 14 | "**If her father had but spit in her face, should she not hide in shame seven days? Let her be shut up without the camp seven days, and after that she shall be brought in again**" | DIAL | S4E11 | C |
+| N-12-15 | 15 | **Miriam was shut up without the camp seven days; and the people journeyed not till Miriam was brought in again** **[T]** (repaid for waiting for Moses at the Nile) | NARR | S4E11 | C |
+| N-12-16 | 16 | **Afterward the people journeyed from Hazeroth, and pitched in the wilderness of Paran** | ITIN | S4E11 | C |
 
 ## PARASHAT SHELACH (13:1–15:41)
 
 ### Numbers 13 (1–33): the Twelve Spies
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-13-01 | 1–2 | "**Send you (*Shelach lecha*) men, that they may spy out the land of Canaan, which I give unto the children of Israel; of every tribe of their fathers shall you send a man, every one a prince among them**" **[T]** ("for yourself": by your discretion; the people had requested it, Deut 1:22) | DIAL | S4E11 | NS |
-| N-13-02 | 3 | **Moses sent them from the wilderness of Paran according to the commandment of the LORD; all of them men who were heads of the children of Israel** | NARR | S4E11 | NS |
-| N-13-03 | 4 | **Reuben: Shammua son of Zaccur** | LIST | S4E11 | NS |
-| N-13-04 | 5 | **Simeon: Shaphat son of Hori** | LIST | S4E11 | NS |
-| N-13-05 | 6 | **Judah: Caleb son of Jephunneh** | LIST | S4E11 | NS |
-| N-13-06 | 7 | **Issachar: Igal son of Joseph** | LIST | S4E11 | NS |
-| N-13-07 | 8 | **Ephraim: Hoshea son of Nun** | LIST | S4E11 | NS |
-| N-13-08 | 9 | **Benjamin: Palti son of Raphu** | LIST | S4E11 | NS |
-| N-13-09 | 10 | **Zebulun: Gaddiel son of Sodi** | LIST | S4E11 | NS |
-| N-13-10 | 11 | **Joseph, Manasseh: Gaddi son of Susi** | LIST | S4E11 | NS |
-| N-13-11 | 12 | **Dan: Ammiel son of Gemalli** | LIST | S4E11 | NS |
-| N-13-12 | 13 | **Asher: Sethur son of Michael** | LIST | S4E11 | NS |
-| N-13-13 | 14 | **Naphtali: Nahbi son of Vophsi** | LIST | S4E11 | NS |
-| N-13-14 | 15 | **Gad: Geuel son of Machi** | LIST | S4E11 | NS |
-| N-13-15 | 16 | "**These are the names of the men whom Moses sent to spy out the land; and Moses called Hoshea son of Nun Joshua (*Yehoshua*)**" **[T]** (prayer: "May God save you from the plot of the spies"; *yod* added) | NARR | S4E11 | NS |
-| N-13-16 | 17 | Moses' instructions: "**Get you up here into the Negev, and go up into the mountains**" | DIAL | S4E11 | NS |
-| N-13-17 | 18 | "**See the land, what it is; and the people that dwells therein, whether they are strong or weak, whether they are few or many**" | DIAL | S4E11 | NS |
-| N-13-18 | 19 | "**What the land is that they dwell in, whether it is good or bad; what cities they are that they dwell in, whether in camps or in strongholds**" | DIAL | S4E11 | NS |
-| N-13-19 | 20a | "**What the land is, whether it is fat or lean, whether there is wood (*etz*) therein or not**" **[T]** (a righteous man to protect them) | DIAL | S4E11 | NS |
-| N-13-20 | 20b | "**Be of good courage, and bring of the fruit of the land**"; **now the time was the time of the first-ripe grapes** | DIAL, NARR | S4E11 | NS |
-| N-13-21 | 21 | **They went up and spied out the land from the wilderness of Zin unto Rehob, at the entrance to Hamath (*Lvo Chamat*)** | ITIN | S4E11 | NS |
-| N-13-22 | 22a | **They went up into the Negev, and came unto Hebron** (singular "he came" **[T]**: Caleb alone, to pray at the Patriarchs' graves) | ITIN | S4E11 | NS |
-| N-13-23 | 22b | **Ahiman, Sheshai, and Talmai, the children of Anak (*yelidei ha-anak*), were there** | NARR | S4E11 | NS |
-| N-13-24 | 22c | (Historical note) "**Now Hebron was built seven years before Zoan in Egypt**" | NARR | S4E11 | NS |
-| N-13-25 | 23 | **They came unto the valley of Eshcol, cut down from there a branch with one cluster of grapes, and they bore it upon a pole between two (*ba-mot bi-shnayim*); also of the pomegranates and of the figs** **[T]** (eight carried the grapes, one the pomegranate, one the fig; Joshua and Caleb carried nothing) | NARR | S4E11 | NS |
-| N-13-26 | 24 | "**That place was called the valley of Eshcol (cluster), because of the cluster which the children of Israel cut down from there**" | NARR, ITIN | S4E11 | NS |
+| N-13-01 | 1–2 | "**Send you (*Shelach lecha*) men, that they may spy out the land of Canaan, which I give unto the children of Israel; of every tribe of their fathers shall you send a man, every one a prince among them**" **[T]** ("for yourself": by your discretion; the people had requested it, Deut 1:22) | DIAL | S4E11 | C |
+| N-13-02 | 3 | **Moses sent them from the wilderness of Paran according to the commandment of the LORD; all of them men who were heads of the children of Israel** | NARR | S4E11 | C |
+| N-13-03 | 4 | **Reuben: Shammua son of Zaccur** | LIST | S4E11 | C |
+| N-13-04 | 5 | **Simeon: Shaphat son of Hori** | LIST | S4E11 | C |
+| N-13-05 | 6 | **Judah: Caleb son of Jephunneh** | LIST | S4E11 | C |
+| N-13-06 | 7 | **Issachar: Igal son of Joseph** | LIST | S4E11 | C |
+| N-13-07 | 8 | **Ephraim: Hoshea son of Nun** | LIST | S4E11 | C |
+| N-13-08 | 9 | **Benjamin: Palti son of Raphu** | LIST | S4E11 | C |
+| N-13-09 | 10 | **Zebulun: Gaddiel son of Sodi** | LIST | S4E11 | C |
+| N-13-10 | 11 | **Joseph, Manasseh: Gaddi son of Susi** | LIST | S4E11 | C |
+| N-13-11 | 12 | **Dan: Ammiel son of Gemalli** | LIST | S4E11 | C |
+| N-13-12 | 13 | **Asher: Sethur son of Michael** | LIST | S4E11 | C |
+| N-13-13 | 14 | **Naphtali: Nahbi son of Vophsi** | LIST | S4E11 | C |
+| N-13-14 | 15 | **Gad: Geuel son of Machi** | LIST | S4E11 | C |
+| N-13-15 | 16 | "**These are the names of the men whom Moses sent to spy out the land; and Moses called Hoshea son of Nun Joshua (*Yehoshua*)**" **[T]** (prayer: "May God save you from the plot of the spies"; *yod* added) | NARR | S4E11 | C |
+| N-13-16 | 17 | Moses' instructions: "**Get you up here into the Negev, and go up into the mountains**" | DIAL | S4E11 | C |
+| N-13-17 | 18 | "**See the land, what it is; and the people that dwells therein, whether they are strong or weak, whether they are few or many**" | DIAL | S4E11 | C |
+| N-13-18 | 19 | "**What the land is that they dwell in, whether it is good or bad; what cities they are that they dwell in, whether in camps or in strongholds**" | DIAL | S4E11 | C |
+| N-13-19 | 20a | "**What the land is, whether it is fat or lean, whether there is wood (*etz*) therein or not**" **[T]** (a righteous man to protect them) | DIAL | S4E11 | C |
+| N-13-20 | 20b | "**Be of good courage, and bring of the fruit of the land**"; **now the time was the time of the first-ripe grapes** | DIAL, NARR | S4E11 | C |
+| N-13-21 | 21 | **They went up and spied out the land from the wilderness of Zin unto Rehob, at the entrance to Hamath (*Lvo Chamat*)** | ITIN | S4E11 | C |
+| N-13-22 | 22a | **They went up into the Negev, and came unto Hebron** (singular "he came" **[T]**: Caleb alone, to pray at the Patriarchs' graves) | ITIN | S4E11 | C |
+| N-13-23 | 22b | **Ahiman, Sheshai, and Talmai, the children of Anak (*yelidei ha-anak*), were there** | NARR | S4E11 | C |
+| N-13-24 | 22c | (Historical note) "**Now Hebron was built seven years before Zoan in Egypt**" | NARR | S4E11 | C |
+| N-13-25 | 23 | **They came unto the valley of Eshcol, cut down from there a branch with one cluster of grapes, and they bore it upon a pole between two (*ba-mot bi-shnayim*); also of the pomegranates and of the figs** **[T]** (eight carried the grapes, one the pomegranate, one the fig; Joshua and Caleb carried nothing) | NARR | S4E11 | C |
+| N-13-26 | 24 | "**That place was called the valley of Eshcol (cluster), because of the cluster which the children of Israel cut down from there**" | NARR, ITIN | S4E11 | C |
 | N-13-27 | 25 | **They returned from spying out the land at the end of forty days** | NARR | S4E12 | NS |
 | N-13-28 | 26 | **They went and came to Moses, Aaron, and all the congregation, unto the wilderness of Paran, to Kadesh; brought back word, and showed them the fruit of the land** | NARR, ITIN | S4E12 | NS |
 | N-13-29 | 27 | "**We came unto the land whither you sent us, and surely it flows with milk and honey; and this is the fruit of it**" | DIAL | S4E12 | NS |
