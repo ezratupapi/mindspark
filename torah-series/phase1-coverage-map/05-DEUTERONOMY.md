@@ -449,60 +449,60 @@
 ### Deuteronomy 13 (1–19) [Eng 12:32, 13:1–18]
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-13-01 | 1 [12:32] | "**All this word which I command you, that shall you observe to do; you shall not add thereto, nor diminish from it**" | LAW | S5E10 | NS |
-| D-13-02 | 2 [1] | **The false prophet**: "**If there arise in the midst of you a prophet, or a dreamer of dreams, and he give you a sign or a wonder**" | LAW | S5E10 | NS |
-| D-13-03 | 3 [2] | "**And the sign or the wonder come to pass, whereof he spoke unto you, saying: Let us go after other gods, which you have not known, and let us serve them**" | LAW | S5E10 | NS |
-| D-13-04 | 4 [3] | "**You shall not hearken unto the words of that prophet, or unto that dreamer of dreams; for the LORD your God puts you to proof, to know whether you do love the LORD your God with all your heart and with all your soul**" | LAW | S5E10 | NS |
-| D-13-05 | 5 [4] | "**After the LORD your God shall you walk, and Him shall you fear, and His commandments shall you keep, and unto His voice shall you hearken, and Him shall you serve, and unto Him shall you cleave**" | LAW | S5E10 | NS |
-| D-13-06 | 6 [5] | "**That prophet, or that dreamer of dreams, shall be put to death; because he has spoken perversion against the LORD your God… to draw you aside out of the way which the LORD your God commanded you to walk in. So shall you put away the evil from the midst of you**" | LAW | S5E10 | NS |
-| D-13-07 | 7 [6] | **The enticer (*meisit*)**: "**If your brother, the son of your mother, or your son, or your daughter, or the wife of your bosom, or your friend, who is as your own soul, entice you secretly, saying: Let us go and serve other gods, which you have not known, you, nor your fathers**" | LAW | S5E10 | NS |
-| D-13-08 | 8 [7] | "**Of the gods of the peoples that are round about you, nigh unto you, or far off from you, from the one end of the earth even unto the other end of the earth**" | LAW | S5E10 | NS |
-| D-13-09 | 9 [8] | "**You shall not consent unto him, nor hearken unto him; neither shall your eye pity him, neither shall you spare, neither shall you conceal him**" | LAW | S5E10 | NS |
-| D-13-10 | 10 [9] | "**But you shall surely kill him; your hand shall be first upon him to put him to death, and afterwards the hand of all the people**" (only after a trial by the court **[T]**) | LAW | S5E10 | NS |
-| D-13-11 | 11 [10] | "**You shall stone him with stones, that he die; because he has sought to draw you away from the LORD your God, who brought you out of the land of Egypt, out of the house of bondage**" | LAW | S5E10 | NS |
-| D-13-12 | 12 [11] | "**All Israel shall hear, and fear, and shall do no more any such wickedness as this is in the midst of you**" | LAW | S5E10 | NS |
-| D-13-13 | 13 [12] | **The subverted city (*ir ha-nidachat*)**: "**If you shall hear tell concerning one of your cities, which the LORD your God gives you to dwell there, saying**" | LAW | S5E10 | NS |
-| D-13-14 | 14 [13] | "**Certain base fellows (*bnei veliya'al*) are gone out from the midst of you, and have drawn away the inhabitants of their city, saying: Let us go and serve other gods, which you have not known**" | LAW | S5E10 | NS |
-| D-13-15 | 15 [14] | "**Then shall you inquire, and make search, and ask diligently; and, behold, if it be truth, and the thing certain, that such abomination is wrought in the midst of you**" (seven cross-examinations of witnesses **[T]**) | LAW | S5E10 | NS |
-| D-13-16 | 16 [15] | "**You shall surely smite the inhabitants of that city with the edge of the sword, destroying it utterly, and all that is therein and the cattle thereof, with the edge of the sword**" **[S]** | LAW | S5E10 | NS |
-| D-13-17 | 17 [16] | "**You shall gather all the spoil of it into the midst of the broad place thereof, and shall burn with fire the city, and all the spoil thereof every whit, unto the LORD your God; and it shall be a heap (*tel*) forever; it shall not be built again**" **[T]** ("It never happened and never will", a law for study and its reward; impossible if one mezuzah remains, since the Name may not be burned) | LAW | S5E10 | NS |
-| D-13-18 | 18 [17] | "**There shall cleave nought of the devoted thing to your hand, that the LORD may turn from the fierceness of His anger, and show you mercy, and have compassion upon you, and multiply you, as He has sworn unto your fathers**" | LAW | S5E10 | NS |
-| D-13-19 | 19 [18] | "**When you shall hearken to the voice of the LORD your God, to keep all His commandments which I command you this day, to do that which is right in the eyes of the LORD your God**" | LAW | S5E10 | NS |
+| D-13-01 | 1 [12:32] | "**All this word which I command you, that shall you observe to do; you shall not add thereto, nor diminish from it**" | LAW | S5E10 | C |
+| D-13-02 | 2 [1] | **The false prophet**: "**If there arise in the midst of you a prophet, or a dreamer of dreams, and he give you a sign or a wonder**" | LAW | S5E10 | C |
+| D-13-03 | 3 [2] | "**And the sign or the wonder come to pass, whereof he spoke unto you, saying: Let us go after other gods, which you have not known, and let us serve them**" | LAW | S5E10 | C |
+| D-13-04 | 4 [3] | "**You shall not hearken unto the words of that prophet, or unto that dreamer of dreams; for the LORD your God puts you to proof, to know whether you do love the LORD your God with all your heart and with all your soul**" | LAW | S5E10 | C |
+| D-13-05 | 5 [4] | "**After the LORD your God shall you walk, and Him shall you fear, and His commandments shall you keep, and unto His voice shall you hearken, and Him shall you serve, and unto Him shall you cleave**" | LAW | S5E10 | C |
+| D-13-06 | 6 [5] | "**That prophet, or that dreamer of dreams, shall be put to death; because he has spoken perversion against the LORD your God… to draw you aside out of the way which the LORD your God commanded you to walk in. So shall you put away the evil from the midst of you**" | LAW | S5E10 | C |
+| D-13-07 | 7 [6] | **The enticer (*meisit*)**: "**If your brother, the son of your mother, or your son, or your daughter, or the wife of your bosom, or your friend, who is as your own soul, entice you secretly, saying: Let us go and serve other gods, which you have not known, you, nor your fathers**" | LAW | S5E10 | C |
+| D-13-08 | 8 [7] | "**Of the gods of the peoples that are round about you, nigh unto you, or far off from you, from the one end of the earth even unto the other end of the earth**" | LAW | S5E10 | C |
+| D-13-09 | 9 [8] | "**You shall not consent unto him, nor hearken unto him; neither shall your eye pity him, neither shall you spare, neither shall you conceal him**" | LAW | S5E10 | C |
+| D-13-10 | 10 [9] | "**But you shall surely kill him; your hand shall be first upon him to put him to death, and afterwards the hand of all the people**" (only after a trial by the court **[T]**) | LAW | S5E10 | C |
+| D-13-11 | 11 [10] | "**You shall stone him with stones, that he die; because he has sought to draw you away from the LORD your God, who brought you out of the land of Egypt, out of the house of bondage**" | LAW | S5E10 | C |
+| D-13-12 | 12 [11] | "**All Israel shall hear, and fear, and shall do no more any such wickedness as this is in the midst of you**" | LAW | S5E10 | C |
+| D-13-13 | 13 [12] | **The subverted city (*ir ha-nidachat*)**: "**If you shall hear tell concerning one of your cities, which the LORD your God gives you to dwell there, saying**" | LAW | S5E10 | C |
+| D-13-14 | 14 [13] | "**Certain base fellows (*bnei veliya'al*) are gone out from the midst of you, and have drawn away the inhabitants of their city, saying: Let us go and serve other gods, which you have not known**" | LAW | S5E10 | C |
+| D-13-15 | 15 [14] | "**Then shall you inquire, and make search, and ask diligently; and, behold, if it be truth, and the thing certain, that such abomination is wrought in the midst of you**" (seven cross-examinations of witnesses **[T]**) | LAW | S5E10 | C |
+| D-13-16 | 16 [15] | "**You shall surely smite the inhabitants of that city with the edge of the sword, destroying it utterly, and all that is therein and the cattle thereof, with the edge of the sword**" **[S]** | LAW | S5E10 | C |
+| D-13-17 | 17 [16] | "**You shall gather all the spoil of it into the midst of the broad place thereof, and shall burn with fire the city, and all the spoil thereof every whit, unto the LORD your God; and it shall be a heap (*tel*) forever; it shall not be built again**" **[T]** ("It never happened and never will", a law for study and its reward; impossible if one mezuzah remains, since the Name may not be burned) | LAW | S5E10 | C |
+| D-13-18 | 18 [17] | "**There shall cleave nought of the devoted thing to your hand, that the LORD may turn from the fierceness of His anger, and show you mercy, and have compassion upon you, and multiply you, as He has sworn unto your fathers**" | LAW | S5E10 | C |
+| D-13-19 | 19 [18] | "**When you shall hearken to the voice of the LORD your God, to keep all His commandments which I command you this day, to do that which is right in the eyes of the LORD your God**" | LAW | S5E10 | C |
 
 ### Deuteronomy 14 (1–29)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-14-01 | 1a | "**You are the children of the LORD your God**" | LAW | S5E10 | NS |
-| D-14-02 | 1b | "**You shall not cut yourselves (*lo titgodedu*)**" (also: do not form factions **[T]**), "**nor make any baldness between your eyes for the dead**" | LAW | S5E10 | NS |
-| D-14-03 | 2 | "**For you are a holy people unto the LORD your God, and the LORD has chosen you to be His own treasure out of all peoples that are upon the face of the earth**" | LAW | S5E10 | NS |
-| D-14-04 | 3 | "**You shall not eat any abominable thing**" | LAW | S5E10 | NS |
-| D-14-05 | 4 | **Permitted domestic animals**: "**The ox, the sheep, and the goat**" | LAW, LIST | S5E10 | NS |
-| D-14-06 | 5 | **Permitted wild animals** **[U]**: "**the hart (*ayal*), and the gazelle (*tzvi*), and the roebuck (*yachmur*), and the wild goat (*akko*), and the pygarg (*dishon*), and the antelope (*te'o*), and the mountain-sheep (*zamer*)**" | LAW, LIST | S5E10 | NS |
-| D-14-07 | 6 | "**Every beast that parts the hoof, and has the hoof wholly cloven in two, and chews the cud, among the beasts, that may you eat**" | LAW | S5E10 | NS |
-| D-14-08 | 7 | "**Nevertheless these you shall not eat: the camel, and the hare, and the rock-badger, because they chew the cud but part not the hoof, they are unclean unto you**" | LAW | S5E10 | NS |
-| D-14-09 | 8 | "**And the swine, because he parts the hoof but chews not the cud, he is unclean unto you; of their flesh you shall not eat, and their carcasses you shall not touch**" | LAW | S5E10 | NS |
-| D-14-10 | 9 | "**These you may eat of all that are in the waters: whatsoever has fins and scales may you eat**" | LAW | S5E10 | NS |
-| D-14-11 | 10 | "**Whatsoever has not fins and scales you shall not eat; it is unclean unto you**" | LAW | S5E10 | NS |
-| D-14-12 | 11 | "**Of all clean birds you may eat**" | LAW | S5E10 | NS |
-| D-14-13 | 12 | **Forbidden birds** **[U]**: "**the great vulture (*nesher*), and the bearded vulture (*peres*), and the ospray (*ozniyah*)**" | LAW, LIST | S5E10 | NS |
-| D-14-14 | 13 | "**the glede (*ra'ah*), and the falcon (*ayah*), and the kite (*dayah*) after its kinds**" (*ra'ah* and *dayah* are not in the Lev 11 list **[T]**) | LAW, LIST | S5E10 | NS |
-| D-14-15 | 14 | "**every raven (*orev*) after its kinds**" | LAW, LIST | S5E10 | NS |
-| D-14-16 | 15 | "**the ostrich (*bat ha-ya'anah*), and the night-hawk (*tachmas*), and the sea-mew (*shachaf*), and the hawk (*netz*) after its kinds**" | LAW, LIST | S5E10 | NS |
-| D-14-17 | 16 | "**the little owl (*kos*), and the great owl (*yanshuf*), and the horned owl (*tinshemet*)**" | LAW, LIST | S5E10 | NS |
-| D-14-18 | 17 | "**the pelican (*ka'at*), and the carrion-vulture (*rachamah*), and the cormorant (*shalach*)**" | LAW, LIST | S5E10 | NS |
-| D-14-19 | 18 | "**the stork (*chasidah*), and the heron (*anafah*) after its kinds, and the hoopoe (*duchifat*), and the bat (*atalef*)**" | LAW, LIST | S5E10 | NS |
-| D-14-20 | 19 | "**All winged swarming things are unclean unto you; they shall not be eaten**" | LAW | S5E10 | NS |
-| D-14-21 | 20 | "**Of all clean winged things you may eat**" | LAW | S5E10 | NS |
-| D-14-22 | 21a | "**You shall not eat of any thing that dies of itself (*nevelah*); you may give it unto the stranger that is within your gates, that he may eat it; or you may sell it unto a foreigner; for you are a holy people unto the LORD your God**" | LAW | S5E10 | NS |
-| D-14-23 | 21b | "**You shall not seethe a kid in its mother's milk**" (third time: the prohibitions of cooking, eating, and benefiting **[T]**) | LAW | S5E10 | NS |
-| D-14-24 | 22 | **The second tithe (*ma'aser sheni*)**: "**You shall surely tithe all the increase of your seed, that which is brought forth in the field year by year**" (*aser te'aser*: "tithe so that you become rich" **[T]**) | LAW | S5E10 | NS |
-| D-14-25 | 23 | "**You shall eat before the LORD your God, in the place which He shall choose to cause His name to dwell there, the tithe of your grain, of your wine, and of your oil, and the firstlings of your herd and of your flock; that you may learn to fear the LORD your God always**" | LAW | S5E10 | NS |
-| D-14-26 | 24 | "**If the way be too long for you, so that you are not able to carry it, because the place is too far from you… when the LORD your God shall bless you**" | LAW | S5E10 | NS |
-| D-14-27 | 25 | "**Then shall you turn it into money, and bind up the money in your hand, and shall go unto the place which the LORD your God shall choose**" | LAW | S5E10 | NS |
-| D-14-28 | 26 | "**You shall bestow the money for whatsoever your soul desires, for oxen, or for sheep, or for wine, or for strong drink, or for whatsoever your soul asks of you; and you shall eat there before the LORD your God, and you shall rejoice, you and your household**" | LAW | S5E10 | NS |
-| D-14-29 | 27 | "**The Levite that is within your gates, you shall not forsake him; for he has no portion nor inheritance with you**" | LAW | S5E10 | NS |
-| D-14-30 | 28 | **The poor man's tithe (*ma'aser ani*)**: "**At the end of every three years, even in the same year, you shall bring forth all the tithe of your increase, and shall lay it up within your gates**" (in years 3 and 6 of the shemitah cycle **[T]**) | LAW | S5E10 | NS |
-| D-14-31 | 29 | "**The Levite, because he has no portion nor inheritance with you, and the stranger, and the fatherless, and the widow, that are within your gates, shall come, and shall eat and be satisfied; that the LORD your God may bless you in all the work of your hand which you do**" | LAW | S5E10 | NS |
+| D-14-01 | 1a | "**You are the children of the LORD your God**" | LAW | S5E10 | C |
+| D-14-02 | 1b | "**You shall not cut yourselves (*lo titgodedu*)**" (also: do not form factions **[T]**), "**nor make any baldness between your eyes for the dead**" | LAW | S5E10 | C |
+| D-14-03 | 2 | "**For you are a holy people unto the LORD your God, and the LORD has chosen you to be His own treasure out of all peoples that are upon the face of the earth**" | LAW | S5E10 | C |
+| D-14-04 | 3 | "**You shall not eat any abominable thing**" | LAW | S5E10 | C |
+| D-14-05 | 4 | **Permitted domestic animals**: "**The ox, the sheep, and the goat**" | LAW, LIST | S5E10 | C |
+| D-14-06 | 5 | **Permitted wild animals** **[U]**: "**the hart (*ayal*), and the gazelle (*tzvi*), and the roebuck (*yachmur*), and the wild goat (*akko*), and the pygarg (*dishon*), and the antelope (*te'o*), and the mountain-sheep (*zamer*)**" | LAW, LIST | S5E10 | C |
+| D-14-07 | 6 | "**Every beast that parts the hoof, and has the hoof wholly cloven in two, and chews the cud, among the beasts, that may you eat**" | LAW | S5E10 | C |
+| D-14-08 | 7 | "**Nevertheless these you shall not eat: the camel, and the hare, and the rock-badger, because they chew the cud but part not the hoof, they are unclean unto you**" | LAW | S5E10 | C |
+| D-14-09 | 8 | "**And the swine, because he parts the hoof but chews not the cud, he is unclean unto you; of their flesh you shall not eat, and their carcasses you shall not touch**" | LAW | S5E10 | C |
+| D-14-10 | 9 | "**These you may eat of all that are in the waters: whatsoever has fins and scales may you eat**" | LAW | S5E10 | C |
+| D-14-11 | 10 | "**Whatsoever has not fins and scales you shall not eat; it is unclean unto you**" | LAW | S5E10 | C |
+| D-14-12 | 11 | "**Of all clean birds you may eat**" | LAW | S5E10 | C |
+| D-14-13 | 12 | **Forbidden birds** **[U]**: "**the great vulture (*nesher*), and the bearded vulture (*peres*), and the ospray (*ozniyah*)**" | LAW, LIST | S5E10 | C |
+| D-14-14 | 13 | "**the glede (*ra'ah*), and the falcon (*ayah*), and the kite (*dayah*) after its kinds**" (*ra'ah* and *dayah* are not in the Lev 11 list **[T]**) | LAW, LIST | S5E10 | C |
+| D-14-15 | 14 | "**every raven (*orev*) after its kinds**" | LAW, LIST | S5E10 | C |
+| D-14-16 | 15 | "**the ostrich (*bat ha-ya'anah*), and the night-hawk (*tachmas*), and the sea-mew (*shachaf*), and the hawk (*netz*) after its kinds**" | LAW, LIST | S5E10 | C |
+| D-14-17 | 16 | "**the little owl (*kos*), and the great owl (*yanshuf*), and the horned owl (*tinshemet*)**" | LAW, LIST | S5E10 | C |
+| D-14-18 | 17 | "**the pelican (*ka'at*), and the carrion-vulture (*rachamah*), and the cormorant (*shalach*)**" | LAW, LIST | S5E10 | C |
+| D-14-19 | 18 | "**the stork (*chasidah*), and the heron (*anafah*) after its kinds, and the hoopoe (*duchifat*), and the bat (*atalef*)**" | LAW, LIST | S5E10 | C |
+| D-14-20 | 19 | "**All winged swarming things are unclean unto you; they shall not be eaten**" | LAW | S5E10 | C |
+| D-14-21 | 20 | "**Of all clean winged things you may eat**" | LAW | S5E10 | C |
+| D-14-22 | 21a | "**You shall not eat of any thing that dies of itself (*nevelah*); you may give it unto the stranger that is within your gates, that he may eat it; or you may sell it unto a foreigner; for you are a holy people unto the LORD your God**" | LAW | S5E10 | C |
+| D-14-23 | 21b | "**You shall not seethe a kid in its mother's milk**" (third time: the prohibitions of cooking, eating, and benefiting **[T]**) | LAW | S5E10 | C |
+| D-14-24 | 22 | **The second tithe (*ma'aser sheni*)**: "**You shall surely tithe all the increase of your seed, that which is brought forth in the field year by year**" (*aser te'aser*: "tithe so that you become rich" **[T]**) | LAW | S5E10 | C |
+| D-14-25 | 23 | "**You shall eat before the LORD your God, in the place which He shall choose to cause His name to dwell there, the tithe of your grain, of your wine, and of your oil, and the firstlings of your herd and of your flock; that you may learn to fear the LORD your God always**" | LAW | S5E10 | C |
+| D-14-26 | 24 | "**If the way be too long for you, so that you are not able to carry it, because the place is too far from you… when the LORD your God shall bless you**" | LAW | S5E10 | C |
+| D-14-27 | 25 | "**Then shall you turn it into money, and bind up the money in your hand, and shall go unto the place which the LORD your God shall choose**" | LAW | S5E10 | C |
+| D-14-28 | 26 | "**You shall bestow the money for whatsoever your soul desires, for oxen, or for sheep, or for wine, or for strong drink, or for whatsoever your soul asks of you; and you shall eat there before the LORD your God, and you shall rejoice, you and your household**" | LAW | S5E10 | C |
+| D-14-29 | 27 | "**The Levite that is within your gates, you shall not forsake him; for he has no portion nor inheritance with you**" | LAW | S5E10 | C |
+| D-14-30 | 28 | **The poor man's tithe (*ma'aser ani*)**: "**At the end of every three years, even in the same year, you shall bring forth all the tithe of your increase, and shall lay it up within your gates**" (in years 3 and 6 of the shemitah cycle **[T]**) | LAW | S5E10 | C |
+| D-14-31 | 29 | "**The Levite, because he has no portion nor inheritance with you, and the stranger, and the fatherless, and the widow, that are within your gates, shall come, and shall eat and be satisfied; that the LORD your God may bless you in all the work of your hand which you do**" | LAW | S5E10 | C |
 
 ### Deuteronomy 15 (1–23)
 | ID | Vv. | Content | Tags | Ep | St |
