@@ -317,40 +317,40 @@
 ### Numbers 10 (1–36): the Silver Trumpets; Departure from Sinai
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-10-01 | 1–2 | "**Make two trumpets (*chatzotzrot*) of silver; of beaten work (*miksha*) shall you make them**; for the calling of the congregation and for causing the camps to set forward" **[T]** (Moses' own; hidden before his death) | LAW, MEAS | S4E09 | NS |
-| N-10-02 | 3 | "**When they blow with them (both), all the congregation shall gather themselves unto you at the door of the Tent of Meeting**" | LAW | S4E09 | NS |
-| N-10-03 | 4 | "**If they blow with one, then the princes, the heads of the thousands of Israel, shall gather themselves unto you**" | LAW | S4E09 | NS |
-| N-10-04 | 5 | "**When you blow an alarm (*teruah*), the camps that lie on the east side shall take their journey**" | LAW | S4E09 | NS |
-| N-10-05 | 6 | "**When you blow an alarm the second time, the camps that lie on the south side shall take their journey**; they shall blow an alarm for their journeys" | LAW | S4E09 | NS |
-| N-10-06 | 7 | "**When the assembly is to be gathered together, you shall blow (*titke'u*, long note), but you shall not sound an alarm (*teruah*)**" | LAW | S4E09 | NS |
-| N-10-07 | 8 | "**The sons of Aaron, the priests, shall blow with the trumpets**; a statute forever throughout your generations" | LAW | S4E09 | NS |
-| N-10-08 | 9 | "**When you go to war in your land against the adversary that oppresses you, you shall sound an alarm with the trumpets; you shall be remembered before the LORD your God, and you shall be saved from your enemies**" (source of fasts and prayer in distress **[T]**) | LAW | S4E09 | NS |
-| N-10-09 | 10 | "**In the day of your gladness, in your appointed seasons, and in your new moons, you shall blow with the trumpets over your burnt offerings and peace offerings; they shall be to you for a memorial before your God**; I am the LORD your God" | LAW | S4E09 | NS |
-| N-10-10 | 11–12 | **In the second year, second month, twentieth day, the cloud was taken up from over the Mishkan of the Testimony**; Israel set forward **by their stages out of the wilderness of Sinai**; the cloud abode **in the wilderness of Paran** | NARR, ITIN | S4E09 | NS |
-| N-10-11 | 13 | **They took their first journey according to the commandment of the LORD by the hand of Moses** | NARR | S4E09 | NS |
-| N-10-12 | 14 | **First, the standard of the camp of Judah by their hosts; over his host Nahshon son of Amminadab** | NARR | S4E09 | NS |
-| N-10-13 | 15 | **Over the host of Issachar: Nethanel son of Zuar** | LIST | S4E09 | NS |
-| N-10-14 | 16 | **Over the host of Zebulun: Eliab son of Helon** | LIST | S4E09 | NS |
-| N-10-15 | 17 | **The Mishkan was taken down; the sons of Gershon and the sons of Merari, who bore the Mishkan, set forward** | NARR | S4E09 | NS |
-| N-10-16 | 18 | **The standard of the camp of Reuben; over his host Elizur son of Shedeur** | NARR | S4E09 | NS |
-| N-10-17 | 19 | **Over Simeon: Shelumiel son of Zurishaddai** | LIST | S4E09 | NS |
-| N-10-18 | 20 | **Over Gad: Eliasaph son of Deuel** | LIST | S4E09 | NS |
-| N-10-19 | 21 | **The Kohathites set forward, bearing the sanctuary; the Mishkan was set up against their coming** (by the Gershonites and Merarites, ahead of them) | NARR | S4E09 | NS |
-| N-10-20 | 22 | **The standard of the camp of Ephraim; over his host Elishama son of Ammihud** | NARR | S4E09 | NS |
-| N-10-21 | 23 | **Over Manasseh: Gamaliel son of Pedahzur** | LIST | S4E09 | NS |
-| N-10-22 | 24 | **Over Benjamin: Abidan son of Gideoni** | LIST | S4E09 | NS |
-| N-10-23 | 25 | **The standard of the camp of Dan, which was the rearward (*me'asef*) of all the camps**; over his host Ahiezer son of Ammishaddai **[T]** (gathering up lost items and stragglers) | NARR | S4E09 | NS |
-| N-10-24 | 26 | **Over Asher: Pagiel son of Ochran** | LIST | S4E09 | NS |
-| N-10-25 | 27 | **Over Naphtali: Ahira son of Enan** | LIST | S4E09 | NS |
-| N-10-26 | 28 | **Thus were the journeyings of the children of Israel according to their hosts**; they set forward | NARR | S4E09 | NS |
-| N-10-27 | 29 | Moses to **Hobab son of Reuel the Midianite, Moses' father-in-law** **[U][T]** (Jethro = Hobab): "**We are journeying unto the place of which the LORD said: I will give it you; come with us, and we will do you good; for the LORD has spoken good concerning Israel**" | DIAL | S4E09 | NS |
-| N-10-28 | 30 | Hobab: "**I will not go; but I will depart to my own land, and to my kindred**" | DIAL | S4E09 | NS |
-| N-10-29 | 31 | Moses: "**Leave us not, I pray you; forasmuch as you know how we are to encamp in the wilderness, and you shall be to us instead of eyes (*le-einayim*)**" | DIAL | S4E09 | NS |
-| N-10-30 | 32 | "**It shall be, if you go with us, that what good soever the LORD shall do unto us, the same will we do unto you**" **[T]** (his descendants given land near Jericho) | DIAL | S4E09 | NS |
-| N-10-31 | 33 | **They set forward from the mount of the LORD three days' journey; the Ark of the Covenant of the LORD went before them three days' journey, to seek out a resting-place for them** **[T]** (a second Ark, holding the broken tablets) | NARR | S4E09 | NS |
-| N-10-32 | 34 | **The cloud of the LORD was over them by day, when they set forward from the camp** | NARR | S4E09 | NS |
-| N-10-33 | 35 | **(Bracketed by the inverted *nun* **[T]**, counted as its own "book")**: "**When the Ark set forward, Moses said: Rise up, O LORD (*Kumah Adonai*), and let Your enemies be scattered; and let them that hate You flee before You**" (said in the synagogue when the Torah is taken out) | POEM | S4E09 | NS |
-| N-10-34 | 36 | "**When it rested, he said: Return, O LORD, unto the ten thousands of the thousands of Israel (*Shuvah Adonai rivevot alfei Yisrael*)**" (said when the Torah is returned) | POEM | S4E09 | NS |
+| N-10-01 | 1–2 | "**Make two trumpets (*chatzotzrot*) of silver; of beaten work (*miksha*) shall you make them**; for the calling of the congregation and for causing the camps to set forward" **[T]** (Moses' own; hidden before his death) | LAW, MEAS | S4E09 | C |
+| N-10-02 | 3 | "**When they blow with them (both), all the congregation shall gather themselves unto you at the door of the Tent of Meeting**" | LAW | S4E09 | C |
+| N-10-03 | 4 | "**If they blow with one, then the princes, the heads of the thousands of Israel, shall gather themselves unto you**" | LAW | S4E09 | C |
+| N-10-04 | 5 | "**When you blow an alarm (*teruah*), the camps that lie on the east side shall take their journey**" | LAW | S4E09 | C |
+| N-10-05 | 6 | "**When you blow an alarm the second time, the camps that lie on the south side shall take their journey**; they shall blow an alarm for their journeys" | LAW | S4E09 | C |
+| N-10-06 | 7 | "**When the assembly is to be gathered together, you shall blow (*titke'u*, long note), but you shall not sound an alarm (*teruah*)**" | LAW | S4E09 | C |
+| N-10-07 | 8 | "**The sons of Aaron, the priests, shall blow with the trumpets**; a statute forever throughout your generations" | LAW | S4E09 | C |
+| N-10-08 | 9 | "**When you go to war in your land against the adversary that oppresses you, you shall sound an alarm with the trumpets; you shall be remembered before the LORD your God, and you shall be saved from your enemies**" (source of fasts and prayer in distress **[T]**) | LAW | S4E09 | C |
+| N-10-09 | 10 | "**In the day of your gladness, in your appointed seasons, and in your new moons, you shall blow with the trumpets over your burnt offerings and peace offerings; they shall be to you for a memorial before your God**; I am the LORD your God" | LAW | S4E09 | C |
+| N-10-10 | 11–12 | **In the second year, second month, twentieth day, the cloud was taken up from over the Mishkan of the Testimony**; Israel set forward **by their stages out of the wilderness of Sinai**; the cloud abode **in the wilderness of Paran** | NARR, ITIN | S4E09 | C |
+| N-10-11 | 13 | **They took their first journey according to the commandment of the LORD by the hand of Moses** | NARR | S4E09 | C |
+| N-10-12 | 14 | **First, the standard of the camp of Judah by their hosts; over his host Nahshon son of Amminadab** | NARR | S4E09 | C |
+| N-10-13 | 15 | **Over the host of Issachar: Nethanel son of Zuar** | LIST | S4E09 | C |
+| N-10-14 | 16 | **Over the host of Zebulun: Eliab son of Helon** | LIST | S4E09 | C |
+| N-10-15 | 17 | **The Mishkan was taken down; the sons of Gershon and the sons of Merari, who bore the Mishkan, set forward** | NARR | S4E09 | C |
+| N-10-16 | 18 | **The standard of the camp of Reuben; over his host Elizur son of Shedeur** | NARR | S4E09 | C |
+| N-10-17 | 19 | **Over Simeon: Shelumiel son of Zurishaddai** | LIST | S4E09 | C |
+| N-10-18 | 20 | **Over Gad: Eliasaph son of Deuel** | LIST | S4E09 | C |
+| N-10-19 | 21 | **The Kohathites set forward, bearing the sanctuary; the Mishkan was set up against their coming** (by the Gershonites and Merarites, ahead of them) | NARR | S4E09 | C |
+| N-10-20 | 22 | **The standard of the camp of Ephraim; over his host Elishama son of Ammihud** | NARR | S4E09 | C |
+| N-10-21 | 23 | **Over Manasseh: Gamaliel son of Pedahzur** | LIST | S4E09 | C |
+| N-10-22 | 24 | **Over Benjamin: Abidan son of Gideoni** | LIST | S4E09 | C |
+| N-10-23 | 25 | **The standard of the camp of Dan, which was the rearward (*me'asef*) of all the camps**; over his host Ahiezer son of Ammishaddai **[T]** (gathering up lost items and stragglers) | NARR | S4E09 | C |
+| N-10-24 | 26 | **Over Asher: Pagiel son of Ochran** | LIST | S4E09 | C |
+| N-10-25 | 27 | **Over Naphtali: Ahira son of Enan** | LIST | S4E09 | C |
+| N-10-26 | 28 | **Thus were the journeyings of the children of Israel according to their hosts**; they set forward | NARR | S4E09 | C |
+| N-10-27 | 29 | Moses to **Hobab son of Reuel the Midianite, Moses' father-in-law** **[U][T]** (Jethro = Hobab): "**We are journeying unto the place of which the LORD said: I will give it you; come with us, and we will do you good; for the LORD has spoken good concerning Israel**" | DIAL | S4E09 | C |
+| N-10-28 | 30 | Hobab: "**I will not go; but I will depart to my own land, and to my kindred**" | DIAL | S4E09 | C |
+| N-10-29 | 31 | Moses: "**Leave us not, I pray you; forasmuch as you know how we are to encamp in the wilderness, and you shall be to us instead of eyes (*le-einayim*)**" | DIAL | S4E09 | C |
+| N-10-30 | 32 | "**It shall be, if you go with us, that what good soever the LORD shall do unto us, the same will we do unto you**" **[T]** (his descendants given land near Jericho) | DIAL | S4E09 | C |
+| N-10-31 | 33 | **They set forward from the mount of the LORD three days' journey; the Ark of the Covenant of the LORD went before them three days' journey, to seek out a resting-place for them** **[T]** (a second Ark, holding the broken tablets) | NARR | S4E09 | C |
+| N-10-32 | 34 | **The cloud of the LORD was over them by day, when they set forward from the camp** | NARR | S4E09 | C |
+| N-10-33 | 35 | **(Bracketed by the inverted *nun* **[T]**, counted as its own "book")**: "**When the Ark set forward, Moses said: Rise up, O LORD (*Kumah Adonai*), and let Your enemies be scattered; and let them that hate You flee before You**" (said in the synagogue when the Torah is taken out) | POEM | S4E09 | C |
+| N-10-34 | 36 | "**When it rested, he said: Return, O LORD, unto the ten thousands of the thousands of Israel (*Shuvah Adonai rivevot alfei Yisrael*)**" (said when the Torah is returned) | POEM | S4E09 | C |
 
 ### Numbers 11 (1–35): Complainers; Quail; the Seventy Elders
 | ID | Vv. | Content | Tags | Ep | St |
