@@ -865,47 +865,47 @@
 ### Leviticus 26:3–46: Blessings and the Admonition (*Tochachah*)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-26-04 | 3 | "**If you walk in My statutes (*Im be-chukotai telechu*)** **[T]** (toiling in Torah study), and keep My commandments, and do them" | BLESS | S3E19 | NS |
-| L-26-05 | 4 | "**I will give your rains in their season**, the land shall yield her produce, the trees of the field shall yield their fruit" **[T]** (on Friday nights, when no one goes out) | BLESS | S3E19 | NS |
-| L-26-06 | 5 | "**Your threshing shall reach unto the vintage, and the vintage shall reach unto the sowing time**; **you shall eat your bread until you have enough, and dwell in your land safely**" | BLESS | S3E19 | NS |
-| L-26-07 | 6 | "**I will give peace in the land; you shall lie down, and none shall make you afraid**; **I will cause evil beasts to cease out of the land; neither shall the sword go through your land**" | BLESS | S3E19 | NS |
-| L-26-08 | 7 | "**You shall chase your enemies, and they shall fall before you by the sword**" | BLESS | S3E19 | NS |
-| L-26-09 | 8 | "**Five of you shall chase a hundred, and a hundred of you shall chase ten thousand**" (the ratio is not linear: the many who keep Torah are stronger **[T]**) | BLESS | S3E19 | NS |
-| L-26-10 | 9 | "**I will have respect unto you, make you fruitful, multiply you, and establish My covenant with you**" | BLESS | S3E19 | NS |
-| L-26-11 | 10 | "**You shall eat old store long kept, and you shall bring forth the old from before the new**" | BLESS | S3E19 | NS |
-| L-26-12 | 11 | "**I will set My tabernacle (*mishkani*) among you, and My soul shall not abhor you**" | BLESS | S3E19 | NS |
-| L-26-13 | 12 | "**I will walk among you (*ve-hit'halachti be-tochechem*), and will be your God, and you shall be My people**" | BLESS | S3E19 | NS |
-| L-26-14 | 13 | "**I am the LORD your God, who brought you forth out of Egypt, that you should not be their bondmen; I have broken the bars of your yoke, and made you go upright (*komemiyut*)**" | BLESS | S3E19 | NS |
-| L-26-15 | 14–15 | **The Admonition** (traditionally read quickly and in an undertone **[T]**): "**But if you will not hearken to Me, and will not do all these commandments; if you reject My statutes, and your soul abhor My ordinances, so that you will not do all My commandments, but break My covenant**" **[T]** (seven stages of decline) | CURSE | S3E19 | NS |
-| L-26-16 | 16 | **Stage 1**: "**I will appoint terror over you, consumption (*shachefet*) and fever (*kadachat*), that consume the eyes and make the soul to pine; you shall sow your seed in vain, for your enemies shall eat it**" | CURSE | S3E19 | NS |
-| L-26-17 | 17 | "**I will set My face against you; you shall be smitten before your enemies; they that hate you shall rule over you; you shall flee when none pursues you**" | CURSE | S3E19 | NS |
-| L-26-18 | 18 | **Stage 2**: "**If you will not yet for these things hearken to Me, then I will chastise you seven times more for your sins**" | CURSE | S3E19 | NS |
-| L-26-19 | 19 | "**I will break the pride of your power; I will make your heaven as iron, and your earth as brass**" | CURSE | S3E19 | NS |
-| L-26-20 | 20 | "**Your strength shall be spent in vain; your land shall not yield her produce, neither shall the trees of the land yield their fruit**" | CURSE | S3E19 | NS |
-| L-26-21 | 21 | **Stage 3**: "**If you walk contrary to Me (*keri*), and will not hearken, I will bring seven times more plagues upon you according to your sins**" **[T]** (*keri*: by chance, treating events as random) | CURSE | S3E19 | NS |
-| L-26-22 | 22 | "**I will send the beast of the field among you, which shall rob you of your children, destroy your cattle, make you few in number; your ways shall become desolate**" | CURSE | S3E19 | NS |
-| L-26-23 | 23–24 | **Stage 4**: "**If in spite of these things you will not be corrected unto Me, but will walk contrary to Me, then will I also walk contrary to you; and I will smite you, even I, seven times for your sins**" | CURSE | S3E19 | NS |
-| L-26-24 | 25 | "**I will bring a sword upon you, that shall execute the vengeance of the covenant; you shall be gathered together within your cities, and I will send the pestilence among you; you shall be delivered into the hand of the enemy**" | CURSE | S3E19 | NS |
-| L-26-25 | 26 | "**When I break your staff of bread, ten women shall bake your bread in one oven, and they shall deliver your bread again by weight; you shall eat, and not be satisfied**" | CURSE | S3E19 | NS |
-| L-26-26 | 27–28 | **Stage 5**: "**If you will not for all this hearken to Me, but walk contrary to Me, then I will walk contrary to you in fury; I also will chastise you seven times for your sins**" | CURSE | S3E19 | NS |
-| L-26-27 | 29 | "**You shall eat the flesh of your sons, and the flesh of your daughters shall you eat**" **[S]** (siege famine: spoken only, never depicted) | CURSE | S3E19 | NS |
-| L-26-28 | 30 | "**I will destroy your high places (*bamot*), cut down your sun-pillars (*chamanim*), cast your carcasses upon the carcasses of your idols; My soul shall abhor you**" | CURSE | S3E19 | NS |
-| L-26-29 | 31 | "**I will make your cities a waste, and will bring your sanctuaries unto desolation, and I will not smell the savor of your sweet odors**" | CURSE | S3E19 | NS |
-| L-26-30 | 32 | "**I will bring the land into desolation; your enemies that dwell therein shall be astonished at it**" **[T]** (a hidden blessing: no enemy will flourish there) | CURSE | S3E19 | NS |
-| L-26-31 | 33 | "**You will I scatter among the nations, and I will draw out the sword after you; your land shall be a desolation, and your cities a waste**" | CURSE | S3E19 | NS |
-| L-26-32 | 34 | "**Then shall the land be paid her Sabbaths, as long as it lies desolate, and you are in your enemies' land; then shall the land rest, and repay her Sabbaths**" **[T]** (the 70 years of Babylonian exile = 70 missed shemitot) | CURSE | S3E19 | NS |
-| L-26-33 | 35 | "**As long as it lies desolate it shall have rest; even the rest which it had not in your Sabbaths, when you dwelt upon it**" | CURSE | S3E19 | NS |
-| L-26-34 | 36 | **Stage 6, in exile**: "**I will send a faintness into their heart in the lands of their enemies; the sound of a driven leaf shall chase them; they shall flee as one flees from the sword; and they shall fall when none pursues**" | CURSE | S3E19 | NS |
-| L-26-35 | 37 | "**They shall stumble one upon another, as before the sword, when none pursues; you shall have no power to stand before your enemies**" **[T]** ("All Israel are responsible one for another", read from "stumble one upon another") | CURSE | S3E19 | NS |
-| L-26-36 | 38 | "**You shall perish among the nations, and the land of your enemies shall eat you up**" | CURSE | S3E19 | NS |
-| L-26-37 | 39 | "**They that are left of you shall pine away in their iniquity in your enemies' lands; and also in the iniquities of their fathers shall they pine away with them**" | CURSE | S3E19 | NS |
-| L-26-38 | 40 | **Stage 7, return**: "**They shall confess their iniquity, and the iniquity of their fathers, in their treachery which they committed against Me, and also that they walked contrary to Me**" | PROPH | S3E19 | NS |
-| L-26-39 | 41 | "**I also walked contrary to them, and brought them into the land of their enemies; if then perchance their uncircumcised heart be humbled, and they then be paid the punishment of their iniquity**" | PROPH | S3E19 | NS |
-| L-26-40 | 42 | "**Then will I remember My covenant with Jacob, and also My covenant with Isaac, and also My covenant with Abraham will I remember; and I will remember the land**" (in reverse order; Jacob spelled with an extra *vav* **[T]**) | PROPH | S3E19 | NS |
-| L-26-41 | 43 | "**The land shall be left by them, and shall be paid her Sabbaths, while she lies desolate without them; they shall be paid the punishment of their iniquity; because they rejected My ordinances, and their soul abhorred My statutes**" | PROPH | S3E19 | NS |
-| L-26-42 | 44 | "**And yet for all that, when they are in the land of their enemies, I will not reject them, neither will I abhor them, to destroy them utterly, and to break My covenant with them; for I am the LORD their God**" | PROPH | S3E19 | NS |
-| L-26-43 | 45 | "**I will for their sakes remember the covenant of their ancestors (*brit rishonim*), whom I brought forth out of the land of Egypt in the sight of the nations, that I might be their God; I am the LORD**" | PROPH | S3E19 | NS |
-| L-26-44 | 46 | "**These are the statutes and ordinances and laws (*ve-ha-torot*, plural **[T]**: Written and Oral Torah), which the LORD made between Him and the children of Israel in Mount Sinai by the hand of Moses**" | NARR | S3E19 | NS |
+| L-26-04 | 3 | "**If you walk in My statutes (*Im be-chukotai telechu*)** **[T]** (toiling in Torah study), and keep My commandments, and do them" | BLESS | S3E19 | C |
+| L-26-05 | 4 | "**I will give your rains in their season**, the land shall yield her produce, the trees of the field shall yield their fruit" **[T]** (on Friday nights, when no one goes out) | BLESS | S3E19 | C |
+| L-26-06 | 5 | "**Your threshing shall reach unto the vintage, and the vintage shall reach unto the sowing time**; **you shall eat your bread until you have enough, and dwell in your land safely**" | BLESS | S3E19 | C |
+| L-26-07 | 6 | "**I will give peace in the land; you shall lie down, and none shall make you afraid**; **I will cause evil beasts to cease out of the land; neither shall the sword go through your land**" | BLESS | S3E19 | C |
+| L-26-08 | 7 | "**You shall chase your enemies, and they shall fall before you by the sword**" | BLESS | S3E19 | C |
+| L-26-09 | 8 | "**Five of you shall chase a hundred, and a hundred of you shall chase ten thousand**" (the ratio is not linear: the many who keep Torah are stronger **[T]**) | BLESS | S3E19 | C |
+| L-26-10 | 9 | "**I will have respect unto you, make you fruitful, multiply you, and establish My covenant with you**" | BLESS | S3E19 | C |
+| L-26-11 | 10 | "**You shall eat old store long kept, and you shall bring forth the old from before the new**" | BLESS | S3E19 | C |
+| L-26-12 | 11 | "**I will set My tabernacle (*mishkani*) among you, and My soul shall not abhor you**" | BLESS | S3E19 | C |
+| L-26-13 | 12 | "**I will walk among you (*ve-hit'halachti be-tochechem*), and will be your God, and you shall be My people**" | BLESS | S3E19 | C |
+| L-26-14 | 13 | "**I am the LORD your God, who brought you forth out of Egypt, that you should not be their bondmen; I have broken the bars of your yoke, and made you go upright (*komemiyut*)**" | BLESS | S3E19 | C |
+| L-26-15 | 14–15 | **The Admonition** (traditionally read quickly and in an undertone **[T]**): "**But if you will not hearken to Me, and will not do all these commandments; if you reject My statutes, and your soul abhor My ordinances, so that you will not do all My commandments, but break My covenant**" **[T]** (seven stages of decline) | CURSE | S3E19 | C |
+| L-26-16 | 16 | **Stage 1**: "**I will appoint terror over you, consumption (*shachefet*) and fever (*kadachat*), that consume the eyes and make the soul to pine; you shall sow your seed in vain, for your enemies shall eat it**" | CURSE | S3E19 | C |
+| L-26-17 | 17 | "**I will set My face against you; you shall be smitten before your enemies; they that hate you shall rule over you; you shall flee when none pursues you**" | CURSE | S3E19 | C |
+| L-26-18 | 18 | **Stage 2**: "**If you will not yet for these things hearken to Me, then I will chastise you seven times more for your sins**" | CURSE | S3E19 | C |
+| L-26-19 | 19 | "**I will break the pride of your power; I will make your heaven as iron, and your earth as brass**" | CURSE | S3E19 | C |
+| L-26-20 | 20 | "**Your strength shall be spent in vain; your land shall not yield her produce, neither shall the trees of the land yield their fruit**" | CURSE | S3E19 | C |
+| L-26-21 | 21 | **Stage 3**: "**If you walk contrary to Me (*keri*), and will not hearken, I will bring seven times more plagues upon you according to your sins**" **[T]** (*keri*: by chance, treating events as random) | CURSE | S3E19 | C |
+| L-26-22 | 22 | "**I will send the beast of the field among you, which shall rob you of your children, destroy your cattle, make you few in number; your ways shall become desolate**" | CURSE | S3E19 | C |
+| L-26-23 | 23–24 | **Stage 4**: "**If in spite of these things you will not be corrected unto Me, but will walk contrary to Me, then will I also walk contrary to you; and I will smite you, even I, seven times for your sins**" | CURSE | S3E19 | C |
+| L-26-24 | 25 | "**I will bring a sword upon you, that shall execute the vengeance of the covenant; you shall be gathered together within your cities, and I will send the pestilence among you; you shall be delivered into the hand of the enemy**" | CURSE | S3E19 | C |
+| L-26-25 | 26 | "**When I break your staff of bread, ten women shall bake your bread in one oven, and they shall deliver your bread again by weight; you shall eat, and not be satisfied**" | CURSE | S3E19 | C |
+| L-26-26 | 27–28 | **Stage 5**: "**If you will not for all this hearken to Me, but walk contrary to Me, then I will walk contrary to you in fury; I also will chastise you seven times for your sins**" | CURSE | S3E19 | C |
+| L-26-27 | 29 | "**You shall eat the flesh of your sons, and the flesh of your daughters shall you eat**" **[S]** (siege famine: spoken only, never depicted) | CURSE | S3E19 | C |
+| L-26-28 | 30 | "**I will destroy your high places (*bamot*), cut down your sun-pillars (*chamanim*), cast your carcasses upon the carcasses of your idols; My soul shall abhor you**" | CURSE | S3E19 | C |
+| L-26-29 | 31 | "**I will make your cities a waste, and will bring your sanctuaries unto desolation, and I will not smell the savor of your sweet odors**" | CURSE | S3E19 | C |
+| L-26-30 | 32 | "**I will bring the land into desolation; your enemies that dwell therein shall be astonished at it**" **[T]** (a hidden blessing: no enemy will flourish there) | CURSE | S3E19 | C |
+| L-26-31 | 33 | "**You will I scatter among the nations, and I will draw out the sword after you; your land shall be a desolation, and your cities a waste**" | CURSE | S3E19 | C |
+| L-26-32 | 34 | "**Then shall the land be paid her Sabbaths, as long as it lies desolate, and you are in your enemies' land; then shall the land rest, and repay her Sabbaths**" **[T]** (the 70 years of Babylonian exile = 70 missed shemitot) | CURSE | S3E19 | C |
+| L-26-33 | 35 | "**As long as it lies desolate it shall have rest; even the rest which it had not in your Sabbaths, when you dwelt upon it**" | CURSE | S3E19 | C |
+| L-26-34 | 36 | **Stage 6, in exile**: "**I will send a faintness into their heart in the lands of their enemies; the sound of a driven leaf shall chase them; they shall flee as one flees from the sword; and they shall fall when none pursues**" | CURSE | S3E19 | C |
+| L-26-35 | 37 | "**They shall stumble one upon another, as before the sword, when none pursues; you shall have no power to stand before your enemies**" **[T]** ("All Israel are responsible one for another", read from "stumble one upon another") | CURSE | S3E19 | C |
+| L-26-36 | 38 | "**You shall perish among the nations, and the land of your enemies shall eat you up**" | CURSE | S3E19 | C |
+| L-26-37 | 39 | "**They that are left of you shall pine away in their iniquity in your enemies' lands; and also in the iniquities of their fathers shall they pine away with them**" | CURSE | S3E19 | C |
+| L-26-38 | 40 | **Stage 7, return**: "**They shall confess their iniquity, and the iniquity of their fathers, in their treachery which they committed against Me, and also that they walked contrary to Me**" | PROPH | S3E19 | C |
+| L-26-39 | 41 | "**I also walked contrary to them, and brought them into the land of their enemies; if then perchance their uncircumcised heart be humbled, and they then be paid the punishment of their iniquity**" | PROPH | S3E19 | C |
+| L-26-40 | 42 | "**Then will I remember My covenant with Jacob, and also My covenant with Isaac, and also My covenant with Abraham will I remember; and I will remember the land**" (in reverse order; Jacob spelled with an extra *vav* **[T]**) | PROPH | S3E19 | C |
+| L-26-41 | 43 | "**The land shall be left by them, and shall be paid her Sabbaths, while she lies desolate without them; they shall be paid the punishment of their iniquity; because they rejected My ordinances, and their soul abhorred My statutes**" | PROPH | S3E19 | C |
+| L-26-42 | 44 | "**And yet for all that, when they are in the land of their enemies, I will not reject them, neither will I abhor them, to destroy them utterly, and to break My covenant with them; for I am the LORD their God**" | PROPH | S3E19 | C |
+| L-26-43 | 45 | "**I will for their sakes remember the covenant of their ancestors (*brit rishonim*), whom I brought forth out of the land of Egypt in the sight of the nations, that I might be their God; I am the LORD**" | PROPH | S3E19 | C |
+| L-26-44 | 46 | "**These are the statutes and ordinances and laws (*ve-ha-torot*, plural **[T]**: Written and Oral Torah), which the LORD made between Him and the children of Israel in Mount Sinai by the hand of Moses**" | NARR | S3E19 | C |
 
 ### Leviticus 27 (1–34): Vows, Valuations, Consecrations, Tithes
 | ID | Vv. | Content | Tags | Ep | St |
