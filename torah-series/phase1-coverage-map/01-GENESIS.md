@@ -965,26 +965,26 @@
 ### Genesis 50 (1–26)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-50-01 | 1 | Joseph **falls upon his father's face**, weeps over him, kisses him | NARR | S1E38 | NS |
-| G-50-02 | 2 | Joseph commands his servants the **physicians** to **embalm** his father; the physicians embalm Israel | NARR | S1E38 | NS |
-| G-50-03 | 3 | **40 days** fulfilled for him (the days of embalming); the **Egyptians weep for him 70 days** | NARR, DEATH | S1E38 | NS |
-| G-50-04 | 4–5 | Days of weeping pass; Joseph speaks to **the house of Pharaoh**: "If I have found favor, speak in Pharaoh's ears: 'My father made me swear: in my grave **which I dug (*kariti*)** for myself in Canaan, there bury me'; let me go up and bury my father; I will return" | DIAL | S1E38 | NS |
-| G-50-05 | 6 | Pharaoh: "**Go up and bury your father, as he made you swear**" | DIAL | S1E38 | NS |
-| G-50-06 | 7–8 | Joseph goes up; with him all Pharaoh's servants, the **elders of his house**, all the elders of Egypt; all Joseph's house, his brothers, his father's house; only **little ones, flocks and herds left in Goshen** | NARR | S1E38 | NS |
-| G-50-07 | 9 | **Chariots and horsemen**; "a very great camp" | NARR | S1E38 | NS |
-| G-50-08 | 10 | They come to **Goren ha-Atad** (threshing floor of thorns), **beyond the Jordan**; lament with a very great and heavy lamentation; **seven days' mourning** for his father | DEATH, ITIN | S1E38 | NS |
-| G-50-09 | 11 | The Canaanites see the mourning at Goren ha-Atad: "This is a grievous mourning for Egypt"; named **Abel-mizraim** | NARR | S1E38 | NS |
-| G-50-10 | 12–13 | His sons do as he commanded; carry him to Canaan; bury him in the **cave of Machpelah**, the field Abraham bought from Ephron the Hittite before Mamre **[T]** (Esau's challenge, Chushim son of Dan) | DEATH | S1E38 | NS |
-| G-50-11 | 14 | Joseph returns to Egypt with his brothers and all who went up with him, after burying his father | NARR | S1E38 | NS |
-| G-50-12 | 15 | The brothers see their father is dead: "**Perhaps Joseph will hate us** and fully repay all the evil we did him" | DIAL | S1E38 | NS |
-| G-50-13 | 16–17 | They send a message to Joseph: "**Your father commanded before he died**: 'So shall you say to Joseph: Forgive, I pray, the transgression of your brothers and their sin, for they did you evil'; now forgive the transgression of the servants of the God of your father"; **Joseph weeps** when they speak to him **[T]** (whether Jacob actually said this) | DIAL | S1E38 | NS |
-| G-50-14 | 18 | His brothers also go and **fall down before his face**: "**Behold, we are your servants**" | DIAL | S1E38 | NS |
-| G-50-15 | 19–21 | "**Fear not; am I in the place of God?** You meant evil against me; **God meant it for good**, to bring about as it is this day, to save many people alive; now fear not; I will sustain you and your little ones"; he comforts them, speaks to their heart | DIAL | S1E38 | NS |
-| G-50-16 | 22 | Joseph dwells in Egypt, he and his father's house; lives **110 years** | NARR | S1E38 | NS |
-| G-50-17 | 23 | Joseph sees Ephraim's children of the **third generation**; the children of **Machir son of Manasseh** born upon Joseph's knees | GEN | S1E38 | NS |
-| G-50-18 | 24 | To his brothers: "I die; **God will surely remember you (*pakod yifkod*)** and bring you up out of this land to the land He swore to Abraham, Isaac and Jacob" | DIAL, PROPH | S1E38 | NS |
-| G-50-19 | 25 | Joseph makes the sons of Israel swear: "God will surely remember you, and **you shall carry up my bones from here**" | DIAL | S1E38 | NS |
-| G-50-20 | 26 | Joseph dies, **110 years old**; embalmed; put in a **coffin (*aron*) in Egypt** | DEATH | S1E38 | NS |
+| G-50-01 | 1 | Joseph **falls upon his father's face**, weeps over him, kisses him | NARR | S1E38 | C |
+| G-50-02 | 2 | Joseph commands his servants the **physicians** to **embalm** his father; the physicians embalm Israel | NARR | S1E38 | C |
+| G-50-03 | 3 | **40 days** fulfilled for him (the days of embalming); the **Egyptians weep for him 70 days** | NARR, DEATH | S1E38 | C |
+| G-50-04 | 4–5 | Days of weeping pass; Joseph speaks to **the house of Pharaoh**: "If I have found favor, speak in Pharaoh's ears: 'My father made me swear: in my grave **which I dug (*kariti*)** for myself in Canaan, there bury me'; let me go up and bury my father; I will return" | DIAL | S1E38 | C |
+| G-50-05 | 6 | Pharaoh: "**Go up and bury your father, as he made you swear**" | DIAL | S1E38 | C |
+| G-50-06 | 7–8 | Joseph goes up; with him all Pharaoh's servants, the **elders of his house**, all the elders of Egypt; all Joseph's house, his brothers, his father's house; only **little ones, flocks and herds left in Goshen** | NARR | S1E38 | C |
+| G-50-07 | 9 | **Chariots and horsemen**; "a very great camp" | NARR | S1E38 | C |
+| G-50-08 | 10 | They come to **Goren ha-Atad** (threshing floor of thorns), **beyond the Jordan**; lament with a very great and heavy lamentation; **seven days' mourning** for his father | DEATH, ITIN | S1E38 | C |
+| G-50-09 | 11 | The Canaanites see the mourning at Goren ha-Atad: "This is a grievous mourning for Egypt"; named **Abel-mizraim** | NARR | S1E38 | C |
+| G-50-10 | 12–13 | His sons do as he commanded; carry him to Canaan; bury him in the **cave of Machpelah**, the field Abraham bought from Ephron the Hittite before Mamre **[T]** (Esau's challenge, Chushim son of Dan) | DEATH | S1E38 | C |
+| G-50-11 | 14 | Joseph returns to Egypt with his brothers and all who went up with him, after burying his father | NARR | S1E38 | C |
+| G-50-12 | 15 | The brothers see their father is dead: "**Perhaps Joseph will hate us** and fully repay all the evil we did him" | DIAL | S1E38 | C |
+| G-50-13 | 16–17 | They send a message to Joseph: "**Your father commanded before he died**: 'So shall you say to Joseph: Forgive, I pray, the transgression of your brothers and their sin, for they did you evil'; now forgive the transgression of the servants of the God of your father"; **Joseph weeps** when they speak to him **[T]** (whether Jacob actually said this) | DIAL | S1E38 | C |
+| G-50-14 | 18 | His brothers also go and **fall down before his face**: "**Behold, we are your servants**" | DIAL | S1E38 | C |
+| G-50-15 | 19–21 | "**Fear not; am I in the place of God?** You meant evil against me; **God meant it for good**, to bring about as it is this day, to save many people alive; now fear not; I will sustain you and your little ones"; he comforts them, speaks to their heart | DIAL | S1E38 | C |
+| G-50-16 | 22 | Joseph dwells in Egypt, he and his father's house; lives **110 years** | NARR | S1E38 | C |
+| G-50-17 | 23 | Joseph sees Ephraim's children of the **third generation**; the children of **Machir son of Manasseh** born upon Joseph's knees | GEN | S1E38 | C |
+| G-50-18 | 24 | To his brothers: "I die; **God will surely remember you (*pakod yifkod*)** and bring you up out of this land to the land He swore to Abraham, Isaac and Jacob" | DIAL, PROPH | S1E38 | C |
+| G-50-19 | 25 | Joseph makes the sons of Israel swear: "God will surely remember you, and **you shall carry up my bones from here**" | DIAL | S1E38 | C |
+| G-50-20 | 26 | Joseph dies, **110 years old**; embalmed; put in a **coffin (*aron*) in Egypt** | DEATH | S1E38 | C |
 
 ---
 **END OF GENESIS · CHAZAK CHAZAK V'NITCHAZEK**
