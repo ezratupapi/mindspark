@@ -1134,19 +1134,19 @@
 ### Deuteronomy 34 (1–12): the Death of Moses
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-34-01 | 1a | **Moses went up from the plains of Moab unto Mount Nebo, to the top of Pisgah, that is over against Jericho** (in a single step **[T]**) | NARR | S5E25 | NS |
-| D-34-02 | 1b | **And the LORD showed him all the land, even Gilead as far as Dan** **[T]** (shown both the land and its future history: Samson of Dan, the judges, the kings, until the end of days) | NARR, PROPH | S5E25 | NS |
-| D-34-03 | 2 | **And all Naphtali, and the land of Ephraim and Manasseh, and all the land of Judah as far as the hinder sea** | NARR, ITIN | S5E25 | NS |
-| D-34-04 | 3 | **And the South (Negev), and the Plain, even the valley of Jericho the city of palm-trees, as far as Zoar** | NARR, ITIN | S5E25 | NS |
-| D-34-05 | 4 | "**This is the land which I swore unto Abraham, unto Isaac, and unto Jacob, saying: I will give it unto your seed; I have caused you to see it with your eyes, but you shall not go over thither**" (go tell the Patriarchs I fulfilled the oath **[T]**) | DIAL | S5E25 | NS |
-| D-34-06 | 5 | **So Moses the servant of the LORD (*eved Adonai*) died there in the land of Moab, according to the word of the LORD (*al pi Adonai*)** **[T]** ("by the mouth of the LORD": the divine kiss, *mitat neshikah*; who wrote this verse: God dictating and Moses writing in tears, or Joshua) | DEATH | S5E25 | NS |
-| D-34-07 | 6 | **And He buried him in the valley in the land of Moab over against Beth-peor; and no man knows of his sepulcher unto this day** (God Himself buried him **[T]**: the last act of kindness in the Torah, as the first was clothing Adam and Eve; the grave unknown so it would not become a shrine) | DEATH | S5E25 | NS |
-| D-34-08 | 7 | **And Moses was a hundred and twenty years old when he died: his eye was not dim, nor his natural force abated** (source of the blessing "until 120" **[T]**) | NARR | S5E25 | NS |
-| D-34-09 | 8 | **And the children of Israel wept for Moses in the plains of Moab thirty days; so the days of weeping in the mourning for Moses were ended** (only the men are mentioned, unlike for Aaron "all the house of Israel" **[T]**) | DEATH | S5E25 | NS |
-| D-34-10 | 9 | **And Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands upon him; and the children of Israel hearkened unto him, and did as the LORD commanded Moses** | NARR | S5E25 | NS |
-| D-34-11 | 10 | **And there has not arisen a prophet since in Israel like unto Moses, whom the LORD knew face to face** (one of Rambam's 13 Principles **[T]**) | NARR | S5E25 | NS |
-| D-34-12 | 11 | **In all the signs and the wonders, which the LORD sent him to do in the land of Egypt, to Pharaoh, and to all his servants, and to all his land** | NARR | S5E25 | NS |
-| D-34-13 | 12 | **And in all the mighty hand, and in all the great terror, which Moses wrought in the sight of all Israel (*le-einei kol Yisrael*)** (the breaking of the tablets before their eyes **[T]**; the Torah ends with *Yisrael* and begins again with *Bereishit*, the cycle of Simchat Torah) | NARR | S5E25 | NS |
+| D-34-01 | 1a | **Moses went up from the plains of Moab unto Mount Nebo, to the top of Pisgah, that is over against Jericho** (in a single step **[T]**) | NARR | S5E25 | C |
+| D-34-02 | 1b | **And the LORD showed him all the land, even Gilead as far as Dan** **[T]** (shown both the land and its future history: Samson of Dan, the judges, the kings, until the end of days) | NARR, PROPH | S5E25 | C |
+| D-34-03 | 2 | **And all Naphtali, and the land of Ephraim and Manasseh, and all the land of Judah as far as the hinder sea** | NARR, ITIN | S5E25 | C |
+| D-34-04 | 3 | **And the South (Negev), and the Plain, even the valley of Jericho the city of palm-trees, as far as Zoar** | NARR, ITIN | S5E25 | C |
+| D-34-05 | 4 | "**This is the land which I swore unto Abraham, unto Isaac, and unto Jacob, saying: I will give it unto your seed; I have caused you to see it with your eyes, but you shall not go over thither**" (go tell the Patriarchs I fulfilled the oath **[T]**) | DIAL | S5E25 | C |
+| D-34-06 | 5 | **So Moses the servant of the LORD (*eved Adonai*) died there in the land of Moab, according to the word of the LORD (*al pi Adonai*)** **[T]** ("by the mouth of the LORD": the divine kiss, *mitat neshikah*; who wrote this verse: God dictating and Moses writing in tears, or Joshua) | DEATH | S5E25 | C |
+| D-34-07 | 6 | **And He buried him in the valley in the land of Moab over against Beth-peor; and no man knows of his sepulcher unto this day** (God Himself buried him **[T]**: the last act of kindness in the Torah, as the first was clothing Adam and Eve; the grave unknown so it would not become a shrine) | DEATH | S5E25 | C |
+| D-34-08 | 7 | **And Moses was a hundred and twenty years old when he died: his eye was not dim, nor his natural force abated** (source of the blessing "until 120" **[T]**) | NARR | S5E25 | C |
+| D-34-09 | 8 | **And the children of Israel wept for Moses in the plains of Moab thirty days; so the days of weeping in the mourning for Moses were ended** (only the men are mentioned, unlike for Aaron "all the house of Israel" **[T]**) | DEATH | S5E25 | C |
+| D-34-10 | 9 | **And Joshua the son of Nun was full of the spirit of wisdom; for Moses had laid his hands upon him; and the children of Israel hearkened unto him, and did as the LORD commanded Moses** | NARR | S5E25 | C |
+| D-34-11 | 10 | **And there has not arisen a prophet since in Israel like unto Moses, whom the LORD knew face to face** (one of Rambam's 13 Principles **[T]**) | NARR | S5E25 | C |
+| D-34-12 | 11 | **In all the signs and the wonders, which the LORD sent him to do in the land of Egypt, to Pharaoh, and to all his servants, and to all his land** | NARR | S5E25 | C |
+| D-34-13 | 12 | **And in all the mighty hand, and in all the great terror, which Moses wrought in the sight of all Israel (*le-einei kol Yisrael*)** (the breaking of the tablets before their eyes **[T]**; the Torah ends with *Yisrael* and begins again with *Bereishit*, the cycle of Simchat Torah) | NARR | S5E25 | C |
 
 ---
 **END OF DEUTERONOMY · END OF THE TORAH · CHAZAK CHAZAK V'NITCHAZEK**
