@@ -798,67 +798,67 @@
 ### Leviticus 25 (1–55): Shemitah, Jubilee, Redemption
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-25-01 | 1 | "**The LORD spoke to Moses in Mount Sinai (*be-Har Sinai*)**" **[T]** ("What has *shemitah* to do with Sinai?": all details were given at Sinai) | NARR | S3E18 | NS |
-| L-25-02 | 2 | "**When you come into the land which I give you, then shall the land keep a Sabbath to the LORD**" | LAW | S3E18 | NS |
-| L-25-03 | 3 | "**Six years you shall sow your field, and six years you shall prune your vineyard, and gather in its produce**" | LAW | S3E18 | NS |
-| L-25-04 | 4 | "**In the seventh year shall be a Sabbath of solemn rest for the land; you shall neither sow your field, nor prune your vineyard**" | LAW | S3E18 | NS |
-| L-25-05 | 5 | "**That which grows of itself (*sefi'ach*) of your harvest you shall not reap, and the grapes of your undressed vine (*nezirecha*) you shall not gather**; a year of solemn rest" | LAW | S3E18 | NS |
-| L-25-06 | 6 | "**The Sabbath-produce of the land shall be for food for you: for you, your servant, your maid, your hired servant, the settler by your side**" | LAW | S3E18 | NS |
-| L-25-07 | 7 | "**And for your cattle, and for the beasts in your land, shall all its increase be for food**" (*bi'ur*: removing produce when it vanishes from the field **[T]**) | LAW | S3E18 | NS |
-| L-25-08 | 8 | **Yovel (Jubilee)**: "**You shall number seven Sabbaths of years, seven times seven years**; forty-nine years" | LAW | S3E18 | NS |
-| L-25-09 | 9 | "**You shall make proclamation with the blast of the horn (*shofar teruah*) on the tenth day of the seventh month; in the Day of Atonement**, throughout all your land" | LAW | S3E18 | NS |
-| L-25-10 | 10a | "**You shall hallow the fiftieth year, and proclaim liberty (*dror*) throughout the land unto all the inhabitants thereof**" | LAW | S3E18 | NS |
-| L-25-11 | 10b | "**It shall be a jubilee (*yovel*) to you; you shall return every man to his possession, every man to his family**" | LAW | S3E18 | NS |
-| L-25-12 | 11 | "**A jubilee shall that fiftieth year be; you shall not sow, neither reap that which grows of itself, nor gather the undressed vines**" | LAW | S3E18 | NS |
-| L-25-13 | 12 | "**For it is a jubilee; it shall be holy to you; you shall eat its increase out of the field**" | LAW | S3E18 | NS |
-| L-25-14 | 13 | "**In this year of jubilee you shall return every man to his possession**" | LAW | S3E18 | NS |
-| L-25-15 | 14 | **Overreaching (*ona'ah*)**: "**If you sell aught to your neighbor, or buy of your neighbor's hand, you shall not wrong one another**" **[T]** (price deviation beyond one-sixth) | LAW | S3E18 | NS |
-| L-25-16 | 15 | "**According to the number of years after the jubilee you shall buy of your neighbor; according to the number of years of the crops he shall sell to you**" | LAW, MEAS | S3E18 | NS |
-| L-25-17 | 16 | "**According to the multitude of the years you shall increase its price; according to the fewness of the years you shall diminish it; for the number of crops he sells you**" | LAW | S3E18 | NS |
-| L-25-18 | 17 | "**You shall not wrong one another (*lo tonu ish et amito*)**; but you shall fear your God" (*ona'at devarim*: wounding words **[T]**) | LAW | S3E18 | NS |
-| L-25-19 | 18–19 | "**Do My statutes, keep My ordinances; you shall dwell in the land in safety; the land shall yield its fruit, you shall eat your fill**" | LAW, BLESS | S3E18 | NS |
-| L-25-20 | 20 | "**If you shall say: 'What shall we eat the seventh year? Behold, we may not sow, nor gather in our increase'**" | DIAL | S3E18 | NS |
-| L-25-21 | 21 | "**Then I will command My blessing upon you in the sixth year, and it shall bring forth produce for the three years**" | BLESS | S3E18 | NS |
-| L-25-22 | 22 | "**You shall sow the eighth year, and eat of the produce, the old store, until the ninth year**" | LAW | S3E18 | NS |
-| L-25-23 | 23 | "**The land shall not be sold in perpetuity (*la-tzmitut*); for the land is Mine; for you are strangers and settlers with Me**" | LAW | S3E18 | NS |
-| L-25-24 | 24 | "**In all the land of your possession you shall grant a redemption (*ge'ulah*) for the land**" | LAW | S3E18 | NS |
-| L-25-25 | 25 | **The kinsman-redeemer (*go'el*)**: "**If your brother be waxen poor, and sell some of his possession, then shall his kinsman that is next to him come, and shall redeem that which his brother has sold**" | LAW | S3E18 | NS |
-| L-25-26 | 26–27 | "**If a man have no one to redeem it, and he be waxen rich and find sufficient means: let him count the years of its sale, restore the overplus to the man to whom he sold it; and return to his possession**" | LAW | S3E18 | NS |
-| L-25-27 | 28 | "**If he has not sufficient means, what he sold remains in the hand of the buyer until the year of jubilee; in the jubilee it shall go out, and he shall return to his possession**" | LAW | S3E18 | NS |
-| L-25-28 | 29 | **Houses in walled cities**: "**If a man sell a dwelling-house in a walled city, he may redeem it within a whole year after it is sold; for a full year shall he have the right of redemption**" | LAW | S3E18 | NS |
-| L-25-29 | 30 | "**If it be not redeemed within the space of a full year, the house in the walled city shall be made sure in perpetuity to him that bought it, throughout his generations; it shall not go out in the jubilee**" (the *lo* / *lo* spelling **[T]**) | LAW | S3E18 | NS |
-| L-25-30 | 31 | "**The houses of the villages which have no wall round about shall be reckoned with the fields of the country; they may be redeemed, and they shall go out in the jubilee**" | LAW | S3E18 | NS |
-| L-25-31 | 32 | **Levitical cities**: "**The cities of the Levites, the houses of the cities of their possession, may the Levites redeem at any time**" | LAW | S3E18 | NS |
-| L-25-32 | 33 | "**If one of the Levites redeem not, then the house sold in the city of his possession shall go out in the jubilee; for the houses of the Levite cities are their possession among Israel**" | LAW | S3E18 | NS |
-| L-25-33 | 34 | "**But the fields of the open land (*migrash*) about their cities may not be sold; for that is their perpetual possession**" | LAW | S3E18 | NS |
-| L-25-34 | 35 | **Supporting the poor**: "**If your brother be waxen poor, and his means fail with you, then you shall uphold him (*ve-hechezakta bo*)**" **[T]** (Maimonides: the highest level of charity is preventing poverty); "**as a stranger and a settler shall he live with you**" | LAW | S3E18 | NS |
-| L-25-35 | 36 | "**Take no interest (*neshech*) of him or increase (*tarbit*); but fear your God; that your brother may live with you**" | LAW | S3E18 | NS |
-| L-25-36 | 37 | "**You shall not give him your money upon interest, nor give him your food for increase**" | LAW | S3E18 | NS |
-| L-25-37 | 38 | "**I am the LORD your God, who brought you forth out of the land of Egypt, to give you the land of Canaan, to be your God**" | LAW | S3E18 | NS |
-| L-25-38 | 39 | **The Hebrew bondman**: "**If your brother be waxen poor with you, and sell himself to you, you shall not make him to serve as a bondservant (*avodat aved*)**" **[T]** (no degrading tasks) | LAW | S3E18 | NS |
-| L-25-39 | 40 | "**As a hired servant and as a settler shall he be with you; he shall serve with you until the year of jubilee**" | LAW | S3E18 | NS |
-| L-25-40 | 41 | "**Then shall he go out from you, he and his children with him, and shall return to his own family, and to the possession of his fathers**" | LAW | S3E18 | NS |
-| L-25-41 | 42 | "**For they are My servants, whom I brought forth out of the land of Egypt; they shall not be sold as bondmen (*mimkeret aved*)**" | LAW | S3E18 | NS |
-| L-25-42 | 43 | "**You shall not rule over him with rigor (*be-farech*); but you shall fear your God**" **[T]** (no pointless work: "warm this water" when not needed) | LAW | S3E18 | NS |
-| L-25-43 | 44 | "**As for your bondmen and bondmaids, whom you may have: of the nations that are round about you, of them shall you buy**" | LAW | S3E18 | NS |
-| L-25-44 | 45 | "**Moreover of the children of the strangers that sojourn among you, of them may you buy, and of their families with you, which they have begotten in your land**" | LAW | S3E18 | NS |
-| L-25-45 | 46 | "**You may make them an inheritance for your children after you, to hold for a possession; of them may you take your bondmen forever; but over your brethren the children of Israel you shall not rule, one over another, with rigor**" | LAW | S3E18 | NS |
-| L-25-46 | 47 | **Israelite sold to a non-Israelite**: "**If a stranger or settler with you be waxen rich, and your brother be waxen poor beside him, and sell himself to the stranger or settler, or to the offshoot of a stranger's family**" | LAW | S3E18 | NS |
-| L-25-47 | 48 | "**After he is sold he may be redeemed; one of his brethren may redeem him**" | LAW | S3E18 | NS |
-| L-25-48 | 49 | "**Or his uncle, or his uncle's son, or any that is nigh of kin to him of his family; or if he be waxen rich, he may redeem himself**" | LAW | S3E18 | NS |
-| L-25-49 | 50 | "**He shall reckon with him that bought him from the year he sold himself to him unto the year of jubilee**; the price according to the number of years; **according to the time of a hired servant**" | LAW, MEAS | S3E18 | NS |
-| L-25-50 | 51 | "**If there be yet many years, according to them he shall give back the price of his redemption**" | LAW | S3E18 | NS |
-| L-25-51 | 52 | "**If there remain but few years unto the year of jubilee, he shall reckon with him; according to his years he shall give back the price**" | LAW | S3E18 | NS |
-| L-25-52 | 53 | "**As a servant hired year by year shall he be with him; he shall not rule with rigor over him in your sight**" | LAW | S3E18 | NS |
-| L-25-53 | 54 | "**If he be not redeemed by these means, then he shall go out in the year of jubilee, he and his children with him**" | LAW | S3E18 | NS |
-| L-25-54 | 55 | "**For unto Me the children of Israel are servants; they are My servants whom I brought forth out of the land of Egypt; I am the LORD your God**" | LAW | S3E18 | NS |
+| L-25-01 | 1 | "**The LORD spoke to Moses in Mount Sinai (*be-Har Sinai*)**" **[T]** ("What has *shemitah* to do with Sinai?": all details were given at Sinai) | NARR | S3E18 | C |
+| L-25-02 | 2 | "**When you come into the land which I give you, then shall the land keep a Sabbath to the LORD**" | LAW | S3E18 | C |
+| L-25-03 | 3 | "**Six years you shall sow your field, and six years you shall prune your vineyard, and gather in its produce**" | LAW | S3E18 | C |
+| L-25-04 | 4 | "**In the seventh year shall be a Sabbath of solemn rest for the land; you shall neither sow your field, nor prune your vineyard**" | LAW | S3E18 | C |
+| L-25-05 | 5 | "**That which grows of itself (*sefi'ach*) of your harvest you shall not reap, and the grapes of your undressed vine (*nezirecha*) you shall not gather**; a year of solemn rest" | LAW | S3E18 | C |
+| L-25-06 | 6 | "**The Sabbath-produce of the land shall be for food for you: for you, your servant, your maid, your hired servant, the settler by your side**" | LAW | S3E18 | C |
+| L-25-07 | 7 | "**And for your cattle, and for the beasts in your land, shall all its increase be for food**" (*bi'ur*: removing produce when it vanishes from the field **[T]**) | LAW | S3E18 | C |
+| L-25-08 | 8 | **Yovel (Jubilee)**: "**You shall number seven Sabbaths of years, seven times seven years**; forty-nine years" | LAW | S3E18 | C |
+| L-25-09 | 9 | "**You shall make proclamation with the blast of the horn (*shofar teruah*) on the tenth day of the seventh month; in the Day of Atonement**, throughout all your land" | LAW | S3E18 | C |
+| L-25-10 | 10a | "**You shall hallow the fiftieth year, and proclaim liberty (*dror*) throughout the land unto all the inhabitants thereof**" | LAW | S3E18 | C |
+| L-25-11 | 10b | "**It shall be a jubilee (*yovel*) to you; you shall return every man to his possession, every man to his family**" | LAW | S3E18 | C |
+| L-25-12 | 11 | "**A jubilee shall that fiftieth year be; you shall not sow, neither reap that which grows of itself, nor gather the undressed vines**" | LAW | S3E18 | C |
+| L-25-13 | 12 | "**For it is a jubilee; it shall be holy to you; you shall eat its increase out of the field**" | LAW | S3E18 | C |
+| L-25-14 | 13 | "**In this year of jubilee you shall return every man to his possession**" | LAW | S3E18 | C |
+| L-25-15 | 14 | **Overreaching (*ona'ah*)**: "**If you sell aught to your neighbor, or buy of your neighbor's hand, you shall not wrong one another**" **[T]** (price deviation beyond one-sixth) | LAW | S3E18 | C |
+| L-25-16 | 15 | "**According to the number of years after the jubilee you shall buy of your neighbor; according to the number of years of the crops he shall sell to you**" | LAW, MEAS | S3E18 | C |
+| L-25-17 | 16 | "**According to the multitude of the years you shall increase its price; according to the fewness of the years you shall diminish it; for the number of crops he sells you**" | LAW | S3E18 | C |
+| L-25-18 | 17 | "**You shall not wrong one another (*lo tonu ish et amito*)**; but you shall fear your God" (*ona'at devarim*: wounding words **[T]**) | LAW | S3E18 | C |
+| L-25-19 | 18–19 | "**Do My statutes, keep My ordinances; you shall dwell in the land in safety; the land shall yield its fruit, you shall eat your fill**" | LAW, BLESS | S3E18 | C |
+| L-25-20 | 20 | "**If you shall say: 'What shall we eat the seventh year? Behold, we may not sow, nor gather in our increase'**" | DIAL | S3E18 | C |
+| L-25-21 | 21 | "**Then I will command My blessing upon you in the sixth year, and it shall bring forth produce for the three years**" | BLESS | S3E18 | C |
+| L-25-22 | 22 | "**You shall sow the eighth year, and eat of the produce, the old store, until the ninth year**" | LAW | S3E18 | C |
+| L-25-23 | 23 | "**The land shall not be sold in perpetuity (*la-tzmitut*); for the land is Mine; for you are strangers and settlers with Me**" | LAW | S3E18 | C |
+| L-25-24 | 24 | "**In all the land of your possession you shall grant a redemption (*ge'ulah*) for the land**" | LAW | S3E18 | C |
+| L-25-25 | 25 | **The kinsman-redeemer (*go'el*)**: "**If your brother be waxen poor, and sell some of his possession, then shall his kinsman that is next to him come, and shall redeem that which his brother has sold**" | LAW | S3E18 | C |
+| L-25-26 | 26–27 | "**If a man have no one to redeem it, and he be waxen rich and find sufficient means: let him count the years of its sale, restore the overplus to the man to whom he sold it; and return to his possession**" | LAW | S3E18 | C |
+| L-25-27 | 28 | "**If he has not sufficient means, what he sold remains in the hand of the buyer until the year of jubilee; in the jubilee it shall go out, and he shall return to his possession**" | LAW | S3E18 | C |
+| L-25-28 | 29 | **Houses in walled cities**: "**If a man sell a dwelling-house in a walled city, he may redeem it within a whole year after it is sold; for a full year shall he have the right of redemption**" | LAW | S3E18 | C |
+| L-25-29 | 30 | "**If it be not redeemed within the space of a full year, the house in the walled city shall be made sure in perpetuity to him that bought it, throughout his generations; it shall not go out in the jubilee**" (the *lo* / *lo* spelling **[T]**) | LAW | S3E18 | C |
+| L-25-30 | 31 | "**The houses of the villages which have no wall round about shall be reckoned with the fields of the country; they may be redeemed, and they shall go out in the jubilee**" | LAW | S3E18 | C |
+| L-25-31 | 32 | **Levitical cities**: "**The cities of the Levites, the houses of the cities of their possession, may the Levites redeem at any time**" | LAW | S3E18 | C |
+| L-25-32 | 33 | "**If one of the Levites redeem not, then the house sold in the city of his possession shall go out in the jubilee; for the houses of the Levite cities are their possession among Israel**" | LAW | S3E18 | C |
+| L-25-33 | 34 | "**But the fields of the open land (*migrash*) about their cities may not be sold; for that is their perpetual possession**" | LAW | S3E18 | C |
+| L-25-34 | 35 | **Supporting the poor**: "**If your brother be waxen poor, and his means fail with you, then you shall uphold him (*ve-hechezakta bo*)**" **[T]** (Maimonides: the highest level of charity is preventing poverty); "**as a stranger and a settler shall he live with you**" | LAW | S3E18 | C |
+| L-25-35 | 36 | "**Take no interest (*neshech*) of him or increase (*tarbit*); but fear your God; that your brother may live with you**" | LAW | S3E18 | C |
+| L-25-36 | 37 | "**You shall not give him your money upon interest, nor give him your food for increase**" | LAW | S3E18 | C |
+| L-25-37 | 38 | "**I am the LORD your God, who brought you forth out of the land of Egypt, to give you the land of Canaan, to be your God**" | LAW | S3E18 | C |
+| L-25-38 | 39 | **The Hebrew bondman**: "**If your brother be waxen poor with you, and sell himself to you, you shall not make him to serve as a bondservant (*avodat aved*)**" **[T]** (no degrading tasks) | LAW | S3E18 | C |
+| L-25-39 | 40 | "**As a hired servant and as a settler shall he be with you; he shall serve with you until the year of jubilee**" | LAW | S3E18 | C |
+| L-25-40 | 41 | "**Then shall he go out from you, he and his children with him, and shall return to his own family, and to the possession of his fathers**" | LAW | S3E18 | C |
+| L-25-41 | 42 | "**For they are My servants, whom I brought forth out of the land of Egypt; they shall not be sold as bondmen (*mimkeret aved*)**" | LAW | S3E18 | C |
+| L-25-42 | 43 | "**You shall not rule over him with rigor (*be-farech*); but you shall fear your God**" **[T]** (no pointless work: "warm this water" when not needed) | LAW | S3E18 | C |
+| L-25-43 | 44 | "**As for your bondmen and bondmaids, whom you may have: of the nations that are round about you, of them shall you buy**" | LAW | S3E18 | C |
+| L-25-44 | 45 | "**Moreover of the children of the strangers that sojourn among you, of them may you buy, and of their families with you, which they have begotten in your land**" | LAW | S3E18 | C |
+| L-25-45 | 46 | "**You may make them an inheritance for your children after you, to hold for a possession; of them may you take your bondmen forever; but over your brethren the children of Israel you shall not rule, one over another, with rigor**" | LAW | S3E18 | C |
+| L-25-46 | 47 | **Israelite sold to a non-Israelite**: "**If a stranger or settler with you be waxen rich, and your brother be waxen poor beside him, and sell himself to the stranger or settler, or to the offshoot of a stranger's family**" | LAW | S3E18 | C |
+| L-25-47 | 48 | "**After he is sold he may be redeemed; one of his brethren may redeem him**" | LAW | S3E18 | C |
+| L-25-48 | 49 | "**Or his uncle, or his uncle's son, or any that is nigh of kin to him of his family; or if he be waxen rich, he may redeem himself**" | LAW | S3E18 | C |
+| L-25-49 | 50 | "**He shall reckon with him that bought him from the year he sold himself to him unto the year of jubilee**; the price according to the number of years; **according to the time of a hired servant**" | LAW, MEAS | S3E18 | C |
+| L-25-50 | 51 | "**If there be yet many years, according to them he shall give back the price of his redemption**" | LAW | S3E18 | C |
+| L-25-51 | 52 | "**If there remain but few years unto the year of jubilee, he shall reckon with him; according to his years he shall give back the price**" | LAW | S3E18 | C |
+| L-25-52 | 53 | "**As a servant hired year by year shall he be with him; he shall not rule with rigor over him in your sight**" | LAW | S3E18 | C |
+| L-25-53 | 54 | "**If he be not redeemed by these means, then he shall go out in the year of jubilee, he and his children with him**" | LAW | S3E18 | C |
+| L-25-54 | 55 | "**For unto Me the children of Israel are servants; they are My servants whom I brought forth out of the land of Egypt; I am the LORD your God**" | LAW | S3E18 | C |
 
 ### Leviticus 26:1–2
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-26-01 | 1a | "**You shall make for yourselves no idols, neither shall you rear up a graven image, or a pillar (*matzevah*)**" | LAW | S3E18 | NS |
-| L-26-02 | 1b | "**Neither shall you place any figured stone (*even maskit*) in your land, to bow down upon it**" **[T]** (prostrating on stone floors only in the Temple) | LAW | S3E18 | NS |
-| L-26-03 | 2 | "**You shall keep My Shabbatot, and reverence My sanctuary**; I am the LORD" | LAW | S3E18 | NS |
+| L-26-01 | 1a | "**You shall make for yourselves no idols, neither shall you rear up a graven image, or a pillar (*matzevah*)**" | LAW | S3E18 | C |
+| L-26-02 | 1b | "**Neither shall you place any figured stone (*even maskit*) in your land, to bow down upon it**" **[T]** (prostrating on stone floors only in the Temple) | LAW | S3E18 | C |
+| L-26-03 | 2 | "**You shall keep My Shabbatot, and reverence My sanctuary**; I am the LORD" | LAW | S3E18 | C |
 
 ## PARASHAT BECHUKOTAI (26:3–27:34)
 
