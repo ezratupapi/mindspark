@@ -195,46 +195,46 @@
 | E-09-06 | 10 | They take soot of the furnace, stand before Pharaoh; Moses throws it heavenward; boils on man and beast | NARR | S2E06 | C |
 | E-09-07 | 11 | **The magicians cannot stand before Moses because of the boils**, for the boils were upon the magicians and all the Egyptians | NARR | S2E06 | C |
 | E-09-08 | 12 | **The LORD hardens Pharaoh's heart** (first time stated directly **[T]**) | NARR | S2E06 | C |
-| E-09-09 | 13–14 | **Plague 7 announced (Hail, *barad*):** "Rise early… 'Let My people go… for **this time I will send all My plagues upon your heart**… that you may know **there is none like Me in all the earth**'" | DIAL | S2E07 | NS |
-| E-09-10 | 15–16 | "'For now I could have stretched out My hand and smitten you with pestilence, and you would be cut off; but **for this I have raised you up**: to show you My power, and that **My name be declared throughout all the earth**'" | DIAL | S2E07 | NS |
-| E-09-11 | 17–18 | "'Still you **exalt yourself (*mistolel*)** against My people… tomorrow about this time I will rain **a very grievous hail**, such as has **not been in Egypt since the day it was founded**'" | DIAL | S2E07 | NS |
-| E-09-12 | 19 | "'Now send, **hasten in your cattle** and all you have in the field; every man and beast in the field not brought home, the hail shall come down upon them, and they shall die'" | DIAL | S2E07 | NS |
-| E-09-13 | 20–21 | **He who feared the word of the LORD** among Pharaoh's servants makes his servants and cattle flee into the houses; he who **regarded not** leaves them in the field | NARR | S2E07 | NS |
-| E-09-14 | 22 | "Stretch forth your hand toward heaven, that there be hail in all Egypt on man, beast, and every herb of the field" | DIAL | S2E07 | NS |
-| E-09-15 | 23–24 | Moses stretches forth his staff; the LORD sends **thunder (*kolot*) and hail; fire runs down to the earth**; hail and **fire flashing (*mitlakachat*) in the midst of the hail**, very grievous, none like it in all Egypt since it became a nation **[T]** (fire and ice in harmony) | NARR | S2E07 | NS |
-| E-09-16 | 25 | Hail smites all in the field, man and beast; every herb; **breaks every tree** | NARR | S2E07 | NS |
-| E-09-17 | 26 | Only in the **land of Goshen**, where Israel is, **no hail** | NARR | S2E07 | NS |
-| E-09-18 | 27–28 | Pharaoh sends, calls Moses and Aaron: "**I have sinned this time; the LORD is righteous, and I and my people are wicked**; entreat the LORD; **enough of these mighty thunderings and hail**; I will let you go; you shall stay no longer" | DIAL | S2E07 | NS |
-| E-09-19 | 29–30 | Moses: "As soon as I am gone out of the city I will **spread forth my hands**; the thunders shall cease, no more hail, that you may know **the earth is the LORD's**; but as for you and your servants, **I know you do not yet fear the LORD God**" | DIAL | S2E07 | NS |
-| E-09-20 | 31–32 | The **flax and the barley** were smitten, for the barley was in the ear and the flax in bloom; the **wheat and spelt (*kusemet*)** not smitten, for they ripen late (*afilot*) | NARR | S2E07 | NS |
-| E-09-21 | 33 | Moses goes out of the city from Pharaoh, spreads his hands to the LORD; thunders and hail cease; rain not poured upon the earth | NARR | S2E07 | NS |
-| E-09-22 | 34–35 | Pharaoh sees rain, hail and thunders ceased; **sins yet more**; hardens his heart, he and his servants; does not let Israel go, as the LORD spoke by Moses | NARR | S2E07 | NS |
+| E-09-09 | 13–14 | **Plague 7 announced (Hail, *barad*):** "Rise early… 'Let My people go… for **this time I will send all My plagues upon your heart**… that you may know **there is none like Me in all the earth**'" | DIAL | S2E07 | C |
+| E-09-10 | 15–16 | "'For now I could have stretched out My hand and smitten you with pestilence, and you would be cut off; but **for this I have raised you up**: to show you My power, and that **My name be declared throughout all the earth**'" | DIAL | S2E07 | C |
+| E-09-11 | 17–18 | "'Still you **exalt yourself (*mistolel*)** against My people… tomorrow about this time I will rain **a very grievous hail**, such as has **not been in Egypt since the day it was founded**'" | DIAL | S2E07 | C |
+| E-09-12 | 19 | "'Now send, **hasten in your cattle** and all you have in the field; every man and beast in the field not brought home, the hail shall come down upon them, and they shall die'" | DIAL | S2E07 | C |
+| E-09-13 | 20–21 | **He who feared the word of the LORD** among Pharaoh's servants makes his servants and cattle flee into the houses; he who **regarded not** leaves them in the field | NARR | S2E07 | C |
+| E-09-14 | 22 | "Stretch forth your hand toward heaven, that there be hail in all Egypt on man, beast, and every herb of the field" | DIAL | S2E07 | C |
+| E-09-15 | 23–24 | Moses stretches forth his staff; the LORD sends **thunder (*kolot*) and hail; fire runs down to the earth**; hail and **fire flashing (*mitlakachat*) in the midst of the hail**, very grievous, none like it in all Egypt since it became a nation **[T]** (fire and ice in harmony) | NARR | S2E07 | C |
+| E-09-16 | 25 | Hail smites all in the field, man and beast; every herb; **breaks every tree** | NARR | S2E07 | C |
+| E-09-17 | 26 | Only in the **land of Goshen**, where Israel is, **no hail** | NARR | S2E07 | C |
+| E-09-18 | 27–28 | Pharaoh sends, calls Moses and Aaron: "**I have sinned this time; the LORD is righteous, and I and my people are wicked**; entreat the LORD; **enough of these mighty thunderings and hail**; I will let you go; you shall stay no longer" | DIAL | S2E07 | C |
+| E-09-19 | 29–30 | Moses: "As soon as I am gone out of the city I will **spread forth my hands**; the thunders shall cease, no more hail, that you may know **the earth is the LORD's**; but as for you and your servants, **I know you do not yet fear the LORD God**" | DIAL | S2E07 | C |
+| E-09-20 | 31–32 | The **flax and the barley** were smitten, for the barley was in the ear and the flax in bloom; the **wheat and spelt (*kusemet*)** not smitten, for they ripen late (*afilot*) | NARR | S2E07 | C |
+| E-09-21 | 33 | Moses goes out of the city from Pharaoh, spreads his hands to the LORD; thunders and hail cease; rain not poured upon the earth | NARR | S2E07 | C |
+| E-09-22 | 34–35 | Pharaoh sees rain, hail and thunders ceased; **sins yet more**; hardens his heart, he and his servants; does not let Israel go, as the LORD spoke by Moses | NARR | S2E07 | C |
 
 ## PARASHAT BO (10:1–13:16)
 
 ### Exodus 10 (1–29)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-10-01 | 1–2 | "Go in to Pharaoh, for I have hardened his heart… that I might show these My signs; and that **you may tell in the ears of your son and your son's son** what I have wrought (*hitalalti*) in Egypt… that you may know I am the LORD" | DIAL | S2E07 | NS |
-| E-10-02 | 3–6 | **Plague 8 announced (Locusts, *arbeh*):** "'**How long will you refuse to humble yourself before Me?**… tomorrow I bring locusts into your border; they cover the **eye (face) of the earth**, eat the residue that escaped from the hail, every tree; fill your houses… which neither your fathers nor fathers' fathers have seen'"; Moses turns and goes out | DIAL | S2E07 | NS |
-| E-10-03 | 7 | Pharaoh's servants: "**How long shall this man be a snare to us?** Let the men go… **Do you not yet know that Egypt is destroyed?**" | DIAL | S2E07 | NS |
-| E-10-04 | 8 | Moses and Aaron brought back: "Go, serve the LORD your God; **but who are they that shall go?**" | DIAL | S2E07 | NS |
-| E-10-05 | 9 | Moses: "**With our young and with our old we will go; with our sons and daughters, flocks and herds**, for we must hold a feast to the LORD" | DIAL | S2E07 | NS |
-| E-10-06 | 10–11 | Pharaoh: "So be the LORD with you, as I will let you go with your little ones! **See, evil is before your face (*ra'ah neged peneichem*)** **[T]** (the star "Ra'ah", blood); not so: **go now, you who are men**, serve the LORD, for that is what you desire"; **they are driven out** from Pharaoh's presence | DIAL | S2E07 | NS |
-| E-10-07 | 12 | "Stretch out your hand over Egypt for the locusts… eat every herb of the land, all the hail has left" | DIAL | S2E07 | NS |
-| E-10-08 | 13 | Moses stretches forth his staff; the LORD brings an **east wind** all that day and night; by morning the east wind brings the locusts | NARR | S2E07 | NS |
-| E-10-09 | 14–15 | Locusts over all Egypt, rest in all its borders, very grievous; before them **no such locusts, nor after them shall be such**; they cover the face of the whole earth, the land **darkened**; eat every herb and fruit left by the hail; **not a green thing remains**, tree or herb, through all Egypt | NARR | S2E07 | NS |
-| E-10-10 | 16–17 | Pharaoh calls Moses and Aaron **in haste**: "**I have sinned against the LORD your God and against you; forgive my sin, I pray, only this once**; entreat… that He take away from me **this death** only" | DIAL | S2E07 | NS |
-| E-10-11 | 18–19 | Moses entreats; the LORD turns **an exceedingly strong west wind (*ruach yam*)**; takes up the locusts, drives them into the **Reed Sea (*Yam Suf*)**; **not one locust** remains in all Egypt | NARR | S2E07 | NS |
-| E-10-12 | 20 | The LORD hardens Pharaoh's heart; he does not let Israel go | NARR | S2E07 | NS |
-| E-10-13 | 21 | **Plague 9 (Darkness, *choshech*)**, no warning: "Stretch out your hand toward heaven, that there be darkness over Egypt, **darkness which may be felt (*vayamesh choshech*)**" | DIAL | S2E07 | NS |
-| E-10-14 | 22 | Moses stretches forth his hand; a **thick darkness (*choshech afelah*)** in all Egypt **three days** | NARR | S2E07 | NS |
-| E-10-15 | 23 | They **saw not one another**, nor **rose from their place** three days **[T]** (two phases of darkness); but **all the children of Israel had light in their dwellings** | NARR | S2E07 | NS |
-| E-10-16 | 24 | Pharaoh calls Moses: "Go, serve the LORD; only **let your flocks and herds be stayed**; let your little ones also go with you" | DIAL | S2E07 | NS |
-| E-10-17 | 25–26 | Moses: "You must also give into our hand sacrifices and burnt offerings… our cattle also shall go with us; **there shall not a hoof be left behind**, for thereof must we take to serve the LORD; **we know not with what we must serve the LORD until we come there**" | DIAL | S2E07 | NS |
-| E-10-18 | 27 | The LORD hardens Pharaoh's heart; he would not let them go | NARR | S2E07 | NS |
-| E-10-19 | 28 | Pharaoh: "**Get away from me; take heed, see my face no more**; for in the day you see my face you shall die" | DIAL | S2E07 | NS |
-| E-10-20 | 29 | Moses: "**You have spoken well; I will see your face again no more**" | DIAL | S2E07 | NS |
+| E-10-01 | 1–2 | "Go in to Pharaoh, for I have hardened his heart… that I might show these My signs; and that **you may tell in the ears of your son and your son's son** what I have wrought (*hitalalti*) in Egypt… that you may know I am the LORD" | DIAL | S2E07 | C |
+| E-10-02 | 3–6 | **Plague 8 announced (Locusts, *arbeh*):** "'**How long will you refuse to humble yourself before Me?**… tomorrow I bring locusts into your border; they cover the **eye (face) of the earth**, eat the residue that escaped from the hail, every tree; fill your houses… which neither your fathers nor fathers' fathers have seen'"; Moses turns and goes out | DIAL | S2E07 | C |
+| E-10-03 | 7 | Pharaoh's servants: "**How long shall this man be a snare to us?** Let the men go… **Do you not yet know that Egypt is destroyed?**" | DIAL | S2E07 | C |
+| E-10-04 | 8 | Moses and Aaron brought back: "Go, serve the LORD your God; **but who are they that shall go?**" | DIAL | S2E07 | C |
+| E-10-05 | 9 | Moses: "**With our young and with our old we will go; with our sons and daughters, flocks and herds**, for we must hold a feast to the LORD" | DIAL | S2E07 | C |
+| E-10-06 | 10–11 | Pharaoh: "So be the LORD with you, as I will let you go with your little ones! **See, evil is before your face (*ra'ah neged peneichem*)** **[T]** (the star "Ra'ah", blood); not so: **go now, you who are men**, serve the LORD, for that is what you desire"; **they are driven out** from Pharaoh's presence | DIAL | S2E07 | C |
+| E-10-07 | 12 | "Stretch out your hand over Egypt for the locusts… eat every herb of the land, all the hail has left" | DIAL | S2E07 | C |
+| E-10-08 | 13 | Moses stretches forth his staff; the LORD brings an **east wind** all that day and night; by morning the east wind brings the locusts | NARR | S2E07 | C |
+| E-10-09 | 14–15 | Locusts over all Egypt, rest in all its borders, very grievous; before them **no such locusts, nor after them shall be such**; they cover the face of the whole earth, the land **darkened**; eat every herb and fruit left by the hail; **not a green thing remains**, tree or herb, through all Egypt | NARR | S2E07 | C |
+| E-10-10 | 16–17 | Pharaoh calls Moses and Aaron **in haste**: "**I have sinned against the LORD your God and against you; forgive my sin, I pray, only this once**; entreat… that He take away from me **this death** only" | DIAL | S2E07 | C |
+| E-10-11 | 18–19 | Moses entreats; the LORD turns **an exceedingly strong west wind (*ruach yam*)**; takes up the locusts, drives them into the **Reed Sea (*Yam Suf*)**; **not one locust** remains in all Egypt | NARR | S2E07 | C |
+| E-10-12 | 20 | The LORD hardens Pharaoh's heart; he does not let Israel go | NARR | S2E07 | C |
+| E-10-13 | 21 | **Plague 9 (Darkness, *choshech*)**, no warning: "Stretch out your hand toward heaven, that there be darkness over Egypt, **darkness which may be felt (*vayamesh choshech*)**" | DIAL | S2E07 | C |
+| E-10-14 | 22 | Moses stretches forth his hand; a **thick darkness (*choshech afelah*)** in all Egypt **three days** | NARR | S2E07 | C |
+| E-10-15 | 23 | They **saw not one another**, nor **rose from their place** three days **[T]** (two phases of darkness); but **all the children of Israel had light in their dwellings** | NARR | S2E07 | C |
+| E-10-16 | 24 | Pharaoh calls Moses: "Go, serve the LORD; only **let your flocks and herds be stayed**; let your little ones also go with you" | DIAL | S2E07 | C |
+| E-10-17 | 25–26 | Moses: "You must also give into our hand sacrifices and burnt offerings… our cattle also shall go with us; **there shall not a hoof be left behind**, for thereof must we take to serve the LORD; **we know not with what we must serve the LORD until we come there**" | DIAL | S2E07 | C |
+| E-10-18 | 27 | The LORD hardens Pharaoh's heart; he would not let them go | NARR | S2E07 | C |
+| E-10-19 | 28 | Pharaoh: "**Get away from me; take heed, see my face no more**; for in the day you see my face you shall die" | DIAL | S2E07 | C |
+| E-10-20 | 29 | Moses: "**You have spoken well; I will see your face again no more**" | DIAL | S2E07 | C |
 
 ### Exodus 11 (1–10)
 | ID | Vv. | Content | Tags | Ep | St |
