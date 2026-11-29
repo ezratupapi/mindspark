@@ -583,20 +583,20 @@
 ### Genesis 34 (1–31): Dinah and Shechem **[S]**
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-34-01 | 1 | **Dinah**, daughter of Leah, goes out to see the daughters of the land | NARR | S1E25 | NS |
-| G-34-02 | 2 | **Shechem son of Hamor the Hivite**, prince of the land, sees her, takes her, lies with her, violates her **[S]** (assault conveyed without depiction) | NARR | S1E25 | NS |
-| G-34-03 | 3–4 | His soul cleaves to Dinah; he loves the maiden, speaks to her heart; to Hamor: "Get me this girl as a wife" | DIAL | S1E25 | NS |
-| G-34-04 | 5 | Jacob hears he defiled Dinah; his sons are with the cattle in the field; **Jacob holds his peace** until they come | NARR | S1E25 | NS |
-| G-34-05 | 6–7 | Hamor goes out to Jacob; the sons come from the field, grieved and very angry, "for he had done an outrage (*nevalah*) in Israel… which ought not be done" | NARR | S1E25 | NS |
-| G-34-06 | 8–10 | Hamor: "Shechem's soul longs for your daughter; give her as a wife; **intermarry with us**; give your daughters to us, take ours; dwell, trade, get possessions in the land" | DIAL | S1E25 | NS |
-| G-34-07 | 11–12 | Shechem: "Let me find favor; whatever you say I will give; ask ever so much **dowry (*mohar*) and gift**; only give me the maiden" | DIAL | S1E25 | NS |
-| G-34-08 | 13–17 | The sons answer **with guile** because he defiled their sister: "We cannot give our sister to one uncircumcised; a reproach to us; only if every male of you is **circumcised**… then one people; if not, we take our daughter and go" | DIAL | S1E25 | NS |
-| G-34-09 | 18–19 | Their words please Hamor and Shechem; the young man does not delay, for he delights in Jacob's daughter; he is the most honored of his father's house | NARR | S1E25 | NS |
-| G-34-10 | 20–24 | At the **city gate**: "These men are peaceable with us… the land is large… only on this condition… **their cattle, substance and beasts, will they not be ours?**"; all who go out of the gate hearken; every male circumcised | DIAL, NARR | S1E25 | NS |
-| G-34-11 | 25–26 | **Third day**, when they are in pain: **Simeon and Levi**, Dinah's brothers, each take a sword, come upon the city unawares (*betach*), slay every male; slay Hamor and Shechem; take Dinah out of Shechem's house **[S]** | NARR | S1E25 | NS |
-| G-34-12 | 27–29 | Jacob's sons come upon the slain and plunder the city: flocks, herds, donkeys, what was in the city and field; all their wealth, little ones and wives captive | NARR | S1E25 | NS |
-| G-34-13 | 30 | Jacob to Simeon and Levi: "**You have troubled me**, making me odious to the inhabitants… I am few in number; they will gather against me and smite me; I shall be destroyed, I and my house" | DIAL | S1E25 | NS |
-| G-34-14 | 31 | "**Should he treat our sister as a harlot?**" | DIAL | S1E25 | NS |
+| G-34-01 | 1 | **Dinah**, daughter of Leah, goes out to see the daughters of the land | NARR | S1E25 | C |
+| G-34-02 | 2 | **Shechem son of Hamor the Hivite**, prince of the land, sees her, takes her, lies with her, violates her **[S]** (assault conveyed without depiction) | NARR | S1E25 | C |
+| G-34-03 | 3–4 | His soul cleaves to Dinah; he loves the maiden, speaks to her heart; to Hamor: "Get me this girl as a wife" | DIAL | S1E25 | C |
+| G-34-04 | 5 | Jacob hears he defiled Dinah; his sons are with the cattle in the field; **Jacob holds his peace** until they come | NARR | S1E25 | C |
+| G-34-05 | 6–7 | Hamor goes out to Jacob; the sons come from the field, grieved and very angry, "for he had done an outrage (*nevalah*) in Israel… which ought not be done" | NARR | S1E25 | C |
+| G-34-06 | 8–10 | Hamor: "Shechem's soul longs for your daughter; give her as a wife; **intermarry with us**; give your daughters to us, take ours; dwell, trade, get possessions in the land" | DIAL | S1E25 | C |
+| G-34-07 | 11–12 | Shechem: "Let me find favor; whatever you say I will give; ask ever so much **dowry (*mohar*) and gift**; only give me the maiden" | DIAL | S1E25 | C |
+| G-34-08 | 13–17 | The sons answer **with guile** because he defiled their sister: "We cannot give our sister to one uncircumcised; a reproach to us; only if every male of you is **circumcised**… then one people; if not, we take our daughter and go" | DIAL | S1E25 | C |
+| G-34-09 | 18–19 | Their words please Hamor and Shechem; the young man does not delay, for he delights in Jacob's daughter; he is the most honored of his father's house | NARR | S1E25 | C |
+| G-34-10 | 20–24 | At the **city gate**: "These men are peaceable with us… the land is large… only on this condition… **their cattle, substance and beasts, will they not be ours?**"; all who go out of the gate hearken; every male circumcised | DIAL, NARR | S1E25 | C |
+| G-34-11 | 25–26 | **Third day**, when they are in pain: **Simeon and Levi**, Dinah's brothers, each take a sword, come upon the city unawares (*betach*), slay every male; slay Hamor and Shechem; take Dinah out of Shechem's house **[S]** | NARR | S1E25 | C |
+| G-34-12 | 27–29 | Jacob's sons come upon the slain and plunder the city: flocks, herds, donkeys, what was in the city and field; all their wealth, little ones and wives captive | NARR | S1E25 | C |
+| G-34-13 | 30 | Jacob to Simeon and Levi: "**You have troubled me**, making me odious to the inhabitants… I am few in number; they will gather against me and smite me; I shall be destroyed, I and my house" | DIAL | S1E25 | C |
+| G-34-14 | 31 | "**Should he treat our sister as a harlot?**" | DIAL | S1E25 | C |
 
 ### Genesis 35 (1–29)
 | ID | Vv. | Content | Tags | Ep | St |
