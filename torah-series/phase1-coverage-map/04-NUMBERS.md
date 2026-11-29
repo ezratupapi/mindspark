@@ -441,61 +441,61 @@
 | N-13-24 | 22c | (Historical note) "**Now Hebron was built seven years before Zoan in Egypt**" | NARR | S4E11 | C |
 | N-13-25 | 23 | **They came unto the valley of Eshcol, cut down from there a branch with one cluster of grapes, and they bore it upon a pole between two (*ba-mot bi-shnayim*); also of the pomegranates and of the figs** **[T]** (eight carried the grapes, one the pomegranate, one the fig; Joshua and Caleb carried nothing) | NARR | S4E11 | C |
 | N-13-26 | 24 | "**That place was called the valley of Eshcol (cluster), because of the cluster which the children of Israel cut down from there**" | NARR, ITIN | S4E11 | C |
-| N-13-27 | 25 | **They returned from spying out the land at the end of forty days** | NARR | S4E12 | NS |
-| N-13-28 | 26 | **They went and came to Moses, Aaron, and all the congregation, unto the wilderness of Paran, to Kadesh; brought back word, and showed them the fruit of the land** | NARR, ITIN | S4E12 | NS |
-| N-13-29 | 27 | "**We came unto the land whither you sent us, and surely it flows with milk and honey; and this is the fruit of it**" | DIAL | S4E12 | NS |
-| N-13-30 | 28 | "**Howbeit (*efes ki*) the people that dwell in the land are fierce, and the cities are fortified, and very great; and moreover we saw the children of Anak there**" | DIAL | S4E12 | NS |
-| N-13-31 | 29 | "**Amalek dwells in the land of the Negev; the Hittite, the Jebusite, the Amorite dwell in the mountains; the Canaanite dwells by the sea, and along by the side of the Jordan**" | DIAL | S4E12 | NS |
-| N-13-32 | 30 | **Caleb stilled (*vayahas*) the people toward Moses** **[T]** (pretending to join the critics: "Is this all the son of Amram did for us?", then turning it to praise): "**We should go up at once, and possess it; for we are well able to overcome it (*yachol nuchal lah*)**" | DIAL | S4E12 | NS |
-| N-13-33 | 31 | **The men that went up with him said: "We are not able to go up against the people; for they are stronger than we (*mimenu*)"** **[T]** (than Him, i.e. God) | DIAL | S4E12 | NS |
-| N-13-34 | 32a | **They spread an evil report (*dibat ha-aretz*) of the land which they had spied** | NARR | S4E12 | NS |
-| N-13-35 | 32b | "**The land, through which we have passed to spy it out, is a land that eats up its inhabitants (*eretz ochelet yoshveha*)**; all the people that we saw in it are men of great stature" **[T]** (funerals everywhere, staged by God to distract the inhabitants) | DIAL | S4E12 | NS |
-| N-13-36 | 33 | "**There we saw the Nephilim, the sons of Anak, who come of the Nephilim; and we were in our own sight as grasshoppers, and so we were in their sight**" | DIAL | S4E12 | NS |
+| N-13-27 | 25 | **They returned from spying out the land at the end of forty days** | NARR | S4E12 | C |
+| N-13-28 | 26 | **They went and came to Moses, Aaron, and all the congregation, unto the wilderness of Paran, to Kadesh; brought back word, and showed them the fruit of the land** | NARR, ITIN | S4E12 | C |
+| N-13-29 | 27 | "**We came unto the land whither you sent us, and surely it flows with milk and honey; and this is the fruit of it**" | DIAL | S4E12 | C |
+| N-13-30 | 28 | "**Howbeit (*efes ki*) the people that dwell in the land are fierce, and the cities are fortified, and very great; and moreover we saw the children of Anak there**" | DIAL | S4E12 | C |
+| N-13-31 | 29 | "**Amalek dwells in the land of the Negev; the Hittite, the Jebusite, the Amorite dwell in the mountains; the Canaanite dwells by the sea, and along by the side of the Jordan**" | DIAL | S4E12 | C |
+| N-13-32 | 30 | **Caleb stilled (*vayahas*) the people toward Moses** **[T]** (pretending to join the critics: "Is this all the son of Amram did for us?", then turning it to praise): "**We should go up at once, and possess it; for we are well able to overcome it (*yachol nuchal lah*)**" | DIAL | S4E12 | C |
+| N-13-33 | 31 | **The men that went up with him said: "We are not able to go up against the people; for they are stronger than we (*mimenu*)"** **[T]** (than Him, i.e. God) | DIAL | S4E12 | C |
+| N-13-34 | 32a | **They spread an evil report (*dibat ha-aretz*) of the land which they had spied** | NARR | S4E12 | C |
+| N-13-35 | 32b | "**The land, through which we have passed to spy it out, is a land that eats up its inhabitants (*eretz ochelet yoshveha*)**; all the people that we saw in it are men of great stature" **[T]** (funerals everywhere, staged by God to distract the inhabitants) | DIAL | S4E12 | C |
+| N-13-36 | 33 | "**There we saw the Nephilim, the sons of Anak, who come of the Nephilim; and we were in our own sight as grasshoppers, and so we were in their sight**" | DIAL | S4E12 | C |
 
 ### Numbers 14 (1–45): the Night of Weeping
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-14-01 | 1 | **All the congregation lifted up their voice and cried; the people wept that night** **[T]** (the 9th of Av: "You wept for nothing; I will give you a reason to weep for generations") | NARR | S4E12 | NS |
-| N-14-02 | 2 | **All Israel murmured against Moses and Aaron**: "**Would that we had died in the land of Egypt! Or would we had died in this wilderness!**" | DIAL | S4E12 | NS |
-| N-14-03 | 3 | "**Wherefore does the LORD bring us unto this land, to fall by the sword? Our wives and our little ones will be a prey; were it not better for us to return into Egypt?**" | DIAL | S4E12 | NS |
-| N-14-04 | 4 | **They said one to another: "Let us make a captain (*nitnah rosh*), and let us return into Egypt"** | DIAL | S4E12 | NS |
-| N-14-05 | 5 | **Moses and Aaron fell on their faces before all the assembly of the congregation** | NARR | S4E12 | NS |
-| N-14-06 | 6 | **Joshua son of Nun and Caleb son of Jephunneh, of them that spied out the land, rent their clothes** | NARR | S4E12 | NS |
-| N-14-07 | 7 | "**The land which we passed through to spy it out is an exceeding good land (*tovah ha-aretz me'od me'od*)**" | DIAL | S4E12 | NS |
-| N-14-08 | 8 | "**If the LORD delight in us, then He will bring us into this land, and give it unto us; a land which flows with milk and honey**" | DIAL | S4E12 | NS |
-| N-14-09 | 9 | "**Only rebel not against the LORD, neither fear the people of the land; for they are bread for us (*lachmenu hem*); their defense (*tzilam*, shadow) is removed from over them, and the LORD is with us; fear them not**" | DIAL | S4E12 | NS |
-| N-14-10 | 10 | **All the congregation bade stone them with stones, when the glory of the LORD appeared in the Tent of Meeting unto all the children of Israel** | NARR | S4E12 | NS |
-| N-14-11 | 11 | "**How long will this people despise Me? How long will they not believe in Me, for all the signs which I have wrought among them?**" | DIAL | S4E12 | NS |
-| N-14-12 | 12 | "**I will smite them with the pestilence, and destroy them, and will make of you a nation greater and mightier than they**" | DIAL | S4E12 | NS |
-| N-14-13 | 13 | Moses: "**When the Egyptians shall hear, for You brought up this people in Your might from among them**" | DIAL | S4E12 | NS |
-| N-14-14 | 14 | "**They will tell it to the inhabitants of this land, who have heard that You LORD are in the midst of this people; that You LORD are seen face to face, and Your cloud stands over them, and You go before them in a pillar of cloud by day, and in a pillar of fire by night**" | DIAL | S4E12 | NS |
-| N-14-15 | 15–16 | "**Now if You shall kill this people as one man, then the nations which have heard the fame of You will speak: Because the LORD was not able to bring this people into the land which He swore unto them, therefore He has slain them in the wilderness**" | DIAL | S4E12 | NS |
-| N-14-16 | 17 | "**And now, I pray You, let the power of the Lord be great (*yigdal na ko'ach Adonai*), according as You have spoken, saying**" | DIAL | S4E12 | NS |
-| N-14-17 | 18 | "**The LORD is slow to anger, and plenteous in lovingkindness, forgiving iniquity and transgression, and that will by no means clear the guilty; visiting the iniquity of the fathers upon the children, upon the third and upon the fourth generation**" (a partial recitation of the Thirteen Attributes; "truth" omitted **[T]**) | DIAL, POEM | S4E12 | NS |
-| N-14-18 | 19 | "**Pardon (*selach na*), I pray You, the iniquity of this people according unto the greatness of Your lovingkindness, and according as You have forgiven this people, from Egypt even until now**" | DIAL | S4E12 | NS |
-| N-14-19 | 20 | "**I have pardoned according to your word (*Salachti ki-dvarecha*)**" (recited on Yom Kippur **[T]**) | DIAL | S4E12 | NS |
-| N-14-20 | 21 | "**But in very deed, as I live, and as all the earth shall be filled with the glory of the LORD**" | DIAL | S4E12 | NS |
-| N-14-21 | 22 | "**Surely all those men that have seen My glory, and My signs which I wrought in Egypt and in the wilderness, yet have put Me to proof these ten times, and have not hearkened to My voice**" **[T]** (the ten tests enumerated) | DIAL | S4E12 | NS |
-| N-14-22 | 23 | "**Surely they shall not see the land which I swore unto their fathers, neither shall any of them that despised Me see it**" | DIAL | S4E12 | NS |
-| N-14-23 | 24 | "**But My servant Caleb, because he had another spirit with him (*ruach acheret*), and has followed Me fully (*vayemale acharai*), him will I bring into the land whereinto he went; and his seed shall possess it**" | DIAL | S4E12 | NS |
-| N-14-24 | 25 | "**Now the Amalekite and the Canaanite dwell in the vale; tomorrow turn, and get you into the wilderness by the way to the Reed Sea**" | DIAL | S4E12 | NS |
-| N-14-25 | 26–27 | To Moses and Aaron: "**How long shall I bear with this evil congregation (*la-edah ha-ra'ah*), that keep murmuring against Me? I have heard the murmurings of the children of Israel**" **[T]** (ten men constitute an *edah*, hence a minyan of ten) | DIAL | S4E12 | NS |
-| N-14-26 | 28 | "**Say unto them: As I live, says the LORD, surely as you have spoken in My ears, so will I do to you**" | DIAL | S4E12 | NS |
-| N-14-27 | 29 | "**Your carcasses shall fall in this wilderness, and all that were numbered of you, from twenty years old and upward, you that have murmured against Me**" | DIAL | S4E12 | NS |
-| N-14-28 | 30 | "**Surely you shall not come into the land, concerning which I lifted up My hand that I would make you dwell therein, save Caleb son of Jephunneh, and Joshua son of Nun**" | DIAL | S4E12 | NS |
-| N-14-29 | 31 | "**But your little ones, that you said would be a prey, them will I bring in, and they shall know the land which you have rejected**" | DIAL | S4E12 | NS |
-| N-14-30 | 32–33 | "**As for you, your carcasses shall fall in this wilderness; your children shall be wanderers (*ro'im*, shepherds) in the wilderness forty years, and shall bear your strayings, until your carcasses be consumed in the wilderness**" | DIAL | S4E12 | NS |
-| N-14-31 | 34 | "**After the number of the days in which you spied out the land, even forty days, for every day a year, shall you bear your iniquities, even forty years, and you shall know My displeasure (*tenu'ati*)**" | DIAL | S4E12 | NS |
-| N-14-32 | 35 | "**I the LORD have spoken: surely this will I do unto all this evil congregation… in this wilderness they shall be consumed, and there they shall die**" **[T]** (died each 9th of Av; 15,000 a year) | DIAL | S4E12 | NS |
-| N-14-33 | 36–37 | **The men whom Moses sent to spy out the land, who returned and made all the congregation to murmur by bringing up an evil report, even those men died by the plague before the LORD** **[S][T]** (tongues extended to their navels) | NARR, DEATH | S4E12 | NS |
-| N-14-34 | 38 | **But Joshua son of Nun and Caleb son of Jephunneh remained alive of those men** | NARR | S4E12 | NS |
-| N-14-35 | 39 | **Moses told these words unto all the children of Israel; the people mourned greatly** | NARR | S4E12 | NS |
-| N-14-36 | 40 | **They rose up early in the morning, got up to the top of the mountain**: "**Lo, we are here, and will go up unto the place which the LORD has promised; for we have sinned**" | DIAL | S4E12 | NS |
-| N-14-37 | 41 | Moses: "**Wherefore now do you transgress the commandment of the LORD, seeing it shall not prosper?**" | DIAL | S4E12 | NS |
-| N-14-38 | 42 | "**Go not up, for the LORD is not among you; that you be not smitten down before your enemies**" | DIAL | S4E12 | NS |
-| N-14-39 | 43 | "**For there the Amalekite and the Canaanite are before you, and you shall fall by the sword; forasmuch as you are turned back from following the LORD, the LORD will not be with you**" | DIAL | S4E12 | NS |
-| N-14-40 | 44 | **They presumed (*vaya'pilu*) to go up to the top of the mountain; nevertheless the Ark of the Covenant of the LORD, and Moses, departed not out of the camp** | NARR | S4E12 | NS |
-| N-14-41 | 45 | **The Amalekite and the Canaanite who dwelt in that hill-country came down, smote them, and beat them down, even unto Hormah** **[S]** | NARR | S4E12 | NS |
+| N-14-01 | 1 | **All the congregation lifted up their voice and cried; the people wept that night** **[T]** (the 9th of Av: "You wept for nothing; I will give you a reason to weep for generations") | NARR | S4E12 | C |
+| N-14-02 | 2 | **All Israel murmured against Moses and Aaron**: "**Would that we had died in the land of Egypt! Or would we had died in this wilderness!**" | DIAL | S4E12 | C |
+| N-14-03 | 3 | "**Wherefore does the LORD bring us unto this land, to fall by the sword? Our wives and our little ones will be a prey; were it not better for us to return into Egypt?**" | DIAL | S4E12 | C |
+| N-14-04 | 4 | **They said one to another: "Let us make a captain (*nitnah rosh*), and let us return into Egypt"** | DIAL | S4E12 | C |
+| N-14-05 | 5 | **Moses and Aaron fell on their faces before all the assembly of the congregation** | NARR | S4E12 | C |
+| N-14-06 | 6 | **Joshua son of Nun and Caleb son of Jephunneh, of them that spied out the land, rent their clothes** | NARR | S4E12 | C |
+| N-14-07 | 7 | "**The land which we passed through to spy it out is an exceeding good land (*tovah ha-aretz me'od me'od*)**" | DIAL | S4E12 | C |
+| N-14-08 | 8 | "**If the LORD delight in us, then He will bring us into this land, and give it unto us; a land which flows with milk and honey**" | DIAL | S4E12 | C |
+| N-14-09 | 9 | "**Only rebel not against the LORD, neither fear the people of the land; for they are bread for us (*lachmenu hem*); their defense (*tzilam*, shadow) is removed from over them, and the LORD is with us; fear them not**" | DIAL | S4E12 | C |
+| N-14-10 | 10 | **All the congregation bade stone them with stones, when the glory of the LORD appeared in the Tent of Meeting unto all the children of Israel** | NARR | S4E12 | C |
+| N-14-11 | 11 | "**How long will this people despise Me? How long will they not believe in Me, for all the signs which I have wrought among them?**" | DIAL | S4E12 | C |
+| N-14-12 | 12 | "**I will smite them with the pestilence, and destroy them, and will make of you a nation greater and mightier than they**" | DIAL | S4E12 | C |
+| N-14-13 | 13 | Moses: "**When the Egyptians shall hear, for You brought up this people in Your might from among them**" | DIAL | S4E12 | C |
+| N-14-14 | 14 | "**They will tell it to the inhabitants of this land, who have heard that You LORD are in the midst of this people; that You LORD are seen face to face, and Your cloud stands over them, and You go before them in a pillar of cloud by day, and in a pillar of fire by night**" | DIAL | S4E12 | C |
+| N-14-15 | 15–16 | "**Now if You shall kill this people as one man, then the nations which have heard the fame of You will speak: Because the LORD was not able to bring this people into the land which He swore unto them, therefore He has slain them in the wilderness**" | DIAL | S4E12 | C |
+| N-14-16 | 17 | "**And now, I pray You, let the power of the Lord be great (*yigdal na ko'ach Adonai*), according as You have spoken, saying**" | DIAL | S4E12 | C |
+| N-14-17 | 18 | "**The LORD is slow to anger, and plenteous in lovingkindness, forgiving iniquity and transgression, and that will by no means clear the guilty; visiting the iniquity of the fathers upon the children, upon the third and upon the fourth generation**" (a partial recitation of the Thirteen Attributes; "truth" omitted **[T]**) | DIAL, POEM | S4E12 | C |
+| N-14-18 | 19 | "**Pardon (*selach na*), I pray You, the iniquity of this people according unto the greatness of Your lovingkindness, and according as You have forgiven this people, from Egypt even until now**" | DIAL | S4E12 | C |
+| N-14-19 | 20 | "**I have pardoned according to your word (*Salachti ki-dvarecha*)**" (recited on Yom Kippur **[T]**) | DIAL | S4E12 | C |
+| N-14-20 | 21 | "**But in very deed, as I live, and as all the earth shall be filled with the glory of the LORD**" | DIAL | S4E12 | C |
+| N-14-21 | 22 | "**Surely all those men that have seen My glory, and My signs which I wrought in Egypt and in the wilderness, yet have put Me to proof these ten times, and have not hearkened to My voice**" **[T]** (the ten tests enumerated) | DIAL | S4E12 | C |
+| N-14-22 | 23 | "**Surely they shall not see the land which I swore unto their fathers, neither shall any of them that despised Me see it**" | DIAL | S4E12 | C |
+| N-14-23 | 24 | "**But My servant Caleb, because he had another spirit with him (*ruach acheret*), and has followed Me fully (*vayemale acharai*), him will I bring into the land whereinto he went; and his seed shall possess it**" | DIAL | S4E12 | C |
+| N-14-24 | 25 | "**Now the Amalekite and the Canaanite dwell in the vale; tomorrow turn, and get you into the wilderness by the way to the Reed Sea**" | DIAL | S4E12 | C |
+| N-14-25 | 26–27 | To Moses and Aaron: "**How long shall I bear with this evil congregation (*la-edah ha-ra'ah*), that keep murmuring against Me? I have heard the murmurings of the children of Israel**" **[T]** (ten men constitute an *edah*, hence a minyan of ten) | DIAL | S4E12 | C |
+| N-14-26 | 28 | "**Say unto them: As I live, says the LORD, surely as you have spoken in My ears, so will I do to you**" | DIAL | S4E12 | C |
+| N-14-27 | 29 | "**Your carcasses shall fall in this wilderness, and all that were numbered of you, from twenty years old and upward, you that have murmured against Me**" | DIAL | S4E12 | C |
+| N-14-28 | 30 | "**Surely you shall not come into the land, concerning which I lifted up My hand that I would make you dwell therein, save Caleb son of Jephunneh, and Joshua son of Nun**" | DIAL | S4E12 | C |
+| N-14-29 | 31 | "**But your little ones, that you said would be a prey, them will I bring in, and they shall know the land which you have rejected**" | DIAL | S4E12 | C |
+| N-14-30 | 32–33 | "**As for you, your carcasses shall fall in this wilderness; your children shall be wanderers (*ro'im*, shepherds) in the wilderness forty years, and shall bear your strayings, until your carcasses be consumed in the wilderness**" | DIAL | S4E12 | C |
+| N-14-31 | 34 | "**After the number of the days in which you spied out the land, even forty days, for every day a year, shall you bear your iniquities, even forty years, and you shall know My displeasure (*tenu'ati*)**" | DIAL | S4E12 | C |
+| N-14-32 | 35 | "**I the LORD have spoken: surely this will I do unto all this evil congregation… in this wilderness they shall be consumed, and there they shall die**" **[T]** (died each 9th of Av; 15,000 a year) | DIAL | S4E12 | C |
+| N-14-33 | 36–37 | **The men whom Moses sent to spy out the land, who returned and made all the congregation to murmur by bringing up an evil report, even those men died by the plague before the LORD** **[S][T]** (tongues extended to their navels) | NARR, DEATH | S4E12 | C |
+| N-14-34 | 38 | **But Joshua son of Nun and Caleb son of Jephunneh remained alive of those men** | NARR | S4E12 | C |
+| N-14-35 | 39 | **Moses told these words unto all the children of Israel; the people mourned greatly** | NARR | S4E12 | C |
+| N-14-36 | 40 | **They rose up early in the morning, got up to the top of the mountain**: "**Lo, we are here, and will go up unto the place which the LORD has promised; for we have sinned**" | DIAL | S4E12 | C |
+| N-14-37 | 41 | Moses: "**Wherefore now do you transgress the commandment of the LORD, seeing it shall not prosper?**" | DIAL | S4E12 | C |
+| N-14-38 | 42 | "**Go not up, for the LORD is not among you; that you be not smitten down before your enemies**" | DIAL | S4E12 | C |
+| N-14-39 | 43 | "**For there the Amalekite and the Canaanite are before you, and you shall fall by the sword; forasmuch as you are turned back from following the LORD, the LORD will not be with you**" | DIAL | S4E12 | C |
+| N-14-40 | 44 | **They presumed (*vaya'pilu*) to go up to the top of the mountain; nevertheless the Ark of the Covenant of the LORD, and Moses, departed not out of the camp** | NARR | S4E12 | C |
+| N-14-41 | 45 | **The Amalekite and the Canaanite who dwelt in that hill-country came down, smote them, and beat them down, even unto Hormah** **[S]** | NARR | S4E12 | C |
 
 ### Numbers 15 (1–41)
 | ID | Vv. | Content | Tags | Ep | St |
