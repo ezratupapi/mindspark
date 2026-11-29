@@ -10,43 +10,43 @@
 ### Leviticus 1 (1–17): the Burnt Offering (*Olah*)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-01-01 | 1 | "**The LORD called (*Vayikra*, small *aleph* **[T]**) to Moses, and spoke to him out of the Tent of Meeting**" | NARR | S3E01 | NS |
-| L-01-02 | 2 | "**When any man of you brings an offering (*korban*) to the LORD**, of the cattle: **of the herd or of the flock**" **[T]** (*adam*: as Adam, nothing stolen) | LAW | S3E01 | NS |
-| L-01-03 | 3 | **Olah from the herd**: **a male without blemish**; brought **to the door of the Tent of Meeting**, **of his own free will (*li-retzono*)** before the LORD | OFFR | S3E01 | NS |
-| L-01-04 | 4 | **Lays his hand upon the head (*semichah*)** of the burnt offering; **accepted for him to make atonement** | OFFR | S3E01 | NS |
-| L-01-05 | 5 | **Slaughters (*shechitah*) the bullock** before the LORD; **Aaron's sons, the priests, present the blood and dash it round about against the altar** | OFFR | S3E01 | NS |
-| L-01-06 | 6 | **Flays (*hifshit*) the burnt offering; cuts it into its pieces** | OFFR | S3E01 | NS |
-| L-01-07 | 7 | The priests **put fire upon the altar, lay wood in order upon the fire** | OFFR | S3E01 | NS |
-| L-01-08 | 8 | **Lay the pieces, the head, and the suet (*peder*) in order** upon the wood on the fire | OFFR | S3E01 | NS |
-| L-01-09 | 9 | **Its inwards and legs washed with water**; the priest **makes the whole smoke on the altar**: **an olah, a fire offering, a sweet savor** | OFFR | S3E01 | NS |
-| L-01-10 | 10 | **Olah from the flock**: **sheep or goats; a male without blemish** | OFFR | S3E01 | NS |
-| L-01-11 | 11 | **Slaughtered on the side of the altar northward (*tzafonah*)** before the LORD; blood dashed round about | OFFR | S3E01 | NS |
-| L-01-12 | 12 | **Cut into pieces, with head and suet**; laid in order on the wood | OFFR | S3E01 | NS |
-| L-01-13 | 13 | Inwards and legs washed; **whole burnt**; sweet savor | OFFR | S3E01 | NS |
-| L-01-14 | 14 | **Olah of birds (*of*)**: **turtledoves (*torim*) or young pigeons (*bnei yonah*)** **[T]** (the offering of the poor equals that of the rich: "a sweet savor" said of each) | OFFR | S3E01 | NS |
-| L-01-15 | 15 | The priest **brings it to the altar, pinches off (*malak*) its head**, burns it; **its blood drained out on the side of the altar** | OFFR | S3E01 | NS |
-| L-01-16 | 16 | **Takes away its crop (*mur'ato*) with its feathers/filth (*be-notzatah*)**; casts it **beside the altar on the east, to the place of the ashes (*mekom ha-deshen*)** | OFFR | S3E01 | NS |
-| L-01-17 | 17 | **Rends it by its wings, but shall not divide it asunder**; burns it on the altar; sweet savor | OFFR | S3E01 | NS |
+| L-01-01 | 1 | "**The LORD called (*Vayikra*, small *aleph* **[T]**) to Moses, and spoke to him out of the Tent of Meeting**" | NARR | S3E01 | C |
+| L-01-02 | 2 | "**When any man of you brings an offering (*korban*) to the LORD**, of the cattle: **of the herd or of the flock**" **[T]** (*adam*: as Adam, nothing stolen) | LAW | S3E01 | C |
+| L-01-03 | 3 | **Olah from the herd**: **a male without blemish**; brought **to the door of the Tent of Meeting**, **of his own free will (*li-retzono*)** before the LORD | OFFR | S3E01 | C |
+| L-01-04 | 4 | **Lays his hand upon the head (*semichah*)** of the burnt offering; **accepted for him to make atonement** | OFFR | S3E01 | C |
+| L-01-05 | 5 | **Slaughters (*shechitah*) the bullock** before the LORD; **Aaron's sons, the priests, present the blood and dash it round about against the altar** | OFFR | S3E01 | C |
+| L-01-06 | 6 | **Flays (*hifshit*) the burnt offering; cuts it into its pieces** | OFFR | S3E01 | C |
+| L-01-07 | 7 | The priests **put fire upon the altar, lay wood in order upon the fire** | OFFR | S3E01 | C |
+| L-01-08 | 8 | **Lay the pieces, the head, and the suet (*peder*) in order** upon the wood on the fire | OFFR | S3E01 | C |
+| L-01-09 | 9 | **Its inwards and legs washed with water**; the priest **makes the whole smoke on the altar**: **an olah, a fire offering, a sweet savor** | OFFR | S3E01 | C |
+| L-01-10 | 10 | **Olah from the flock**: **sheep or goats; a male without blemish** | OFFR | S3E01 | C |
+| L-01-11 | 11 | **Slaughtered on the side of the altar northward (*tzafonah*)** before the LORD; blood dashed round about | OFFR | S3E01 | C |
+| L-01-12 | 12 | **Cut into pieces, with head and suet**; laid in order on the wood | OFFR | S3E01 | C |
+| L-01-13 | 13 | Inwards and legs washed; **whole burnt**; sweet savor | OFFR | S3E01 | C |
+| L-01-14 | 14 | **Olah of birds (*of*)**: **turtledoves (*torim*) or young pigeons (*bnei yonah*)** **[T]** (the offering of the poor equals that of the rich: "a sweet savor" said of each) | OFFR | S3E01 | C |
+| L-01-15 | 15 | The priest **brings it to the altar, pinches off (*malak*) its head**, burns it; **its blood drained out on the side of the altar** | OFFR | S3E01 | C |
+| L-01-16 | 16 | **Takes away its crop (*mur'ato*) with its feathers/filth (*be-notzatah*)**; casts it **beside the altar on the east, to the place of the ashes (*mekom ha-deshen*)** | OFFR | S3E01 | C |
+| L-01-17 | 17 | **Rends it by its wings, but shall not divide it asunder**; burns it on the altar; sweet savor | OFFR | S3E01 | C |
 
 ### Leviticus 2 (1–16): the Meal Offering (*Minchah*)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-02-01 | 1 | "**When a soul (*nefesh*) brings a meal offering** **[T]** (the poor man's offering, as if he offered his soul): **of fine flour (*solet*)**; **pour oil upon it, put frankincense (*levonah*) thereon**" | OFFR | S3E01 | NS |
-| L-02-02 | 2 | Brings it to Aaron's sons; **the priest takes a handful (*kometz*) of its fine flour and oil, with all its frankincense**; burns **the memorial part (*azkarah*)** on the altar | OFFR | S3E01 | NS |
-| L-02-03 | 3 | **The remainder is Aaron's and his sons'**: **most holy** of the fire offerings | OFFR, LAW | S3E01 | NS |
-| L-02-04 | 4 | **Baked in the oven (*ma'afeh tanur*)**: **unleavened cakes (*chalot*) of fine flour mixed with oil**, or **unleavened wafers (*rekikim*) anointed with oil** | OFFR | S3E01 | NS |
-| L-02-05 | 5 | **On a griddle (*machavat*)**: **fine flour unleavened, mixed with oil** | OFFR | S3E01 | NS |
-| L-02-06 | 6 | **Break it in pieces (*patot*), pour oil thereon** | OFFR | S3E01 | NS |
-| L-02-07 | 7 | **In a pan (*marcheshet*)** (deep vessel): fine flour with oil | OFFR | S3E01 | NS |
-| L-02-08 | 8 | Bring the minchah made of these to the LORD; **presented to the priest, who brings it to the altar** (*hagashah*, touching the southwest corner **[T]**) | OFFR | S3E01 | NS |
-| L-02-09 | 9 | The priest **takes off the memorial part and burns it**; sweet savor | OFFR | S3E01 | NS |
-| L-02-10 | 10 | **The remainder is Aaron's and his sons'**; most holy | LAW | S3E01 | NS |
-| L-02-11 | 11 | "**No meal offering shall be made with leaven (*se'or*)**; **no leaven nor any honey (*devash*)** shall you burn as a fire offering" **[T]** (honey = fruit syrup) | LAW | S3E01 | NS |
-| L-02-12 | 12 | "**As an offering of first fruits (*korban reishit*)** you may bring them (leaven, honey), but **they shall not come up on the altar** for a sweet savor" (the Shavuot loaves; bikkurim) | LAW | S3E01 | NS |
-| L-02-13 | 13 | "**Every meal offering you shall season with salt**; **neither shall you suffer the salt of the covenant of your God (*melach brit Elohecha*) to be lacking**; **with all your offerings you shall offer salt**" | LAW | S3E01 | NS |
-| L-02-14 | 14 | **Minchah of first fruits (*minchat bikkurim*, the Omer)**: **ears of grain (*aviv*) parched with fire, groats of fresh grain (*geres karmel*)** **[T]** (barley) | OFFR | S3E01 | NS |
-| L-02-15 | 15 | **Put oil upon it, lay frankincense thereon** | OFFR | S3E01 | NS |
-| L-02-16 | 16 | The priest burns **the memorial part of its groats, its oil, all its frankincense** | OFFR | S3E01 | NS |
+| L-02-01 | 1 | "**When a soul (*nefesh*) brings a meal offering** **[T]** (the poor man's offering, as if he offered his soul): **of fine flour (*solet*)**; **pour oil upon it, put frankincense (*levonah*) thereon**" | OFFR | S3E01 | C |
+| L-02-02 | 2 | Brings it to Aaron's sons; **the priest takes a handful (*kometz*) of its fine flour and oil, with all its frankincense**; burns **the memorial part (*azkarah*)** on the altar | OFFR | S3E01 | C |
+| L-02-03 | 3 | **The remainder is Aaron's and his sons'**: **most holy** of the fire offerings | OFFR, LAW | S3E01 | C |
+| L-02-04 | 4 | **Baked in the oven (*ma'afeh tanur*)**: **unleavened cakes (*chalot*) of fine flour mixed with oil**, or **unleavened wafers (*rekikim*) anointed with oil** | OFFR | S3E01 | C |
+| L-02-05 | 5 | **On a griddle (*machavat*)**: **fine flour unleavened, mixed with oil** | OFFR | S3E01 | C |
+| L-02-06 | 6 | **Break it in pieces (*patot*), pour oil thereon** | OFFR | S3E01 | C |
+| L-02-07 | 7 | **In a pan (*marcheshet*)** (deep vessel): fine flour with oil | OFFR | S3E01 | C |
+| L-02-08 | 8 | Bring the minchah made of these to the LORD; **presented to the priest, who brings it to the altar** (*hagashah*, touching the southwest corner **[T]**) | OFFR | S3E01 | C |
+| L-02-09 | 9 | The priest **takes off the memorial part and burns it**; sweet savor | OFFR | S3E01 | C |
+| L-02-10 | 10 | **The remainder is Aaron's and his sons'**; most holy | LAW | S3E01 | C |
+| L-02-11 | 11 | "**No meal offering shall be made with leaven (*se'or*)**; **no leaven nor any honey (*devash*)** shall you burn as a fire offering" **[T]** (honey = fruit syrup) | LAW | S3E01 | C |
+| L-02-12 | 12 | "**As an offering of first fruits (*korban reishit*)** you may bring them (leaven, honey), but **they shall not come up on the altar** for a sweet savor" (the Shavuot loaves; bikkurim) | LAW | S3E01 | C |
+| L-02-13 | 13 | "**Every meal offering you shall season with salt**; **neither shall you suffer the salt of the covenant of your God (*melach brit Elohecha*) to be lacking**; **with all your offerings you shall offer salt**" | LAW | S3E01 | C |
+| L-02-14 | 14 | **Minchah of first fruits (*minchat bikkurim*, the Omer)**: **ears of grain (*aviv*) parched with fire, groats of fresh grain (*geres karmel*)** **[T]** (barley) | OFFR | S3E01 | C |
+| L-02-15 | 15 | **Put oil upon it, lay frankincense thereon** | OFFR | S3E01 | C |
+| L-02-16 | 16 | The priest burns **the memorial part of its groats, its oil, all its frankincense** | OFFR | S3E01 | C |
 
 ### Leviticus 3 (1–17): the Peace Offering (*Shelamim*)
 | ID | Vv. | Content | Tags | Ep | St |
