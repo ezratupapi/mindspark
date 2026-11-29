@@ -187,39 +187,39 @@
 ### Deuteronomy 5 (1–30) [Eng 5:1–33]: the Ten Commandments Repeated
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-05-01 | 1 | **Moses called unto all Israel**: "**Hear, O Israel, the statutes and the ordinances which I speak in your ears this day, that you may learn them, and observe to do them**" | DIAL | S5E04 | NS |
-| D-05-02 | 2 | "**The LORD our God made a covenant with us in Horeb**" | DIAL | S5E04 | NS |
-| D-05-03 | 3 | "**The LORD made not this covenant with our fathers, but with us, even us, who are all of us here alive this day**" | DIAL | S5E04 | NS |
-| D-05-04 | 4 | "**The LORD spoke with you face to face in the mount out of the midst of the fire**" | DIAL | S5E04 | NS |
-| D-05-05 | 5 | "**I stood between the LORD and you at that time, to declare unto you the word of the LORD; for you were afraid because of the fire, and went not up into the mount**" | DIAL | S5E04 | NS |
-| D-05-06 | 6 | **[1] "I am the LORD your God, who brought you out of the land of Egypt, out of the house of bondage"** | LAW | S5E04 | NS |
-| D-05-07 | 7 | **[2] "You shall have no other gods before Me"** | LAW | S5E04 | NS |
-| D-05-08 | 8 | "**You shall not make unto you a graven image, even any manner of likeness**, of any thing that is in heaven above, or that is in the earth beneath, or that is in the water under the earth" | LAW | S5E04 | NS |
-| D-05-09 | 9 | "**You shall not bow down unto them, nor serve them; for I the LORD your God am a jealous God, visiting the iniquity of the fathers upon the children, and upon the third and upon the fourth generation of them that hate Me**" | LAW | S5E04 | NS |
-| D-05-10 | 10 | "**And showing mercy unto the thousandth generation of them that love Me and keep My commandments**" | LAW | S5E04 | NS |
-| D-05-11 | 11 | **[3] "You shall not take the name of the LORD your God in vain**; for the LORD will not hold him guiltless that takes His name in vain" | LAW | S5E04 | NS |
-| D-05-12 | 12 | **[4] "Observe (*Shamor*) the Sabbath day, to keep it holy, as the LORD your God commanded you"** **[T]** (*Zachor* and *Shamor* spoken in a single utterance: *Lecha Dodi*) | LAW | S5E04 | NS |
-| D-05-13 | 13 | "**Six days you shall labor, and do all your work**" | LAW | S5E04 | NS |
-| D-05-14 | 14 | "**But the seventh day is a Sabbath unto the LORD your God; you shall not do any manner of work, you, nor your son, nor your daughter, nor your man-servant, nor your maid-servant, nor your ox, nor your donkey, nor any of your cattle, nor your stranger that is within your gates; that your man-servant and your maid-servant may rest as well as you**" | LAW | S5E04 | NS |
-| D-05-15 | 15 | "**You shall remember that you were a servant in the land of Egypt, and the LORD your God brought you out thence by a mighty hand and by an outstretched arm; therefore the LORD your God commanded you to keep the Sabbath day**" (the Exodus reason, not Creation as in Exodus **[T]**) | LAW | S5E04 | NS |
-| D-05-16 | 16 | **[5] "Honor your father and your mother, as the LORD your God commanded you; that your days may be long, and that it may go well with you, upon the land which the LORD your God gives you"** | LAW | S5E04 | NS |
-| D-05-17 | 17 [17] | **[6] "You shall not murder"** | LAW | S5E04 | NS |
-| D-05-18 | 17 [18] | **[7] "Neither shall you commit adultery"** (joined by *vav*, "and" **[T]**) | LAW | S5E04 | NS |
-| D-05-19 | 17 [19] | **[8] "Neither shall you steal"** | LAW | S5E04 | NS |
-| D-05-20 | 17 [20] | **[9] "Neither shall you bear false witness (*ed shav*) against your neighbor"** | LAW | S5E04 | NS |
-| D-05-21 | 18 [21] | **[10] "Neither shall you covet your neighbor's wife; neither shall you desire (*titaveh*) your neighbor's house, his field, or his man-servant, or his maid-servant, his ox, or his donkey, or any thing that is your neighbor's"** (adds "field"; uses two verbs **[T]**) | LAW | S5E04 | NS |
-| D-05-22 | 19 [22] | "**These words the LORD spoke unto all your assembly in the mount out of the midst of the fire, of the cloud, and of the thick darkness, with a great voice, and it went on no more (*ve-lo yasaf*)** **[T]** (or: "never ceased", the voice still speaking); **He wrote them upon two tablets of stone, and gave them unto me**" | DIAL | S5E04 | NS |
-| D-05-23 | 20 [23] | "**When you heard the voice out of the midst of the darkness, while the mountain did burn with fire, you came near unto me, even all the heads of your tribes, and your elders**" | DIAL | S5E04 | NS |
-| D-05-24 | 21 [24] | "**You said: Behold, the LORD our God has shown us His glory and His greatness, and we have heard His voice out of the midst of the fire; we have seen this day that God does speak with man, and he lives**" | DIAL | S5E04 | NS |
-| D-05-25 | 22 [25] | "**Now therefore why should we die? For this great fire will consume us; if we hear the voice of the LORD our God any more, then we shall die**" | DIAL | S5E04 | NS |
-| D-05-26 | 23 [26] | "**For who is there of all flesh, that has heard the voice of the living God speaking out of the midst of the fire, as we have, and lived?**" | DIAL | S5E04 | NS |
-| D-05-27 | 24 [27] | "**Go you near, and hear all that the LORD our God may say; and you shall speak unto us all that the LORD our God may speak unto you; and we will hear it, and do it**" (Moses: "you weakened my strength" **[T]**) | DIAL | S5E04 | NS |
-| D-05-28 | 25 [28] | "**The LORD heard the voice of your words, when you spoke unto me; and the LORD said unto me: I have heard the voice of the words of this people… they have well said all that they have spoken**" | DIAL | S5E04 | NS |
-| D-05-29 | 26 [29] | "**Oh that they had such a heart as this always, to fear Me, and keep all My commandments, that it might be well with them, and with their children forever!**" | DIAL | S5E04 | NS |
-| D-05-30 | 27 [30] | "**Go say to them: Return you to your tents**" (permission to resume marital life **[T]**) | DIAL | S5E04 | NS |
-| D-05-31 | 28 [31] | "**But as for you, stand you here by Me, and I will speak unto you all the commandment, and the statutes, and the ordinances, which you shall teach them, that they may do them in the land which I give them to possess it**" (Moses' permanent separation **[T]**) | DIAL | S5E04 | NS |
-| D-05-32 | 29 [32] | "**You shall observe to do therefore as the LORD your God has commanded you; you shall not turn aside to the right hand or to the left**" | LAW | S5E04 | NS |
-| D-05-33 | 30 [33] | "**You shall walk in all the way which the LORD your God has commanded you, that you may live, and that it may be well with you, and that you may prolong your days in the land which you shall possess**" | LAW | S5E04 | NS |
+| D-05-01 | 1 | **Moses called unto all Israel**: "**Hear, O Israel, the statutes and the ordinances which I speak in your ears this day, that you may learn them, and observe to do them**" | DIAL | S5E04 | C |
+| D-05-02 | 2 | "**The LORD our God made a covenant with us in Horeb**" | DIAL | S5E04 | C |
+| D-05-03 | 3 | "**The LORD made not this covenant with our fathers, but with us, even us, who are all of us here alive this day**" | DIAL | S5E04 | C |
+| D-05-04 | 4 | "**The LORD spoke with you face to face in the mount out of the midst of the fire**" | DIAL | S5E04 | C |
+| D-05-05 | 5 | "**I stood between the LORD and you at that time, to declare unto you the word of the LORD; for you were afraid because of the fire, and went not up into the mount**" | DIAL | S5E04 | C |
+| D-05-06 | 6 | **[1] "I am the LORD your God, who brought you out of the land of Egypt, out of the house of bondage"** | LAW | S5E04 | C |
+| D-05-07 | 7 | **[2] "You shall have no other gods before Me"** | LAW | S5E04 | C |
+| D-05-08 | 8 | "**You shall not make unto you a graven image, even any manner of likeness**, of any thing that is in heaven above, or that is in the earth beneath, or that is in the water under the earth" | LAW | S5E04 | C |
+| D-05-09 | 9 | "**You shall not bow down unto them, nor serve them; for I the LORD your God am a jealous God, visiting the iniquity of the fathers upon the children, and upon the third and upon the fourth generation of them that hate Me**" | LAW | S5E04 | C |
+| D-05-10 | 10 | "**And showing mercy unto the thousandth generation of them that love Me and keep My commandments**" | LAW | S5E04 | C |
+| D-05-11 | 11 | **[3] "You shall not take the name of the LORD your God in vain**; for the LORD will not hold him guiltless that takes His name in vain" | LAW | S5E04 | C |
+| D-05-12 | 12 | **[4] "Observe (*Shamor*) the Sabbath day, to keep it holy, as the LORD your God commanded you"** **[T]** (*Zachor* and *Shamor* spoken in a single utterance: *Lecha Dodi*) | LAW | S5E04 | C |
+| D-05-13 | 13 | "**Six days you shall labor, and do all your work**" | LAW | S5E04 | C |
+| D-05-14 | 14 | "**But the seventh day is a Sabbath unto the LORD your God; you shall not do any manner of work, you, nor your son, nor your daughter, nor your man-servant, nor your maid-servant, nor your ox, nor your donkey, nor any of your cattle, nor your stranger that is within your gates; that your man-servant and your maid-servant may rest as well as you**" | LAW | S5E04 | C |
+| D-05-15 | 15 | "**You shall remember that you were a servant in the land of Egypt, and the LORD your God brought you out thence by a mighty hand and by an outstretched arm; therefore the LORD your God commanded you to keep the Sabbath day**" (the Exodus reason, not Creation as in Exodus **[T]**) | LAW | S5E04 | C |
+| D-05-16 | 16 | **[5] "Honor your father and your mother, as the LORD your God commanded you; that your days may be long, and that it may go well with you, upon the land which the LORD your God gives you"** | LAW | S5E04 | C |
+| D-05-17 | 17 [17] | **[6] "You shall not murder"** | LAW | S5E04 | C |
+| D-05-18 | 17 [18] | **[7] "Neither shall you commit adultery"** (joined by *vav*, "and" **[T]**) | LAW | S5E04 | C |
+| D-05-19 | 17 [19] | **[8] "Neither shall you steal"** | LAW | S5E04 | C |
+| D-05-20 | 17 [20] | **[9] "Neither shall you bear false witness (*ed shav*) against your neighbor"** | LAW | S5E04 | C |
+| D-05-21 | 18 [21] | **[10] "Neither shall you covet your neighbor's wife; neither shall you desire (*titaveh*) your neighbor's house, his field, or his man-servant, or his maid-servant, his ox, or his donkey, or any thing that is your neighbor's"** (adds "field"; uses two verbs **[T]**) | LAW | S5E04 | C |
+| D-05-22 | 19 [22] | "**These words the LORD spoke unto all your assembly in the mount out of the midst of the fire, of the cloud, and of the thick darkness, with a great voice, and it went on no more (*ve-lo yasaf*)** **[T]** (or: "never ceased", the voice still speaking); **He wrote them upon two tablets of stone, and gave them unto me**" | DIAL | S5E04 | C |
+| D-05-23 | 20 [23] | "**When you heard the voice out of the midst of the darkness, while the mountain did burn with fire, you came near unto me, even all the heads of your tribes, and your elders**" | DIAL | S5E04 | C |
+| D-05-24 | 21 [24] | "**You said: Behold, the LORD our God has shown us His glory and His greatness, and we have heard His voice out of the midst of the fire; we have seen this day that God does speak with man, and he lives**" | DIAL | S5E04 | C |
+| D-05-25 | 22 [25] | "**Now therefore why should we die? For this great fire will consume us; if we hear the voice of the LORD our God any more, then we shall die**" | DIAL | S5E04 | C |
+| D-05-26 | 23 [26] | "**For who is there of all flesh, that has heard the voice of the living God speaking out of the midst of the fire, as we have, and lived?**" | DIAL | S5E04 | C |
+| D-05-27 | 24 [27] | "**Go you near, and hear all that the LORD our God may say; and you shall speak unto us all that the LORD our God may speak unto you; and we will hear it, and do it**" (Moses: "you weakened my strength" **[T]**) | DIAL | S5E04 | C |
+| D-05-28 | 25 [28] | "**The LORD heard the voice of your words, when you spoke unto me; and the LORD said unto me: I have heard the voice of the words of this people… they have well said all that they have spoken**" | DIAL | S5E04 | C |
+| D-05-29 | 26 [29] | "**Oh that they had such a heart as this always, to fear Me, and keep all My commandments, that it might be well with them, and with their children forever!**" | DIAL | S5E04 | C |
+| D-05-30 | 27 [30] | "**Go say to them: Return you to your tents**" (permission to resume marital life **[T]**) | DIAL | S5E04 | C |
+| D-05-31 | 28 [31] | "**But as for you, stand you here by Me, and I will speak unto you all the commandment, and the statutes, and the ordinances, which you shall teach them, that they may do them in the land which I give them to possess it**" (Moses' permanent separation **[T]**) | DIAL | S5E04 | C |
+| D-05-32 | 29 [32] | "**You shall observe to do therefore as the LORD your God has commanded you; you shall not turn aside to the right hand or to the left**" | LAW | S5E04 | C |
+| D-05-33 | 30 [33] | "**You shall walk in all the way which the LORD your God has commanded you, that you may live, and that it may be well with you, and that you may prolong your days in the land which you shall possess**" | LAW | S5E04 | C |
 
 ### Deuteronomy 6 (1–25): the Shema
 | ID | Vv. | Content | Tags | Ep | St |
