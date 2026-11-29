@@ -544,54 +544,54 @@
 | E-22-01 | 1 [2] | **The burglar (*ha-ganav ba-machteret*)**: "If a thief be found **breaking in** and be smitten so that he dies, **there shall be no bloodguilt** for him" | LAW | S2E16 | C |
 | E-22-02 | 2a [3a] | "**If the sun be risen upon him**, there shall be bloodguilt for him" **[T]** (clear it is not a threat to life) | LAW | S2E16 | C |
 | E-22-03 | 2b [3b] | "He shall **make restitution**; if he has nothing, **he shall be sold for his theft**" | LAW | S2E16 | C |
-| E-22-04 | 3 [4] | "If the theft be **found in his hand alive**, ox, donkey or sheep, **he shall pay double (*shnayim yeshalem*)**" | LAW | S2E17 | NS |
-| E-22-05 | 4 [5] | **Grazing damage (*be'ir*)**: "If a man causes a field or vineyard to be eaten, **lets his beast loose** and it feeds in another's field: **of the best of his own field and the best of his own vineyard** shall he make restitution" | LAW | S2E17 | NS |
-| E-22-06 | 5 [6] | **Fire damage (*eish*)**: "If **fire breaks out and catches in thorns**, so that the **stacked grain, or standing grain, or the field** is consumed, **he who kindled the fire shall surely make restitution**" | LAW | S2E17 | NS |
-| E-22-07 | 6–7 [7–8] | **Unpaid guardian (*shomer chinam*)**: "If a man delivers to his neighbor **money or stuff to keep**, and it be stolen out of the man's house: if the thief be found, he pays double; if not, **the master of the house shall come near to the judges** **[T]** (to swear) whether he has not put his hand to his neighbor's goods" | LAW | S2E17 | NS |
-| E-22-08 | 8 [9] | **Disputed ownership**: "For every matter of trespass, ox, donkey, sheep, raiment, **any lost thing of which one says '*This is it*'** **[T]** (partial admission), the cause of both comes before **the judges**; **whom the judges condemn shall pay double** to his neighbor" | LAW | S2E17 | NS |
-| E-22-09 | 9–10 [10–11] | **Paid guardian (*shomer sachar*)**: "If a man delivers to his neighbor a donkey, ox, sheep or any beast to keep, and it **dies, or is hurt, or is driven away, no man seeing it**: **the oath of the LORD** between them that he has not put his hand to his neighbor's goods; the owner accepts it; **he shall not make restitution**" | LAW | S2E17 | NS |
-| E-22-10 | 11 [12] | "But **if it be stolen from him**, he shall make restitution to its owner" | LAW | S2E17 | NS |
-| E-22-11 | 12 [13] | "**If it be torn in pieces (*tarof yitaref*)**, let him **bring it for witness**; he shall not make good that which was torn" | LAW | S2E17 | NS |
-| E-22-12 | 13 [14] | **Borrower (*sho'el*)**: "If a man borrows aught of his neighbor and it is hurt or dies, **its owner not being with it, he shall surely make restitution**" | LAW | S2E17 | NS |
-| E-22-13 | 14a [15a] | "**If its owner be with it, he shall not make it good**" | LAW | S2E17 | NS |
-| E-22-14 | 14b [15b] | **Renter (*sochar*)**: "If it be **a hired thing**, it came **for its hire**" | LAW | S2E17 | NS |
-| E-22-15 | 15–16 [16–17] | **Seduction (*mefateh*)**: "If a man **entices a virgin not betrothed** and lies with her, **he shall surely pay a dowry (*mohar*) for her to be his wife**; if **her father utterly refuses** to give her, he shall pay money **according to the dowry of virgins**" **[S]** | LAW | S2E17 | NS |
-| E-22-16 | 17 [18] | "**You shall not suffer a sorceress (*mechashefah*) to live**" | LAW | S2E17 | NS |
-| E-22-17 | 18 [19] | "Whoever **lies with a beast** shall surely be put to death" **[S]** | LAW | S2E17 | NS |
-| E-22-18 | 19 [20] | "He who **sacrifices to any god, save to the LORD only**, shall be **utterly destroyed (*yocharam*)**" | LAW | S2E17 | NS |
-| E-22-19 | 20 [21] | "**A stranger (*ger*) you shall not wrong, neither shall you oppress him; for you were strangers in the land of Egypt**" | LAW | S2E17 | NS |
-| E-22-20 | 21–23 [22–24] | "**You shall not afflict any widow or fatherless child**; if you afflict them in any way, **if they cry at all to Me, I will surely hear their cry**; My wrath shall wax hot, I will kill you with the sword; **your wives shall be widows, and your children fatherless**" | LAW | S2E17 | NS |
-| E-22-21 | 24 [25] | **Lending**: "If you **lend money to any of My people, to the poor with you**, you shall **not be to him as a creditor (*ke-nosheh*)**, **neither shall you lay upon him interest (*neshech*)**" | LAW | S2E17 | NS |
-| E-22-22 | 25–26 [26–27] | **The pledge**: "If you **take your neighbor's garment to pledge**, you shall **restore it to him by the time the sun goes down**; for that is his only covering, **his garment for his skin; in what shall he sleep?** When he cries to Me, **I will hear, for I am gracious (*chanun*)**" | LAW | S2E17 | NS |
-| E-22-23 | 27 [28] | "**You shall not revile God (*Elohim*, also: judges* **[T]**), nor curse a ruler (*nasi*) of your people**" | LAW | S2E17 | NS |
-| E-22-24 | 28a [29a] | "**You shall not delay to offer of the fullness of your harvest (*mele'atcha*) and of the outflow of your presses (*dim'acha*)**" **[T]** (bikkurim and terumah in proper order) | LAW | S2E17 | NS |
-| E-22-25 | 28b [29b] | "**The firstborn of your sons you shall give to Me**" | LAW | S2E17 | NS |
-| E-22-26 | 29 [30] | "Likewise with **your oxen and your sheep**: **seven days it shall be with its dam; on the eighth day you shall give it to Me**" | LAW | S2E17 | NS |
-| E-22-27 | 30 [31] | "**You shall be holy men to Me**; therefore you shall **not eat any flesh torn of beasts in the field (*treifah*)**; **cast it to the dogs**" **[T]** (reward for the dogs' silence in Egypt) | LAW | S2E17 | NS |
+| E-22-04 | 3 [4] | "If the theft be **found in his hand alive**, ox, donkey or sheep, **he shall pay double (*shnayim yeshalem*)**" | LAW | S2E17 | C |
+| E-22-05 | 4 [5] | **Grazing damage (*be'ir*)**: "If a man causes a field or vineyard to be eaten, **lets his beast loose** and it feeds in another's field: **of the best of his own field and the best of his own vineyard** shall he make restitution" | LAW | S2E17 | C |
+| E-22-06 | 5 [6] | **Fire damage (*eish*)**: "If **fire breaks out and catches in thorns**, so that the **stacked grain, or standing grain, or the field** is consumed, **he who kindled the fire shall surely make restitution**" | LAW | S2E17 | C |
+| E-22-07 | 6–7 [7–8] | **Unpaid guardian (*shomer chinam*)**: "If a man delivers to his neighbor **money or stuff to keep**, and it be stolen out of the man's house: if the thief be found, he pays double; if not, **the master of the house shall come near to the judges** **[T]** (to swear) whether he has not put his hand to his neighbor's goods" | LAW | S2E17 | C |
+| E-22-08 | 8 [9] | **Disputed ownership**: "For every matter of trespass, ox, donkey, sheep, raiment, **any lost thing of which one says '*This is it*'** **[T]** (partial admission), the cause of both comes before **the judges**; **whom the judges condemn shall pay double** to his neighbor" | LAW | S2E17 | C |
+| E-22-09 | 9–10 [10–11] | **Paid guardian (*shomer sachar*)**: "If a man delivers to his neighbor a donkey, ox, sheep or any beast to keep, and it **dies, or is hurt, or is driven away, no man seeing it**: **the oath of the LORD** between them that he has not put his hand to his neighbor's goods; the owner accepts it; **he shall not make restitution**" | LAW | S2E17 | C |
+| E-22-10 | 11 [12] | "But **if it be stolen from him**, he shall make restitution to its owner" | LAW | S2E17 | C |
+| E-22-11 | 12 [13] | "**If it be torn in pieces (*tarof yitaref*)**, let him **bring it for witness**; he shall not make good that which was torn" | LAW | S2E17 | C |
+| E-22-12 | 13 [14] | **Borrower (*sho'el*)**: "If a man borrows aught of his neighbor and it is hurt or dies, **its owner not being with it, he shall surely make restitution**" | LAW | S2E17 | C |
+| E-22-13 | 14a [15a] | "**If its owner be with it, he shall not make it good**" | LAW | S2E17 | C |
+| E-22-14 | 14b [15b] | **Renter (*sochar*)**: "If it be **a hired thing**, it came **for its hire**" | LAW | S2E17 | C |
+| E-22-15 | 15–16 [16–17] | **Seduction (*mefateh*)**: "If a man **entices a virgin not betrothed** and lies with her, **he shall surely pay a dowry (*mohar*) for her to be his wife**; if **her father utterly refuses** to give her, he shall pay money **according to the dowry of virgins**" **[S]** | LAW | S2E17 | C |
+| E-22-16 | 17 [18] | "**You shall not suffer a sorceress (*mechashefah*) to live**" | LAW | S2E17 | C |
+| E-22-17 | 18 [19] | "Whoever **lies with a beast** shall surely be put to death" **[S]** | LAW | S2E17 | C |
+| E-22-18 | 19 [20] | "He who **sacrifices to any god, save to the LORD only**, shall be **utterly destroyed (*yocharam*)**" | LAW | S2E17 | C |
+| E-22-19 | 20 [21] | "**A stranger (*ger*) you shall not wrong, neither shall you oppress him; for you were strangers in the land of Egypt**" | LAW | S2E17 | C |
+| E-22-20 | 21–23 [22–24] | "**You shall not afflict any widow or fatherless child**; if you afflict them in any way, **if they cry at all to Me, I will surely hear their cry**; My wrath shall wax hot, I will kill you with the sword; **your wives shall be widows, and your children fatherless**" | LAW | S2E17 | C |
+| E-22-21 | 24 [25] | **Lending**: "If you **lend money to any of My people, to the poor with you**, you shall **not be to him as a creditor (*ke-nosheh*)**, **neither shall you lay upon him interest (*neshech*)**" | LAW | S2E17 | C |
+| E-22-22 | 25–26 [26–27] | **The pledge**: "If you **take your neighbor's garment to pledge**, you shall **restore it to him by the time the sun goes down**; for that is his only covering, **his garment for his skin; in what shall he sleep?** When he cries to Me, **I will hear, for I am gracious (*chanun*)**" | LAW | S2E17 | C |
+| E-22-23 | 27 [28] | "**You shall not revile God (*Elohim*, also: judges* **[T]**), nor curse a ruler (*nasi*) of your people**" | LAW | S2E17 | C |
+| E-22-24 | 28a [29a] | "**You shall not delay to offer of the fullness of your harvest (*mele'atcha*) and of the outflow of your presses (*dim'acha*)**" **[T]** (bikkurim and terumah in proper order) | LAW | S2E17 | C |
+| E-22-25 | 28b [29b] | "**The firstborn of your sons you shall give to Me**" | LAW | S2E17 | C |
+| E-22-26 | 29 [30] | "Likewise with **your oxen and your sheep**: **seven days it shall be with its dam; on the eighth day you shall give it to Me**" | LAW | S2E17 | C |
+| E-22-27 | 30 [31] | "**You shall be holy men to Me**; therefore you shall **not eat any flesh torn of beasts in the field (*treifah*)**; **cast it to the dogs**" **[T]** (reward for the dogs' silence in Egypt) | LAW | S2E17 | C |
 
 ### Exodus 23 (1–33)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-23-01 | 1a | "**You shall not take up (or receive **[T]**) a false report (*shema shav*)**" (no slander or gossip; judges must not hear one party alone **[T]**) | LAW | S2E17 | NS |
-| E-23-02 | 1b | "**Put not your hand with the wicked to be an unrighteous witness (*ed chamas*)**" | LAW | S2E17 | NS |
-| E-23-03 | 2 | "**You shall not follow a multitude to do evil**; neither shall you bear witness in a cause **to turn aside after a multitude to pervert justice**" **[T]** (source of majority rule in courts; capital cases need a majority of two to convict) | LAW | S2E17 | NS |
-| E-23-04 | 3 | "**Neither shall you favor a poor man in his cause**" | LAW | S2E17 | NS |
-| E-23-05 | 4 | "**If you meet your enemy's ox or donkey going astray, you shall surely bring it back to him**" | LAW | S2E17 | NS |
-| E-23-06 | 5 | "**If you see the donkey of him who hates you lying under its burden**, and would forbear to help him, **you shall surely help along with him (*azov ta'azov imo*)**" | LAW | S2E17 | NS |
-| E-23-07 | 6 | "**You shall not wrest the judgment of your poor (*evyoncha*)** in his cause" | LAW | S2E17 | NS |
-| E-23-08 | 7 | "**Keep far from a false matter (*mi-dvar sheker tirchak*)**; **the innocent and righteous slay not**; for **I will not justify the wicked**" | LAW | S2E17 | NS |
-| E-23-09 | 8 | "**You shall take no bribe (*shochad*)**; for a bribe **blinds the clear-sighted** and perverts the words of the righteous" | LAW | S2E17 | NS |
-| E-23-10 | 9 | "**A stranger you shall not oppress; for you know the heart (*nefesh*) of a stranger**, seeing you were strangers in Egypt" | LAW | S2E17 | NS |
-| E-23-11 | 10–11 | **Sabbatical year (*shemitah*)**: "**Six years sow your land and gather its increase; the seventh year you shall let it rest and lie fallow (*tishmetenah u-netashtah*)**, that **the poor of your people may eat**; what they leave **the beast of the field shall eat**; likewise your **vineyard and olive-yard**" | LAW | S2E17 | NS |
-| E-23-12 | 12 | "**Six days do your work; on the seventh day you shall rest**, that **your ox and donkey may rest**, and **the son of your handmaid and the stranger be refreshed (*ve-yinafesh*)**" | LAW | S2E17 | NS |
-| E-23-13 | 13 | "In all things I have said to you **take heed**; **make no mention of the name of other gods**, neither let it be heard out of your mouth" | LAW | S2E17 | NS |
-| E-23-14 | 14 | "**Three times (*shalosh regalim*)** you shall keep a feast to Me in the year" | LAW | S2E17 | NS |
-| E-23-15 | 15 | "**The feast of matzot**: seven days eat matzot as I commanded, **at the time appointed in the month of Aviv**, for in it you came out from Egypt; **none shall appear before Me empty**" | LAW | S2E17 | NS |
-| E-23-16 | 16 | "**The feast of harvest (*Chag ha-Katzir*)**, the first fruits of your labors which you sow in the field (Shavuot); and **the feast of ingathering (*Chag ha-Asif*)** at the end of the year, when you gather in your labors out of the field" (Sukkot) | LAW | S2E17 | NS |
-| E-23-17 | 17 | "**Three times in the year all your males shall appear before the Lord GOD**" | LAW | S2E17 | NS |
-| E-23-18 | 18 | "**You shall not offer the blood of My sacrifice with leavened bread**; **neither shall the fat of My feast remain all night until the morning**" | LAW, OFFR | S2E17 | NS |
-| E-23-19 | 19a | "**The choicest first fruits of your land (*reishit bikkurei admatcha*)** you shall bring into the house of the LORD your God" | LAW | S2E17 | NS |
-| E-23-20 | 19b | "**You shall not seethe a kid in its mother's milk**" (first of three times **[T]**: basis of separating meat and milk) | LAW | S2E17 | NS |
+| E-23-01 | 1a | "**You shall not take up (or receive **[T]**) a false report (*shema shav*)**" (no slander or gossip; judges must not hear one party alone **[T]**) | LAW | S2E17 | C |
+| E-23-02 | 1b | "**Put not your hand with the wicked to be an unrighteous witness (*ed chamas*)**" | LAW | S2E17 | C |
+| E-23-03 | 2 | "**You shall not follow a multitude to do evil**; neither shall you bear witness in a cause **to turn aside after a multitude to pervert justice**" **[T]** (source of majority rule in courts; capital cases need a majority of two to convict) | LAW | S2E17 | C |
+| E-23-04 | 3 | "**Neither shall you favor a poor man in his cause**" | LAW | S2E17 | C |
+| E-23-05 | 4 | "**If you meet your enemy's ox or donkey going astray, you shall surely bring it back to him**" | LAW | S2E17 | C |
+| E-23-06 | 5 | "**If you see the donkey of him who hates you lying under its burden**, and would forbear to help him, **you shall surely help along with him (*azov ta'azov imo*)**" | LAW | S2E17 | C |
+| E-23-07 | 6 | "**You shall not wrest the judgment of your poor (*evyoncha*)** in his cause" | LAW | S2E17 | C |
+| E-23-08 | 7 | "**Keep far from a false matter (*mi-dvar sheker tirchak*)**; **the innocent and righteous slay not**; for **I will not justify the wicked**" | LAW | S2E17 | C |
+| E-23-09 | 8 | "**You shall take no bribe (*shochad*)**; for a bribe **blinds the clear-sighted** and perverts the words of the righteous" | LAW | S2E17 | C |
+| E-23-10 | 9 | "**A stranger you shall not oppress; for you know the heart (*nefesh*) of a stranger**, seeing you were strangers in Egypt" | LAW | S2E17 | C |
+| E-23-11 | 10–11 | **Sabbatical year (*shemitah*)**: "**Six years sow your land and gather its increase; the seventh year you shall let it rest and lie fallow (*tishmetenah u-netashtah*)**, that **the poor of your people may eat**; what they leave **the beast of the field shall eat**; likewise your **vineyard and olive-yard**" | LAW | S2E17 | C |
+| E-23-12 | 12 | "**Six days do your work; on the seventh day you shall rest**, that **your ox and donkey may rest**, and **the son of your handmaid and the stranger be refreshed (*ve-yinafesh*)**" | LAW | S2E17 | C |
+| E-23-13 | 13 | "In all things I have said to you **take heed**; **make no mention of the name of other gods**, neither let it be heard out of your mouth" | LAW | S2E17 | C |
+| E-23-14 | 14 | "**Three times (*shalosh regalim*)** you shall keep a feast to Me in the year" | LAW | S2E17 | C |
+| E-23-15 | 15 | "**The feast of matzot**: seven days eat matzot as I commanded, **at the time appointed in the month of Aviv**, for in it you came out from Egypt; **none shall appear before Me empty**" | LAW | S2E17 | C |
+| E-23-16 | 16 | "**The feast of harvest (*Chag ha-Katzir*)**, the first fruits of your labors which you sow in the field (Shavuot); and **the feast of ingathering (*Chag ha-Asif*)** at the end of the year, when you gather in your labors out of the field" (Sukkot) | LAW | S2E17 | C |
+| E-23-17 | 17 | "**Three times in the year all your males shall appear before the Lord GOD**" | LAW | S2E17 | C |
+| E-23-18 | 18 | "**You shall not offer the blood of My sacrifice with leavened bread**; **neither shall the fat of My feast remain all night until the morning**" | LAW, OFFR | S2E17 | C |
+| E-23-19 | 19a | "**The choicest first fruits of your land (*reishit bikkurei admatcha*)** you shall bring into the house of the LORD your God" | LAW | S2E17 | C |
+| E-23-20 | 19b | "**You shall not seethe a kid in its mother's milk**" (first of three times **[T]**: basis of separating meat and milk) | LAW | S2E17 | C |
 | E-23-21 | 20–21 | "**I send an angel before you**, to keep you by the way, and bring you to the place I have prepared; **take heed of him, hearken to his voice**; be not rebellious against him; for **he will not pardon your transgression**, for **My name is in him**" | DIAL | S2E18 | NS |
 | E-23-22 | 22 | "If you indeed hearken… **I will be an enemy to your enemies, and an adversary to your adversaries**" | DIAL | S2E18 | NS |
 | E-23-23 | 23 | "My angel shall go before you, bring you in to the **Amorite, Hittite, Perizzite, Canaanite, Hivite, Jebusite**; I will cut them off" | DIAL | S2E18 | NS |
