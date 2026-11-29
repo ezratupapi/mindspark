@@ -99,6 +99,9 @@ Jacob looks at his sons sharply. He says nothing **[D]**.
 ### 11. EXT. THE GATE OF SHECHEM: DAY `[G-34-10]`
 The city assembly at the gate. Hamor and Shechem address the men of the city, in a politician's speech.
 
+**THE READER (V.O.)**
+**And Hamor and Shechem his son came unto the gate of their city, and spoke with the men of their city, saying: (34:20)**
+
 **HAMOR**
 **These men are peaceable with us; therefore let them dwell in the land, and trade therein; for, behold, the land is large enough for them; let us take their daughters to us for wives, and let us give them our daughters. (34:21)**
 
@@ -113,9 +116,6 @@ The city assembly at the gate. Hamor and Shechem address the men of the city, in
 
 **THE READER (V.O.)**
 **And unto Hamor and unto Shechem his son hearkened all that went out of the gate of his city; and every male was circumcised, all that went out of the gate of his city. (34:24)**
-
-**THE READER (V.O.)**
-**And Hamor and Shechem his son came unto the gate of their city, and spoke with the men of their city, saying: (34:20)** *(placed as a framing caption at the start of the scene **[D]**)*
 
 ---
 
@@ -181,7 +181,6 @@ Last image: inside the tent, Leah holding Dinah, rocking her. Dinah's eyes are o
   * The festival **[T]**; the defence of Dinah's innocence **[T]**; the debate over Jacob's silence **[T]**.
   * The time gap **[U]**; Dinah held in the palace **[T]** (cf. 34:26); Jacob's silent look **[D]**.
   * **Sensitive handling [S]:** no depiction of the assault or the killings; Dinah given no invented words, honoring the text's silence.
-  * Verse 34:20 is placed as a framing line at the start of the gate scene **[D]**.
 
 ---
 ---
