@@ -265,54 +265,54 @@
 ### Numbers 8 (1–26): Lighting the Menorah; Consecration of the Levites
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-08-01 | 1–2 | "**Speak unto Aaron: When you light (*Beha'alotecha*, cause to ascend) the lamps, the seven lamps shall give light in front of the Menorah**" **[T]** (Aaron consoled for not bringing a dedication gift: "yours is greater: you light the lamps", hinting at Chanukah) | LAW | S4E08 | NS |
-| N-08-02 | 3 | **Aaron did so**; he lit its lamps to give light in front of the Menorah, as commanded **[T]** (praised for not changing anything) | NARR | S4E08 | NS |
-| N-08-03 | 4 | "**This was the work of the Menorah: beaten work of gold; unto its base and its flowers, it was beaten work; according to the pattern which the LORD had shown Moses, so he made the Menorah**" **[T]** (God made it Himself when Moses struggled) | MEAS | S4E08 | NS |
-| N-08-04 | 5–6 | "**Take the Levites from among the children of Israel, and cleanse them (*ve-tiharta*)**" | LAW | S4E08 | NS |
-| N-08-05 | 7a | "**Sprinkle the water of purification (*mei chatat*) upon them**" | OFFR | S4E08 | NS |
-| N-08-06 | 7b | "**Let them cause a razor to pass over all their flesh, and let them wash their clothes, and cleanse themselves**" **[T]** (atoning for the dead "sacrifices" of idol worship) | OFFR | S4E08 | NS |
-| N-08-07 | 8 | "**Let them take a young bullock, and its meal offering, fine flour mingled with oil; another young bullock for a sin offering**" | OFFR | S4E08 | NS |
-| N-08-08 | 9 | "**Present the Levites before the Tent of Meeting; assemble the whole congregation of the children of Israel**" | LAW | S4E08 | NS |
-| N-08-09 | 10 | "**The children of Israel shall lay their hands upon the Levites**" **[T]** (the firstborn, whom they replace) | OFFR | S4E08 | NS |
-| N-08-10 | 11 | "**Aaron shall wave the Levites (*ve-henif*) before the LORD for a wave offering from the children of Israel**, that they may be to do the service of the LORD" **[T]** (Aaron lifted 22,000 men in a single day) | OFFR | S4E08 | NS |
-| N-08-11 | 12 | "**The Levites shall lay their hands upon the heads of the bullocks; offer one for a sin offering, the other for a burnt offering, to make atonement for the Levites**" | OFFR | S4E08 | NS |
-| N-08-12 | 13 | "**Set the Levites before Aaron and his sons, and wave them for a wave offering unto the LORD**" | OFFR | S4E08 | NS |
-| N-08-13 | 14 | "**Thus shall you separate the Levites from among the children of Israel; the Levites shall be Mine**" | LAW | S4E08 | NS |
-| N-08-14 | 15 | "**After that shall the Levites go in to do the service of the Tent of Meeting**; you shall cleanse them, and wave them" | LAW | S4E08 | NS |
-| N-08-15 | 16 | "**For they are wholly given (*netunim netunim*) unto Me from among the children of Israel; instead of all that opens the womb, the firstborn of all, I have taken them unto Me**" | LAW | S4E08 | NS |
-| N-08-16 | 17 | "**For all the firstborn among the children of Israel are Mine, man and beast; on the day I smote every firstborn in Egypt I sanctified them for Myself**" | LAW | S4E08 | NS |
-| N-08-17 | 18 | "**I have taken the Levites instead of all the firstborn among the children of Israel**" | LAW | S4E08 | NS |
-| N-08-18 | 19 | "**I have given the Levites as a gift to Aaron and his sons… to make atonement for the children of Israel, that there be no plague among the children of Israel, when they come nigh unto the sanctuary**" (the phrase "children of Israel" five times in one verse **[T]**: God's love) | LAW | S4E08 | NS |
-| N-08-19 | 20 | **Moses, Aaron, and all the congregation did so to the Levites** | NARR | S4E08 | NS |
-| N-08-20 | 21 | **The Levites purified themselves, washed their clothes; Aaron waved them; Aaron made atonement for them to cleanse them** | NARR | S4E08 | NS |
-| N-08-21 | 22 | **After that the Levites went in to do their service in the Tent of Meeting before Aaron and his sons**; as commanded, so did they | NARR | S4E08 | NS |
-| N-08-22 | 23–24 | **Age of service**: "**From twenty-five years old and upward they shall go in to perform the service**" **[T]** (25–30: five years of apprenticeship before full service at 30) | LAW | S4E08 | NS |
-| N-08-23 | 25 | "**From the age of fifty years they shall return from the service (*yashuv mi-tzva ha-avodah*), and shall serve no more**" | LAW | S4E08 | NS |
-| N-08-24 | 26 | "**But shall minister with their brethren in the Tent of Meeting, to keep the charge, but they shall do no manner of service**" **[T]** (guarding gates, singing, loading wagons) | LAW | S4E08 | NS |
+| N-08-01 | 1–2 | "**Speak unto Aaron: When you light (*Beha'alotecha*, cause to ascend) the lamps, the seven lamps shall give light in front of the Menorah**" **[T]** (Aaron consoled for not bringing a dedication gift: "yours is greater: you light the lamps", hinting at Chanukah) | LAW | S4E08 | C |
+| N-08-02 | 3 | **Aaron did so**; he lit its lamps to give light in front of the Menorah, as commanded **[T]** (praised for not changing anything) | NARR | S4E08 | C |
+| N-08-03 | 4 | "**This was the work of the Menorah: beaten work of gold; unto its base and its flowers, it was beaten work; according to the pattern which the LORD had shown Moses, so he made the Menorah**" **[T]** (God made it Himself when Moses struggled) | MEAS | S4E08 | C |
+| N-08-04 | 5–6 | "**Take the Levites from among the children of Israel, and cleanse them (*ve-tiharta*)**" | LAW | S4E08 | C |
+| N-08-05 | 7a | "**Sprinkle the water of purification (*mei chatat*) upon them**" | OFFR | S4E08 | C |
+| N-08-06 | 7b | "**Let them cause a razor to pass over all their flesh, and let them wash their clothes, and cleanse themselves**" **[T]** (atoning for the dead "sacrifices" of idol worship) | OFFR | S4E08 | C |
+| N-08-07 | 8 | "**Let them take a young bullock, and its meal offering, fine flour mingled with oil; another young bullock for a sin offering**" | OFFR | S4E08 | C |
+| N-08-08 | 9 | "**Present the Levites before the Tent of Meeting; assemble the whole congregation of the children of Israel**" | LAW | S4E08 | C |
+| N-08-09 | 10 | "**The children of Israel shall lay their hands upon the Levites**" **[T]** (the firstborn, whom they replace) | OFFR | S4E08 | C |
+| N-08-10 | 11 | "**Aaron shall wave the Levites (*ve-henif*) before the LORD for a wave offering from the children of Israel**, that they may be to do the service of the LORD" **[T]** (Aaron lifted 22,000 men in a single day) | OFFR | S4E08 | C |
+| N-08-11 | 12 | "**The Levites shall lay their hands upon the heads of the bullocks; offer one for a sin offering, the other for a burnt offering, to make atonement for the Levites**" | OFFR | S4E08 | C |
+| N-08-12 | 13 | "**Set the Levites before Aaron and his sons, and wave them for a wave offering unto the LORD**" | OFFR | S4E08 | C |
+| N-08-13 | 14 | "**Thus shall you separate the Levites from among the children of Israel; the Levites shall be Mine**" | LAW | S4E08 | C |
+| N-08-14 | 15 | "**After that shall the Levites go in to do the service of the Tent of Meeting**; you shall cleanse them, and wave them" | LAW | S4E08 | C |
+| N-08-15 | 16 | "**For they are wholly given (*netunim netunim*) unto Me from among the children of Israel; instead of all that opens the womb, the firstborn of all, I have taken them unto Me**" | LAW | S4E08 | C |
+| N-08-16 | 17 | "**For all the firstborn among the children of Israel are Mine, man and beast; on the day I smote every firstborn in Egypt I sanctified them for Myself**" | LAW | S4E08 | C |
+| N-08-17 | 18 | "**I have taken the Levites instead of all the firstborn among the children of Israel**" | LAW | S4E08 | C |
+| N-08-18 | 19 | "**I have given the Levites as a gift to Aaron and his sons… to make atonement for the children of Israel, that there be no plague among the children of Israel, when they come nigh unto the sanctuary**" (the phrase "children of Israel" five times in one verse **[T]**: God's love) | LAW | S4E08 | C |
+| N-08-19 | 20 | **Moses, Aaron, and all the congregation did so to the Levites** | NARR | S4E08 | C |
+| N-08-20 | 21 | **The Levites purified themselves, washed their clothes; Aaron waved them; Aaron made atonement for them to cleanse them** | NARR | S4E08 | C |
+| N-08-21 | 22 | **After that the Levites went in to do their service in the Tent of Meeting before Aaron and his sons**; as commanded, so did they | NARR | S4E08 | C |
+| N-08-22 | 23–24 | **Age of service**: "**From twenty-five years old and upward they shall go in to perform the service**" **[T]** (25–30: five years of apprenticeship before full service at 30) | LAW | S4E08 | C |
+| N-08-23 | 25 | "**From the age of fifty years they shall return from the service (*yashuv mi-tzva ha-avodah*), and shall serve no more**" | LAW | S4E08 | C |
+| N-08-24 | 26 | "**But shall minister with their brethren in the Tent of Meeting, to keep the charge, but they shall do no manner of service**" **[T]** (guarding gates, singing, loading wagons) | LAW | S4E08 | C |
 
 ### Numbers 9 (1–23): the Second Passover; the Cloud
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-09-01 | 1 | **In the wilderness of Sinai, in the first month of the second year** **[T]** (chronologically before ch. 1; the only Passover of the 40 years in the wilderness) | NARR | S4E08 | NS |
-| N-09-02 | 2–3 | "**Let the children of Israel keep the Passover in its appointed season; on the fourteenth day of this month, at dusk; according to all its statutes and ordinances**" | LAW | S4E08 | NS |
-| N-09-03 | 4–5 | Moses spoke; **they kept the Passover in the first month, on the fourteenth day, at dusk, in the wilderness of Sinai**; as commanded, so did they | NARR | S4E08 | NS |
-| N-09-04 | 6 | "**There were certain men who were unclean by the dead body of a man, so that they could not keep the Passover on that day**" **[T]** (those who carried Joseph's coffin, or Mishael and Elzaphan); they came before Moses and Aaron | NARR | S4E08 | NS |
-| N-09-05 | 7 | "**We are unclean by the dead body of a man; wherefore are we to be kept back (*lamah nigara*), so as not to bring the offering of the LORD in its appointed season among the children of Israel?**" | DIAL | S4E08 | NS |
-| N-09-06 | 8 | Moses: "**Stay, that I may hear what the LORD will command concerning you**" **[T]** (as a disciple who hears from his master's mouth) | DIAL | S4E08 | NS |
-| N-09-07 | 9–10 | **Pesach Sheni**: "**If any man of you or of your generations shall be unclean by reason of a dead body, or be on a journey afar off (*derech rechokah*)** (the dotted *heh* **[T]**), yet he shall keep the Passover unto the LORD" | LAW | S4E08 | NS |
-| N-09-08 | 11 | "**In the second month, on the fourteenth day, at dusk they shall keep it; they shall eat it with unleavened bread and bitter herbs**" | LAW | S4E08 | NS |
-| N-09-09 | 12 | "**They shall leave none of it until the morning, nor break a bone thereof; according to all the statute of the Passover they shall keep it**" | LAW | S4E08 | NS |
-| N-09-10 | 13 | "**But the man that is clean, and is not on a journey, and forbears to keep the Passover, that soul shall be cut off from his people**; because he brought not the offering of the LORD in its appointed season, that man shall bear his sin" | LAW | S4E08 | NS |
-| N-09-11 | 14 | "**If a stranger shall sojourn among you, and will keep the Passover… you shall have one statute, both for the stranger and for him that is born in the land**" | LAW | S4E08 | NS |
-| N-09-12 | 15 | **On the day the Mishkan was reared up, the cloud covered the Mishkan, the Tent of the Testimony; at evening it was upon the Mishkan as it were the appearance of fire, until morning** | NARR | S4E08 | NS |
-| N-09-13 | 16 | **So it was always: the cloud covered it, and the appearance of fire by night** | NARR | S4E08 | NS |
-| N-09-14 | 17 | **Whenever the cloud was taken up from over the Tent, after that the children of Israel journeyed; in the place where the cloud abode, there they encamped** | NARR | S4E08 | NS |
-| N-09-15 | 18 | "**At the commandment of the LORD (*al pi Adonai*) the children of Israel journeyed, and at the commandment of the LORD they encamped**; as long as the cloud abode upon the Mishkan they remained encamped" | NARR | S4E08 | NS |
-| N-09-16 | 19 | **When the cloud tarried upon the Mishkan many days, the children of Israel kept the charge of the LORD and journeyed not** | NARR | S4E08 | NS |
-| N-09-17 | 20 | **Sometimes the cloud was a few days (*yamim mispar*) upon the Mishkan**; at the commandment they encamped, at the commandment they journeyed | NARR | S4E08 | NS |
-| N-09-18 | 21 | **Sometimes the cloud was from evening until morning; when taken up in the morning, they journeyed; or by day and by night**, when taken up, they journeyed | NARR | S4E08 | NS |
-| N-09-19 | 22 | **Whether it were two days, or a month, or a year (*yamim*)**, that the cloud tarried, they remained encamped, and journeyed not; when it was taken up, they journeyed | NARR | S4E08 | NS |
-| N-09-20 | 23 | **At the commandment of the LORD they encamped, and at the commandment of the LORD they journeyed; they kept the charge of the LORD, at the commandment of the LORD by the hand of Moses** | NARR | S4E08 | NS |
+| N-09-01 | 1 | **In the wilderness of Sinai, in the first month of the second year** **[T]** (chronologically before ch. 1; the only Passover of the 40 years in the wilderness) | NARR | S4E08 | C |
+| N-09-02 | 2–3 | "**Let the children of Israel keep the Passover in its appointed season; on the fourteenth day of this month, at dusk; according to all its statutes and ordinances**" | LAW | S4E08 | C |
+| N-09-03 | 4–5 | Moses spoke; **they kept the Passover in the first month, on the fourteenth day, at dusk, in the wilderness of Sinai**; as commanded, so did they | NARR | S4E08 | C |
+| N-09-04 | 6 | "**There were certain men who were unclean by the dead body of a man, so that they could not keep the Passover on that day**" **[T]** (those who carried Joseph's coffin, or Mishael and Elzaphan); they came before Moses and Aaron | NARR | S4E08 | C |
+| N-09-05 | 7 | "**We are unclean by the dead body of a man; wherefore are we to be kept back (*lamah nigara*), so as not to bring the offering of the LORD in its appointed season among the children of Israel?**" | DIAL | S4E08 | C |
+| N-09-06 | 8 | Moses: "**Stay, that I may hear what the LORD will command concerning you**" **[T]** (as a disciple who hears from his master's mouth) | DIAL | S4E08 | C |
+| N-09-07 | 9–10 | **Pesach Sheni**: "**If any man of you or of your generations shall be unclean by reason of a dead body, or be on a journey afar off (*derech rechokah*)** (the dotted *heh* **[T]**), yet he shall keep the Passover unto the LORD" | LAW | S4E08 | C |
+| N-09-08 | 11 | "**In the second month, on the fourteenth day, at dusk they shall keep it; they shall eat it with unleavened bread and bitter herbs**" | LAW | S4E08 | C |
+| N-09-09 | 12 | "**They shall leave none of it until the morning, nor break a bone thereof; according to all the statute of the Passover they shall keep it**" | LAW | S4E08 | C |
+| N-09-10 | 13 | "**But the man that is clean, and is not on a journey, and forbears to keep the Passover, that soul shall be cut off from his people**; because he brought not the offering of the LORD in its appointed season, that man shall bear his sin" | LAW | S4E08 | C |
+| N-09-11 | 14 | "**If a stranger shall sojourn among you, and will keep the Passover… you shall have one statute, both for the stranger and for him that is born in the land**" | LAW | S4E08 | C |
+| N-09-12 | 15 | **On the day the Mishkan was reared up, the cloud covered the Mishkan, the Tent of the Testimony; at evening it was upon the Mishkan as it were the appearance of fire, until morning** | NARR | S4E08 | C |
+| N-09-13 | 16 | **So it was always: the cloud covered it, and the appearance of fire by night** | NARR | S4E08 | C |
+| N-09-14 | 17 | **Whenever the cloud was taken up from over the Tent, after that the children of Israel journeyed; in the place where the cloud abode, there they encamped** | NARR | S4E08 | C |
+| N-09-15 | 18 | "**At the commandment of the LORD (*al pi Adonai*) the children of Israel journeyed, and at the commandment of the LORD they encamped**; as long as the cloud abode upon the Mishkan they remained encamped" | NARR | S4E08 | C |
+| N-09-16 | 19 | **When the cloud tarried upon the Mishkan many days, the children of Israel kept the charge of the LORD and journeyed not** | NARR | S4E08 | C |
+| N-09-17 | 20 | **Sometimes the cloud was a few days (*yamim mispar*) upon the Mishkan**; at the commandment they encamped, at the commandment they journeyed | NARR | S4E08 | C |
+| N-09-18 | 21 | **Sometimes the cloud was from evening until morning; when taken up in the morning, they journeyed; or by day and by night**, when taken up, they journeyed | NARR | S4E08 | C |
+| N-09-19 | 22 | **Whether it were two days, or a month, or a year (*yamim*)**, that the cloud tarried, they remained encamped, and journeyed not; when it was taken up, they journeyed | NARR | S4E08 | C |
+| N-09-20 | 23 | **At the commandment of the LORD they encamped, and at the commandment of the LORD they journeyed; they kept the charge of the LORD, at the commandment of the LORD by the hand of Moses** | NARR | S4E08 | C |
 
 ### Numbers 10 (1–36): the Silver Trumpets; Departure from Sinai
 | ID | Vv. | Content | Tags | Ep | St |
