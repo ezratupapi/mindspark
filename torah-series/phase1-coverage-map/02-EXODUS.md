@@ -592,39 +592,39 @@
 | E-23-18 | 18 | "**You shall not offer the blood of My sacrifice with leavened bread**; **neither shall the fat of My feast remain all night until the morning**" | LAW, OFFR | S2E17 | C |
 | E-23-19 | 19a | "**The choicest first fruits of your land (*reishit bikkurei admatcha*)** you shall bring into the house of the LORD your God" | LAW | S2E17 | C |
 | E-23-20 | 19b | "**You shall not seethe a kid in its mother's milk**" (first of three times **[T]**: basis of separating meat and milk) | LAW | S2E17 | C |
-| E-23-21 | 20–21 | "**I send an angel before you**, to keep you by the way, and bring you to the place I have prepared; **take heed of him, hearken to his voice**; be not rebellious against him; for **he will not pardon your transgression**, for **My name is in him**" | DIAL | S2E18 | NS |
-| E-23-22 | 22 | "If you indeed hearken… **I will be an enemy to your enemies, and an adversary to your adversaries**" | DIAL | S2E18 | NS |
-| E-23-23 | 23 | "My angel shall go before you, bring you in to the **Amorite, Hittite, Perizzite, Canaanite, Hivite, Jebusite**; I will cut them off" | DIAL | S2E18 | NS |
-| E-23-24 | 24 | "**You shall not bow down to their gods, nor serve them, nor do after their works**; **utterly overthrow them, and break in pieces their pillars (*matzevoteihem*)**" | LAW | S2E18 | NS |
-| E-23-25 | 25 | "**You shall serve the LORD your God**; He will **bless your bread and your water**; **I will take sickness away from the midst of you**" **[T]** (service = prayer) | LAW, BLESS | S2E18 | NS |
-| E-23-26 | 26 | "**None shall miscarry, nor be barren**, in your land; **the number of your days I will fulfill**" | BLESS | S2E18 | NS |
-| E-23-27 | 27 | "**I will send My terror before you**, discomfit all the people to whom you come; make all your enemies **turn their backs** to you" | DIAL | S2E18 | NS |
-| E-23-28 | 28 | "**I will send the hornet (*tzirah*) before you**, which shall drive out the Hivite, the Canaanite, the Hittite" **[U]** | DIAL | S2E18 | NS |
-| E-23-29 | 29–30 | "**I will not drive them out in one year**, lest the land become desolate and **the beasts of the field multiply against you**; **little by little (*me'at me'at*)** I will drive them out, until you be increased and inherit the land" | DIAL | S2E18 | NS |
-| E-23-30 | 31 | Borders: "**From the Reed Sea to the sea of the Philistines, from the wilderness to the River**"; "I will deliver the inhabitants into your hand; you shall drive them out" | DIAL, ITIN | S2E18 | NS |
-| E-23-31 | 32–33 | "**You shall make no covenant with them, nor with their gods**; **they shall not dwell in your land**, lest they make you sin against Me; if you serve their gods **it will surely be a snare to you**" | LAW | S2E18 | NS |
+| E-23-21 | 20–21 | "**I send an angel before you**, to keep you by the way, and bring you to the place I have prepared; **take heed of him, hearken to his voice**; be not rebellious against him; for **he will not pardon your transgression**, for **My name is in him**" | DIAL | S2E18 | C |
+| E-23-22 | 22 | "If you indeed hearken… **I will be an enemy to your enemies, and an adversary to your adversaries**" | DIAL | S2E18 | C |
+| E-23-23 | 23 | "My angel shall go before you, bring you in to the **Amorite, Hittite, Perizzite, Canaanite, Hivite, Jebusite**; I will cut them off" | DIAL | S2E18 | C |
+| E-23-24 | 24 | "**You shall not bow down to their gods, nor serve them, nor do after their works**; **utterly overthrow them, and break in pieces their pillars (*matzevoteihem*)**" | LAW | S2E18 | C |
+| E-23-25 | 25 | "**You shall serve the LORD your God**; He will **bless your bread and your water**; **I will take sickness away from the midst of you**" **[T]** (service = prayer) | LAW, BLESS | S2E18 | C |
+| E-23-26 | 26 | "**None shall miscarry, nor be barren**, in your land; **the number of your days I will fulfill**" | BLESS | S2E18 | C |
+| E-23-27 | 27 | "**I will send My terror before you**, discomfit all the people to whom you come; make all your enemies **turn their backs** to you" | DIAL | S2E18 | C |
+| E-23-28 | 28 | "**I will send the hornet (*tzirah*) before you**, which shall drive out the Hivite, the Canaanite, the Hittite" **[U]** | DIAL | S2E18 | C |
+| E-23-29 | 29–30 | "**I will not drive them out in one year**, lest the land become desolate and **the beasts of the field multiply against you**; **little by little (*me'at me'at*)** I will drive them out, until you be increased and inherit the land" | DIAL | S2E18 | C |
+| E-23-30 | 31 | Borders: "**From the Reed Sea to the sea of the Philistines, from the wilderness to the River**"; "I will deliver the inhabitants into your hand; you shall drive them out" | DIAL, ITIN | S2E18 | C |
+| E-23-31 | 32–33 | "**You shall make no covenant with them, nor with their gods**; **they shall not dwell in your land**, lest they make you sin against Me; if you serve their gods **it will surely be a snare to you**" | LAW | S2E18 | C |
 
 ### Exodus 24 (1–18): Covenant Ceremony
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-24-01 | 1–2 | "**Come up to the LORD, you and Aaron, Nadab and Abihu, and seventy of the elders of Israel**; worship **afar off**; **Moses alone shall come near**; but they shall not come near; **neither shall the people go up**" | DIAL | S2E18 | NS |
-| E-24-02 | 3 | Moses tells the people **all the words of the LORD and all the ordinances**; all the people answer **with one voice**: "**All the words which the LORD has spoken we will do**" | DIAL | S2E18 | NS |
-| E-24-03 | 4a | **Moses writes all the words of the LORD** | NARR | S2E18 | NS |
-| E-24-04 | 4b | Rises **early in the morning**; builds **an altar under the mount**, and **twelve pillars (*matzevah*) for the twelve tribes** | NARR | S2E18 | NS |
-| E-24-05 | 5 | Sends **the young men (*na'arei bnei Yisrael*)** **[T]** (the firstborn), who offer **burnt offerings** and sacrifice **peace offerings of oxen** | OFFR | S2E18 | NS |
-| E-24-06 | 6 | Moses takes **half of the blood, puts it in basins (*aganot*)**; **half of the blood he dashes against the altar** | OFFR | S2E18 | NS |
-| E-24-07 | 7 | Takes **the Book of the Covenant (*Sefer ha-Brit*)**, reads in the hearing of the people; they say: "**All that the LORD has spoken we will do and we will hear (*Na'aseh ve-nishma*)**" | DIAL | S2E18 | NS |
-| E-24-08 | 8 | Moses takes the blood, **sprinkles it on the people**: "**Behold the blood of the covenant** which the LORD has made with you concerning all these words" | DIAL, OFFR | S2E18 | NS |
-| E-24-09 | 9 | Moses, Aaron, Nadab, Abihu and the seventy elders go up | NARR | S2E18 | NS |
-| E-24-10 | 10 | **They saw the God of Israel**; under His feet **as it were a paved work of sapphire stone (*livnat ha-sapir*)**, and **as the very heaven for clearness** **[T][U]** (the brick recalling bondage) | NARR | S2E18 | NS |
-| E-24-11 | 11 | Upon **the nobles (*atzilei*)** of Israel **He laid not His hand**; **they beheld God, and did eat and drink** **[T]** (a lapse in reverence; later punished) | NARR | S2E18 | NS |
-| E-24-12 | 12 | "**Come up to Me into the mount, and be there**; I will give you **the tablets of stone, and the Torah and the commandment**, which I have written, that you may teach them" | DIAL | S2E18 | NS |
-| E-24-13 | 13 | Moses rises up **with Joshua his minister (*meshareto*)**; Moses goes up into the mount of God | NARR | S2E18 | NS |
-| E-24-14 | 14 | To the elders: "**Tarry here for us until we come back**; **Aaron and Hur are with you**; whoever has a cause, let him come to them" | DIAL | S2E18 | NS |
-| E-24-15 | 15–16a | Moses goes up; **the cloud covers the mount**; **the glory of the LORD abides upon Mount Sinai**; the cloud covers it **six days** | NARR | S2E18 | NS |
-| E-24-16 | 16b | **On the seventh day** He calls to Moses out of the midst of the cloud | NARR | S2E18 | NS |
-| E-24-17 | 17 | The appearance of the glory of the LORD **like devouring fire on the top of the mount** in the eyes of Israel | NARR | S2E18 | NS |
-| E-24-18 | 18 | Moses enters the midst of the cloud, goes up into the mount; **Moses is in the mount forty days and forty nights** | NARR | S2E18 | NS |
+| E-24-01 | 1–2 | "**Come up to the LORD, you and Aaron, Nadab and Abihu, and seventy of the elders of Israel**; worship **afar off**; **Moses alone shall come near**; but they shall not come near; **neither shall the people go up**" | DIAL | S2E18 | C |
+| E-24-02 | 3 | Moses tells the people **all the words of the LORD and all the ordinances**; all the people answer **with one voice**: "**All the words which the LORD has spoken we will do**" | DIAL | S2E18 | C |
+| E-24-03 | 4a | **Moses writes all the words of the LORD** | NARR | S2E18 | C |
+| E-24-04 | 4b | Rises **early in the morning**; builds **an altar under the mount**, and **twelve pillars (*matzevah*) for the twelve tribes** | NARR | S2E18 | C |
+| E-24-05 | 5 | Sends **the young men (*na'arei bnei Yisrael*)** **[T]** (the firstborn), who offer **burnt offerings** and sacrifice **peace offerings of oxen** | OFFR | S2E18 | C |
+| E-24-06 | 6 | Moses takes **half of the blood, puts it in basins (*aganot*)**; **half of the blood he dashes against the altar** | OFFR | S2E18 | C |
+| E-24-07 | 7 | Takes **the Book of the Covenant (*Sefer ha-Brit*)**, reads in the hearing of the people; they say: "**All that the LORD has spoken we will do and we will hear (*Na'aseh ve-nishma*)**" | DIAL | S2E18 | C |
+| E-24-08 | 8 | Moses takes the blood, **sprinkles it on the people**: "**Behold the blood of the covenant** which the LORD has made with you concerning all these words" | DIAL, OFFR | S2E18 | C |
+| E-24-09 | 9 | Moses, Aaron, Nadab, Abihu and the seventy elders go up | NARR | S2E18 | C |
+| E-24-10 | 10 | **They saw the God of Israel**; under His feet **as it were a paved work of sapphire stone (*livnat ha-sapir*)**, and **as the very heaven for clearness** **[T][U]** (the brick recalling bondage) | NARR | S2E18 | C |
+| E-24-11 | 11 | Upon **the nobles (*atzilei*)** of Israel **He laid not His hand**; **they beheld God, and did eat and drink** **[T]** (a lapse in reverence; later punished) | NARR | S2E18 | C |
+| E-24-12 | 12 | "**Come up to Me into the mount, and be there**; I will give you **the tablets of stone, and the Torah and the commandment**, which I have written, that you may teach them" | DIAL | S2E18 | C |
+| E-24-13 | 13 | Moses rises up **with Joshua his minister (*meshareto*)**; Moses goes up into the mount of God | NARR | S2E18 | C |
+| E-24-14 | 14 | To the elders: "**Tarry here for us until we come back**; **Aaron and Hur are with you**; whoever has a cause, let him come to them" | DIAL | S2E18 | C |
+| E-24-15 | 15–16a | Moses goes up; **the cloud covers the mount**; **the glory of the LORD abides upon Mount Sinai**; the cloud covers it **six days** | NARR | S2E18 | C |
+| E-24-16 | 16b | **On the seventh day** He calls to Moses out of the midst of the cloud | NARR | S2E18 | C |
+| E-24-17 | 17 | The appearance of the glory of the LORD **like devouring fire on the top of the mount** in the eyes of Israel | NARR | S2E18 | C |
+| E-24-18 | 18 | Moses enters the midst of the cloud, goes up into the mount; **Moses is in the mount forty days and forty nights** | NARR | S2E18 | C |
 
 ## PARASHAT TERUMAH (25:1–27:19): Tabernacle Instructions
 
