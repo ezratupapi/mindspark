@@ -1101,35 +1101,35 @@
 ### Deuteronomy 33 (1–29): Moses Blesses the Tribes
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-33-01 | 1 | "**And this is the blessing (*Ve-zot ha-berachah*), wherewith Moses the man of God (*ish ha-Elohim*) blessed the children of Israel before his death**" (first time so titled **[T]**; "near his death": the moments before) | NARR | S5E24 | NS |
-| D-33-02 | 2 | "**The LORD came from Sinai, and rose from Seir unto them; He shined forth from Mount Paran, and He came from the myriads holy, at His right hand was a fiery law (*esh dat*) unto them**" (offered to Edom at Seir and Ishmael at Paran first **[T]**) | POEM | S5E24 | NS |
-| D-33-03 | 3 | "**Yea, He loves the peoples, all His holy ones, they are in Your hand; and they sit down at Your feet, receiving of Your words**" | POEM | S5E24 | NS |
-| D-33-04 | 4 | "**Moses commanded us a Torah, an inheritance of the congregation of Jacob (*Torah tzivah lanu Moshe morashah kehillat Yaakov*)**" (the first verse a father teaches his child **[T]**) | POEM | S5E24 | NS |
-| D-33-05 | 5 | "**And there was a king in Jeshurun, when the heads of the people were gathered, all the tribes of Israel together**" | POEM | S5E24 | NS |
-| D-33-06 | 6 | **Reuben**: "**Let Reuben live, and not die, in that his men become few**" (Simeon omitted **[T]**: for Zimri; hinted in Judah's) | POEM, BLESS | S5E24 | NS |
-| D-33-07 | 7 | **Judah**: "**Hear, LORD, the voice of Judah, and bring him in unto his people; his hands shall contend for him, and You shall be a help against his adversaries**" (bringing Judah's bones to rest; leading in battle **[T]**) | POEM, BLESS | S5E24 | NS |
-| D-33-08 | 8 | **Levi**: "**Your Thummim and your Urim be with Your holy one, whom You did prove at Massah, with whom You did strive at the waters of Meribah**" | POEM, BLESS | S5E24 | NS |
-| D-33-09 | 9 | "**Who said of his father, and of his mother: I have not seen him; neither did he acknowledge his brethren, nor knew he his own children; for they have observed Your word, and keep Your covenant**" (callback: the Golden Calf, the Levites' loyalty **[T]**) | POEM | S5E24 | NS |
-| D-33-10 | 10 | "**They shall teach Jacob Your ordinances, and Israel Your Torah; they shall put incense before You, and whole burnt offering upon Your altar**" | POEM | S5E24 | NS |
-| D-33-11 | 11 | "**Bless, LORD, his substance, and accept the work of his hands; smite through the loins of them that rise up against him, and of them that hate him, that they rise not again**" (the Hasmoneans **[T]**) | POEM, BLESS | S5E24 | NS |
-| D-33-12 | 12 | **Benjamin**: "**The beloved of the LORD shall dwell in safety by Him; He covers him all the day, and He dwells between his shoulders**" (the Temple in Benjamin's territory **[T]**) | POEM, BLESS | S5E24 | NS |
-| D-33-13 | 13 | **Joseph**: "**Blessed of the LORD be his land; for the precious things of heaven, for the dew, and for the deep that couches beneath**" | POEM, BLESS | S5E24 | NS |
-| D-33-14 | 14 | "**And for the precious things of the fruits of the sun, and for the precious things of the yield of the moons**" | POEM | S5E24 | NS |
-| D-33-15 | 15 | "**And for the tops of the ancient mountains, and for the precious things of the everlasting hills**" | POEM | S5E24 | NS |
-| D-33-16 | 16 | "**And for the precious things of the earth and the fullness thereof, and the good will of Him that dwelt in the bush (*shochni sneh*); let the blessing come upon the head of Joseph, and upon the crown of the head of him that is prince among his brethren**" (callback: the burning bush, Ex 3 **[T]**) | POEM | S5E24 | NS |
-| D-33-17 | 17 | "**His firstling bullock, majesty is his; and his horns are the horns of the wild-ox; with them he shall gore the peoples all of them, even the ends of the earth; and they are the ten thousands of Ephraim, and they are the thousands of Manasseh**" (Joshua of Ephraim, Gideon of Manasseh **[T]**) | POEM | S5E24 | NS |
-| D-33-18 | 18 | **Zebulun and Issachar**: "**Rejoice, Zebulun, in your going out, and, Issachar, in your tents**" (the merchant and the scholar's partnership **[T]**) | POEM, BLESS | S5E24 | NS |
-| D-33-19 | 19 | "**They shall call peoples unto the mountain; there shall they offer sacrifices of righteousness; for they shall suck the abundance of the seas, and the hidden treasures of the sand**" (the *chilazon* for tekhelet, and glass from the sand **[T]**) | POEM | S5E24 | NS |
-| D-33-20 | 20 | **Gad**: "**Blessed be He that enlarges Gad; he dwells as a lioness, and tears the arm, yea, the crown of the head**" | POEM, BLESS | S5E24 | NS |
-| D-33-21 | 21 | "**He chose a first part for himself, for there a portion of a ruler was reserved; and there came the heads of the people, he executed the righteousness of the LORD, and His ordinances with Israel**" (the lawgiver's portion: Moses' burial place in Gad's land **[T]**) | POEM | S5E24 | NS |
-| D-33-22 | 22 | **Dan**: "**Dan is a lion's whelp, that leaps forth from Bashan**" (Samson **[T]**) | POEM, BLESS | S5E24 | NS |
-| D-33-23 | 23 | **Naphtali**: "**O Naphtali, satisfied with favor, and full with the blessing of the LORD: possess you the sea (the Kinneret) and the south**" | POEM, BLESS | S5E24 | NS |
-| D-33-24 | 24 | **Asher**: "**Blessed be Asher above sons; let him be the favored of his brethren, and let him dip his foot in oil**" (olive oil flowing like a river **[T]**) | POEM, BLESS | S5E24 | NS |
-| D-33-25 | 25 | "**Iron and brass shall be your bars; and as your days, so shall your strength be**" | POEM | S5E24 | NS |
-| D-33-26 | 26 | "**There is none like unto God, O Jeshurun, who rides upon the heaven as your help, and in His excellency on the skies**" | POEM | S5E24 | NS |
-| D-33-27 | 27 | "**The eternal God is a dwelling-place, and underneath are the everlasting arms; and He thrust out the enemy from before you, and said: Destroy**" | POEM | S5E24 | NS |
-| D-33-28 | 28 | "**And Israel dwells in safety, the fountain of Jacob alone, in a land of grain and wine; yea, his heavens drop down dew**" | POEM | S5E24 | NS |
-| D-33-29 | 29 | "**Happy are you, O Israel, who is like unto you? A people saved by the LORD, the shield of your help, and that is the sword of your excellency! And your enemies shall dwindle away before you; and you shall tread upon their high places**" | POEM, BLESS | S5E24 | NS |
+| D-33-01 | 1 | "**And this is the blessing (*Ve-zot ha-berachah*), wherewith Moses the man of God (*ish ha-Elohim*) blessed the children of Israel before his death**" (first time so titled **[T]**; "near his death": the moments before) | NARR | S5E24 | C |
+| D-33-02 | 2 | "**The LORD came from Sinai, and rose from Seir unto them; He shined forth from Mount Paran, and He came from the myriads holy, at His right hand was a fiery law (*esh dat*) unto them**" (offered to Edom at Seir and Ishmael at Paran first **[T]**) | POEM | S5E24 | C |
+| D-33-03 | 3 | "**Yea, He loves the peoples, all His holy ones, they are in Your hand; and they sit down at Your feet, receiving of Your words**" | POEM | S5E24 | C |
+| D-33-04 | 4 | "**Moses commanded us a Torah, an inheritance of the congregation of Jacob (*Torah tzivah lanu Moshe morashah kehillat Yaakov*)**" (the first verse a father teaches his child **[T]**) | POEM | S5E24 | C |
+| D-33-05 | 5 | "**And there was a king in Jeshurun, when the heads of the people were gathered, all the tribes of Israel together**" | POEM | S5E24 | C |
+| D-33-06 | 6 | **Reuben**: "**Let Reuben live, and not die, in that his men become few**" (Simeon omitted **[T]**: for Zimri; hinted in Judah's) | POEM, BLESS | S5E24 | C |
+| D-33-07 | 7 | **Judah**: "**Hear, LORD, the voice of Judah, and bring him in unto his people; his hands shall contend for him, and You shall be a help against his adversaries**" (bringing Judah's bones to rest; leading in battle **[T]**) | POEM, BLESS | S5E24 | C |
+| D-33-08 | 8 | **Levi**: "**Your Thummim and your Urim be with Your holy one, whom You did prove at Massah, with whom You did strive at the waters of Meribah**" | POEM, BLESS | S5E24 | C |
+| D-33-09 | 9 | "**Who said of his father, and of his mother: I have not seen him; neither did he acknowledge his brethren, nor knew he his own children; for they have observed Your word, and keep Your covenant**" (callback: the Golden Calf, the Levites' loyalty **[T]**) | POEM | S5E24 | C |
+| D-33-10 | 10 | "**They shall teach Jacob Your ordinances, and Israel Your Torah; they shall put incense before You, and whole burnt offering upon Your altar**" | POEM | S5E24 | C |
+| D-33-11 | 11 | "**Bless, LORD, his substance, and accept the work of his hands; smite through the loins of them that rise up against him, and of them that hate him, that they rise not again**" (the Hasmoneans **[T]**) | POEM, BLESS | S5E24 | C |
+| D-33-12 | 12 | **Benjamin**: "**The beloved of the LORD shall dwell in safety by Him; He covers him all the day, and He dwells between his shoulders**" (the Temple in Benjamin's territory **[T]**) | POEM, BLESS | S5E24 | C |
+| D-33-13 | 13 | **Joseph**: "**Blessed of the LORD be his land; for the precious things of heaven, for the dew, and for the deep that couches beneath**" | POEM, BLESS | S5E24 | C |
+| D-33-14 | 14 | "**And for the precious things of the fruits of the sun, and for the precious things of the yield of the moons**" | POEM | S5E24 | C |
+| D-33-15 | 15 | "**And for the tops of the ancient mountains, and for the precious things of the everlasting hills**" | POEM | S5E24 | C |
+| D-33-16 | 16 | "**And for the precious things of the earth and the fullness thereof, and the good will of Him that dwelt in the bush (*shochni sneh*); let the blessing come upon the head of Joseph, and upon the crown of the head of him that is prince among his brethren**" (callback: the burning bush, Ex 3 **[T]**) | POEM | S5E24 | C |
+| D-33-17 | 17 | "**His firstling bullock, majesty is his; and his horns are the horns of the wild-ox; with them he shall gore the peoples all of them, even the ends of the earth; and they are the ten thousands of Ephraim, and they are the thousands of Manasseh**" (Joshua of Ephraim, Gideon of Manasseh **[T]**) | POEM | S5E24 | C |
+| D-33-18 | 18 | **Zebulun and Issachar**: "**Rejoice, Zebulun, in your going out, and, Issachar, in your tents**" (the merchant and the scholar's partnership **[T]**) | POEM, BLESS | S5E24 | C |
+| D-33-19 | 19 | "**They shall call peoples unto the mountain; there shall they offer sacrifices of righteousness; for they shall suck the abundance of the seas, and the hidden treasures of the sand**" (the *chilazon* for tekhelet, and glass from the sand **[T]**) | POEM | S5E24 | C |
+| D-33-20 | 20 | **Gad**: "**Blessed be He that enlarges Gad; he dwells as a lioness, and tears the arm, yea, the crown of the head**" | POEM, BLESS | S5E24 | C |
+| D-33-21 | 21 | "**He chose a first part for himself, for there a portion of a ruler was reserved; and there came the heads of the people, he executed the righteousness of the LORD, and His ordinances with Israel**" (the lawgiver's portion: Moses' burial place in Gad's land **[T]**) | POEM | S5E24 | C |
+| D-33-22 | 22 | **Dan**: "**Dan is a lion's whelp, that leaps forth from Bashan**" (Samson **[T]**) | POEM, BLESS | S5E24 | C |
+| D-33-23 | 23 | **Naphtali**: "**O Naphtali, satisfied with favor, and full with the blessing of the LORD: possess you the sea (the Kinneret) and the south**" | POEM, BLESS | S5E24 | C |
+| D-33-24 | 24 | **Asher**: "**Blessed be Asher above sons; let him be the favored of his brethren, and let him dip his foot in oil**" (olive oil flowing like a river **[T]**) | POEM, BLESS | S5E24 | C |
+| D-33-25 | 25 | "**Iron and brass shall be your bars; and as your days, so shall your strength be**" | POEM | S5E24 | C |
+| D-33-26 | 26 | "**There is none like unto God, O Jeshurun, who rides upon the heaven as your help, and in His excellency on the skies**" | POEM | S5E24 | C |
+| D-33-27 | 27 | "**The eternal God is a dwelling-place, and underneath are the everlasting arms; and He thrust out the enemy from before you, and said: Destroy**" | POEM | S5E24 | C |
+| D-33-28 | 28 | "**And Israel dwells in safety, the fountain of Jacob alone, in a land of grain and wine; yea, his heavens drop down dew**" | POEM | S5E24 | C |
+| D-33-29 | 29 | "**Happy are you, O Israel, who is like unto you? A people saved by the LORD, the shield of your help, and that is the sword of your excellency! And your enemies shall dwindle away before you; and you shall tread upon their high places**" | POEM, BLESS | S5E24 | C |
 
 ### Deuteronomy 34 (1–12): the Death of Moses
 | ID | Vv. | Content | Tags | Ep | St |
