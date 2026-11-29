@@ -927,68 +927,68 @@
 ### Exodus 33 (1–23)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-33-01 | 1 | "**Depart, go up from here**, you and the people you brought up from Egypt, to the land I swore to Abraham, Isaac and Jacob" | DIAL | S2E25 | NS |
-| E-33-02 | 2 | "**I will send an angel before you**; I will drive out the **Canaanite, Amorite, Hittite, Perizzite, Hivite, Jebusite**" | DIAL | S2E25 | NS |
-| E-33-03 | 3 | "**Unto a land flowing with milk and honey**; **for I will not go up in the midst of you**, for you are a stiff-necked people, **lest I consume you on the way**" | DIAL | S2E25 | NS |
-| E-33-04 | 4 | The people hear these **evil tidings**; they **mourn**; **no man puts on his ornaments (*edyo*)** | NARR | S2E25 | NS |
-| E-33-05 | 5 | "Say to Israel: '**You are a stiff-necked people**; if I go up in the midst of you for one moment I shall consume you; **put off your ornaments**, that I may know what to do to you'" | DIAL | S2E25 | NS |
-| E-33-06 | 6 | Israel **strip themselves of their ornaments from Mount Horeb onward** **[T]** (the crowns given at Sinai) | NARR | S2E25 | NS |
-| E-33-07 | 7 | **Moses takes the tent (his own tent **[T]**) and pitches it outside the camp, afar off**; calls it **the Tent of Meeting**; **everyone who sought the LORD went out to the Tent of Meeting outside the camp** | NARR | S2E25 | NS |
-| E-33-08 | 8 | When Moses goes out to the Tent, **all the people rise up, stand every man at his tent door, and look after Moses**, until he has gone into the Tent | NARR | S2E25 | NS |
-| E-33-09 | 9 | When Moses enters the Tent, **the pillar of cloud descends and stands at the door of the Tent**; He speaks with Moses | NARR | S2E25 | NS |
-| E-33-10 | 10 | All the people see the pillar of cloud at the Tent door; **all the people rise up and worship, every man at his tent door** | NARR | S2E25 | NS |
-| E-33-11 | 11 | **The LORD spoke to Moses face to face (*panim el panim*), as a man speaks to his friend**; he returns to the camp; **his minister Joshua son of Nun, a young man, departed not out of the Tent** | NARR | S2E25 | NS |
-| E-33-12 | 12 | Moses: "**See, You say to me: 'Bring up this people', and You have not let me know whom You will send with me**; yet You said: '**I know you by name**, and you have found grace in My sight'" | DIAL | S2E25 | NS |
-| E-33-13 | 13 | "**Show me now Your ways, that I may know You**, to the end that I may find grace in Your sight; and **consider that this nation is Your people**" | DIAL | S2E25 | NS |
-| E-33-14 | 14 | "**My Presence (*panai*) shall go, and I will give you rest**" | DIAL | S2E25 | NS |
-| E-33-15 | 15 | "**If Your Presence go not with me, carry us not up hence**" | DIAL | S2E25 | NS |
-| E-33-16 | 16 | "**For wherein now shall it be known that I have found grace in Your sight, I and Your people? Is it not in that You go with us**, so that we are **distinguished (*ve-niflinu*)**, I and Your people, from all the people on the face of the earth?" | DIAL | S2E25 | NS |
-| E-33-17 | 17 | "**I will do this thing also that you have spoken**; for you have found grace in My sight, and **I know you by name**" | DIAL | S2E25 | NS |
-| E-33-18 | 18 | "**Show me, I pray, Your glory (*har'eni na et kevodecha*)**" | DIAL | S2E25 | NS |
-| E-33-19 | 19 | "**I will make all My goodness pass before you, and will proclaim the name of the LORD before you**; **I will be gracious to whom I will be gracious, and will show mercy on whom I will show mercy**" | DIAL | S2E25 | NS |
-| E-33-20 | 20 | "**You cannot see My face, for man shall not see Me and live**" | DIAL | S2E25 | NS |
-| E-33-21 | 21 | "**Behold, there is a place by Me (*makom iti*)**, and you shall stand upon the rock" **[T]** ("He is the place of the world") | DIAL | S2E25 | NS |
-| E-33-22 | 22 | "While My glory passes by, **I will put you in a cleft of the rock (*nikrat ha-tzur*)**, and **will cover you with My hand** until I have passed by" | DIAL | S2E25 | NS |
-| E-33-23 | 23 | "**I will take away My hand, and you shall see My back (*achorai*); but My face shall not be seen**" **[T][U]** (the knot of the tefillin; shown abstractly as light and wind, never a figure) | DIAL | S2E25 | NS |
+| E-33-01 | 1 | "**Depart, go up from here**, you and the people you brought up from Egypt, to the land I swore to Abraham, Isaac and Jacob" | DIAL | S2E25 | C |
+| E-33-02 | 2 | "**I will send an angel before you**; I will drive out the **Canaanite, Amorite, Hittite, Perizzite, Hivite, Jebusite**" | DIAL | S2E25 | C |
+| E-33-03 | 3 | "**Unto a land flowing with milk and honey**; **for I will not go up in the midst of you**, for you are a stiff-necked people, **lest I consume you on the way**" | DIAL | S2E25 | C |
+| E-33-04 | 4 | The people hear these **evil tidings**; they **mourn**; **no man puts on his ornaments (*edyo*)** | NARR | S2E25 | C |
+| E-33-05 | 5 | "Say to Israel: '**You are a stiff-necked people**; if I go up in the midst of you for one moment I shall consume you; **put off your ornaments**, that I may know what to do to you'" | DIAL | S2E25 | C |
+| E-33-06 | 6 | Israel **strip themselves of their ornaments from Mount Horeb onward** **[T]** (the crowns given at Sinai) | NARR | S2E25 | C |
+| E-33-07 | 7 | **Moses takes the tent (his own tent **[T]**) and pitches it outside the camp, afar off**; calls it **the Tent of Meeting**; **everyone who sought the LORD went out to the Tent of Meeting outside the camp** | NARR | S2E25 | C |
+| E-33-08 | 8 | When Moses goes out to the Tent, **all the people rise up, stand every man at his tent door, and look after Moses**, until he has gone into the Tent | NARR | S2E25 | C |
+| E-33-09 | 9 | When Moses enters the Tent, **the pillar of cloud descends and stands at the door of the Tent**; He speaks with Moses | NARR | S2E25 | C |
+| E-33-10 | 10 | All the people see the pillar of cloud at the Tent door; **all the people rise up and worship, every man at his tent door** | NARR | S2E25 | C |
+| E-33-11 | 11 | **The LORD spoke to Moses face to face (*panim el panim*), as a man speaks to his friend**; he returns to the camp; **his minister Joshua son of Nun, a young man, departed not out of the Tent** | NARR | S2E25 | C |
+| E-33-12 | 12 | Moses: "**See, You say to me: 'Bring up this people', and You have not let me know whom You will send with me**; yet You said: '**I know you by name**, and you have found grace in My sight'" | DIAL | S2E25 | C |
+| E-33-13 | 13 | "**Show me now Your ways, that I may know You**, to the end that I may find grace in Your sight; and **consider that this nation is Your people**" | DIAL | S2E25 | C |
+| E-33-14 | 14 | "**My Presence (*panai*) shall go, and I will give you rest**" | DIAL | S2E25 | C |
+| E-33-15 | 15 | "**If Your Presence go not with me, carry us not up hence**" | DIAL | S2E25 | C |
+| E-33-16 | 16 | "**For wherein now shall it be known that I have found grace in Your sight, I and Your people? Is it not in that You go with us**, so that we are **distinguished (*ve-niflinu*)**, I and Your people, from all the people on the face of the earth?" | DIAL | S2E25 | C |
+| E-33-17 | 17 | "**I will do this thing also that you have spoken**; for you have found grace in My sight, and **I know you by name**" | DIAL | S2E25 | C |
+| E-33-18 | 18 | "**Show me, I pray, Your glory (*har'eni na et kevodecha*)**" | DIAL | S2E25 | C |
+| E-33-19 | 19 | "**I will make all My goodness pass before you, and will proclaim the name of the LORD before you**; **I will be gracious to whom I will be gracious, and will show mercy on whom I will show mercy**" | DIAL | S2E25 | C |
+| E-33-20 | 20 | "**You cannot see My face, for man shall not see Me and live**" | DIAL | S2E25 | C |
+| E-33-21 | 21 | "**Behold, there is a place by Me (*makom iti*)**, and you shall stand upon the rock" **[T]** ("He is the place of the world") | DIAL | S2E25 | C |
+| E-33-22 | 22 | "While My glory passes by, **I will put you in a cleft of the rock (*nikrat ha-tzur*)**, and **will cover you with My hand** until I have passed by" | DIAL | S2E25 | C |
+| E-33-23 | 23 | "**I will take away My hand, and you shall see My back (*achorai*); but My face shall not be seen**" **[T][U]** (the knot of the tefillin; shown abstractly as light and wind, never a figure) | DIAL | S2E25 | C |
 
 ### Exodus 34 (1–35): Second Tablets and Thirteen Attributes
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-34-01 | 1 | "**Hew (*pesal*) you two tablets of stone like the first**; **I will write upon the tablets the words that were on the first tablets, which you broke**" | DIAL | S2E25 | NS |
-| E-34-02 | 2 | "**Be ready by the morning; come up in the morning to Mount Sinai**; present yourself there to Me **on the top of the mount**" | DIAL | S2E25 | NS |
-| E-34-03 | 3 | "**No man shall come up with you**, neither let any man be seen throughout all the mount; **neither let the flocks nor herds feed before that mount**" | DIAL | S2E25 | NS |
-| E-34-04 | 4 | Moses hews two tablets like the first; **rises up early in the morning**; goes up to Mount Sinai **as commanded**; takes **in his hand two tablets of stone** | NARR | S2E25 | NS |
-| E-34-05 | 5 | **The LORD descends in the cloud, stands with him there, and proclaims the name of the LORD** | NARR | S2E25 | NS |
-| E-34-06 | 6 | **The LORD passes by before him and proclaims the Thirteen Attributes of Mercy**: "**The LORD, the LORD, God, merciful and gracious, long-suffering, and abundant in kindness and truth**" | POEM, DIAL | S2E25 | NS |
-| E-34-07 | 7 | "**Keeping kindness to the thousandth generation, forgiving iniquity and transgression and sin**, and **clearing** (*ve-nakeh*) **[T]** (for the penitent); but **will by no means clear (*lo yenakeh*)** the guilty; **visiting the iniquity of the fathers upon the children, and upon the children's children, unto the third and fourth generation**" | POEM, DIAL | S2E25 | NS |
-| E-34-08 | 8 | **Moses makes haste, bows his head toward the earth, and worships** | NARR | S2E25 | NS |
-| E-34-09 | 9 | "**If now I have found grace in Your sight, O Lord, let the Lord, I pray, go in the midst of us**; for it is a stiff-necked people; **pardon our iniquity and our sin, and take us for Your inheritance**" | DIAL | S2E25 | NS |
-| E-34-10 | 10 | "**Behold, I make a covenant**: before all your people **I will do marvels (*nifla'ot*), such as have not been wrought in all the earth**, nor in any nation; all the people among whom you are shall see the work of the LORD **that it is awesome**" | DIAL | S2E25 | NS |
-| E-34-11 | 11 | "**Observe what I command you this day**; behold, I drive out before you the **Amorite, Canaanite, Hittite, Perizzite, Hivite, Jebusite**" | DIAL | S2E25 | NS |
-| E-34-12 | 12 | "**Take heed lest you make a covenant with the inhabitants of the land** whither you go, **lest it be for a snare** in the midst of you" | LAW | S2E25 | NS |
-| E-34-13 | 13 | "**You shall break down their altars, dash in pieces their pillars, and cut down their Asherim**" | LAW | S2E25 | NS |
-| E-34-14 | 14 | "**You shall bow down to no other god**; for the LORD, **whose name is Jealous (*Kana shemo*)**, is a jealous God" | LAW | S2E25 | NS |
-| E-34-15 | 15 | "Lest you make a covenant with the inhabitants… **they go astray after their gods, sacrifice, and one call you and you eat of his sacrifice**" | LAW | S2E25 | NS |
-| E-34-16 | 16 | "**And you take of their daughters for your sons**, and their daughters go astray after their gods, and **make your sons go astray** after their gods" | LAW | S2E25 | NS |
-| E-34-17 | 17 | "**You shall make no molten gods (*elohei masechah*)**" | LAW | S2E25 | NS |
-| E-34-18 | 18 | "**The feast of matzot shall you keep**: seven days eat matzot, as I commanded, **at the time appointed in the month of Aviv**" | LAW | S2E25 | NS |
-| E-34-19 | 19 | "**All that opens the womb is Mine**; and of all your cattle the male, **the firstlings of ox and sheep**" | LAW | S2E25 | NS |
-| E-34-20 | 20 | "**The firstling of a donkey you shall redeem with a lamb**; if you will not, break its neck; **all the firstborn of your sons you shall redeem**; **none shall appear before Me empty**" | LAW | S2E25 | NS |
-| E-34-21 | 21 | "**Six days you shall work; on the seventh day you shall rest; in plowing time and in harvest you shall rest**" **[T]** (also adding to Shabbat) | LAW | S2E25 | NS |
-| E-34-22 | 22 | "**The feast of weeks (*Chag Shavuot*)**, of the first fruits of **wheat harvest**; and **the feast of ingathering at the turn of the year (*tekufat ha-shanah*)**" | LAW | S2E25 | NS |
-| E-34-23 | 23 | "**Three times in the year all your males shall appear before the Lord GOD, the God of Israel**" | LAW | S2E25 | NS |
-| E-34-24 | 24 | "**For I will cast out nations before you, and enlarge your borders**; **neither shall any man covet your land, when you go up to appear** before the LORD three times a year" (divine protection of pilgrims **[T]**) | DIAL | S2E25 | NS |
-| E-34-25 | 25 | "**You shall not offer the blood of My sacrifice with leavened bread**; **neither shall the sacrifice of the feast of the Passover be left until the morning**" | LAW | S2E25 | NS |
-| E-34-26 | 26 | "**The choicest first fruits of your land you shall bring to the house of the LORD**; **you shall not seethe a kid in its mother's milk**" (second time **[T]**) | LAW | S2E25 | NS |
-| E-34-27 | 27 | "**Write these words**; for after the tenor of these words **I have made a covenant with you and with Israel**" **[T]** (Oral Torah: "*al pi*", by the mouth of) | DIAL | S2E25 | NS |
-| E-34-28 | 28 | **He was there with the LORD forty days and forty nights; he did neither eat bread nor drink water**; **He wrote upon the tablets the words of the covenant, the Ten Words (*Aseret ha-Devarim*)** | NARR | S2E25 | NS |
-| E-34-29 | 29 | Moses comes down from Mount Sinai with **the two tablets of the Testimony in his hand**; **Moses knew not that the skin of his face sent forth beams (*karan or panav*)** while He talked with him **[U]** (rays, not horns) | NARR | S2E25 | NS |
-| E-34-30 | 30 | **Aaron and all Israel see Moses**, and behold, the skin of his face sends forth beams; **they are afraid to come near him** | NARR | S2E25 | NS |
-| E-34-31 | 31 | **Moses calls to them**; **Aaron and all the rulers of the congregation return to him**; Moses speaks to them | NARR | S2E25 | NS |
-| E-34-32 | 32 | **Afterward all the children of Israel came near**; he gives them in commandment all that the LORD had spoken in Mount Sinai | NARR | S2E25 | NS |
-| E-34-33 | 33 | When Moses finished speaking with them, **he put a veil (*masveh*) on his face** | NARR | S2E25 | NS |
-| E-34-34 | 34 | When Moses went in before the LORD to speak with Him, **he took the veil off until he came out**; he came out and spoke to Israel what he was commanded | NARR | S2E25 | NS |
-| E-34-35 | 35 | Israel saw **the face of Moses, that the skin of Moses' face sent forth beams**; **Moses put the veil back upon his face, until he went in to speak with Him** | NARR | S2E25 | NS |
+| E-34-01 | 1 | "**Hew (*pesal*) you two tablets of stone like the first**; **I will write upon the tablets the words that were on the first tablets, which you broke**" | DIAL | S2E25 | C |
+| E-34-02 | 2 | "**Be ready by the morning; come up in the morning to Mount Sinai**; present yourself there to Me **on the top of the mount**" | DIAL | S2E25 | C |
+| E-34-03 | 3 | "**No man shall come up with you**, neither let any man be seen throughout all the mount; **neither let the flocks nor herds feed before that mount**" | DIAL | S2E25 | C |
+| E-34-04 | 4 | Moses hews two tablets like the first; **rises up early in the morning**; goes up to Mount Sinai **as commanded**; takes **in his hand two tablets of stone** | NARR | S2E25 | C |
+| E-34-05 | 5 | **The LORD descends in the cloud, stands with him there, and proclaims the name of the LORD** | NARR | S2E25 | C |
+| E-34-06 | 6 | **The LORD passes by before him and proclaims the Thirteen Attributes of Mercy**: "**The LORD, the LORD, God, merciful and gracious, long-suffering, and abundant in kindness and truth**" | POEM, DIAL | S2E25 | C |
+| E-34-07 | 7 | "**Keeping kindness to the thousandth generation, forgiving iniquity and transgression and sin**, and **clearing** (*ve-nakeh*) **[T]** (for the penitent); but **will by no means clear (*lo yenakeh*)** the guilty; **visiting the iniquity of the fathers upon the children, and upon the children's children, unto the third and fourth generation**" | POEM, DIAL | S2E25 | C |
+| E-34-08 | 8 | **Moses makes haste, bows his head toward the earth, and worships** | NARR | S2E25 | C |
+| E-34-09 | 9 | "**If now I have found grace in Your sight, O Lord, let the Lord, I pray, go in the midst of us**; for it is a stiff-necked people; **pardon our iniquity and our sin, and take us for Your inheritance**" | DIAL | S2E25 | C |
+| E-34-10 | 10 | "**Behold, I make a covenant**: before all your people **I will do marvels (*nifla'ot*), such as have not been wrought in all the earth**, nor in any nation; all the people among whom you are shall see the work of the LORD **that it is awesome**" | DIAL | S2E25 | C |
+| E-34-11 | 11 | "**Observe what I command you this day**; behold, I drive out before you the **Amorite, Canaanite, Hittite, Perizzite, Hivite, Jebusite**" | DIAL | S2E25 | C |
+| E-34-12 | 12 | "**Take heed lest you make a covenant with the inhabitants of the land** whither you go, **lest it be for a snare** in the midst of you" | LAW | S2E25 | C |
+| E-34-13 | 13 | "**You shall break down their altars, dash in pieces their pillars, and cut down their Asherim**" | LAW | S2E25 | C |
+| E-34-14 | 14 | "**You shall bow down to no other god**; for the LORD, **whose name is Jealous (*Kana shemo*)**, is a jealous God" | LAW | S2E25 | C |
+| E-34-15 | 15 | "Lest you make a covenant with the inhabitants… **they go astray after their gods, sacrifice, and one call you and you eat of his sacrifice**" | LAW | S2E25 | C |
+| E-34-16 | 16 | "**And you take of their daughters for your sons**, and their daughters go astray after their gods, and **make your sons go astray** after their gods" | LAW | S2E25 | C |
+| E-34-17 | 17 | "**You shall make no molten gods (*elohei masechah*)**" | LAW | S2E25 | C |
+| E-34-18 | 18 | "**The feast of matzot shall you keep**: seven days eat matzot, as I commanded, **at the time appointed in the month of Aviv**" | LAW | S2E25 | C |
+| E-34-19 | 19 | "**All that opens the womb is Mine**; and of all your cattle the male, **the firstlings of ox and sheep**" | LAW | S2E25 | C |
+| E-34-20 | 20 | "**The firstling of a donkey you shall redeem with a lamb**; if you will not, break its neck; **all the firstborn of your sons you shall redeem**; **none shall appear before Me empty**" | LAW | S2E25 | C |
+| E-34-21 | 21 | "**Six days you shall work; on the seventh day you shall rest; in plowing time and in harvest you shall rest**" **[T]** (also adding to Shabbat) | LAW | S2E25 | C |
+| E-34-22 | 22 | "**The feast of weeks (*Chag Shavuot*)**, of the first fruits of **wheat harvest**; and **the feast of ingathering at the turn of the year (*tekufat ha-shanah*)**" | LAW | S2E25 | C |
+| E-34-23 | 23 | "**Three times in the year all your males shall appear before the Lord GOD, the God of Israel**" | LAW | S2E25 | C |
+| E-34-24 | 24 | "**For I will cast out nations before you, and enlarge your borders**; **neither shall any man covet your land, when you go up to appear** before the LORD three times a year" (divine protection of pilgrims **[T]**) | DIAL | S2E25 | C |
+| E-34-25 | 25 | "**You shall not offer the blood of My sacrifice with leavened bread**; **neither shall the sacrifice of the feast of the Passover be left until the morning**" | LAW | S2E25 | C |
+| E-34-26 | 26 | "**The choicest first fruits of your land you shall bring to the house of the LORD**; **you shall not seethe a kid in its mother's milk**" (second time **[T]**) | LAW | S2E25 | C |
+| E-34-27 | 27 | "**Write these words**; for after the tenor of these words **I have made a covenant with you and with Israel**" **[T]** (Oral Torah: "*al pi*", by the mouth of) | DIAL | S2E25 | C |
+| E-34-28 | 28 | **He was there with the LORD forty days and forty nights; he did neither eat bread nor drink water**; **He wrote upon the tablets the words of the covenant, the Ten Words (*Aseret ha-Devarim*)** | NARR | S2E25 | C |
+| E-34-29 | 29 | Moses comes down from Mount Sinai with **the two tablets of the Testimony in his hand**; **Moses knew not that the skin of his face sent forth beams (*karan or panav*)** while He talked with him **[U]** (rays, not horns) | NARR | S2E25 | C |
+| E-34-30 | 30 | **Aaron and all Israel see Moses**, and behold, the skin of his face sends forth beams; **they are afraid to come near him** | NARR | S2E25 | C |
+| E-34-31 | 31 | **Moses calls to them**; **Aaron and all the rulers of the congregation return to him**; Moses speaks to them | NARR | S2E25 | C |
+| E-34-32 | 32 | **Afterward all the children of Israel came near**; he gives them in commandment all that the LORD had spoken in Mount Sinai | NARR | S2E25 | C |
+| E-34-33 | 33 | When Moses finished speaking with them, **he put a veil (*masveh*) on his face** | NARR | S2E25 | C |
+| E-34-34 | 34 | When Moses went in before the LORD to speak with Him, **he took the veil off until he came out**; he came out and spoke to Israel what he was commanded | NARR | S2E25 | C |
+| E-34-35 | 35 | Israel saw **the face of Moses, that the skin of Moses' face sent forth beams**; **Moses put the veil back upon his face, until he went in to speak with Him** | NARR | S2E25 | C |
 
 ## PARASHAT VAYAKHEL (35:1–38:20): Construction
 
