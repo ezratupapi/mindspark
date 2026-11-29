@@ -910,38 +910,38 @@
 ### Leviticus 27 (1–34): Vows, Valuations, Consecrations, Tithes
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-27-01 | 1–2 | "**When a man shall clearly utter a vow of persons (*erech nefashot*) to the LORD, according to your valuation**" | LAW | S3E20 | NS |
-| L-27-02 | 3 | **Male aged 20 to 60: 50 shekels of silver**, after the sanctuary shekel | LAW, MEAS | S3E20 | NS |
-| L-27-03 | 4 | **Female aged 20 to 60: 30 shekels** | LAW, MEAS | S3E20 | NS |
-| L-27-04 | 5 | **Aged 5 to 20: male 20 shekels; female 10 shekels** | LAW, MEAS | S3E20 | NS |
-| L-27-05 | 6 | **Aged 1 month to 5 years: male 5 shekels of silver; female 3 shekels** | LAW, MEAS | S3E20 | NS |
-| L-27-06 | 7 | **Aged 60 and upward: male 15 shekels; female 10 shekels** | LAW, MEAS | S3E20 | NS |
-| L-27-07 | 8 | "**If he be poorer than your valuation**, he shall be set before the priest; **the priest shall value him according to the means of him that vowed**" | LAW | S3E20 | NS |
-| L-27-08 | 9 | **Vowing animals**: "**If it be a beast whereof men bring an offering, all that any man gives of such to the LORD shall be holy**" | LAW | S3E20 | NS |
-| L-27-09 | 10 | **Substitution (*temurah*)**: "**He shall not alter it, nor change it, a good for a bad, or a bad for a good; and if he shall at all change beast for beast, then both it and that for which it is changed shall be holy**" | LAW | S3E20 | NS |
-| L-27-10 | 11–12 | "**If it be any unclean beast**… he shall set the beast before the priest; **the priest shall value it, whether it be good or bad; as you the priest value it, so shall it be**" | LAW | S3E20 | NS |
-| L-27-11 | 13 | "**If he will indeed redeem it, he shall add the fifth part thereof unto your valuation**" | LAW | S3E20 | NS |
-| L-27-12 | 14 | **Consecrating a house**: "**When a man shall sanctify his house to be holy, the priest shall value it, whether good or bad; as the priest values it, so shall it stand**" | LAW | S3E20 | NS |
-| L-27-13 | 15 | "**If he that sanctified it will redeem his house, he shall add the fifth part of the money of your valuation, and it shall be his**" | LAW | S3E20 | NS |
-| L-27-14 | 16 | **Consecrating an inherited field (*sedeh achuzah*)**: "**Your valuation shall be according to its sowing: the sowing of a homer of barley shall be valued at fifty shekels of silver**" | LAW, MEAS | S3E20 | NS |
-| L-27-15 | 17 | "**If he sanctify his field from the year of jubilee, according to your valuation it shall stand**" | LAW | S3E20 | NS |
-| L-27-16 | 18 | "**If he sanctify his field after the jubilee, the priest shall reckon the money according to the years that remain unto the year of jubilee, and an abatement shall be made from your valuation**" | LAW, MEAS | S3E20 | NS |
-| L-27-17 | 19 | "**If he that sanctified the field will indeed redeem it, he shall add the fifth part of the money of your valuation, and it shall be assured to him**" | LAW | S3E20 | NS |
-| L-27-18 | 20 | "**If he will not redeem the field, or if he has sold the field to another man, it shall not be redeemed any more**" | LAW | S3E20 | NS |
-| L-27-19 | 21 | "**The field, when it goes out in the jubilee, shall be holy to the LORD, as a field devoted (*sedeh ha-cherem*); the possession thereof shall be the priest's**" | LAW | S3E20 | NS |
-| L-27-20 | 22 | **Consecrating a purchased field (*sedeh miknah*)**: "**If he sanctify a field which he has bought, which is not of the field of his possession**" | LAW | S3E20 | NS |
-| L-27-21 | 23 | "**The priest shall reckon the worth of your valuation unto the year of jubilee; he shall give your valuation in that day, as a holy thing to the LORD**" | LAW | S3E20 | NS |
-| L-27-22 | 24 | "**In the year of jubilee the field shall return unto him of whom it was bought, to whom the possession of the land belongs**" | LAW | S3E20 | NS |
-| L-27-23 | 25 | "**All your valuations shall be according to the shekel of the sanctuary: twenty gerahs shall be the shekel**" | LAW, MEAS | S3E20 | NS |
-| L-27-24 | 26 | **Firstlings cannot be consecrated**: "**The firstling among beasts, which is born as a firstling to the LORD, no man shall sanctify it; whether ox or sheep, it is the LORD's**" | LAW | S3E20 | NS |
-| L-27-25 | 27 | "**If it be of an unclean beast, then he shall ransom it according to your valuation, and shall add unto it the fifth part; or if it be not redeemed, it shall be sold according to your valuation**" | LAW | S3E20 | NS |
-| L-27-26 | 28 | **Devoted things (*cherem*)**: "**No devoted thing that a man may devote to the LORD of all that he has, whether of man or beast, or of the field of his possession, shall be sold or redeemed; every devoted thing is most holy to the LORD**" **[T]** (priestly *cherem* vs sanctuary *cherem*) | LAW | S3E20 | NS |
-| L-27-27 | 29 | "**None devoted, which may be devoted of men, shall be ransomed; he shall surely be put to death**" **[U][T]** (one condemned to death by a court cannot vow his value; not human sacrifice) | LAW | S3E20 | NS |
-| L-27-28 | 30 | **Tithes of produce**: "**All the tithe of the land, whether of the seed of the land, or of the fruit of the tree, is the LORD's; it is holy to the LORD**" | LAW | S3E20 | NS |
-| L-27-29 | 31 | "**If a man will redeem aught of his tithe, he shall add unto it the fifth part thereof**" | LAW | S3E20 | NS |
-| L-27-30 | 32 | **The animal tithe (*ma'aser behemah*)**: "**All the tithe of the herd or the flock, whatever passes under the rod (*ha-shevet*), the tenth shall be holy to the LORD**" **[T]** (animals file out through a narrow gate; every tenth marked with red ochre) | LAW | S3E20 | NS |
-| L-27-31 | 33 | "**He shall not inquire whether it be good or bad, neither shall he change it; and if he change it at all, then both it and that for which it is changed shall be holy; it shall not be redeemed**" | LAW | S3E20 | NS |
-| L-27-32 | 34 | "**These are the commandments, which the LORD commanded Moses for the children of Israel in Mount Sinai**" | NARR | S3E20 | NS |
+| L-27-01 | 1–2 | "**When a man shall clearly utter a vow of persons (*erech nefashot*) to the LORD, according to your valuation**" | LAW | S3E20 | C |
+| L-27-02 | 3 | **Male aged 20 to 60: 50 shekels of silver**, after the sanctuary shekel | LAW, MEAS | S3E20 | C |
+| L-27-03 | 4 | **Female aged 20 to 60: 30 shekels** | LAW, MEAS | S3E20 | C |
+| L-27-04 | 5 | **Aged 5 to 20: male 20 shekels; female 10 shekels** | LAW, MEAS | S3E20 | C |
+| L-27-05 | 6 | **Aged 1 month to 5 years: male 5 shekels of silver; female 3 shekels** | LAW, MEAS | S3E20 | C |
+| L-27-06 | 7 | **Aged 60 and upward: male 15 shekels; female 10 shekels** | LAW, MEAS | S3E20 | C |
+| L-27-07 | 8 | "**If he be poorer than your valuation**, he shall be set before the priest; **the priest shall value him according to the means of him that vowed**" | LAW | S3E20 | C |
+| L-27-08 | 9 | **Vowing animals**: "**If it be a beast whereof men bring an offering, all that any man gives of such to the LORD shall be holy**" | LAW | S3E20 | C |
+| L-27-09 | 10 | **Substitution (*temurah*)**: "**He shall not alter it, nor change it, a good for a bad, or a bad for a good; and if he shall at all change beast for beast, then both it and that for which it is changed shall be holy**" | LAW | S3E20 | C |
+| L-27-10 | 11–12 | "**If it be any unclean beast**… he shall set the beast before the priest; **the priest shall value it, whether it be good or bad; as you the priest value it, so shall it be**" | LAW | S3E20 | C |
+| L-27-11 | 13 | "**If he will indeed redeem it, he shall add the fifth part thereof unto your valuation**" | LAW | S3E20 | C |
+| L-27-12 | 14 | **Consecrating a house**: "**When a man shall sanctify his house to be holy, the priest shall value it, whether good or bad; as the priest values it, so shall it stand**" | LAW | S3E20 | C |
+| L-27-13 | 15 | "**If he that sanctified it will redeem his house, he shall add the fifth part of the money of your valuation, and it shall be his**" | LAW | S3E20 | C |
+| L-27-14 | 16 | **Consecrating an inherited field (*sedeh achuzah*)**: "**Your valuation shall be according to its sowing: the sowing of a homer of barley shall be valued at fifty shekels of silver**" | LAW, MEAS | S3E20 | C |
+| L-27-15 | 17 | "**If he sanctify his field from the year of jubilee, according to your valuation it shall stand**" | LAW | S3E20 | C |
+| L-27-16 | 18 | "**If he sanctify his field after the jubilee, the priest shall reckon the money according to the years that remain unto the year of jubilee, and an abatement shall be made from your valuation**" | LAW, MEAS | S3E20 | C |
+| L-27-17 | 19 | "**If he that sanctified the field will indeed redeem it, he shall add the fifth part of the money of your valuation, and it shall be assured to him**" | LAW | S3E20 | C |
+| L-27-18 | 20 | "**If he will not redeem the field, or if he has sold the field to another man, it shall not be redeemed any more**" | LAW | S3E20 | C |
+| L-27-19 | 21 | "**The field, when it goes out in the jubilee, shall be holy to the LORD, as a field devoted (*sedeh ha-cherem*); the possession thereof shall be the priest's**" | LAW | S3E20 | C |
+| L-27-20 | 22 | **Consecrating a purchased field (*sedeh miknah*)**: "**If he sanctify a field which he has bought, which is not of the field of his possession**" | LAW | S3E20 | C |
+| L-27-21 | 23 | "**The priest shall reckon the worth of your valuation unto the year of jubilee; he shall give your valuation in that day, as a holy thing to the LORD**" | LAW | S3E20 | C |
+| L-27-22 | 24 | "**In the year of jubilee the field shall return unto him of whom it was bought, to whom the possession of the land belongs**" | LAW | S3E20 | C |
+| L-27-23 | 25 | "**All your valuations shall be according to the shekel of the sanctuary: twenty gerahs shall be the shekel**" | LAW, MEAS | S3E20 | C |
+| L-27-24 | 26 | **Firstlings cannot be consecrated**: "**The firstling among beasts, which is born as a firstling to the LORD, no man shall sanctify it; whether ox or sheep, it is the LORD's**" | LAW | S3E20 | C |
+| L-27-25 | 27 | "**If it be of an unclean beast, then he shall ransom it according to your valuation, and shall add unto it the fifth part; or if it be not redeemed, it shall be sold according to your valuation**" | LAW | S3E20 | C |
+| L-27-26 | 28 | **Devoted things (*cherem*)**: "**No devoted thing that a man may devote to the LORD of all that he has, whether of man or beast, or of the field of his possession, shall be sold or redeemed; every devoted thing is most holy to the LORD**" **[T]** (priestly *cherem* vs sanctuary *cherem*) | LAW | S3E20 | C |
+| L-27-27 | 29 | "**None devoted, which may be devoted of men, shall be ransomed; he shall surely be put to death**" **[U][T]** (one condemned to death by a court cannot vow his value; not human sacrifice) | LAW | S3E20 | C |
+| L-27-28 | 30 | **Tithes of produce**: "**All the tithe of the land, whether of the seed of the land, or of the fruit of the tree, is the LORD's; it is holy to the LORD**" | LAW | S3E20 | C |
+| L-27-29 | 31 | "**If a man will redeem aught of his tithe, he shall add unto it the fifth part thereof**" | LAW | S3E20 | C |
+| L-27-30 | 32 | **The animal tithe (*ma'aser behemah*)**: "**All the tithe of the herd or the flock, whatever passes under the rod (*ha-shevet*), the tenth shall be holy to the LORD**" **[T]** (animals file out through a narrow gate; every tenth marked with red ochre) | LAW | S3E20 | C |
+| L-27-31 | 33 | "**He shall not inquire whether it be good or bad, neither shall he change it; and if he change it at all, then both it and that for which it is changed shall be holy; it shall not be redeemed**" | LAW | S3E20 | C |
+| L-27-32 | 34 | "**These are the commandments, which the LORD commanded Moses for the children of Israel in Mount Sinai**" | NARR | S3E20 | C |
 
 ---
 **END OF LEVITICUS · CHAZAK CHAZAK V'NITCHAZEK**
