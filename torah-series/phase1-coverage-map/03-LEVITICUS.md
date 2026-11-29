@@ -105,30 +105,30 @@
 ### Leviticus 5 (1–26) [Eng 5:1–19, 6:1–7]: the Graded and Guilt Offerings
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-05-01 | 1 | **Withholding testimony (*shevuat ha-edut*)**: a soul **hears the voice of adjuration (*kol alah*)**, being a witness, **whether he has seen or known, if he does not utter it, he shall bear his iniquity** | LAW | S3E03 | NS |
-| L-05-02 | 2 | **Contact with impurity**: touches **any unclean thing: carcass of an unclean beast, unclean cattle, unclean swarming thing**, and it is **hidden from him** **[T]** (then entering the Sanctuary or eating holy food) | LAW | S3E03 | NS |
-| L-05-03 | 3 | Touches **the uncleanness of man**, whatever uncleanness, hidden from him; when he knows, he is guilty | LAW | S3E03 | NS |
-| L-05-04 | 4 | **The rash oath (*shevuat bituy*)**: **swears clearly with his lips to do evil or to do good**, whatever a man utters in an oath, hidden from him; when he knows, guilty | LAW | S3E03 | NS |
-| L-05-05 | 5 | "**He shall confess (*ve-hitvadah*) that wherein he has sinned**" (source of confession, *viduy* **[T]**) | LAW | S3E03 | NS |
-| L-05-06 | 6 | **The graded offering (*korban oleh ve-yored*), level 1**: **a female from the flock, a lamb or a goat**, for a sin offering; atonement | OFFR | S3E03 | NS |
-| L-05-07 | 7 | **Level 2: if his means suffice not for a lamb**: **two turtledoves or two young pigeons**: **one for a sin offering, the other for a burnt offering** | OFFR | S3E03 | NS |
-| L-05-08 | 8 | The priest offers **the sin offering first**; **pinches off its head from its neck, but shall not divide it asunder** | OFFR | S3E03 | NS |
-| L-05-09 | 9 | **Sprinkles of the blood upon the side of the altar**; **the rest drained out at the base**; a sin offering | OFFR | S3E03 | NS |
-| L-05-10 | 10 | **The second for a burnt offering, according to the ordinance (*ka-mishpat*)**; atonement; forgiven | OFFR | S3E03 | NS |
-| L-05-11 | 11 | **Level 3: if his means suffice not for two birds**: **a tenth of an ephah of fine flour**; **no oil, no frankincense**, for it is a sin offering | OFFR, MEAS | S3E03 | NS |
-| L-05-12 | 12 | Brings it to the priest; **the priest takes a handful** as the memorial; burns it on the altar upon the fire offerings | OFFR | S3E03 | NS |
-| L-05-13 | 13 | Atonement; forgiven; **the remnant shall be the priest's, as the meal offering** | OFFR, LAW | S3E03 | NS |
-| L-05-14 | 14–15 | **Guilt offering for sacrilege (*asham me'ilot*)**: **commits a trespass (*ma'al*) and sins through error in the holy things of the LORD**: **a ram without blemish from the flock**, valued **in silver by shekels** (at least two **[T]**), after the sanctuary shekel | OFFR, MEAS | S3E03 | NS |
-| L-05-15 | 16 | **He shall make restitution for what he has done amiss in the holy thing, and add a fifth part (*chomesh*) thereto**; give it to the priest; atonement with the ram; forgiven | LAW | S3E03 | NS |
-| L-05-16 | 17 | **Suspended guilt (*asham taluy*)**: "If any one sins and does any of the things the LORD commanded not to be done, **though he knows it not (*ve-lo yada*)**, yet is he guilty, and bears his iniquity" **[T]** (uncertain whether he sinned) | LAW | S3E03 | NS |
-| L-05-17 | 18 | **A ram without blemish from the flock**, according to your valuation; atonement **concerning the error which he committed unwittingly**; forgiven | OFFR | S3E03 | NS |
-| L-05-18 | 19 | "**It is a guilt offering; he is certainly guilty (*ashom asham*) before the LORD**" | LAW | S3E03 | NS |
-| L-05-19 | 20–21 [6:1–2] | **Guilt offering for fraud (*asham gezelot*)**: a soul sins and **commits a trespass against the LORD** **[T]** (wronging a person, with God as the unseen third party) and **deals falsely with his neighbor**: **in a deposit (*pikadon*)**, **in a pledge (*tesumet yad*)**, **in robbery (*gazel*)**, or **has oppressed (*ashak*) his neighbor** | LAW | S3E03 | NS |
-| L-05-20 | 22 [6:3] | **Or has found a lost thing (*aveidah*) and dealt falsely therein, and swears to a lie** | LAW | S3E03 | NS |
-| L-05-21 | 23 [6:4] | When he has sinned and is guilty, **he shall restore that which he took by robbery, or gained by oppression, or the deposit, or the lost thing** | LAW | S3E03 | NS |
-| L-05-22 | 24 [6:5] | Or anything about which he swore falsely: **restore it in full (*be-rosho*), add the fifth part more**; **give it to him to whom it belongs, in the day of his being found guilty** **[T]** (restitution first, then the offering) | LAW | S3E03 | NS |
-| L-05-23 | 25 [6:6] | **His guilt offering**: **a ram without blemish**, according to valuation | OFFR | S3E03 | NS |
-| L-05-24 | 26 [6:7] | The priest makes atonement before the LORD; **he shall be forgiven, concerning whatever he does so as to be guilty thereby** | LAW | S3E03 | NS |
+| L-05-01 | 1 | **Withholding testimony (*shevuat ha-edut*)**: a soul **hears the voice of adjuration (*kol alah*)**, being a witness, **whether he has seen or known, if he does not utter it, he shall bear his iniquity** | LAW | S3E03 | C |
+| L-05-02 | 2 | **Contact with impurity**: touches **any unclean thing: carcass of an unclean beast, unclean cattle, unclean swarming thing**, and it is **hidden from him** **[T]** (then entering the Sanctuary or eating holy food) | LAW | S3E03 | C |
+| L-05-03 | 3 | Touches **the uncleanness of man**, whatever uncleanness, hidden from him; when he knows, he is guilty | LAW | S3E03 | C |
+| L-05-04 | 4 | **The rash oath (*shevuat bituy*)**: **swears clearly with his lips to do evil or to do good**, whatever a man utters in an oath, hidden from him; when he knows, guilty | LAW | S3E03 | C |
+| L-05-05 | 5 | "**He shall confess (*ve-hitvadah*) that wherein he has sinned**" (source of confession, *viduy* **[T]**) | LAW | S3E03 | C |
+| L-05-06 | 6 | **The graded offering (*korban oleh ve-yored*), level 1**: **a female from the flock, a lamb or a goat**, for a sin offering; atonement | OFFR | S3E03 | C |
+| L-05-07 | 7 | **Level 2: if his means suffice not for a lamb**: **two turtledoves or two young pigeons**: **one for a sin offering, the other for a burnt offering** | OFFR | S3E03 | C |
+| L-05-08 | 8 | The priest offers **the sin offering first**; **pinches off its head from its neck, but shall not divide it asunder** | OFFR | S3E03 | C |
+| L-05-09 | 9 | **Sprinkles of the blood upon the side of the altar**; **the rest drained out at the base**; a sin offering | OFFR | S3E03 | C |
+| L-05-10 | 10 | **The second for a burnt offering, according to the ordinance (*ka-mishpat*)**; atonement; forgiven | OFFR | S3E03 | C |
+| L-05-11 | 11 | **Level 3: if his means suffice not for two birds**: **a tenth of an ephah of fine flour**; **no oil, no frankincense**, for it is a sin offering | OFFR, MEAS | S3E03 | C |
+| L-05-12 | 12 | Brings it to the priest; **the priest takes a handful** as the memorial; burns it on the altar upon the fire offerings | OFFR | S3E03 | C |
+| L-05-13 | 13 | Atonement; forgiven; **the remnant shall be the priest's, as the meal offering** | OFFR, LAW | S3E03 | C |
+| L-05-14 | 14–15 | **Guilt offering for sacrilege (*asham me'ilot*)**: **commits a trespass (*ma'al*) and sins through error in the holy things of the LORD**: **a ram without blemish from the flock**, valued **in silver by shekels** (at least two **[T]**), after the sanctuary shekel | OFFR, MEAS | S3E03 | C |
+| L-05-15 | 16 | **He shall make restitution for what he has done amiss in the holy thing, and add a fifth part (*chomesh*) thereto**; give it to the priest; atonement with the ram; forgiven | LAW | S3E03 | C |
+| L-05-16 | 17 | **Suspended guilt (*asham taluy*)**: "If any one sins and does any of the things the LORD commanded not to be done, **though he knows it not (*ve-lo yada*)**, yet is he guilty, and bears his iniquity" **[T]** (uncertain whether he sinned) | LAW | S3E03 | C |
+| L-05-17 | 18 | **A ram without blemish from the flock**, according to your valuation; atonement **concerning the error which he committed unwittingly**; forgiven | OFFR | S3E03 | C |
+| L-05-18 | 19 | "**It is a guilt offering; he is certainly guilty (*ashom asham*) before the LORD**" | LAW | S3E03 | C |
+| L-05-19 | 20–21 [6:1–2] | **Guilt offering for fraud (*asham gezelot*)**: a soul sins and **commits a trespass against the LORD** **[T]** (wronging a person, with God as the unseen third party) and **deals falsely with his neighbor**: **in a deposit (*pikadon*)**, **in a pledge (*tesumet yad*)**, **in robbery (*gazel*)**, or **has oppressed (*ashak*) his neighbor** | LAW | S3E03 | C |
+| L-05-20 | 22 [6:3] | **Or has found a lost thing (*aveidah*) and dealt falsely therein, and swears to a lie** | LAW | S3E03 | C |
+| L-05-21 | 23 [6:4] | When he has sinned and is guilty, **he shall restore that which he took by robbery, or gained by oppression, or the deposit, or the lost thing** | LAW | S3E03 | C |
+| L-05-22 | 24 [6:5] | Or anything about which he swore falsely: **restore it in full (*be-rosho*), add the fifth part more**; **give it to him to whom it belongs, in the day of his being found guilty** **[T]** (restitution first, then the offering) | LAW | S3E03 | C |
+| L-05-23 | 25 [6:6] | **His guilt offering**: **a ram without blemish**, according to valuation | OFFR | S3E03 | C |
+| L-05-24 | 26 [6:7] | The priest makes atonement before the LORD; **he shall be forgiven, concerning whatever he does so as to be guilty thereby** | LAW | S3E03 | C |
 
 ## PARASHAT TZAV (6:1–8:36)
 
