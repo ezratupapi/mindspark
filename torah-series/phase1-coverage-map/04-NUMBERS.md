@@ -165,33 +165,33 @@
 ### Numbers 5 (1–31)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-05-01 | 1–2 | "**Command the children of Israel, that they put out of the camp every metzora, every zav, and whoever is unclean by the dead (*tamei la-nefesh*)**" **[T]** (three camps: Shechinah, Levite, Israelite) | LAW | S4E05 | NS |
-| N-05-02 | 3 | "**Both male and female shall you put out, outside the camp; that they defile not their camp, in the midst whereof I dwell**" | LAW | S4E05 | NS |
-| N-05-03 | 4 | **The children of Israel did so, and put them out outside the camp** | NARR | S4E05 | NS |
-| N-05-04 | 5–6 | "**When a man or woman shall commit any sin that men commit, to commit a trespass against the LORD, and that soul be guilty**" (robbery with false oath, *gezel ha-ger* **[T]**) | LAW | S4E05 | NS |
-| N-05-05 | 7 | "**They shall confess their sin which they have done; he shall make restitution for his guilt in full, add the fifth part, and give it unto him in respect of whom he has been guilty**" | LAW | S4E05 | NS |
-| N-05-06 | 8 | "**But if the man have no kinsman (*go'el*) to whom restitution may be made**, the restitution shall be the LORD's, even the priest's; **besides the ram of atonement**" **[T]** (a deceased convert without heirs) | LAW | S4E05 | NS |
-| N-05-07 | 9 | "**Every heave offering (*terumah*) of all the holy things of the children of Israel which they present unto the priest shall be his**" | LAW | S4E05 | NS |
-| N-05-08 | 10 | "**Every man's hallowed things shall be his; whatever any man gives the priest, it shall be his**" | LAW | S4E05 | NS |
-| N-05-09 | 11–12 | **The Sotah (suspected wife)** **[S]** (no depiction of the alleged act; legal-procedure drama): "**If any man's wife go aside (*tisteh*), and act unfaithfully against him**" | LAW | S4E05 | NS |
-| N-05-10 | 13 | "**A man lie with her carnally, it be hid from the eyes of her husband, she be defiled secretly, and there be no witness against her, neither she be taken in the act**" | LAW | S4E05 | NS |
-| N-05-11 | 14 | "**The spirit of jealousy (*ruach kin'ah*) come upon him**, and he be jealous of his wife, and she be defiled; **or if she be not defiled**" **[T]** (requires prior warning before two witnesses and secluding with the man) | LAW | S4E05 | NS |
-| N-05-12 | 15 | "**The man shall bring his wife unto the priest, and bring her offering for her: the tenth part of an ephah of barley meal (*kemach se'orim*); no oil, no frankincense; a meal offering of jealousy (*minchat kena'ot*), a meal offering of memorial, bringing iniquity to remembrance**" **[T]** (barley: animal feed) | OFFR, MEAS | S4E05 | NS |
-| N-05-13 | 16 | "**The priest shall bring her near, and set her before the LORD**" | LAW | S4E05 | NS |
-| N-05-14 | 17 | "**The priest shall take holy water (*mayim kedoshim*, from the laver **[T]**) in an earthen vessel; and of the dust that is on the floor of the Mishkan the priest shall take, and put it into the water**" | LAW | S4E05 | NS |
-| N-05-15 | 18 | "**The priest shall set the woman before the LORD, and let the hair of the woman's head go loose (*u-fara*), and put the meal offering of memorial in her hands; in the priest's hand shall be the water of bitterness that causes the curse (*mei ha-marim ha-me'ararim*)**" | LAW | S4E05 | NS |
-| N-05-16 | 19 | **The oath**: "**If no man has lain with you, and if you have not gone aside to uncleanness, being under your husband, be free from this water of bitterness**" (the priest first mentions innocence **[T]**) | DIAL, LAW | S4E05 | NS |
-| N-05-17 | 20–21 | "**But if you have gone aside… the LORD make you a curse and an oath among your people, when the LORD makes your thigh to fall away, and your belly to swell**" | DIAL, LAW | S4E05 | NS |
-| N-05-18 | 22a | "**This water that causes the curse shall go into your bowels, to make your belly to swell, and your thigh to fall away**" | DIAL | S4E05 | NS |
-| N-05-19 | 22b | "**And the woman shall say: Amen, Amen**" **[T]** (amen to the curse, amen to the oath; with this man, with any man) | DIAL | S4E05 | NS |
-| N-05-20 | 23 | "**The priest shall write these curses in a scroll (*sefer*), and he shall blot them out into the water of bitterness**" **[T]** (God permits His Name to be erased to make peace between husband and wife) | LAW | S4E05 | NS |
-| N-05-21 | 24 | "**He shall make the woman drink the water of bitterness that causes the curse**" | LAW | S4E05 | NS |
-| N-05-22 | 25 | "**The priest shall take the meal offering of jealousy out of the woman's hand, wave it before the LORD, bring it unto the altar**" | OFFR | S4E05 | NS |
-| N-05-23 | 26 | "**Take a handful of the meal offering, the memorial part, make it smoke upon the altar; afterward make the woman drink the water**" | OFFR | S4E05 | NS |
-| N-05-24 | 27 | "**If she be defiled… the water that causes the curse shall enter into her and become bitter, her belly shall swell, her thigh shall fall away; the woman shall be a curse among her people**" | LAW | S4E05 | NS |
-| N-05-25 | 28 | "**If the woman be not defiled, but be clean, then she shall be cleared, and shall conceive seed (*ve-nizre'ah zara*)**" **[T]** (with ease; better children) | LAW, BLESS | S4E05 | NS |
-| N-05-26 | 29–30 | "**This is the law of jealousy (*torat ha-kena'ot*)**, when a wife goes aside… or when the spirit of jealousy comes upon a man… he shall set the woman before the LORD, the priest shall execute upon her all this law" | LAW | S4E05 | NS |
-| N-05-27 | 31 | "**The man shall be clear from iniquity, and that woman shall bear her iniquity**" **[T]** (the waters only work if the husband himself is innocent of illicit relations; Rabban Yochanan ben Zakkai abolished the rite) | LAW | S4E05 | NS |
+| N-05-01 | 1–2 | "**Command the children of Israel, that they put out of the camp every metzora, every zav, and whoever is unclean by the dead (*tamei la-nefesh*)**" **[T]** (three camps: Shechinah, Levite, Israelite) | LAW | S4E05 | C |
+| N-05-02 | 3 | "**Both male and female shall you put out, outside the camp; that they defile not their camp, in the midst whereof I dwell**" | LAW | S4E05 | C |
+| N-05-03 | 4 | **The children of Israel did so, and put them out outside the camp** | NARR | S4E05 | C |
+| N-05-04 | 5–6 | "**When a man or woman shall commit any sin that men commit, to commit a trespass against the LORD, and that soul be guilty**" (robbery with false oath, *gezel ha-ger* **[T]**) | LAW | S4E05 | C |
+| N-05-05 | 7 | "**They shall confess their sin which they have done; he shall make restitution for his guilt in full, add the fifth part, and give it unto him in respect of whom he has been guilty**" | LAW | S4E05 | C |
+| N-05-06 | 8 | "**But if the man have no kinsman (*go'el*) to whom restitution may be made**, the restitution shall be the LORD's, even the priest's; **besides the ram of atonement**" **[T]** (a deceased convert without heirs) | LAW | S4E05 | C |
+| N-05-07 | 9 | "**Every heave offering (*terumah*) of all the holy things of the children of Israel which they present unto the priest shall be his**" | LAW | S4E05 | C |
+| N-05-08 | 10 | "**Every man's hallowed things shall be his; whatever any man gives the priest, it shall be his**" | LAW | S4E05 | C |
+| N-05-09 | 11–12 | **The Sotah (suspected wife)** **[S]** (no depiction of the alleged act; legal-procedure drama): "**If any man's wife go aside (*tisteh*), and act unfaithfully against him**" | LAW | S4E05 | C |
+| N-05-10 | 13 | "**A man lie with her carnally, it be hid from the eyes of her husband, she be defiled secretly, and there be no witness against her, neither she be taken in the act**" | LAW | S4E05 | C |
+| N-05-11 | 14 | "**The spirit of jealousy (*ruach kin'ah*) come upon him**, and he be jealous of his wife, and she be defiled; **or if she be not defiled**" **[T]** (requires prior warning before two witnesses and secluding with the man) | LAW | S4E05 | C |
+| N-05-12 | 15 | "**The man shall bring his wife unto the priest, and bring her offering for her: the tenth part of an ephah of barley meal (*kemach se'orim*); no oil, no frankincense; a meal offering of jealousy (*minchat kena'ot*), a meal offering of memorial, bringing iniquity to remembrance**" **[T]** (barley: animal feed) | OFFR, MEAS | S4E05 | C |
+| N-05-13 | 16 | "**The priest shall bring her near, and set her before the LORD**" | LAW | S4E05 | C |
+| N-05-14 | 17 | "**The priest shall take holy water (*mayim kedoshim*, from the laver **[T]**) in an earthen vessel; and of the dust that is on the floor of the Mishkan the priest shall take, and put it into the water**" | LAW | S4E05 | C |
+| N-05-15 | 18 | "**The priest shall set the woman before the LORD, and let the hair of the woman's head go loose (*u-fara*), and put the meal offering of memorial in her hands; in the priest's hand shall be the water of bitterness that causes the curse (*mei ha-marim ha-me'ararim*)**" | LAW | S4E05 | C |
+| N-05-16 | 19 | **The oath**: "**If no man has lain with you, and if you have not gone aside to uncleanness, being under your husband, be free from this water of bitterness**" (the priest first mentions innocence **[T]**) | DIAL, LAW | S4E05 | C |
+| N-05-17 | 20–21 | "**But if you have gone aside… the LORD make you a curse and an oath among your people, when the LORD makes your thigh to fall away, and your belly to swell**" | DIAL, LAW | S4E05 | C |
+| N-05-18 | 22a | "**This water that causes the curse shall go into your bowels, to make your belly to swell, and your thigh to fall away**" | DIAL | S4E05 | C |
+| N-05-19 | 22b | "**And the woman shall say: Amen, Amen**" **[T]** (amen to the curse, amen to the oath; with this man, with any man) | DIAL | S4E05 | C |
+| N-05-20 | 23 | "**The priest shall write these curses in a scroll (*sefer*), and he shall blot them out into the water of bitterness**" **[T]** (God permits His Name to be erased to make peace between husband and wife) | LAW | S4E05 | C |
+| N-05-21 | 24 | "**He shall make the woman drink the water of bitterness that causes the curse**" | LAW | S4E05 | C |
+| N-05-22 | 25 | "**The priest shall take the meal offering of jealousy out of the woman's hand, wave it before the LORD, bring it unto the altar**" | OFFR | S4E05 | C |
+| N-05-23 | 26 | "**Take a handful of the meal offering, the memorial part, make it smoke upon the altar; afterward make the woman drink the water**" | OFFR | S4E05 | C |
+| N-05-24 | 27 | "**If she be defiled… the water that causes the curse shall enter into her and become bitter, her belly shall swell, her thigh shall fall away; the woman shall be a curse among her people**" | LAW | S4E05 | C |
+| N-05-25 | 28 | "**If the woman be not defiled, but be clean, then she shall be cleared, and shall conceive seed (*ve-nizre'ah zara*)**" **[T]** (with ease; better children) | LAW, BLESS | S4E05 | C |
+| N-05-26 | 29–30 | "**This is the law of jealousy (*torat ha-kena'ot*)**, when a wife goes aside… or when the spirit of jealousy comes upon a man… he shall set the woman before the LORD, the priest shall execute upon her all this law" | LAW | S4E05 | C |
+| N-05-27 | 31 | "**The man shall be clear from iniquity, and that woman shall bear her iniquity**" **[T]** (the waters only work if the husband himself is innocent of illicit relations; Rabban Yochanan ben Zakkai abolished the rite) | LAW | S4E05 | C |
 
 ### Numbers 6 (1–27): the Nazirite; the Priestly Blessing
 | ID | Vv. | Content | Tags | Ep | St |
