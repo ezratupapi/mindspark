@@ -703,34 +703,34 @@
 ### Genesis 39 (1–23): Joseph in Potiphar's House
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-39-01 | 1 | Joseph brought down to Egypt; **Potiphar**, officer of Pharaoh, captain of the guard, an Egyptian, buys him from the Ishmaelites | NARR | S1E30 | NS |
-| G-39-02 | 2–3 | The LORD is with Joseph; a prosperous man; in his Egyptian master's house; master sees the LORD is with him and makes all he does prosper | NARR | S1E30 | NS |
-| G-39-03 | 4–6a | Finds favor; serves him; made **overseer** of his house and all he has; the LORD blesses the Egyptian's house **for Joseph's sake**, in house and field; he leaves all in Joseph's hand, knows nothing save the bread he eats | NARR | S1E30 | NS |
-| G-39-04 | 6b | Joseph handsome of form and appearance | NARR | S1E30 | NS |
-| G-39-05 | 7 | After these things his master's wife casts her eyes on Joseph: "Lie with me" **[S]** | DIAL | S1E30 | NS |
-| G-39-06 | 8–9 | He refuses: "My master knows nothing in the house… withheld nothing from me but you, because you are his wife; **how can I do this great evil and sin against God?**" | DIAL | S1E30 | NS |
-| G-39-07 | 10 | She speaks to him **day after day**; he does not listen to lie by her or be with her | NARR | S1E30 | NS |
-| G-39-08 | 11–12 | One day he goes in to do his work; none of the household men are inside; she **catches him by his garment**: "Lie with me"; he **leaves his garment** in her hand, flees outside | NARR, DIAL | S1E30 | NS |
-| G-39-09 | 13–15 | She calls the household: "See, he brought in **a Hebrew** to mock us; he came to lie with me; I cried with a loud voice; he left his garment and fled" | DIAL | S1E30 | NS |
-| G-39-10 | 16–18 | She lays the garment by her until his master comes home; tells him the same: "The Hebrew servant whom you brought…" | DIAL | S1E30 | NS |
-| G-39-11 | 19–20 | His master's anger burns; puts Joseph in **prison (*beit ha-sohar*)**, the place where the king's prisoners are bound | NARR | S1E30 | NS |
-| G-39-12 | 21–23 | The LORD is with Joseph, shows him kindness, gives him favor with the **keeper of the prison**; all prisoners committed to Joseph's hand; whatever is done there he does; the keeper looks to nothing; the LORD makes it prosper | NARR | S1E30 | NS |
+| G-39-01 | 1 | Joseph brought down to Egypt; **Potiphar**, officer of Pharaoh, captain of the guard, an Egyptian, buys him from the Ishmaelites | NARR | S1E30 | C |
+| G-39-02 | 2–3 | The LORD is with Joseph; a prosperous man; in his Egyptian master's house; master sees the LORD is with him and makes all he does prosper | NARR | S1E30 | C |
+| G-39-03 | 4–6a | Finds favor; serves him; made **overseer** of his house and all he has; the LORD blesses the Egyptian's house **for Joseph's sake**, in house and field; he leaves all in Joseph's hand, knows nothing save the bread he eats | NARR | S1E30 | C |
+| G-39-04 | 6b | Joseph handsome of form and appearance | NARR | S1E30 | C |
+| G-39-05 | 7 | After these things his master's wife casts her eyes on Joseph: "Lie with me" **[S]** | DIAL | S1E30 | C |
+| G-39-06 | 8–9 | He refuses: "My master knows nothing in the house… withheld nothing from me but you, because you are his wife; **how can I do this great evil and sin against God?**" | DIAL | S1E30 | C |
+| G-39-07 | 10 | She speaks to him **day after day**; he does not listen to lie by her or be with her | NARR | S1E30 | C |
+| G-39-08 | 11–12 | One day he goes in to do his work; none of the household men are inside; she **catches him by his garment**: "Lie with me"; he **leaves his garment** in her hand, flees outside | NARR, DIAL | S1E30 | C |
+| G-39-09 | 13–15 | She calls the household: "See, he brought in **a Hebrew** to mock us; he came to lie with me; I cried with a loud voice; he left his garment and fled" | DIAL | S1E30 | C |
+| G-39-10 | 16–18 | She lays the garment by her until his master comes home; tells him the same: "The Hebrew servant whom you brought…" | DIAL | S1E30 | C |
+| G-39-11 | 19–20 | His master's anger burns; puts Joseph in **prison (*beit ha-sohar*)**, the place where the king's prisoners are bound | NARR | S1E30 | C |
+| G-39-12 | 21–23 | The LORD is with Joseph, shows him kindness, gives him favor with the **keeper of the prison**; all prisoners committed to Joseph's hand; whatever is done there he does; the keeper looks to nothing; the LORD makes it prosper | NARR | S1E30 | C |
 
 ### Genesis 40 (1–23): the Butler and the Baker
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-40-01 | 1–3 | The king of Egypt's **butler (*mashkeh*)** and **baker (*ofeh*)** offend their lord; Pharaoh is angry with his two officers, the **chief butler** and **chief baker**; put in custody in the house of the captain of the guard, where Joseph is bound | NARR | S1E30 | NS |
-| G-40-02 | 4 | The captain of the guard charges Joseph with them; he serves them; they are in custody **days** (a year **[T]**) | NARR | S1E30 | NS |
-| G-40-03 | 5 | Both dream on one night, each with its own interpretation | NARR | S1E30 | NS |
-| G-40-04 | 6–8 | Joseph sees them in the morning, sad: "Why are your faces sad today?"; "We dreamed and there is no interpreter"; "**Do not interpretations belong to God?** Tell me" | DIAL | S1E30 | NS |
-| G-40-05 | 9–11 | Butler's dream: a **vine** before me, **three branches**, budding, blossoming, clusters ripening; Pharaoh's **cup** in my hand; I pressed the grapes into the cup and gave it into Pharaoh's hand | DIAL | S1E30 | NS |
-| G-40-06 | 12–13 | "Three branches are three days; within three days Pharaoh will lift up your head and restore you; you will give his cup as before" | DIAL | S1E30 | NS |
-| G-40-07 | 14–15 | "**Remember me** when it is well with you; show me kindness; mention me to Pharaoh; bring me out of this house; I was indeed **stolen from the land of the Hebrews**, and here too I have done nothing that they should put me in the **dungeon (*bor*)**" | DIAL | S1E30 | NS |
-| G-40-08 | 16–17 | The baker sees the interpretation is good: "**Three baskets of white bread** (*salei chori* **[U]**) on my head; in the uppermost all kinds of baked food for Pharaoh; the birds ate them out of the basket on my head" | DIAL | S1E30 | NS |
-| G-40-09 | 18–19 | "Three baskets are three days; within three days Pharaoh will lift up your head **from off you**, hang you on a tree; the birds will eat your flesh" | DIAL | S1E30 | NS |
-| G-40-10 | 20 | The **third day, Pharaoh's birthday**; a feast for all his servants; lifts up the heads of the chief butler and chief baker among his servants | NARR | S1E30 | NS |
-| G-40-11 | 21–22 | Restores the chief butler; he gives the cup into Pharaoh's hand; **hangs the chief baker** as Joseph interpreted **[S]** | NARR, DEATH | S1E30 | NS |
-| G-40-12 | 23 | "Yet the chief butler did not remember Joseph, **but forgot him**" | NARR | S1E30 | NS |
+| G-40-01 | 1–3 | The king of Egypt's **butler (*mashkeh*)** and **baker (*ofeh*)** offend their lord; Pharaoh is angry with his two officers, the **chief butler** and **chief baker**; put in custody in the house of the captain of the guard, where Joseph is bound | NARR | S1E30 | C |
+| G-40-02 | 4 | The captain of the guard charges Joseph with them; he serves them; they are in custody **days** (a year **[T]**) | NARR | S1E30 | C |
+| G-40-03 | 5 | Both dream on one night, each with its own interpretation | NARR | S1E30 | C |
+| G-40-04 | 6–8 | Joseph sees them in the morning, sad: "Why are your faces sad today?"; "We dreamed and there is no interpreter"; "**Do not interpretations belong to God?** Tell me" | DIAL | S1E30 | C |
+| G-40-05 | 9–11 | Butler's dream: a **vine** before me, **three branches**, budding, blossoming, clusters ripening; Pharaoh's **cup** in my hand; I pressed the grapes into the cup and gave it into Pharaoh's hand | DIAL | S1E30 | C |
+| G-40-06 | 12–13 | "Three branches are three days; within three days Pharaoh will lift up your head and restore you; you will give his cup as before" | DIAL | S1E30 | C |
+| G-40-07 | 14–15 | "**Remember me** when it is well with you; show me kindness; mention me to Pharaoh; bring me out of this house; I was indeed **stolen from the land of the Hebrews**, and here too I have done nothing that they should put me in the **dungeon (*bor*)**" | DIAL | S1E30 | C |
+| G-40-08 | 16–17 | The baker sees the interpretation is good: "**Three baskets of white bread** (*salei chori* **[U]**) on my head; in the uppermost all kinds of baked food for Pharaoh; the birds ate them out of the basket on my head" | DIAL | S1E30 | C |
+| G-40-09 | 18–19 | "Three baskets are three days; within three days Pharaoh will lift up your head **from off you**, hang you on a tree; the birds will eat your flesh" | DIAL | S1E30 | C |
+| G-40-10 | 20 | The **third day, Pharaoh's birthday**; a feast for all his servants; lifts up the heads of the chief butler and chief baker among his servants | NARR | S1E30 | C |
+| G-40-11 | 21–22 | Restores the chief butler; he gives the cup into Pharaoh's hand; **hangs the chief baker** as Joseph interpreted **[S]** | NARR, DEATH | S1E30 | C |
+| G-40-12 | 23 | "Yet the chief butler did not remember Joseph, **but forgot him**" | NARR | S1E30 | C |
 
 ## PARASHAT MIKETZ (41:1–44:17)
 
