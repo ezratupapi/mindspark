@@ -1109,64 +1109,64 @@
 ### Exodus 38:21–31: the Accounting
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-38-20 | 21 | "**These are the accounts (*pekudei*) of the Mishkan, the Mishkan of the Testimony**, as they were rendered by Moses' commandment, **through the service of the Levites, by the hand of Ithamar son of Aaron the priest**" | NARR, MEAS | S2E28 | NS |
-| E-38-21 | 22 | **Bezalel son of Uri son of Hur, of Judah**, made all the LORD commanded Moses **[T]** (he intuited the correct order: Mishkan before vessels) | NARR | S2E28 | NS |
-| E-38-22 | 23 | With him **Oholiab son of Ahisamach, of Dan**: **engraver, skilled designer, embroiderer** in blue, purple, scarlet, fine linen | NARR | S2E28 | NS |
-| E-38-23 | 24 | **Gold**: all the gold used for the work, the gold of the wave offering: **29 talents and 730 shekels**, by the sanctuary shekel | MEAS, CENS | S2E28 | NS |
-| E-38-24 | 25 | **Silver** of those numbered of the congregation: **100 talents and 1,775 shekels** | MEAS, CENS | S2E28 | NS |
-| E-38-25 | 26 | **A beka a head, half a shekel**, for every one numbered **from 20 years old and upward**: **603,550 men** | MEAS, CENS | S2E28 | NS |
-| E-38-26 | 27 | **The 100 talents of silver** were for casting **the sockets of the sanctuary and the sockets of the veil**: **100 sockets for 100 talents, a talent per socket** | MEAS | S2E28 | NS |
-| E-38-27 | 28 | **Of the 1,775 shekels he made hooks for the pillars, overlaid their capitals, and made bands for them** | MEAS | S2E28 | NS |
-| E-38-28 | 29 | **Bronze** of the wave offering: **70 talents and 2,400 shekels** | MEAS | S2E28 | NS |
-| E-38-29 | 30 | Thereof: **sockets for the door of the Tent of Meeting**, **the bronze altar**, **its bronze grating**, **all the vessels of the altar** | MEAS | S2E28 | NS |
-| E-38-30 | 31 | **Sockets of the court round about, sockets of the court gate, all the pegs of the Mishkan, all the pegs of the court** | MEAS | S2E28 | NS |
+| E-38-20 | 21 | "**These are the accounts (*pekudei*) of the Mishkan, the Mishkan of the Testimony**, as they were rendered by Moses' commandment, **through the service of the Levites, by the hand of Ithamar son of Aaron the priest**" | NARR, MEAS | S2E28 | C |
+| E-38-21 | 22 | **Bezalel son of Uri son of Hur, of Judah**, made all the LORD commanded Moses **[T]** (he intuited the correct order: Mishkan before vessels) | NARR | S2E28 | C |
+| E-38-22 | 23 | With him **Oholiab son of Ahisamach, of Dan**: **engraver, skilled designer, embroiderer** in blue, purple, scarlet, fine linen | NARR | S2E28 | C |
+| E-38-23 | 24 | **Gold**: all the gold used for the work, the gold of the wave offering: **29 talents and 730 shekels**, by the sanctuary shekel | MEAS, CENS | S2E28 | C |
+| E-38-24 | 25 | **Silver** of those numbered of the congregation: **100 talents and 1,775 shekels** | MEAS, CENS | S2E28 | C |
+| E-38-25 | 26 | **A beka a head, half a shekel**, for every one numbered **from 20 years old and upward**: **603,550 men** | MEAS, CENS | S2E28 | C |
+| E-38-26 | 27 | **The 100 talents of silver** were for casting **the sockets of the sanctuary and the sockets of the veil**: **100 sockets for 100 talents, a talent per socket** | MEAS | S2E28 | C |
+| E-38-27 | 28 | **Of the 1,775 shekels he made hooks for the pillars, overlaid their capitals, and made bands for them** | MEAS | S2E28 | C |
+| E-38-28 | 29 | **Bronze** of the wave offering: **70 talents and 2,400 shekels** | MEAS | S2E28 | C |
+| E-38-29 | 30 | Thereof: **sockets for the door of the Tent of Meeting**, **the bronze altar**, **its bronze grating**, **all the vessels of the altar** | MEAS | S2E28 | C |
+| E-38-30 | 31 | **Sockets of the court round about, sockets of the court gate, all the pegs of the Mishkan, all the pegs of the court** | MEAS | S2E28 | C |
 
 ### Exodus 39 (1–43): Making the Garments; Completion
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-39-01 | 1 | Of the blue, purple, scarlet they made **plaited garments for ministering**, and **the holy garments for Aaron**, **as the LORD commanded Moses** (the refrain repeats 18 times in Pekudei **[T]**) | NARR | S2E28 | NS |
-| E-39-02 | 2 | **The Ephod**: gold, blue, purple, scarlet, fine twined linen | MEAS | S2E28 | NS |
-| E-39-03 | 3 | **They beat the gold into thin plates, cut it into threads**, worked it in the blue, purple, scarlet and linen, **the work of the skilled designer** | MEAS | S2E28 | NS |
-| E-39-04 | 4 | **Shoulder-pieces** joined at its two ends | MEAS | S2E28 | NS |
-| E-39-05 | 5 | **The skillfully woven band**, of the same piece and materials, as commanded | MEAS | S2E28 | NS |
-| E-39-06 | 6 | **The onyx stones**, enclosed in **settings of gold**, **engraved with signet engravings, according to the names of the sons of Israel** | MEAS | S2E28 | NS |
-| E-39-07 | 7 | Put them **on the shoulder-pieces of the ephod**, **stones of memorial for the sons of Israel**, as commanded | MEAS | S2E28 | NS |
-| E-39-08 | 8 | **The Breastplate**: skilled work, like the ephod | MEAS | S2E28 | NS |
-| E-39-09 | 9 | **Foursquare, doubled; a span long, a span broad** | MEAS | S2E28 | NS |
-| E-39-10 | 10 | **Four rows**: **Row 1: *odem, pitdah, bareket*** | MEAS | S2E28 | NS |
-| E-39-11 | 11 | **Row 2: *nofech, sapir, yahalom*** | MEAS | S2E28 | NS |
-| E-39-12 | 12 | **Row 3: *leshem, shevo, achlamah*** | MEAS | S2E28 | NS |
-| E-39-13 | 13 | **Row 4: *tarshish, shoham, yashfeh***; enclosed in gold settings | MEAS | S2E28 | NS |
-| E-39-14 | 14 | **Twelve, according to the names**; signet engravings, each by name, **for the twelve tribes** | MEAS | S2E28 | NS |
-| E-39-15 | 15 | **Chains of plaited work of pure gold** | MEAS | S2E28 | NS |
-| E-39-16 | 16 | **Two settings of gold, two gold rings**, on the two ends of the breastplate | MEAS | S2E28 | NS |
-| E-39-17 | 17 | **Two golden cords in the two rings** at the ends | MEAS | S2E28 | NS |
-| E-39-18 | 18 | The other ends of the cords to **the two settings on the shoulder-pieces**, in front | MEAS | S2E28 | NS |
-| E-39-19 | 19 | **Two rings of gold** on the two lower ends, on its inward edge toward the ephod | MEAS | S2E28 | NS |
-| E-39-20 | 20 | **Two rings of gold** on the two shoulder-pieces below, in front, near the coupling, above the band | MEAS | S2E28 | NS |
-| E-39-21 | 21 | **Bound the breastplate by its rings to the ephod's rings with a thread of blue**; **not loosed from the ephod**, as commanded | MEAS | S2E28 | NS |
-| E-39-22 | 22 | **The Robe of the Ephod: woven work, all of blue** | MEAS | S2E28 | NS |
-| E-39-23 | 23 | **The hole of the robe in its midst, like the hole of a coat of mail; a binding round about, that it be not rent** | MEAS | S2E28 | NS |
-| E-39-24 | 24 | On its skirts **pomegranates of blue, purple, scarlet, twined** | MEAS | S2E28 | NS |
-| E-39-25 | 25 | **Bells of pure gold**, put **between the pomegranates** upon the skirts round about | MEAS | S2E28 | NS |
-| E-39-26 | 26 | **A bell and a pomegranate, a bell and a pomegranate**, round about, to minister in, as commanded | MEAS | S2E28 | NS |
-| E-39-27 | 27 | **The tunics of fine linen, woven work**, for Aaron and his sons | MEAS | S2E28 | NS |
-| E-39-28 | 28 | **The mitre of fine linen**; **the goodly headdresses (*pa'arei ha-migba'ot*) of fine linen**; **the linen breeches of fine twined linen** | MEAS | S2E28 | NS |
-| E-39-29 | 29 | **The sash of fine twined linen, blue, purple, scarlet, embroiderer's work**, as commanded | MEAS | S2E28 | NS |
-| E-39-30 | 30 | **The plate of the holy crown of pure gold**; wrote on it **like a signet: "HOLY TO THE LORD"** | MEAS | S2E28 | NS |
-| E-39-31 | 31 | Tied **a thread of blue** to fasten it upon the mitre above, as commanded | MEAS | S2E28 | NS |
-| E-39-32 | 32 | **Thus was finished all the work of the Mishkan of the Tent of Meeting**; the children of Israel **did according to all the LORD commanded Moses, so did they** | NARR | S2E28 | NS |
-| E-39-33 | 33 | **They brought the Mishkan to Moses** **[T]** (no one could raise it except Moses): **the Tent and all its furniture, clasps, boards, bars, pillars, sockets** | NARR, LIST | S2E28 | NS |
-| E-39-34 | 34 | **The covering of rams' skins dyed red, the covering of tachash skins, the veil of the screen** | LIST | S2E28 | NS |
-| E-39-35 | 35 | **The Ark of the Testimony, its poles, the ark-cover** | LIST | S2E28 | NS |
-| E-39-36 | 36 | **The Table, all its vessels, the showbread** | LIST | S2E28 | NS |
-| E-39-37 | 37 | **The pure Menorah, its lamps, the lamps to be set in order (*nerot ha-ma'arachah*), all its vessels, the oil for the light** | LIST | S2E28 | NS |
-| E-39-38 | 38 | **The golden altar, the anointing oil, the sweet incense, the screen for the door of the Tent** | LIST | S2E28 | NS |
-| E-39-39 | 39 | **The bronze altar, its bronze grating, its poles, all its vessels; the laver and its base** | LIST | S2E28 | NS |
-| E-39-40 | 40 | **The hangings of the court, its pillars, sockets, the screen for the court gate, its cords, its pegs**, all the vessels of the service of the Mishkan | LIST | S2E28 | NS |
-| E-39-41 | 41 | **The plaited garments for ministering in the holy place, the holy garments for Aaron the priest, the garments of his sons** | LIST | S2E28 | NS |
-| E-39-42 | 42 | **According to all the LORD commanded Moses, so the children of Israel did all the work** | NARR | S2E28 | NS |
-| E-39-43 | 43 | **Moses saw all the work, and behold, they had done it as the LORD commanded, even so had they done it; and Moses blessed them** **[T]** ("May the Shekhinah rest upon the work of your hands"; Psalm 90) | NARR, BLESS | S2E28 | NS |
+| E-39-01 | 1 | Of the blue, purple, scarlet they made **plaited garments for ministering**, and **the holy garments for Aaron**, **as the LORD commanded Moses** (the refrain repeats 18 times in Pekudei **[T]**) | NARR | S2E28 | C |
+| E-39-02 | 2 | **The Ephod**: gold, blue, purple, scarlet, fine twined linen | MEAS | S2E28 | C |
+| E-39-03 | 3 | **They beat the gold into thin plates, cut it into threads**, worked it in the blue, purple, scarlet and linen, **the work of the skilled designer** | MEAS | S2E28 | C |
+| E-39-04 | 4 | **Shoulder-pieces** joined at its two ends | MEAS | S2E28 | C |
+| E-39-05 | 5 | **The skillfully woven band**, of the same piece and materials, as commanded | MEAS | S2E28 | C |
+| E-39-06 | 6 | **The onyx stones**, enclosed in **settings of gold**, **engraved with signet engravings, according to the names of the sons of Israel** | MEAS | S2E28 | C |
+| E-39-07 | 7 | Put them **on the shoulder-pieces of the ephod**, **stones of memorial for the sons of Israel**, as commanded | MEAS | S2E28 | C |
+| E-39-08 | 8 | **The Breastplate**: skilled work, like the ephod | MEAS | S2E28 | C |
+| E-39-09 | 9 | **Foursquare, doubled; a span long, a span broad** | MEAS | S2E28 | C |
+| E-39-10 | 10 | **Four rows**: **Row 1: *odem, pitdah, bareket*** | MEAS | S2E28 | C |
+| E-39-11 | 11 | **Row 2: *nofech, sapir, yahalom*** | MEAS | S2E28 | C |
+| E-39-12 | 12 | **Row 3: *leshem, shevo, achlamah*** | MEAS | S2E28 | C |
+| E-39-13 | 13 | **Row 4: *tarshish, shoham, yashfeh***; enclosed in gold settings | MEAS | S2E28 | C |
+| E-39-14 | 14 | **Twelve, according to the names**; signet engravings, each by name, **for the twelve tribes** | MEAS | S2E28 | C |
+| E-39-15 | 15 | **Chains of plaited work of pure gold** | MEAS | S2E28 | C |
+| E-39-16 | 16 | **Two settings of gold, two gold rings**, on the two ends of the breastplate | MEAS | S2E28 | C |
+| E-39-17 | 17 | **Two golden cords in the two rings** at the ends | MEAS | S2E28 | C |
+| E-39-18 | 18 | The other ends of the cords to **the two settings on the shoulder-pieces**, in front | MEAS | S2E28 | C |
+| E-39-19 | 19 | **Two rings of gold** on the two lower ends, on its inward edge toward the ephod | MEAS | S2E28 | C |
+| E-39-20 | 20 | **Two rings of gold** on the two shoulder-pieces below, in front, near the coupling, above the band | MEAS | S2E28 | C |
+| E-39-21 | 21 | **Bound the breastplate by its rings to the ephod's rings with a thread of blue**; **not loosed from the ephod**, as commanded | MEAS | S2E28 | C |
+| E-39-22 | 22 | **The Robe of the Ephod: woven work, all of blue** | MEAS | S2E28 | C |
+| E-39-23 | 23 | **The hole of the robe in its midst, like the hole of a coat of mail; a binding round about, that it be not rent** | MEAS | S2E28 | C |
+| E-39-24 | 24 | On its skirts **pomegranates of blue, purple, scarlet, twined** | MEAS | S2E28 | C |
+| E-39-25 | 25 | **Bells of pure gold**, put **between the pomegranates** upon the skirts round about | MEAS | S2E28 | C |
+| E-39-26 | 26 | **A bell and a pomegranate, a bell and a pomegranate**, round about, to minister in, as commanded | MEAS | S2E28 | C |
+| E-39-27 | 27 | **The tunics of fine linen, woven work**, for Aaron and his sons | MEAS | S2E28 | C |
+| E-39-28 | 28 | **The mitre of fine linen**; **the goodly headdresses (*pa'arei ha-migba'ot*) of fine linen**; **the linen breeches of fine twined linen** | MEAS | S2E28 | C |
+| E-39-29 | 29 | **The sash of fine twined linen, blue, purple, scarlet, embroiderer's work**, as commanded | MEAS | S2E28 | C |
+| E-39-30 | 30 | **The plate of the holy crown of pure gold**; wrote on it **like a signet: "HOLY TO THE LORD"** | MEAS | S2E28 | C |
+| E-39-31 | 31 | Tied **a thread of blue** to fasten it upon the mitre above, as commanded | MEAS | S2E28 | C |
+| E-39-32 | 32 | **Thus was finished all the work of the Mishkan of the Tent of Meeting**; the children of Israel **did according to all the LORD commanded Moses, so did they** | NARR | S2E28 | C |
+| E-39-33 | 33 | **They brought the Mishkan to Moses** **[T]** (no one could raise it except Moses): **the Tent and all its furniture, clasps, boards, bars, pillars, sockets** | NARR, LIST | S2E28 | C |
+| E-39-34 | 34 | **The covering of rams' skins dyed red, the covering of tachash skins, the veil of the screen** | LIST | S2E28 | C |
+| E-39-35 | 35 | **The Ark of the Testimony, its poles, the ark-cover** | LIST | S2E28 | C |
+| E-39-36 | 36 | **The Table, all its vessels, the showbread** | LIST | S2E28 | C |
+| E-39-37 | 37 | **The pure Menorah, its lamps, the lamps to be set in order (*nerot ha-ma'arachah*), all its vessels, the oil for the light** | LIST | S2E28 | C |
+| E-39-38 | 38 | **The golden altar, the anointing oil, the sweet incense, the screen for the door of the Tent** | LIST | S2E28 | C |
+| E-39-39 | 39 | **The bronze altar, its bronze grating, its poles, all its vessels; the laver and its base** | LIST | S2E28 | C |
+| E-39-40 | 40 | **The hangings of the court, its pillars, sockets, the screen for the court gate, its cords, its pegs**, all the vessels of the service of the Mishkan | LIST | S2E28 | C |
+| E-39-41 | 41 | **The plaited garments for ministering in the holy place, the holy garments for Aaron the priest, the garments of his sons** | LIST | S2E28 | C |
+| E-39-42 | 42 | **According to all the LORD commanded Moses, so the children of Israel did all the work** | NARR | S2E28 | C |
+| E-39-43 | 43 | **Moses saw all the work, and behold, they had done it as the LORD commanded, even so had they done it; and Moses blessed them** **[T]** ("May the Shekhinah rest upon the work of your hands"; Psalm 90) | NARR, BLESS | S2E28 | C |
 
 ### Exodus 40 (1–38): the Mishkan Erected
 | ID | Vv. | Content | Tags | Ep | St |
