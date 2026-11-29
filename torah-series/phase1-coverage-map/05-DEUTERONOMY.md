@@ -403,48 +403,48 @@
 ### Deuteronomy 11:26–32
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-11-26 | 26 | "**Behold (*Re'eh*), I set before you this day a blessing and a curse**" | DIAL | S5E09 | NS |
-| D-11-27 | 27 | "**The blessing, if you shall hearken unto the commandments of the LORD your God, which I command you this day**" | BLESS | S5E09 | NS |
-| D-11-28 | 28 | "**And the curse, if you shall not hearken unto the commandments of the LORD your God, but turn aside out of the way which I command you this day, to go after other gods, which you have not known**" | CURSE | S5E09 | NS |
-| D-11-29 | 29 | "**When the LORD your God shall bring you into the land… you shall set the blessing upon Mount Gerizim, and the curse upon Mount Ebal**" | LAW | S5E09 | NS |
-| D-11-30 | 30 | "**Are they not beyond the Jordan, behind the way of the going down of the sun, in the land of the Canaanites that dwell in the Arabah, over against Gilgal, beside the terebinths of Moreh?**" (the place of Abraham's first altar, Gen 12:6 **[T]**) | ITIN | S5E09 | NS |
-| D-11-31 | 31 | "**For you are to pass over the Jordan to go in to possess the land which the LORD your God gives you, and you shall possess it, and dwell therein**" | DIAL | S5E09 | NS |
-| D-11-32 | 32 | "**You shall observe to do all the statutes and the ordinances which I set before you this day**" | LAW | S5E09 | NS |
+| D-11-26 | 26 | "**Behold (*Re'eh*), I set before you this day a blessing and a curse**" | DIAL | S5E09 | C |
+| D-11-27 | 27 | "**The blessing, if you shall hearken unto the commandments of the LORD your God, which I command you this day**" | BLESS | S5E09 | C |
+| D-11-28 | 28 | "**And the curse, if you shall not hearken unto the commandments of the LORD your God, but turn aside out of the way which I command you this day, to go after other gods, which you have not known**" | CURSE | S5E09 | C |
+| D-11-29 | 29 | "**When the LORD your God shall bring you into the land… you shall set the blessing upon Mount Gerizim, and the curse upon Mount Ebal**" | LAW | S5E09 | C |
+| D-11-30 | 30 | "**Are they not beyond the Jordan, behind the way of the going down of the sun, in the land of the Canaanites that dwell in the Arabah, over against Gilgal, beside the terebinths of Moreh?**" (the place of Abraham's first altar, Gen 12:6 **[T]**) | ITIN | S5E09 | C |
+| D-11-31 | 31 | "**For you are to pass over the Jordan to go in to possess the land which the LORD your God gives you, and you shall possess it, and dwell therein**" | DIAL | S5E09 | C |
+| D-11-32 | 32 | "**You shall observe to do all the statutes and the ordinances which I set before you this day**" | LAW | S5E09 | C |
 
 ### Deuteronomy 12 (1–31) [Eng 12:1–31]: the Chosen Place
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-12-01 | 1 | "**These are the statutes and the ordinances, which you shall observe to do in the land… all the days that you live upon the earth**" | LAW | S5E09 | NS |
-| D-12-02 | 2 | "**You shall surely destroy all the places, wherein the nations that you are to dispossess served their gods, upon the high mountains, and upon the hills, and under every leafy tree**" | LAW | S5E09 | NS |
-| D-12-03 | 3 | "**You shall break down their altars, and dash in pieces their pillars, and burn their Asherim with fire; and you shall hew down the graven images of their gods; and you shall destroy their name out of that place**" | LAW | S5E09 | NS |
-| D-12-04 | 4 | "**You shall not do so unto the LORD your God**" (prohibition of erasing God's Name or damaging the Temple **[T]**) | LAW | S5E09 | NS |
-| D-12-05 | 5 | "**But unto the place which the LORD your God shall choose out of all your tribes to put His name there, even unto His habitation shall you seek, and thither you shall come**" (Jerusalem, unnamed **[T]**) | LAW | S5E09 | NS |
-| D-12-06 | 6 | "**Thither you shall bring your burnt offerings, and your sacrifices, and your tithes, and the offering of your hand, and your vows, and your freewill offerings, and the firstlings of your herd and of your flock**" | LAW, LIST | S5E09 | NS |
-| D-12-07 | 7 | "**There you shall eat before the LORD your God, and you shall rejoice in all that you put your hand unto, you and your households, wherein the LORD your God has blessed you**" | LAW | S5E09 | NS |
-| D-12-08 | 8 | "**You shall not do after all that we do here this day, every man whatsoever is right in his own eyes**" (private altars, *bamot*, now forbidden **[T]**) | LAW | S5E09 | NS |
-| D-12-09 | 9 | "**For you are not as yet come to the rest (*menuchah*, Shiloh **[T]**) and to the inheritance (*nachalah*, Jerusalem **[T]**), which the LORD your God gives you**" | LAW | S5E09 | NS |
-| D-12-10 | 10 | "**But when you go over the Jordan, and dwell in the land which the LORD your God causes you to inherit, and He gives you rest from all your enemies round about, so that you dwell in safety**" | LAW | S5E09 | NS |
-| D-12-11 | 11 | "**Then it shall come to pass that the place which the LORD your God shall choose to cause His name to dwell there, thither shall you bring all that I command you**" | LAW | S5E09 | NS |
-| D-12-12 | 12 | "**You shall rejoice before the LORD your God, you, and your sons, and your daughters, and your men-servants, and your maid-servants, and the Levite that is within your gates, forasmuch as he has no portion nor inheritance with you**" | LAW | S5E09 | NS |
-| D-12-13 | 13 | "**Take heed to yourself that you offer not your burnt offerings in every place that you see**" | LAW | S5E09 | NS |
-| D-12-14 | 14 | "**But in the place which the LORD shall choose in one of your tribes, there you shall offer your burnt offerings, and there you shall do all that I command you**" | LAW | S5E09 | NS |
-| D-12-15 | 15 | "**Notwithstanding you may kill and eat flesh within all your gates, after all the desire of your soul, according to the blessing of the LORD your God; the unclean and the clean may eat thereof, as of the gazelle, and as of the hart**" (non-sacrificial meat permitted **[T]**) | LAW | S5E09 | NS |
-| D-12-16 | 16 | "**Only you shall not eat the blood; you shall pour it out upon the earth as water**" | LAW | S5E09 | NS |
-| D-12-17 | 17 | "**You may not eat within your gates the tithe of your grain, or of your wine, or of your oil, or the firstlings of your herd or of your flock, nor any of your vows which you vow, nor your freewill offerings, nor the offering of your hand**" | LAW | S5E09 | NS |
-| D-12-18 | 18 | "**But you shall eat them before the LORD your God in the place which the LORD your God shall choose, you, and your son, and your daughter, and your man-servant, and your maid-servant, and the Levite that is within your gates; and you shall rejoice before the LORD your God in all that you put your hand unto**" | LAW | S5E09 | NS |
-| D-12-19 | 19 | "**Take heed to yourself that you forsake not the Levite as long as you live upon your land**" | LAW | S5E09 | NS |
-| D-12-20 | 20 | "**When the LORD your God shall enlarge your border, as He has promised you, and you shall say: I will eat flesh, because your soul desires to eat flesh; you may eat flesh, after all the desire of your soul**" (*basar ta'avah*: "the Torah speaks against the evil inclination" **[T]**) | LAW | S5E09 | NS |
-| D-12-21 | 21 | "**If the place which the LORD your God shall choose to put His name there be too far from you, then you shall kill of your herd and of your flock… as I have commanded you**" (the laws of ritual slaughter, *shechitah*, transmitted orally **[T]**), "**and you shall eat within your gates, after all the desire of your soul**" | LAW | S5E09 | NS |
-| D-12-22 | 22 | "**Howbeit as the gazelle and as the hart is eaten, so you shall eat thereof; the unclean and the clean may eat thereof alike**" | LAW | S5E09 | NS |
-| D-12-23 | 23 | "**Only be steadfast in not eating the blood (*rak chazak*); for the blood is the life; and you shall not eat the life with the flesh**" **[T]** ("be strong": the people were attached to blood) | LAW | S5E09 | NS |
-| D-12-24 | 24 | "**You shall not eat it; you shall pour it out upon the earth as water**" | LAW | S5E09 | NS |
-| D-12-25 | 25 | "**You shall not eat it; that it may go well with you, and with your children after you, when you shall do that which is right in the eyes of the LORD**" | LAW | S5E09 | NS |
-| D-12-26 | 26 | "**Only your holy things which you have, and your vows, you shall take, and go unto the place which the LORD shall choose**" | LAW | S5E09 | NS |
-| D-12-27 | 27 | "**You shall offer your burnt offerings, the flesh and the blood, upon the altar of the LORD your God; and the blood of your sacrifices shall be poured out against the altar, and you shall eat the flesh**" | LAW | S5E09 | NS |
-| D-12-28 | 28 | "**Observe and hear all these words which I command you, that it may go well with you, and with your children after you forever, when you do that which is good and right in the eyes of the LORD your God**" | LAW | S5E09 | NS |
-| D-12-29 | 29 | "**When the LORD your God shall cut off the nations from before you, whither you go in to dispossess them, and you dispossess them, and dwell in their land**" | LAW | S5E09 | NS |
-| D-12-30 | 30 | "**Take heed to yourself that you be not ensnared to follow them, after that they are destroyed from before you; and that you inquire not after their gods, saying: How used these nations to serve their gods? Even so will I do likewise**" | LAW | S5E09 | NS |
-| D-12-31 | 31 | "**You shall not do so unto the LORD your God; for every abomination to the LORD, which He hates, have they done unto their gods; for even their sons and their daughters do they burn in the fire to their gods**" | LAW | S5E09 | NS |
+| D-12-01 | 1 | "**These are the statutes and the ordinances, which you shall observe to do in the land… all the days that you live upon the earth**" | LAW | S5E09 | C |
+| D-12-02 | 2 | "**You shall surely destroy all the places, wherein the nations that you are to dispossess served their gods, upon the high mountains, and upon the hills, and under every leafy tree**" | LAW | S5E09 | C |
+| D-12-03 | 3 | "**You shall break down their altars, and dash in pieces their pillars, and burn their Asherim with fire; and you shall hew down the graven images of their gods; and you shall destroy their name out of that place**" | LAW | S5E09 | C |
+| D-12-04 | 4 | "**You shall not do so unto the LORD your God**" (prohibition of erasing God's Name or damaging the Temple **[T]**) | LAW | S5E09 | C |
+| D-12-05 | 5 | "**But unto the place which the LORD your God shall choose out of all your tribes to put His name there, even unto His habitation shall you seek, and thither you shall come**" (Jerusalem, unnamed **[T]**) | LAW | S5E09 | C |
+| D-12-06 | 6 | "**Thither you shall bring your burnt offerings, and your sacrifices, and your tithes, and the offering of your hand, and your vows, and your freewill offerings, and the firstlings of your herd and of your flock**" | LAW, LIST | S5E09 | C |
+| D-12-07 | 7 | "**There you shall eat before the LORD your God, and you shall rejoice in all that you put your hand unto, you and your households, wherein the LORD your God has blessed you**" | LAW | S5E09 | C |
+| D-12-08 | 8 | "**You shall not do after all that we do here this day, every man whatsoever is right in his own eyes**" (private altars, *bamot*, now forbidden **[T]**) | LAW | S5E09 | C |
+| D-12-09 | 9 | "**For you are not as yet come to the rest (*menuchah*, Shiloh **[T]**) and to the inheritance (*nachalah*, Jerusalem **[T]**), which the LORD your God gives you**" | LAW | S5E09 | C |
+| D-12-10 | 10 | "**But when you go over the Jordan, and dwell in the land which the LORD your God causes you to inherit, and He gives you rest from all your enemies round about, so that you dwell in safety**" | LAW | S5E09 | C |
+| D-12-11 | 11 | "**Then it shall come to pass that the place which the LORD your God shall choose to cause His name to dwell there, thither shall you bring all that I command you**" | LAW | S5E09 | C |
+| D-12-12 | 12 | "**You shall rejoice before the LORD your God, you, and your sons, and your daughters, and your men-servants, and your maid-servants, and the Levite that is within your gates, forasmuch as he has no portion nor inheritance with you**" | LAW | S5E09 | C |
+| D-12-13 | 13 | "**Take heed to yourself that you offer not your burnt offerings in every place that you see**" | LAW | S5E09 | C |
+| D-12-14 | 14 | "**But in the place which the LORD shall choose in one of your tribes, there you shall offer your burnt offerings, and there you shall do all that I command you**" | LAW | S5E09 | C |
+| D-12-15 | 15 | "**Notwithstanding you may kill and eat flesh within all your gates, after all the desire of your soul, according to the blessing of the LORD your God; the unclean and the clean may eat thereof, as of the gazelle, and as of the hart**" (non-sacrificial meat permitted **[T]**) | LAW | S5E09 | C |
+| D-12-16 | 16 | "**Only you shall not eat the blood; you shall pour it out upon the earth as water**" | LAW | S5E09 | C |
+| D-12-17 | 17 | "**You may not eat within your gates the tithe of your grain, or of your wine, or of your oil, or the firstlings of your herd or of your flock, nor any of your vows which you vow, nor your freewill offerings, nor the offering of your hand**" | LAW | S5E09 | C |
+| D-12-18 | 18 | "**But you shall eat them before the LORD your God in the place which the LORD your God shall choose, you, and your son, and your daughter, and your man-servant, and your maid-servant, and the Levite that is within your gates; and you shall rejoice before the LORD your God in all that you put your hand unto**" | LAW | S5E09 | C |
+| D-12-19 | 19 | "**Take heed to yourself that you forsake not the Levite as long as you live upon your land**" | LAW | S5E09 | C |
+| D-12-20 | 20 | "**When the LORD your God shall enlarge your border, as He has promised you, and you shall say: I will eat flesh, because your soul desires to eat flesh; you may eat flesh, after all the desire of your soul**" (*basar ta'avah*: "the Torah speaks against the evil inclination" **[T]**) | LAW | S5E09 | C |
+| D-12-21 | 21 | "**If the place which the LORD your God shall choose to put His name there be too far from you, then you shall kill of your herd and of your flock… as I have commanded you**" (the laws of ritual slaughter, *shechitah*, transmitted orally **[T]**), "**and you shall eat within your gates, after all the desire of your soul**" | LAW | S5E09 | C |
+| D-12-22 | 22 | "**Howbeit as the gazelle and as the hart is eaten, so you shall eat thereof; the unclean and the clean may eat thereof alike**" | LAW | S5E09 | C |
+| D-12-23 | 23 | "**Only be steadfast in not eating the blood (*rak chazak*); for the blood is the life; and you shall not eat the life with the flesh**" **[T]** ("be strong": the people were attached to blood) | LAW | S5E09 | C |
+| D-12-24 | 24 | "**You shall not eat it; you shall pour it out upon the earth as water**" | LAW | S5E09 | C |
+| D-12-25 | 25 | "**You shall not eat it; that it may go well with you, and with your children after you, when you shall do that which is right in the eyes of the LORD**" | LAW | S5E09 | C |
+| D-12-26 | 26 | "**Only your holy things which you have, and your vows, you shall take, and go unto the place which the LORD shall choose**" | LAW | S5E09 | C |
+| D-12-27 | 27 | "**You shall offer your burnt offerings, the flesh and the blood, upon the altar of the LORD your God; and the blood of your sacrifices shall be poured out against the altar, and you shall eat the flesh**" | LAW | S5E09 | C |
+| D-12-28 | 28 | "**Observe and hear all these words which I command you, that it may go well with you, and with your children after you forever, when you do that which is good and right in the eyes of the LORD your God**" | LAW | S5E09 | C |
+| D-12-29 | 29 | "**When the LORD your God shall cut off the nations from before you, whither you go in to dispossess them, and you dispossess them, and dwell in their land**" | LAW | S5E09 | C |
+| D-12-30 | 30 | "**Take heed to yourself that you be not ensnared to follow them, after that they are destroyed from before you; and that you inquire not after their gods, saying: How used these nations to serve their gods? Even so will I do likewise**" | LAW | S5E09 | C |
+| D-12-31 | 31 | "**You shall not do so unto the LORD your God; for every abomination to the LORD, which He hates, have they done unto their gods; for even their sons and their daughters do they burn in the fire to their gods**" | LAW | S5E09 | C |
 
 ### Deuteronomy 13 (1–19) [Eng 12:32, 13:1–18]
 | ID | Vv. | Content | Tags | Ep | St |
