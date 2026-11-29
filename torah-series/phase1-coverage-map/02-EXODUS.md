@@ -631,42 +631,42 @@
 ### Exodus 25 (1–40)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-25-01 | 1–2 | "Speak to Israel, that they **take for Me an offering (*terumah*)**; **of every man whose heart makes him willing (*yidvenu libo*)** you shall take My offering" | LAW | S2E19 | NS |
-| E-25-02 | 3 | Materials (1): **gold, silver, and copper/bronze (*nechoshet*)** | MEAS, LIST | S2E19 | NS |
-| E-25-03 | 4 | (2): **blue (*tekhelet*)**, **purple (*argaman*)**, **scarlet (*tola'at shani*)**, **fine linen (*shesh*)**, **goats' hair (*izim*)** **[U]** (the *chilazon* dye source) | MEAS, LIST | S2E19 | NS |
-| E-25-04 | 5 | (3): **rams' skins dyed red (*orot eilim me'odamim*)**, **tachash skins** **[U]**, **acacia wood (*atzei shittim*)** | MEAS, LIST | S2E19 | NS |
-| E-25-05 | 6 | (4): **oil for the light**; **spices for the anointing oil and for the sweet incense** | MEAS, LIST | S2E19 | NS |
-| E-25-06 | 7 | (5): **onyx/shoham stones** and **stones to be set**, for the **ephod** and the **breastplate** | MEAS, LIST | S2E19 | NS |
-| E-25-07 | 8 | "**Let them make Me a sanctuary (*mikdash*), that I may dwell among them (*ve-shachanti be-tocham*)**" | LAW | S2E19 | NS |
-| E-25-08 | 9 | "**According to all that I show you, the pattern (*tavnit*) of the Tabernacle (*mishkan*) and of all its furniture, so shall you make it**" | LAW | S2E19 | NS |
-| E-25-09 | 10 | **The Ark (*Aron*)**: acacia wood; **2½ cubits long, 1½ broad, 1½ high** | MEAS | S2E19 | NS |
-| E-25-10 | 11 | Overlaid with **pure gold within and without**; a **crown (*zer*) of gold** round about **[T]** (three boxes: gold, wood, gold) | MEAS | S2E19 | NS |
-| E-25-11 | 12 | **Four rings of gold** cast, on its four feet (corners **[U]**): two on one side, two on the other | MEAS | S2E19 | NS |
-| E-25-12 | 13–14 | **Poles (*badim*) of acacia, overlaid with gold**; put into the rings on the sides, to carry the ark | MEAS | S2E19 | NS |
-| E-25-13 | 15 | "**The poles shall be in the rings of the ark; they shall not be taken from it**" | LAW | S2E19 | NS |
-| E-25-14 | 16 | "Put into the ark **the Testimony (*ha-Edut*)** which I shall give you" | LAW | S2E19 | NS |
-| E-25-15 | 17 | **The Ark-cover (*Kaporet*)**: **pure gold**; **2½ cubits long, 1½ broad** **[T]** (a handbreadth thick) | MEAS | S2E19 | NS |
-| E-25-16 | 18–19 | **Two cherubim (*keruvim*) of gold**, **beaten work (*miksha*)**, at the two ends of the cover, **of one piece with the cover** | MEAS | S2E19 | NS |
-| E-25-17 | 20 | The cherubim **spread out their wings on high**, **screening the cover with their wings**, **faces one to another**; toward the cover | MEAS | S2E19 | NS |
-| E-25-18 | 21 | Put the cover above upon the ark; in the ark put the Testimony | LAW | S2E19 | NS |
-| E-25-19 | 22 | "**There I will meet with you, and I will speak with you from above the ark-cover, from between the two cherubim**… all that I command you for Israel" | DIAL | S2E19 | NS |
-| E-25-20 | 23 | **The Table (*Shulchan*)**: acacia; **2 cubits long, 1 broad, 1½ high** | MEAS | S2E19 | NS |
-| E-25-21 | 24 | Overlaid **pure gold**; **a crown of gold** round about | MEAS | S2E19 | NS |
-| E-25-22 | 25 | A **border/frame (*misgeret*) of a handbreadth (*tefach*)** round about; a golden crown to the border | MEAS | S2E19 | NS |
-| E-25-23 | 26–27 | **Four rings of gold** at the four corners of the four feet; **close by the border**, for places for the poles | MEAS | S2E19 | NS |
-| E-25-24 | 28 | **Poles of acacia, overlaid with gold**; the table carried with them | MEAS | S2E19 | NS |
-| E-25-25 | 29 | Its **dishes (*ke'arot*)**, **pans/spoons (*kapot*)**, **jars (*kesot*)**, **bowls (*menakiyot*)** for pouring out; **of pure gold** **[U]** (Talmud: bread forms, frankincense spoons, supports, rods) | MEAS | S2E19 | NS |
-| E-25-26 | 30 | "Set upon the table **showbread (*lechem panim*)** before Me **always (*tamid*)**" | LAW | S2E19 | NS |
-| E-25-27 | 31 | **The Menorah**: **pure gold**; **beaten work (*miksha*)**; its **base (*yerech*)**, **shaft (*kaneh*)**, **cups (*gevi'im*)**, **knops (*kaftorim*)**, **flowers (*perachim*)**, of one piece | MEAS | S2E19 | NS |
-| E-25-28 | 32 | **Six branches** from its sides: **three branches out of one side, three out of the other** | MEAS | S2E19 | NS |
-| E-25-29 | 33 | **Three cups made like almond blossoms (*meshukadim*)** in one branch, a knop and a flower; and so in the other branch; **so for the six branches** | MEAS | S2E19 | NS |
-| E-25-30 | 34 | In the **shaft itself four cups** like almond blossoms, its knops and flowers | MEAS | S2E19 | NS |
-| E-25-31 | 35 | **A knop under each pair of branches**, of one piece with it, for the six branches | MEAS | S2E19 | NS |
-| E-25-32 | 36 | Their knops and branches **of one piece**; **all of it one beaten work of pure gold** | MEAS | S2E19 | NS |
-| E-25-33 | 37 | **Seven lamps (*nerot*)**; light them **to give light over against it (*al ever paneha*)** | MEAS | S2E19 | NS |
-| E-25-34 | 38 | Its **tongs (*malkacheha*)** and **snuff-dishes / fire-pans (*machtoteha*)** of pure gold | MEAS | S2E19 | NS |
-| E-25-35 | 39 | "**Of a talent (*kikar*) of pure gold** shall it be made, with all these vessels" | MEAS | S2E19 | NS |
-| E-25-36 | 40 | "**See and make them after their pattern, which is being shown you in the mount**" **[T]** (Moses struggled with the Menorah; shown in fire) | DIAL | S2E19 | NS |
+| E-25-01 | 1–2 | "Speak to Israel, that they **take for Me an offering (*terumah*)**; **of every man whose heart makes him willing (*yidvenu libo*)** you shall take My offering" | LAW | S2E19 | C |
+| E-25-02 | 3 | Materials (1): **gold, silver, and copper/bronze (*nechoshet*)** | MEAS, LIST | S2E19 | C |
+| E-25-03 | 4 | (2): **blue (*tekhelet*)**, **purple (*argaman*)**, **scarlet (*tola'at shani*)**, **fine linen (*shesh*)**, **goats' hair (*izim*)** **[U]** (the *chilazon* dye source) | MEAS, LIST | S2E19 | C |
+| E-25-04 | 5 | (3): **rams' skins dyed red (*orot eilim me'odamim*)**, **tachash skins** **[U]**, **acacia wood (*atzei shittim*)** | MEAS, LIST | S2E19 | C |
+| E-25-05 | 6 | (4): **oil for the light**; **spices for the anointing oil and for the sweet incense** | MEAS, LIST | S2E19 | C |
+| E-25-06 | 7 | (5): **onyx/shoham stones** and **stones to be set**, for the **ephod** and the **breastplate** | MEAS, LIST | S2E19 | C |
+| E-25-07 | 8 | "**Let them make Me a sanctuary (*mikdash*), that I may dwell among them (*ve-shachanti be-tocham*)**" | LAW | S2E19 | C |
+| E-25-08 | 9 | "**According to all that I show you, the pattern (*tavnit*) of the Tabernacle (*mishkan*) and of all its furniture, so shall you make it**" | LAW | S2E19 | C |
+| E-25-09 | 10 | **The Ark (*Aron*)**: acacia wood; **2½ cubits long, 1½ broad, 1½ high** | MEAS | S2E19 | C |
+| E-25-10 | 11 | Overlaid with **pure gold within and without**; a **crown (*zer*) of gold** round about **[T]** (three boxes: gold, wood, gold) | MEAS | S2E19 | C |
+| E-25-11 | 12 | **Four rings of gold** cast, on its four feet (corners **[U]**): two on one side, two on the other | MEAS | S2E19 | C |
+| E-25-12 | 13–14 | **Poles (*badim*) of acacia, overlaid with gold**; put into the rings on the sides, to carry the ark | MEAS | S2E19 | C |
+| E-25-13 | 15 | "**The poles shall be in the rings of the ark; they shall not be taken from it**" | LAW | S2E19 | C |
+| E-25-14 | 16 | "Put into the ark **the Testimony (*ha-Edut*)** which I shall give you" | LAW | S2E19 | C |
+| E-25-15 | 17 | **The Ark-cover (*Kaporet*)**: **pure gold**; **2½ cubits long, 1½ broad** **[T]** (a handbreadth thick) | MEAS | S2E19 | C |
+| E-25-16 | 18–19 | **Two cherubim (*keruvim*) of gold**, **beaten work (*miksha*)**, at the two ends of the cover, **of one piece with the cover** | MEAS | S2E19 | C |
+| E-25-17 | 20 | The cherubim **spread out their wings on high**, **screening the cover with their wings**, **faces one to another**; toward the cover | MEAS | S2E19 | C |
+| E-25-18 | 21 | Put the cover above upon the ark; in the ark put the Testimony | LAW | S2E19 | C |
+| E-25-19 | 22 | "**There I will meet with you, and I will speak with you from above the ark-cover, from between the two cherubim**… all that I command you for Israel" | DIAL | S2E19 | C |
+| E-25-20 | 23 | **The Table (*Shulchan*)**: acacia; **2 cubits long, 1 broad, 1½ high** | MEAS | S2E19 | C |
+| E-25-21 | 24 | Overlaid **pure gold**; **a crown of gold** round about | MEAS | S2E19 | C |
+| E-25-22 | 25 | A **border/frame (*misgeret*) of a handbreadth (*tefach*)** round about; a golden crown to the border | MEAS | S2E19 | C |
+| E-25-23 | 26–27 | **Four rings of gold** at the four corners of the four feet; **close by the border**, for places for the poles | MEAS | S2E19 | C |
+| E-25-24 | 28 | **Poles of acacia, overlaid with gold**; the table carried with them | MEAS | S2E19 | C |
+| E-25-25 | 29 | Its **dishes (*ke'arot*)**, **pans/spoons (*kapot*)**, **jars (*kesot*)**, **bowls (*menakiyot*)** for pouring out; **of pure gold** **[U]** (Talmud: bread forms, frankincense spoons, supports, rods) | MEAS | S2E19 | C |
+| E-25-26 | 30 | "Set upon the table **showbread (*lechem panim*)** before Me **always (*tamid*)**" | LAW | S2E19 | C |
+| E-25-27 | 31 | **The Menorah**: **pure gold**; **beaten work (*miksha*)**; its **base (*yerech*)**, **shaft (*kaneh*)**, **cups (*gevi'im*)**, **knops (*kaftorim*)**, **flowers (*perachim*)**, of one piece | MEAS | S2E19 | C |
+| E-25-28 | 32 | **Six branches** from its sides: **three branches out of one side, three out of the other** | MEAS | S2E19 | C |
+| E-25-29 | 33 | **Three cups made like almond blossoms (*meshukadim*)** in one branch, a knop and a flower; and so in the other branch; **so for the six branches** | MEAS | S2E19 | C |
+| E-25-30 | 34 | In the **shaft itself four cups** like almond blossoms, its knops and flowers | MEAS | S2E19 | C |
+| E-25-31 | 35 | **A knop under each pair of branches**, of one piece with it, for the six branches | MEAS | S2E19 | C |
+| E-25-32 | 36 | Their knops and branches **of one piece**; **all of it one beaten work of pure gold** | MEAS | S2E19 | C |
+| E-25-33 | 37 | **Seven lamps (*nerot*)**; light them **to give light over against it (*al ever paneha*)** | MEAS | S2E19 | C |
+| E-25-34 | 38 | Its **tongs (*malkacheha*)** and **snuff-dishes / fire-pans (*machtoteha*)** of pure gold | MEAS | S2E19 | C |
+| E-25-35 | 39 | "**Of a talent (*kikar*) of pure gold** shall it be made, with all these vessels" | MEAS | S2E19 | C |
+| E-25-36 | 40 | "**See and make them after their pattern, which is being shown you in the mount**" **[T]** (Moses struggled with the Menorah; shown in fire) | DIAL | S2E19 | C |
 
 ### Exodus 26 (1–37)
 | ID | Vv. | Content | Tags | Ep | St |
