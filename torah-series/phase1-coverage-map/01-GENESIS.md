@@ -550,35 +550,35 @@
 ### Genesis 32:4–33 [Eng 32:3–32]
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-32-03 | 4–6 | Messengers (*mal'achim* **[T]**: actual angels) sent to Esau in the land of **Seir**, the field of **Edom**: "Thus says your servant Jacob: **I have sojourned with Laban** (*garti* **[T]**: and kept the 613 commandments) and stayed until now; I have oxen, donkeys, flocks, servants; I send to tell my lord, to find favor" | DIAL | S1E24 | NS |
-| G-32-04 | 7–9 | Messengers return: "Esau comes to meet you with **400 men**"; Jacob greatly afraid and distressed; divides people, flocks, herds and camels into **two camps**: "If Esau smites one camp, the other will escape" | DIAL | S1E24 | NS |
-| G-32-05 | 10–13 | Jacob's prayer: "God of my father Abraham and God of my father Isaac… **I am too small for all the kindnesses** and all the truth You have shown Your servant; with my staff I crossed this Jordan, now I have become two camps; deliver me from my brother's hand, Esau's, for I fear him, lest he smite mother with children; You said, 'I will surely do you good, make your seed as the sand of the sea'" | DIAL | S1E24 | NS |
-| G-32-06 | 14–16 | The gift (*minchah*): **200 she-goats, 20 he-goats, 200 ewes, 20 rams, 30 milch camels with their colts, 40 cows, 10 bulls, 20 she-donkeys, 10 foals** | MEAS, NARR | S1E24 | NS |
-| G-32-07 | 17–21 | Each drove separately with a **space (*revach*)** between; instructions to each servant: "When Esau asks 'whose are you?' say 'your servant Jacob's, a gift sent to my lord Esau; he is behind us'"; "I will appease his face with the gift going before me; afterward I will see his face" | DIAL | S1E24 | NS |
-| G-32-08 | 22 | The gift passes before him; he lodges that night in the camp | NARR | S1E24 | NS |
-| G-32-09 | 23–24 | That night: takes his two wives, two handmaids and **eleven children** **[T]** (Dinah hidden in a chest); crosses the ford of the **Jabbok**; sends over all he has | NARR, ITIN | S1E24 | NS |
-| G-32-10 | 25 | **Jacob left alone**; a man wrestles with him until the break of dawn **[T]** (Esau's angelic patron) | NARR | S1E24 | NS |
-| G-32-11 | 26 | Seeing he cannot prevail, he touches the hollow of Jacob's **thigh**; it is strained as he wrestles | NARR | S1E24 | NS |
-| G-32-12 | 27–30 | "Let me go, for dawn breaks"; "**I will not let you go unless you bless me**"; "What is your name?" "Jacob"; "No longer Jacob but **Israel**, for you have striven with God and with men and prevailed"; "Tell me your name"; "Why do you ask my name?"; he blesses him there | DIAL, BLESS | S1E24 | NS |
-| G-32-13 | 31 | Names the place **Peniel**: "I have seen God face to face and my life is preserved" | DIAL | S1E24 | NS |
-| G-32-14 | 32 | The sun rises as he passes Penuel; he **limps** on his thigh | NARR | S1E24 | NS |
-| G-32-15 | 33 | Therefore Israel does not eat the **sinew of the thigh (*gid ha-nasheh*)** to this day | LAW | S1E24 | NS |
+| G-32-03 | 4–6 | Messengers (*mal'achim* **[T]**: actual angels) sent to Esau in the land of **Seir**, the field of **Edom**: "Thus says your servant Jacob: **I have sojourned with Laban** (*garti* **[T]**: and kept the 613 commandments) and stayed until now; I have oxen, donkeys, flocks, servants; I send to tell my lord, to find favor" | DIAL | S1E24 | C |
+| G-32-04 | 7–9 | Messengers return: "Esau comes to meet you with **400 men**"; Jacob greatly afraid and distressed; divides people, flocks, herds and camels into **two camps**: "If Esau smites one camp, the other will escape" | DIAL | S1E24 | C |
+| G-32-05 | 10–13 | Jacob's prayer: "God of my father Abraham and God of my father Isaac… **I am too small for all the kindnesses** and all the truth You have shown Your servant; with my staff I crossed this Jordan, now I have become two camps; deliver me from my brother's hand, Esau's, for I fear him, lest he smite mother with children; You said, 'I will surely do you good, make your seed as the sand of the sea'" | DIAL | S1E24 | C |
+| G-32-06 | 14–16 | The gift (*minchah*): **200 she-goats, 20 he-goats, 200 ewes, 20 rams, 30 milch camels with their colts, 40 cows, 10 bulls, 20 she-donkeys, 10 foals** | MEAS, NARR | S1E24 | C |
+| G-32-07 | 17–21 | Each drove separately with a **space (*revach*)** between; instructions to each servant: "When Esau asks 'whose are you?' say 'your servant Jacob's, a gift sent to my lord Esau; he is behind us'"; "I will appease his face with the gift going before me; afterward I will see his face" | DIAL | S1E24 | C |
+| G-32-08 | 22 | The gift passes before him; he lodges that night in the camp | NARR | S1E24 | C |
+| G-32-09 | 23–24 | That night: takes his two wives, two handmaids and **eleven children** **[T]** (Dinah hidden in a chest); crosses the ford of the **Jabbok**; sends over all he has | NARR, ITIN | S1E24 | C |
+| G-32-10 | 25 | **Jacob left alone**; a man wrestles with him until the break of dawn **[T]** (Esau's angelic patron) | NARR | S1E24 | C |
+| G-32-11 | 26 | Seeing he cannot prevail, he touches the hollow of Jacob's **thigh**; it is strained as he wrestles | NARR | S1E24 | C |
+| G-32-12 | 27–30 | "Let me go, for dawn breaks"; "**I will not let you go unless you bless me**"; "What is your name?" "Jacob"; "No longer Jacob but **Israel**, for you have striven with God and with men and prevailed"; "Tell me your name"; "Why do you ask my name?"; he blesses him there | DIAL, BLESS | S1E24 | C |
+| G-32-13 | 31 | Names the place **Peniel**: "I have seen God face to face and my life is preserved" | DIAL | S1E24 | C |
+| G-32-14 | 32 | The sun rises as he passes Penuel; he **limps** on his thigh | NARR | S1E24 | C |
+| G-32-15 | 33 | Therefore Israel does not eat the **sinew of the thigh (*gid ha-nasheh*)** to this day | LAW | S1E24 | C |
 
 ### Genesis 33 (1–20)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-33-01 | 1–2 | Jacob sees Esau with 400 men; divides the children among Leah, Rachel and the two handmaids; handmaids and their children first, Leah and hers next, **Rachel and Joseph last** | NARR | S1E24 | NS |
-| G-33-02 | 3 | He passes before them; **bows to the ground seven times** until he comes near his brother | NARR | S1E24 | NS |
-| G-33-03 | 4 | Esau runs to meet him, embraces him, falls on his neck, **kisses him** (dotted word in the scroll **[T]**); they weep | NARR | S1E24 | NS |
-| G-33-04 | 5–7 | "Who are these with you?" "The children God graciously gave your servant"; handmaids and children bow; Leah and children bow; Joseph and Rachel bow | DIAL | S1E24 | NS |
-| G-33-05 | 8–11 | "What is this whole camp I met?" "To find favor in my lord's eyes"; "**I have much, my brother**; keep what is yours"; "Please take my gift… for **seeing your face is like seeing the face of God**… God has been gracious and **I have everything (*kol*)**"; he urges; Esau takes it | DIAL | S1E24 | NS |
-| G-33-06 | 12–14 | "Let us journey on; I will go before you"; "My lord knows the children are tender; nursing flocks and herds… if driven hard one day all the flocks will die; let my lord pass on; I will lead on slowly at the pace of the cattle and children until I come to my lord at **Seir**" | DIAL | S1E24 | NS |
-| G-33-07 | 15 | "Let me leave some of my people with you"; "Why? Let me find favor in my lord's eyes" | DIAL | S1E24 | NS |
-| G-33-08 | 16 | Esau returns that day to Seir | NARR | S1E24 | NS |
-| G-33-09 | 17 | Jacob journeys to **Succoth**; builds a house; makes **booths (*sukkot*)** for his cattle; hence the name | NARR, ITIN | S1E24 | NS |
-| G-33-10 | 18 | Jacob comes **whole (*shalem*)** to the city of **Shechem** in Canaan, coming from Paddan-aram; encamps before the city | ITIN | S1E24 | NS |
-| G-33-11 | 19 | Buys the parcel of the field where he pitched his tent from the sons of **Hamor**, Shechem's father, for **100 *kesitah*** **[U]** | NARR, MEAS | S1E24 | NS |
-| G-33-12 | 20 | Erects an altar; calls it **El-Elohe-Israel** | NARR | S1E24 | NS |
+| G-33-01 | 1–2 | Jacob sees Esau with 400 men; divides the children among Leah, Rachel and the two handmaids; handmaids and their children first, Leah and hers next, **Rachel and Joseph last** | NARR | S1E24 | C |
+| G-33-02 | 3 | He passes before them; **bows to the ground seven times** until he comes near his brother | NARR | S1E24 | C |
+| G-33-03 | 4 | Esau runs to meet him, embraces him, falls on his neck, **kisses him** (dotted word in the scroll **[T]**); they weep | NARR | S1E24 | C |
+| G-33-04 | 5–7 | "Who are these with you?" "The children God graciously gave your servant"; handmaids and children bow; Leah and children bow; Joseph and Rachel bow | DIAL | S1E24 | C |
+| G-33-05 | 8–11 | "What is this whole camp I met?" "To find favor in my lord's eyes"; "**I have much, my brother**; keep what is yours"; "Please take my gift… for **seeing your face is like seeing the face of God**… God has been gracious and **I have everything (*kol*)**"; he urges; Esau takes it | DIAL | S1E24 | C |
+| G-33-06 | 12–14 | "Let us journey on; I will go before you"; "My lord knows the children are tender; nursing flocks and herds… if driven hard one day all the flocks will die; let my lord pass on; I will lead on slowly at the pace of the cattle and children until I come to my lord at **Seir**" | DIAL | S1E24 | C |
+| G-33-07 | 15 | "Let me leave some of my people with you"; "Why? Let me find favor in my lord's eyes" | DIAL | S1E24 | C |
+| G-33-08 | 16 | Esau returns that day to Seir | NARR | S1E24 | C |
+| G-33-09 | 17 | Jacob journeys to **Succoth**; builds a house; makes **booths (*sukkot*)** for his cattle; hence the name | NARR, ITIN | S1E24 | C |
+| G-33-10 | 18 | Jacob comes **whole (*shalem*)** to the city of **Shechem** in Canaan, coming from Paddan-aram; encamps before the city | ITIN | S1E24 | C |
+| G-33-11 | 19 | Buys the parcel of the field where he pitched his tent from the sons of **Hamor**, Shechem's father, for **100 *kesitah*** **[U]** | NARR, MEAS | S1E24 | C |
+| G-33-12 | 20 | Erects an altar; calls it **El-Elohe-Israel** | NARR | S1E24 | C |
 
 ### Genesis 34 (1–31): Dinah and Shechem **[S]**
 | ID | Vv. | Content | Tags | Ep | St |
