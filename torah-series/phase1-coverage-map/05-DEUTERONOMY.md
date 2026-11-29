@@ -123,66 +123,66 @@
 ### Deuteronomy 3:23–29: Moses' Plea
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-03-23 | 23 | "**I besought (*Va'etchanan*) the LORD at that time, saying**" **[T]** (515 prayers, the numerical value of *va'etchanan*; requesting a free gift, *chinam*) | NARR | S5E03 | NS |
-| D-03-24 | 24 | "**O Lord GOD, You have begun to show Your servant Your greatness, and Your strong hand; for what god is there in heaven or on earth, that can do according to Your works, and according to Your mighty acts?**" | DIAL | S5E03 | NS |
-| D-03-25 | 25 | "**Let me go over, I pray You, and see the good land that is beyond the Jordan, that goodly hill-country, and Lebanon**" **[T]** (Lebanon = the Temple) | DIAL | S5E03 | NS |
-| D-03-26 | 26 | "**But the LORD was wroth with me for your sakes, and hearkened not unto me; and the LORD said unto me: Let it suffice you (*rav lach*); speak no more unto Me of this matter**" **[T]** (one more prayer and it would have been granted) | DIAL | S5E03 | NS |
-| D-03-27 | 27 | "**Get you up into the top of Pisgah, and lift up your eyes westward, and northward, and southward, and eastward, and behold with your eyes; for you shall not go over this Jordan**" | DIAL | S5E03 | NS |
-| D-03-28 | 28 | "**But charge Joshua, and encourage him, and strengthen him; for he shall go over before this people, and he shall cause them to inherit the land which you shall see**" | DIAL | S5E03 | NS |
-| D-03-29 | 29 | "**So we abode in the valley over against Beth-peor**" **[T]** (Moses' burial near Peor atones for that sin) | NARR | S5E03 | NS |
+| D-03-23 | 23 | "**I besought (*Va'etchanan*) the LORD at that time, saying**" **[T]** (515 prayers, the numerical value of *va'etchanan*; requesting a free gift, *chinam*) | NARR | S5E03 | C |
+| D-03-24 | 24 | "**O Lord GOD, You have begun to show Your servant Your greatness, and Your strong hand; for what god is there in heaven or on earth, that can do according to Your works, and according to Your mighty acts?**" | DIAL | S5E03 | C |
+| D-03-25 | 25 | "**Let me go over, I pray You, and see the good land that is beyond the Jordan, that goodly hill-country, and Lebanon**" **[T]** (Lebanon = the Temple) | DIAL | S5E03 | C |
+| D-03-26 | 26 | "**But the LORD was wroth with me for your sakes, and hearkened not unto me; and the LORD said unto me: Let it suffice you (*rav lach*); speak no more unto Me of this matter**" **[T]** (one more prayer and it would have been granted) | DIAL | S5E03 | C |
+| D-03-27 | 27 | "**Get you up into the top of Pisgah, and lift up your eyes westward, and northward, and southward, and eastward, and behold with your eyes; for you shall not go over this Jordan**" | DIAL | S5E03 | C |
+| D-03-28 | 28 | "**But charge Joshua, and encourage him, and strengthen him; for he shall go over before this people, and he shall cause them to inherit the land which you shall see**" | DIAL | S5E03 | C |
+| D-03-29 | 29 | "**So we abode in the valley over against Beth-peor**" **[T]** (Moses' burial near Peor atones for that sin) | NARR | S5E03 | C |
 
 ### Deuteronomy 4 (1–49)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-04-01 | 1 | "**And now, O Israel, hearken unto the statutes and unto the ordinances, which I teach you, to do them; that you may live, and go in and possess the land**" | DIAL | S5E03 | NS |
-| D-04-02 | 2 | "**You shall not add unto the word which I command you, neither shall you diminish from it** (*bal tosif, bal tigra*), that you may keep the commandments of the LORD your God" **[T]** (five fringes instead of four; four sections in tefillin, not five) | LAW | S5E03 | NS |
-| D-04-03 | 3 | "**Your eyes have seen what the LORD did in Baal-peor; for all the men that followed the Baal of Peor, the LORD your God has destroyed them from the midst of you**" | DIAL | S5E03 | NS |
-| D-04-04 | 4 | "**But you that did cleave unto the LORD your God are alive every one of you this day (*ve-atem ha-devekim*)**" (recited before the Torah reading **[T]**) | DIAL | S5E03 | NS |
-| D-04-05 | 5 | "**Behold, I have taught you statutes and ordinances, even as the LORD my God commanded me, that you should do so in the midst of the land whither you go in to possess it**" | DIAL | S5E03 | NS |
-| D-04-06 | 6 | "**Observe therefore and do them; for this is your wisdom and your understanding in the sight of the peoples, that, when they hear all these statutes, shall say: Surely this great nation is a wise and understanding people**" | DIAL | S5E03 | NS |
-| D-04-07 | 7 | "**For what great nation is there, that has God so nigh unto them, as the LORD our God is whensoever we call upon Him?**" | DIAL | S5E03 | NS |
-| D-04-08 | 8 | "**And what great nation is there, that has statutes and ordinances so righteous as all this Torah, which I set before you this day?**" | DIAL | S5E03 | NS |
-| D-04-09 | 9 | "**Only take heed to yourself, and keep your soul diligently (*u-shmor nafshecha me'od*), lest you forget the things which your eyes saw, and lest they depart from your heart all the days of your life; but make them known unto your children and your children's children**" **[T]** (the mitzvah to remember Sinai) | LAW | S5E03 | NS |
-| D-04-10 | 10 | "**The day that you stood before the LORD your God in Horeb, when the LORD said unto me: Assemble Me the people, and I will make them hear My words, that they may learn to fear Me all the days that they live upon the earth, and that they may teach their children**" | DIAL | S5E03 | NS |
-| D-04-11 | 11 | "**You came near and stood under the mountain; and the mountain burned with fire unto the heart of heaven, with darkness, cloud, and thick darkness**" | DIAL | S5E03 | NS |
-| D-04-12 | 12 | "**The LORD spoke unto you out of the midst of the fire; you heard the voice of words, but you saw no form (*temunah*); only a voice**" | DIAL | S5E03 | NS |
-| D-04-13 | 13 | "**He declared unto you His covenant, which He commanded you to perform, even the Ten Words; and He wrote them upon two tablets of stone**" | DIAL | S5E03 | NS |
-| D-04-14 | 14 | "**The LORD commanded me at that time to teach you statutes and ordinances, that you might do them in the land whither you go over to possess it**" | DIAL | S5E03 | NS |
-| D-04-15 | 15 | "**Take you therefore good heed unto yourselves, for you saw no manner of form on the day that the LORD spoke unto you in Horeb out of the midst of the fire**" (also the source of guarding one's health **[T]**) | LAW | S5E03 | NS |
-| D-04-16 | 16 | "**Lest you deal corruptly, and make you a graven image, even the form of any figure, the likeness of male or female**" | LAW | S5E03 | NS |
-| D-04-17 | 17 | "**The likeness of any beast that is on the earth, the likeness of any winged fowl that flies in the heaven**" | LAW | S5E03 | NS |
-| D-04-18 | 18 | "**The likeness of any thing that creeps on the ground, the likeness of any fish that is in the water under the earth**" | LAW | S5E03 | NS |
-| D-04-19 | 19 | "**Lest you lift up your eyes unto heaven, and when you see the sun and the moon and the stars, even all the host of heaven, you be drawn away and worship them, and serve them, which the LORD your God has allotted unto all the peoples under the whole heaven**" | LAW | S5E03 | NS |
-| D-04-20 | 20 | "**But you has the LORD taken and brought forth out of the iron furnace (*kur ha-barzel*), out of Egypt, to be unto Him a people of inheritance, as you are this day**" | DIAL | S5E03 | NS |
-| D-04-21 | 21 | "**Furthermore the LORD was angered with me for your sakes, and swore that I should not go over the Jordan, and that I should not go in unto that good land**" | DIAL | S5E03 | NS |
-| D-04-22 | 22 | "**But I must die in this land, I must not go over the Jordan; but you shall go over, and possess that good land**" **[T]** (even his bones would not cross, unlike Joseph's) | DIAL | S5E03 | NS |
-| D-04-23 | 23 | "**Take heed unto yourselves, lest you forget the covenant of the LORD your God, which He made with you, and make you a graven image, even the likeness of any thing which the LORD your God has forbidden you**" | LAW | S5E03 | NS |
-| D-04-24 | 24 | "**For the LORD your God is a devouring fire (*esh ochlah*), a jealous God**" | DIAL | S5E03 | NS |
-| D-04-25 | 25 | "**When you shall beget children, and children's children, and you shall have been long in the land (*ve-noshantem*)** **[T]** (gematria 852: exile came 850 years after entry, two years early), and shall deal corruptly, and make a graven image… and shall do that which is evil in the sight of the LORD your God, to provoke Him" | PROPH | S5E03 | NS |
-| D-04-26 | 26 | "**I call heaven and earth to witness against you this day, that you shall soon utterly perish from off the land whereunto you go over the Jordan to possess it; you shall not prolong your days upon it, but shall utterly be destroyed**" | PROPH | S5E03 | NS |
-| D-04-27 | 27 | "**The LORD shall scatter you among the peoples, and you shall be left few in number among the nations, whither the LORD shall lead you away**" | PROPH | S5E03 | NS |
-| D-04-28 | 28 | "**There you shall serve gods, the work of men's hands, wood and stone, which neither see, nor hear, nor eat, nor smell**" | PROPH | S5E03 | NS |
-| D-04-29 | 29 | "**But from thence you will seek the LORD your God; and you shall find Him, if you search after Him with all your heart and with all your soul**" | PROPH | S5E03 | NS |
-| D-04-30 | 30 | "**In your distress, when all these things are come upon you, in the end of days, you will return to the LORD your God, and hearken unto His voice**" (teshuvah **[T]**) | PROPH | S5E03 | NS |
-| D-04-31 | 31 | "**For the LORD your God is a merciful God; He will not fail you, neither destroy you, nor forget the covenant of your fathers which He swore unto them**" | PROPH | S5E03 | NS |
-| D-04-32 | 32 | "**For ask now of the days past, which were before you, since the day that God created man upon the earth, and from the one end of heaven unto the other, whether there has been any such thing as this great thing is, or has been heard like it?**" | DIAL | S5E03 | NS |
-| D-04-33 | 33 | "**Did ever a people hear the voice of God speaking out of the midst of the fire, as you have heard, and live?**" | DIAL | S5E03 | NS |
-| D-04-34 | 34 | "**Or has God assayed to go and take Him a nation from the midst of another nation, by trials, by signs, and by wonders, and by war, and by a mighty hand, and by an outstretched arm, and by great terrors, according to all that the LORD your God did for you in Egypt before your eyes?**" | DIAL | S5E03 | NS |
-| D-04-35 | 35 | "**Unto you it was shown, that you might know that the LORD, He is God; there is none else beside Him (*ein od milvado*)**" (*Atah hor'eta*: recited on Simchat Torah **[T]**) | DIAL | S5E03 | NS |
-| D-04-36 | 36 | "**Out of heaven He made you to hear His voice, that He might instruct you; and upon earth He made you to see His great fire; and you heard His words out of the midst of the fire**" | DIAL | S5E03 | NS |
-| D-04-37 | 37 | "**Because He loved your fathers, and chose their seed after them, and brought you out with His presence, with His great power, out of Egypt**" | DIAL | S5E03 | NS |
-| D-04-38 | 38 | "**To drive out nations from before you greater and mightier than you, to bring you in, to give you their land for an inheritance, as it is this day**" | DIAL | S5E03 | NS |
-| D-04-39 | 39 | "**Know this day, and lay it to your heart, that the LORD, He is God in heaven above and upon the earth beneath; there is none else**" (in the Aleinu prayer **[T]**) | DIAL | S5E03 | NS |
-| D-04-40 | 40 | "**You shall keep His statutes, and His commandments, which I command you this day, that it may go well with you, and with your children after you, and that you may prolong your days upon the land, which the LORD your God gives you, forever**" | DIAL | S5E03 | NS |
-| D-04-41 | 41 | **Then Moses separated three cities beyond the Jordan toward the sunrising** **[T]** (though not operative until the other three were set up, "a mitzvah within reach, I will do it") | NARR | S5E03 | NS |
-| D-04-42 | 42 | **That the manslayer might flee thither, who slays his neighbor unawares, and hated him not in time past; and that fleeing unto one of these cities he might live** | LAW | S5E03 | NS |
-| D-04-43 | 43 | **Bezer in the wilderness, in the table-land, for the Reubenites; Ramoth in Gilead, for the Gadites; Golan in Bashan, for the Manassites** | LIST, ITIN | S5E03 | NS |
-| D-04-44 | 44 | "**And this is the Torah which Moses set before the children of Israel (*Ve-zot ha-Torah*)**" (sung when the Torah is lifted **[T]**) | NARR | S5E03 | NS |
-| D-04-45 | 45 | **These are the testimonies (*edot*), and the statutes, and the ordinances, which Moses spoke unto the children of Israel, when they came forth out of Egypt** | NARR | S5E03 | NS |
-| D-04-46 | 46 | **Beyond the Jordan, in the valley over against Beth-peor, in the land of Sihon king of the Amorites, who dwelt at Heshbon, whom Moses and the children of Israel smote, when they came forth out of Egypt** | NARR | S5E03 | NS |
-| D-04-47 | 47 | **They took his land in possession, and the land of Og king of Bashan, the two kings of the Amorites, who were beyond the Jordan toward the sunrising** | NARR | S5E03 | NS |
-| D-04-48 | 48 | **From Aroer, which is on the edge of the valley of Arnon, even unto Mount Sion, the same is Hermon** | ITIN | S5E03 | NS |
-| D-04-49 | 49 | **All the Arabah beyond the Jordan eastward, even unto the sea of the Arabah, under the slopes of Pisgah** | ITIN | S5E03 | NS |
+| D-04-01 | 1 | "**And now, O Israel, hearken unto the statutes and unto the ordinances, which I teach you, to do them; that you may live, and go in and possess the land**" | DIAL | S5E03 | C |
+| D-04-02 | 2 | "**You shall not add unto the word which I command you, neither shall you diminish from it** (*bal tosif, bal tigra*), that you may keep the commandments of the LORD your God" **[T]** (five fringes instead of four; four sections in tefillin, not five) | LAW | S5E03 | C |
+| D-04-03 | 3 | "**Your eyes have seen what the LORD did in Baal-peor; for all the men that followed the Baal of Peor, the LORD your God has destroyed them from the midst of you**" | DIAL | S5E03 | C |
+| D-04-04 | 4 | "**But you that did cleave unto the LORD your God are alive every one of you this day (*ve-atem ha-devekim*)**" (recited before the Torah reading **[T]**) | DIAL | S5E03 | C |
+| D-04-05 | 5 | "**Behold, I have taught you statutes and ordinances, even as the LORD my God commanded me, that you should do so in the midst of the land whither you go in to possess it**" | DIAL | S5E03 | C |
+| D-04-06 | 6 | "**Observe therefore and do them; for this is your wisdom and your understanding in the sight of the peoples, that, when they hear all these statutes, shall say: Surely this great nation is a wise and understanding people**" | DIAL | S5E03 | C |
+| D-04-07 | 7 | "**For what great nation is there, that has God so nigh unto them, as the LORD our God is whensoever we call upon Him?**" | DIAL | S5E03 | C |
+| D-04-08 | 8 | "**And what great nation is there, that has statutes and ordinances so righteous as all this Torah, which I set before you this day?**" | DIAL | S5E03 | C |
+| D-04-09 | 9 | "**Only take heed to yourself, and keep your soul diligently (*u-shmor nafshecha me'od*), lest you forget the things which your eyes saw, and lest they depart from your heart all the days of your life; but make them known unto your children and your children's children**" **[T]** (the mitzvah to remember Sinai) | LAW | S5E03 | C |
+| D-04-10 | 10 | "**The day that you stood before the LORD your God in Horeb, when the LORD said unto me: Assemble Me the people, and I will make them hear My words, that they may learn to fear Me all the days that they live upon the earth, and that they may teach their children**" | DIAL | S5E03 | C |
+| D-04-11 | 11 | "**You came near and stood under the mountain; and the mountain burned with fire unto the heart of heaven, with darkness, cloud, and thick darkness**" | DIAL | S5E03 | C |
+| D-04-12 | 12 | "**The LORD spoke unto you out of the midst of the fire; you heard the voice of words, but you saw no form (*temunah*); only a voice**" | DIAL | S5E03 | C |
+| D-04-13 | 13 | "**He declared unto you His covenant, which He commanded you to perform, even the Ten Words; and He wrote them upon two tablets of stone**" | DIAL | S5E03 | C |
+| D-04-14 | 14 | "**The LORD commanded me at that time to teach you statutes and ordinances, that you might do them in the land whither you go over to possess it**" | DIAL | S5E03 | C |
+| D-04-15 | 15 | "**Take you therefore good heed unto yourselves, for you saw no manner of form on the day that the LORD spoke unto you in Horeb out of the midst of the fire**" (also the source of guarding one's health **[T]**) | LAW | S5E03 | C |
+| D-04-16 | 16 | "**Lest you deal corruptly, and make you a graven image, even the form of any figure, the likeness of male or female**" | LAW | S5E03 | C |
+| D-04-17 | 17 | "**The likeness of any beast that is on the earth, the likeness of any winged fowl that flies in the heaven**" | LAW | S5E03 | C |
+| D-04-18 | 18 | "**The likeness of any thing that creeps on the ground, the likeness of any fish that is in the water under the earth**" | LAW | S5E03 | C |
+| D-04-19 | 19 | "**Lest you lift up your eyes unto heaven, and when you see the sun and the moon and the stars, even all the host of heaven, you be drawn away and worship them, and serve them, which the LORD your God has allotted unto all the peoples under the whole heaven**" | LAW | S5E03 | C |
+| D-04-20 | 20 | "**But you has the LORD taken and brought forth out of the iron furnace (*kur ha-barzel*), out of Egypt, to be unto Him a people of inheritance, as you are this day**" | DIAL | S5E03 | C |
+| D-04-21 | 21 | "**Furthermore the LORD was angered with me for your sakes, and swore that I should not go over the Jordan, and that I should not go in unto that good land**" | DIAL | S5E03 | C |
+| D-04-22 | 22 | "**But I must die in this land, I must not go over the Jordan; but you shall go over, and possess that good land**" **[T]** (even his bones would not cross, unlike Joseph's) | DIAL | S5E03 | C |
+| D-04-23 | 23 | "**Take heed unto yourselves, lest you forget the covenant of the LORD your God, which He made with you, and make you a graven image, even the likeness of any thing which the LORD your God has forbidden you**" | LAW | S5E03 | C |
+| D-04-24 | 24 | "**For the LORD your God is a devouring fire (*esh ochlah*), a jealous God**" | DIAL | S5E03 | C |
+| D-04-25 | 25 | "**When you shall beget children, and children's children, and you shall have been long in the land (*ve-noshantem*)** **[T]** (gematria 852: exile came 850 years after entry, two years early), and shall deal corruptly, and make a graven image… and shall do that which is evil in the sight of the LORD your God, to provoke Him" | PROPH | S5E03 | C |
+| D-04-26 | 26 | "**I call heaven and earth to witness against you this day, that you shall soon utterly perish from off the land whereunto you go over the Jordan to possess it; you shall not prolong your days upon it, but shall utterly be destroyed**" | PROPH | S5E03 | C |
+| D-04-27 | 27 | "**The LORD shall scatter you among the peoples, and you shall be left few in number among the nations, whither the LORD shall lead you away**" | PROPH | S5E03 | C |
+| D-04-28 | 28 | "**There you shall serve gods, the work of men's hands, wood and stone, which neither see, nor hear, nor eat, nor smell**" | PROPH | S5E03 | C |
+| D-04-29 | 29 | "**But from thence you will seek the LORD your God; and you shall find Him, if you search after Him with all your heart and with all your soul**" | PROPH | S5E03 | C |
+| D-04-30 | 30 | "**In your distress, when all these things are come upon you, in the end of days, you will return to the LORD your God, and hearken unto His voice**" (teshuvah **[T]**) | PROPH | S5E03 | C |
+| D-04-31 | 31 | "**For the LORD your God is a merciful God; He will not fail you, neither destroy you, nor forget the covenant of your fathers which He swore unto them**" | PROPH | S5E03 | C |
+| D-04-32 | 32 | "**For ask now of the days past, which were before you, since the day that God created man upon the earth, and from the one end of heaven unto the other, whether there has been any such thing as this great thing is, or has been heard like it?**" | DIAL | S5E03 | C |
+| D-04-33 | 33 | "**Did ever a people hear the voice of God speaking out of the midst of the fire, as you have heard, and live?**" | DIAL | S5E03 | C |
+| D-04-34 | 34 | "**Or has God assayed to go and take Him a nation from the midst of another nation, by trials, by signs, and by wonders, and by war, and by a mighty hand, and by an outstretched arm, and by great terrors, according to all that the LORD your God did for you in Egypt before your eyes?**" | DIAL | S5E03 | C |
+| D-04-35 | 35 | "**Unto you it was shown, that you might know that the LORD, He is God; there is none else beside Him (*ein od milvado*)**" (*Atah hor'eta*: recited on Simchat Torah **[T]**) | DIAL | S5E03 | C |
+| D-04-36 | 36 | "**Out of heaven He made you to hear His voice, that He might instruct you; and upon earth He made you to see His great fire; and you heard His words out of the midst of the fire**" | DIAL | S5E03 | C |
+| D-04-37 | 37 | "**Because He loved your fathers, and chose their seed after them, and brought you out with His presence, with His great power, out of Egypt**" | DIAL | S5E03 | C |
+| D-04-38 | 38 | "**To drive out nations from before you greater and mightier than you, to bring you in, to give you their land for an inheritance, as it is this day**" | DIAL | S5E03 | C |
+| D-04-39 | 39 | "**Know this day, and lay it to your heart, that the LORD, He is God in heaven above and upon the earth beneath; there is none else**" (in the Aleinu prayer **[T]**) | DIAL | S5E03 | C |
+| D-04-40 | 40 | "**You shall keep His statutes, and His commandments, which I command you this day, that it may go well with you, and with your children after you, and that you may prolong your days upon the land, which the LORD your God gives you, forever**" | DIAL | S5E03 | C |
+| D-04-41 | 41 | **Then Moses separated three cities beyond the Jordan toward the sunrising** **[T]** (though not operative until the other three were set up, "a mitzvah within reach, I will do it") | NARR | S5E03 | C |
+| D-04-42 | 42 | **That the manslayer might flee thither, who slays his neighbor unawares, and hated him not in time past; and that fleeing unto one of these cities he might live** | LAW | S5E03 | C |
+| D-04-43 | 43 | **Bezer in the wilderness, in the table-land, for the Reubenites; Ramoth in Gilead, for the Gadites; Golan in Bashan, for the Manassites** | LIST, ITIN | S5E03 | C |
+| D-04-44 | 44 | "**And this is the Torah which Moses set before the children of Israel (*Ve-zot ha-Torah*)**" (sung when the Torah is lifted **[T]**) | NARR | S5E03 | C |
+| D-04-45 | 45 | **These are the testimonies (*edot*), and the statutes, and the ordinances, which Moses spoke unto the children of Israel, when they came forth out of Egypt** | NARR | S5E03 | C |
+| D-04-46 | 46 | **Beyond the Jordan, in the valley over against Beth-peor, in the land of Sihon king of the Amorites, who dwelt at Heshbon, whom Moses and the children of Israel smote, when they came forth out of Egypt** | NARR | S5E03 | C |
+| D-04-47 | 47 | **They took his land in possession, and the land of Og king of Bashan, the two kings of the Amorites, who were beyond the Jordan toward the sunrising** | NARR | S5E03 | C |
+| D-04-48 | 48 | **From Aroer, which is on the edge of the valley of Arnon, even unto Mount Sion, the same is Hermon** | ITIN | S5E03 | C |
+| D-04-49 | 49 | **All the Arabah beyond the Jordan eastward, even unto the sea of the Arabah, under the slopes of Pisgah** | ITIN | S5E03 | C |
 
 ### Deuteronomy 5 (1–30) [Eng 5:1–33]: the Ten Commandments Repeated
 | ID | Vv. | Content | Tags | Ep | St |
