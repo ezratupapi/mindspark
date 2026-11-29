@@ -581,65 +581,65 @@
 ### Numbers 17 (1–28) [Eng 16:36–50; 17:1–13]
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-17-01 | 1–2 [16:36–37] | "**Speak unto Eleazar the son of Aaron the priest, that he take up the censers out of the burning, and scatter the fire yonder; for they are become holy**" | DIAL | S4E15 | NS |
-| N-17-02 | 3 [16:38] | "**Even the censers of these men who have sinned at the cost of their lives, and let them be made beaten plates for a covering of the altar**; for they offered them before the LORD; **that they may be a sign unto the children of Israel**" | DIAL, MEAS | S4E15 | NS |
-| N-17-03 | 4 [16:39] | **Eleazar the priest took the brazen censers, which they that were burnt had offered; they beat them out for a covering of the altar** | NARR | S4E15 | NS |
-| N-17-04 | 5 [16:40] | "**To be a memorial unto the children of Israel, to the end that no common man, that is not of the seed of Aaron, draw near to burn incense before the LORD; that he fare not as Korah, and as his company**" (prohibition of perpetuating disputes **[T]**) | LAW | S4E15 | NS |
-| N-17-05 | 6 [16:41] | **On the morrow all the congregation murmured against Moses and Aaron**: "**You have killed the people of the LORD**" | DIAL | S4E15 | NS |
-| N-17-06 | 7 [16:42] | **When the congregation was assembled against Moses and Aaron, they looked toward the Tent: behold, the cloud covered it, and the glory of the LORD appeared** | NARR | S4E15 | NS |
-| N-17-07 | 8–10 [16:43–45] | **Moses and Aaron came to the front of the Tent**: "**Get you up from among this congregation, that I may consume them in a moment**"; **they fell upon their faces** | DIAL | S4E15 | NS |
-| N-17-08 | 11 [16:46] | Moses to Aaron: "**Take your censer, put fire therein from off the altar, lay incense thereon, carry it quickly unto the congregation, and make atonement for them; for there is wrath gone out from the LORD; the plague is begun**" **[T]** (incense, used by Korah's men to die, now used to save life; the secret given by the Angel of Death on Sinai) | DIAL | S4E15 | NS |
-| N-17-09 | 12 [16:47] | **Aaron took as Moses spoke, ran into the midst of the assembly; behold, the plague was begun among the people; he put on the incense, made atonement for the people** | NARR | S4E15 | NS |
-| N-17-10 | 13 [16:48] | **He stood between the dead and the living; and the plague was stayed** | NARR | S4E15 | NS |
-| N-17-11 | 14 [16:49] | **They that died by the plague were 14,700, besides them that died about the matter of Korah** **[S]** | NARR, CENS, DEATH | S4E15 | NS |
-| N-17-12 | 15 [16:50] | **Aaron returned unto Moses unto the door of the Tent of Meeting; the plague was stayed** | NARR | S4E15 | NS |
-| N-17-13 | 16–17 [17:1–2] | **Aaron's Rod**: "**Take of them rods, one for each fathers' house, of all their princes, twelve rods; write every man's name upon his rod**" | DIAL | S4E15 | NS |
-| N-17-14 | 18 [17:3] | "**Write Aaron's name upon the rod of Levi; for there shall be one rod for the head of their fathers' houses**" | DIAL | S4E15 | NS |
-| N-17-15 | 19 [17:4] | "**Lay them up in the Tent of Meeting before the Testimony, where I meet with you**" | DIAL | S4E15 | NS |
-| N-17-16 | 20 [17:5] | "**The man whom I shall choose, his rod shall bud; and I will make to cease from Me the murmurings of the children of Israel, which they murmur against you**" | DIAL | S4E15 | NS |
-| N-17-17 | 21 [17:6] | **Moses spoke; all their princes gave him rods, each prince one, twelve rods; the rod of Aaron was among their rods** | NARR | S4E15 | NS |
-| N-17-18 | 22 [17:7] | **Moses laid up the rods before the LORD in the Tent of the Testimony** | NARR | S4E15 | NS |
-| N-17-19 | 23 [17:8] | **On the morrow Moses went into the Tent: behold, the rod of Aaron for the house of Levi was budded, and put forth buds (*perach*), and bloomed blossoms (*tzitz*), and bore ripe almonds (*shekedim*)** **[T]** (almonds ripen fastest: swift retribution for those who challenge the priesthood) | NARR | S4E15 | NS |
-| N-17-20 | 24 [17:9] | **Moses brought out all the rods from before the LORD unto all the children of Israel; they looked, and took every man his rod** | NARR | S4E15 | NS |
-| N-17-21 | 25 [17:10] | "**Put back the rod of Aaron before the Testimony, to be kept for a token against the rebellious children; that there may be made an end of their murmurings against Me, that they die not**" | DIAL | S4E15 | NS |
-| N-17-22 | 26 [17:11] | **Thus did Moses; as the LORD commanded him, so did he** | NARR | S4E15 | NS |
-| N-17-23 | 27 [17:12] | **The children of Israel spoke unto Moses**: "**Behold, we perish, we are undone, we are all undone**" | DIAL | S4E15 | NS |
-| N-17-24 | 28 [17:13] | "**Every one that comes near, that comes near unto the Mishkan of the LORD, dies; shall we wholly perish?**" | DIAL | S4E15 | NS |
+| N-17-01 | 1–2 [16:36–37] | "**Speak unto Eleazar the son of Aaron the priest, that he take up the censers out of the burning, and scatter the fire yonder; for they are become holy**" | DIAL | S4E15 | C |
+| N-17-02 | 3 [16:38] | "**Even the censers of these men who have sinned at the cost of their lives, and let them be made beaten plates for a covering of the altar**; for they offered them before the LORD; **that they may be a sign unto the children of Israel**" | DIAL, MEAS | S4E15 | C |
+| N-17-03 | 4 [16:39] | **Eleazar the priest took the brazen censers, which they that were burnt had offered; they beat them out for a covering of the altar** | NARR | S4E15 | C |
+| N-17-04 | 5 [16:40] | "**To be a memorial unto the children of Israel, to the end that no common man, that is not of the seed of Aaron, draw near to burn incense before the LORD; that he fare not as Korah, and as his company**" (prohibition of perpetuating disputes **[T]**) | LAW | S4E15 | C |
+| N-17-05 | 6 [16:41] | **On the morrow all the congregation murmured against Moses and Aaron**: "**You have killed the people of the LORD**" | DIAL | S4E15 | C |
+| N-17-06 | 7 [16:42] | **When the congregation was assembled against Moses and Aaron, they looked toward the Tent: behold, the cloud covered it, and the glory of the LORD appeared** | NARR | S4E15 | C |
+| N-17-07 | 8–10 [16:43–45] | **Moses and Aaron came to the front of the Tent**: "**Get you up from among this congregation, that I may consume them in a moment**"; **they fell upon their faces** | DIAL | S4E15 | C |
+| N-17-08 | 11 [16:46] | Moses to Aaron: "**Take your censer, put fire therein from off the altar, lay incense thereon, carry it quickly unto the congregation, and make atonement for them; for there is wrath gone out from the LORD; the plague is begun**" **[T]** (incense, used by Korah's men to die, now used to save life; the secret given by the Angel of Death on Sinai) | DIAL | S4E15 | C |
+| N-17-09 | 12 [16:47] | **Aaron took as Moses spoke, ran into the midst of the assembly; behold, the plague was begun among the people; he put on the incense, made atonement for the people** | NARR | S4E15 | C |
+| N-17-10 | 13 [16:48] | **He stood between the dead and the living; and the plague was stayed** | NARR | S4E15 | C |
+| N-17-11 | 14 [16:49] | **They that died by the plague were 14,700, besides them that died about the matter of Korah** **[S]** | NARR, CENS, DEATH | S4E15 | C |
+| N-17-12 | 15 [16:50] | **Aaron returned unto Moses unto the door of the Tent of Meeting; the plague was stayed** | NARR | S4E15 | C |
+| N-17-13 | 16–17 [17:1–2] | **Aaron's Rod**: "**Take of them rods, one for each fathers' house, of all their princes, twelve rods; write every man's name upon his rod**" | DIAL | S4E15 | C |
+| N-17-14 | 18 [17:3] | "**Write Aaron's name upon the rod of Levi; for there shall be one rod for the head of their fathers' houses**" | DIAL | S4E15 | C |
+| N-17-15 | 19 [17:4] | "**Lay them up in the Tent of Meeting before the Testimony, where I meet with you**" | DIAL | S4E15 | C |
+| N-17-16 | 20 [17:5] | "**The man whom I shall choose, his rod shall bud; and I will make to cease from Me the murmurings of the children of Israel, which they murmur against you**" | DIAL | S4E15 | C |
+| N-17-17 | 21 [17:6] | **Moses spoke; all their princes gave him rods, each prince one, twelve rods; the rod of Aaron was among their rods** | NARR | S4E15 | C |
+| N-17-18 | 22 [17:7] | **Moses laid up the rods before the LORD in the Tent of the Testimony** | NARR | S4E15 | C |
+| N-17-19 | 23 [17:8] | **On the morrow Moses went into the Tent: behold, the rod of Aaron for the house of Levi was budded, and put forth buds (*perach*), and bloomed blossoms (*tzitz*), and bore ripe almonds (*shekedim*)** **[T]** (almonds ripen fastest: swift retribution for those who challenge the priesthood) | NARR | S4E15 | C |
+| N-17-20 | 24 [17:9] | **Moses brought out all the rods from before the LORD unto all the children of Israel; they looked, and took every man his rod** | NARR | S4E15 | C |
+| N-17-21 | 25 [17:10] | "**Put back the rod of Aaron before the Testimony, to be kept for a token against the rebellious children; that there may be made an end of their murmurings against Me, that they die not**" | DIAL | S4E15 | C |
+| N-17-22 | 26 [17:11] | **Thus did Moses; as the LORD commanded him, so did he** | NARR | S4E15 | C |
+| N-17-23 | 27 [17:12] | **The children of Israel spoke unto Moses**: "**Behold, we perish, we are undone, we are all undone**" | DIAL | S4E15 | C |
+| N-17-24 | 28 [17:13] | "**Every one that comes near, that comes near unto the Mishkan of the LORD, dies; shall we wholly perish?**" | DIAL | S4E15 | C |
 
 ### Numbers 18 (1–32): Priests and Levites: Duties and Gifts
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-18-01 | 1 | **The LORD to Aaron**: "**You and your sons and your fathers' house with you shall bear the iniquity of the sanctuary; you and your sons with you shall bear the iniquity of your priesthood**" (answering the people's fear **[T]**) | LAW | S4E15 | NS |
-| N-18-02 | 2 | "**Your brethren also, the tribe of Levi, bring near with you, that they may be joined (*ve-yilavu*) unto you, and minister unto you, while you and your sons are before the Tent of the Testimony**" | LAW | S4E15 | NS |
-| N-18-03 | 3 | "**They shall keep your charge, and the charge of all the Tent; only they shall not come nigh unto the holy vessels and unto the altar, that they die not, neither they nor you**" | LAW | S4E15 | NS |
-| N-18-04 | 4 | "**They shall be joined unto you, and keep the charge of the Tent, for all the service; a common man shall not draw nigh unto you**" | LAW | S4E15 | NS |
-| N-18-05 | 5 | "**You shall keep the charge of the holy things, and the charge of the altar, that there be wrath no more upon the children of Israel**" (priestly and Levite guard duty, *shemirat ha-mikdash* **[T]**) | LAW | S4E15 | NS |
-| N-18-06 | 6 | "**I have taken your brethren the Levites from among the children of Israel; for you they are given as a gift unto the LORD, to do the service of the Tent**" | LAW | S4E15 | NS |
-| N-18-07 | 7 | "**You and your sons shall keep your priesthood in everything that pertains to the altar, and to that within the veil; I give you the priesthood as a service of gift (*avodat matanah*); the common man that draws nigh shall be put to death**" | LAW | S4E15 | NS |
-| N-18-08 | 8 | **The 24 priestly gifts (*matnot kehunah*)** **[T]**: "**I have given you the charge of My heave offerings, all the hallowed things of the children of Israel; unto you have I given them for a consecrated portion, and to your sons, as a due forever**" | LAW | S4E15 | NS |
-| N-18-09 | 9 | **Most-holy gifts**: "**Of the most holy things, reserved from the fire: every offering of theirs, every meal offering, every sin offering, every guilt offering, which they render unto Me**, shall be most holy for you and your sons" | LAW | S4E15 | NS |
-| N-18-10 | 10 | "**In a most holy place shall you eat thereof; every male may eat thereof; it shall be holy unto you**" | LAW | S4E15 | NS |
-| N-18-11 | 11 | **Lesser-holy gifts**: "**The heave offering of their gift, even all the wave offerings of the children of Israel: unto you have I given them, and to your sons and to your daughters with you; every one that is clean in your house may eat thereof**" | LAW | S4E15 | NS |
-| N-18-12 | 12 | **Terumah gedolah**: "**All the best (*chelev*) of the oil, and all the best of the wine, and of the grain, the first part (*reishit*) of them which they give unto the LORD, to you have I given them**" | LAW | S4E15 | NS |
-| N-18-13 | 13 | **Bikkurim**: "**The first-ripe fruits (*bikkurei*) of all that is in their land, which they bring unto the LORD, shall be yours; every one that is clean in your house may eat thereof**" | LAW | S4E15 | NS |
-| N-18-14 | 14 | **Cherem**: "**Every thing devoted in Israel shall be yours**" | LAW | S4E15 | NS |
-| N-18-15 | 15 | **Firstborn**: "**Every thing that opens the womb, of all flesh which they offer unto the LORD, both of man and beast, shall be yours; nevertheless the firstborn of man shall you surely redeem, and the firstling of unclean beasts shall you redeem**" | LAW | S4E15 | NS |
-| N-18-16 | 16 | "**Their redemption-money, from a month old shall you redeem them, according to your valuation, for five shekels of silver, after the shekel of the sanctuary (the same is twenty gerahs)**" (*pidyon ha-ben* **[T]**) | LAW, MEAS | S4E15 | NS |
-| N-18-17 | 17 | "**But the firstling of an ox, or the firstling of a sheep, or the firstling of a goat, you shall not redeem; they are holy; you shall dash their blood against the altar, and make their fat smoke**" | LAW | S4E15 | NS |
-| N-18-18 | 18 | "**The flesh of them shall be yours, as the breast of waving and as the right thigh, it shall be yours**" | LAW | S4E15 | NS |
-| N-18-19 | 19 | "**All the heave offerings of the holy things… have I given you, and your sons and your daughters with you, as a due forever; it is an everlasting covenant of salt (*brit melach olam*) before the LORD unto you and to your seed with you**" | LAW | S4E15 | NS |
-| N-18-20 | 20 | **To Aaron**: "**You shall have no inheritance in their land, neither shall you have any portion among them; I am your portion and your inheritance among the children of Israel**" | LAW | S4E15 | NS |
-| N-18-21 | 21 | **The Levites' tithe (*ma'aser rishon*)**: "**Unto the children of Levi, behold, I have given all the tithe in Israel for an inheritance, in return for their service which they serve, even the service of the Tent**" | LAW | S4E15 | NS |
-| N-18-22 | 22 | "**Henceforth the children of Israel shall not come nigh the Tent of Meeting, lest they bear sin, and die**" | LAW | S4E15 | NS |
-| N-18-23 | 23 | "**The Levites alone shall do the service of the Tent, and they shall bear their iniquity; a statute forever; among the children of Israel they shall have no inheritance**" | LAW | S4E15 | NS |
-| N-18-24 | 24 | "**For the tithe of the children of Israel, which they set apart as a gift unto the LORD, I have given to the Levites for an inheritance; therefore I have said: Among the children of Israel they shall have no inheritance**" | LAW | S4E15 | NS |
-| N-18-25 | 25–26 | **To Moses, for the Levites**: "**When you take of the children of Israel the tithe, then you shall set apart of it a gift for the LORD, even a tithe of the tithe (*ma'aser min ha-ma'aser*, *terumat ma'aser*)**" | LAW | S4E15 | NS |
-| N-18-26 | 27 | "**Your gift shall be reckoned unto you, as though it were the grain of the threshing-floor, and as the fullness of the wine-press**" | LAW | S4E15 | NS |
-| N-18-27 | 28 | "**Thus you also shall set apart a gift unto the LORD of all your tithes; and thereof you shall give the LORD's gift to Aaron the priest**" | LAW | S4E15 | NS |
-| N-18-28 | 29 | "**Out of all that is given you, you shall set apart all of that which is due unto the LORD, of all the best thereof, even the hallowed part thereof out of it**" | LAW | S4E15 | NS |
-| N-18-29 | 30 | "**When you set apart the best thereof from it, then it shall be counted unto the Levites as the increase of the threshing-floor**" | LAW | S4E15 | NS |
-| N-18-30 | 31 | "**You may eat it in every place, you and your households; for it is your reward in return for your service in the Tent of Meeting**" | LAW | S4E15 | NS |
-| N-18-31 | 32 | "**You shall bear no sin by reason of it, seeing that you have set apart from it the best thereof; you shall not profane the holy things of the children of Israel, that you die not**" | LAW | S4E15 | NS |
+| N-18-01 | 1 | **The LORD to Aaron**: "**You and your sons and your fathers' house with you shall bear the iniquity of the sanctuary; you and your sons with you shall bear the iniquity of your priesthood**" (answering the people's fear **[T]**) | LAW | S4E15 | C |
+| N-18-02 | 2 | "**Your brethren also, the tribe of Levi, bring near with you, that they may be joined (*ve-yilavu*) unto you, and minister unto you, while you and your sons are before the Tent of the Testimony**" | LAW | S4E15 | C |
+| N-18-03 | 3 | "**They shall keep your charge, and the charge of all the Tent; only they shall not come nigh unto the holy vessels and unto the altar, that they die not, neither they nor you**" | LAW | S4E15 | C |
+| N-18-04 | 4 | "**They shall be joined unto you, and keep the charge of the Tent, for all the service; a common man shall not draw nigh unto you**" | LAW | S4E15 | C |
+| N-18-05 | 5 | "**You shall keep the charge of the holy things, and the charge of the altar, that there be wrath no more upon the children of Israel**" (priestly and Levite guard duty, *shemirat ha-mikdash* **[T]**) | LAW | S4E15 | C |
+| N-18-06 | 6 | "**I have taken your brethren the Levites from among the children of Israel; for you they are given as a gift unto the LORD, to do the service of the Tent**" | LAW | S4E15 | C |
+| N-18-07 | 7 | "**You and your sons shall keep your priesthood in everything that pertains to the altar, and to that within the veil; I give you the priesthood as a service of gift (*avodat matanah*); the common man that draws nigh shall be put to death**" | LAW | S4E15 | C |
+| N-18-08 | 8 | **The 24 priestly gifts (*matnot kehunah*)** **[T]**: "**I have given you the charge of My heave offerings, all the hallowed things of the children of Israel; unto you have I given them for a consecrated portion, and to your sons, as a due forever**" | LAW | S4E15 | C |
+| N-18-09 | 9 | **Most-holy gifts**: "**Of the most holy things, reserved from the fire: every offering of theirs, every meal offering, every sin offering, every guilt offering, which they render unto Me**, shall be most holy for you and your sons" | LAW | S4E15 | C |
+| N-18-10 | 10 | "**In a most holy place shall you eat thereof; every male may eat thereof; it shall be holy unto you**" | LAW | S4E15 | C |
+| N-18-11 | 11 | **Lesser-holy gifts**: "**The heave offering of their gift, even all the wave offerings of the children of Israel: unto you have I given them, and to your sons and to your daughters with you; every one that is clean in your house may eat thereof**" | LAW | S4E15 | C |
+| N-18-12 | 12 | **Terumah gedolah**: "**All the best (*chelev*) of the oil, and all the best of the wine, and of the grain, the first part (*reishit*) of them which they give unto the LORD, to you have I given them**" | LAW | S4E15 | C |
+| N-18-13 | 13 | **Bikkurim**: "**The first-ripe fruits (*bikkurei*) of all that is in their land, which they bring unto the LORD, shall be yours; every one that is clean in your house may eat thereof**" | LAW | S4E15 | C |
+| N-18-14 | 14 | **Cherem**: "**Every thing devoted in Israel shall be yours**" | LAW | S4E15 | C |
+| N-18-15 | 15 | **Firstborn**: "**Every thing that opens the womb, of all flesh which they offer unto the LORD, both of man and beast, shall be yours; nevertheless the firstborn of man shall you surely redeem, and the firstling of unclean beasts shall you redeem**" | LAW | S4E15 | C |
+| N-18-16 | 16 | "**Their redemption-money, from a month old shall you redeem them, according to your valuation, for five shekels of silver, after the shekel of the sanctuary (the same is twenty gerahs)**" (*pidyon ha-ben* **[T]**) | LAW, MEAS | S4E15 | C |
+| N-18-17 | 17 | "**But the firstling of an ox, or the firstling of a sheep, or the firstling of a goat, you shall not redeem; they are holy; you shall dash their blood against the altar, and make their fat smoke**" | LAW | S4E15 | C |
+| N-18-18 | 18 | "**The flesh of them shall be yours, as the breast of waving and as the right thigh, it shall be yours**" | LAW | S4E15 | C |
+| N-18-19 | 19 | "**All the heave offerings of the holy things… have I given you, and your sons and your daughters with you, as a due forever; it is an everlasting covenant of salt (*brit melach olam*) before the LORD unto you and to your seed with you**" | LAW | S4E15 | C |
+| N-18-20 | 20 | **To Aaron**: "**You shall have no inheritance in their land, neither shall you have any portion among them; I am your portion and your inheritance among the children of Israel**" | LAW | S4E15 | C |
+| N-18-21 | 21 | **The Levites' tithe (*ma'aser rishon*)**: "**Unto the children of Levi, behold, I have given all the tithe in Israel for an inheritance, in return for their service which they serve, even the service of the Tent**" | LAW | S4E15 | C |
+| N-18-22 | 22 | "**Henceforth the children of Israel shall not come nigh the Tent of Meeting, lest they bear sin, and die**" | LAW | S4E15 | C |
+| N-18-23 | 23 | "**The Levites alone shall do the service of the Tent, and they shall bear their iniquity; a statute forever; among the children of Israel they shall have no inheritance**" | LAW | S4E15 | C |
+| N-18-24 | 24 | "**For the tithe of the children of Israel, which they set apart as a gift unto the LORD, I have given to the Levites for an inheritance; therefore I have said: Among the children of Israel they shall have no inheritance**" | LAW | S4E15 | C |
+| N-18-25 | 25–26 | **To Moses, for the Levites**: "**When you take of the children of Israel the tithe, then you shall set apart of it a gift for the LORD, even a tithe of the tithe (*ma'aser min ha-ma'aser*, *terumat ma'aser*)**" | LAW | S4E15 | C |
+| N-18-26 | 27 | "**Your gift shall be reckoned unto you, as though it were the grain of the threshing-floor, and as the fullness of the wine-press**" | LAW | S4E15 | C |
+| N-18-27 | 28 | "**Thus you also shall set apart a gift unto the LORD of all your tithes; and thereof you shall give the LORD's gift to Aaron the priest**" | LAW | S4E15 | C |
+| N-18-28 | 29 | "**Out of all that is given you, you shall set apart all of that which is due unto the LORD, of all the best thereof, even the hallowed part thereof out of it**" | LAW | S4E15 | C |
+| N-18-29 | 30 | "**When you set apart the best thereof from it, then it shall be counted unto the Levites as the increase of the threshing-floor**" | LAW | S4E15 | C |
+| N-18-30 | 31 | "**You may eat it in every place, you and your households; for it is your reward in return for your service in the Tent of Meeting**" | LAW | S4E15 | C |
+| N-18-31 | 32 | "**You shall bear no sin by reason of it, seeing that you have set apart from it the best thereof; you shall not profane the holy things of the children of Israel, that you die not**" | LAW | S4E15 | C |
 
 ## PARASHAT CHUKAT (19:1–22:1)
 
