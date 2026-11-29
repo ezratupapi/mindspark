@@ -796,65 +796,65 @@
 ### Numbers 23 (1–30): First and Second Oracles
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-23-01 | 1 | Balaam to Balak: "**Build me here seven altars, and prepare me here seven bullocks and seven rams**" **[T]** (to rival the seven altars of the Patriarchs) | DIAL | S4E19 | NS |
-| N-23-02 | 2 | **Balak did as Balaam had spoken; Balak and Balaam offered on every altar a bullock and a ram** | OFFR | S4E19 | NS |
-| N-23-03 | 3 | Balaam: "**Stand by your burnt offering, and I will go; perhaps the LORD will come to meet me; and whatsoever He shows me I will tell you**"; **he went to a bare height (*shefi*)** | DIAL | S4E19 | NS |
-| N-23-04 | 4 | **God met Balaam (*vayikar*)** **[T]** (a cold, reluctant encounter, as at night); Balaam: "**I have prepared the seven altars, and I have offered up a bullock and a ram on every altar**" | DIAL | S4E19 | NS |
-| N-23-05 | 5 | **The LORD put a word in Balaam's mouth**: "**Return unto Balak, and thus you shall speak**" **[T]** (like a bit in a horse's mouth) | DIAL | S4E19 | NS |
-| N-23-06 | 6 | **He returned unto him; lo, he stood by his burnt offering, he, and all the princes of Moab** | NARR | S4E19 | NS |
-| N-23-07 | 7 | **First oracle (*mashal*)**: "**From Aram Balak brings me, the king of Moab from the mountains of the East: Come, curse me Jacob, and come, execrate Israel**" | POEM | S4E19 | NS |
-| N-23-08 | 8 | "**How shall I curse, whom God has not cursed? And how shall I execrate, whom the LORD has not execrated?**" | POEM | S4E19 | NS |
-| N-23-09 | 9 | "**For from the top of the rocks I see him, and from the hills I behold him: lo, it is a people that shall dwell alone (*am le-vadad yishkon*), and shall not be reckoned among the nations**" | POEM, PROPH | S4E19 | NS |
-| N-23-10 | 10 | "**Who has counted the dust of Jacob, or numbered the stock (*rova*) of Israel? Let me die the death of the righteous, and let my end be like his!**" | POEM | S4E19 | NS |
-| N-23-11 | 11 | Balak: "**What have you done unto me? I took you to curse my enemies, and, behold, you have blessed them altogether**" | DIAL | S4E19 | NS |
-| N-23-12 | 12 | Balaam: "**Must I not take heed to speak that which the LORD puts in my mouth?**" | DIAL | S4E19 | NS |
-| N-23-13 | 13 | Balak: "**Come, I pray you, with me unto another place, from whence you may see them; you shall see but the utmost part of them, and shall not see them all; and curse me them from there**" | DIAL | S4E19 | NS |
-| N-23-14 | 14 | **He took him into the field of Zophim (watchmen), to the top of Pisgah, and built seven altars, and offered up a bullock and a ram on every altar** **[T]** (Balaam foresaw Moses would die there; thought a breach was coming) | NARR, OFFR | S4E19 | NS |
-| N-23-15 | 15 | Balaam: "**Stand here by your burnt offering, while I go toward a meeting yonder**" | DIAL | S4E19 | NS |
-| N-23-16 | 16 | **The LORD met Balaam, and put a word in his mouth**: "**Return unto Balak, and thus shall you speak**" | DIAL | S4E19 | NS |
-| N-23-17 | 17 | **He came to him; lo, he stood by his burnt offering, and the princes of Moab with him; Balak said unto him: "What has the LORD spoken?"** **[T]** (mocking) | DIAL | S4E19 | NS |
-| N-23-18 | 18 | **Second oracle**: "**Arise, Balak, and hear; give ear unto me, you son of Zippor**" | POEM | S4E19 | NS |
-| N-23-19 | 19 | "**God is not a man, that He should lie; neither the son of man, that He should repent; when He has said, will He not do it? Or when He has spoken, will He not make it good?**" | POEM | S4E19 | NS |
-| N-23-20 | 20 | "**Behold, I am bidden to bless; and when He has blessed, I cannot call it back**" | POEM | S4E19 | NS |
-| N-23-21 | 21 | "**None has beheld iniquity in Jacob, neither has one seen perverseness in Israel; the LORD his God is with him, and the shouting for the King (*teru'at melech*) is among them**" | POEM | S4E19 | NS |
-| N-23-22 | 22 | "**God who brought them forth out of Egypt is for them like the lofty horns of the wild-ox (*re'em*)**" **[U]** | POEM | S4E19 | NS |
-| N-23-23 | 23 | "**For there is no enchantment with Jacob, neither is there any divination with Israel; now is it said of Jacob and of Israel: What has God wrought! (*Mah pa'al El*)**" | POEM | S4E19 | NS |
-| N-23-24 | 24 | "**Behold a people that rises up as a lioness, and as a lion does he lift himself up; he shall not lie down until he eat of the prey, and drink the blood of the slain**" **[T]** (rising each morning to the Shema, lying down only after it) | POEM | S4E19 | NS |
-| N-23-25 | 25 | Balak: "**Neither curse them at all, nor bless them at all (*gam kov lo tikevenu gam barech lo tevarachenu*)**" | DIAL | S4E19 | NS |
-| N-23-26 | 26 | Balaam: "**Told not I you, saying: All that the LORD speaks, that I must do?**" | DIAL | S4E19 | NS |
-| N-23-27 | 27 | Balak: "**Come now, I will take you unto another place; peradventure it will please God that you may curse me them from there**" | DIAL | S4E19 | NS |
-| N-23-28 | 28 | **Balak took Balaam unto the top of Peor, that looks down upon the desert** **[T]** (foreseeing the sin of Baal-peor there) | NARR, ITIN | S4E19 | NS |
-| N-23-29 | 29 | Balaam: "**Build me here seven altars, and prepare me here seven bullocks and seven rams**" | DIAL | S4E19 | NS |
-| N-23-30 | 30 | **Balak did as Balaam had said, and offered up a bullock and a ram on every altar** | OFFR | S4E19 | NS |
+| N-23-01 | 1 | Balaam to Balak: "**Build me here seven altars, and prepare me here seven bullocks and seven rams**" **[T]** (to rival the seven altars of the Patriarchs) | DIAL | S4E19 | C |
+| N-23-02 | 2 | **Balak did as Balaam had spoken; Balak and Balaam offered on every altar a bullock and a ram** | OFFR | S4E19 | C |
+| N-23-03 | 3 | Balaam: "**Stand by your burnt offering, and I will go; perhaps the LORD will come to meet me; and whatsoever He shows me I will tell you**"; **he went to a bare height (*shefi*)** | DIAL | S4E19 | C |
+| N-23-04 | 4 | **God met Balaam (*vayikar*)** **[T]** (a cold, reluctant encounter, as at night); Balaam: "**I have prepared the seven altars, and I have offered up a bullock and a ram on every altar**" | DIAL | S4E19 | C |
+| N-23-05 | 5 | **The LORD put a word in Balaam's mouth**: "**Return unto Balak, and thus you shall speak**" **[T]** (like a bit in a horse's mouth) | DIAL | S4E19 | C |
+| N-23-06 | 6 | **He returned unto him; lo, he stood by his burnt offering, he, and all the princes of Moab** | NARR | S4E19 | C |
+| N-23-07 | 7 | **First oracle (*mashal*)**: "**From Aram Balak brings me, the king of Moab from the mountains of the East: Come, curse me Jacob, and come, execrate Israel**" | POEM | S4E19 | C |
+| N-23-08 | 8 | "**How shall I curse, whom God has not cursed? And how shall I execrate, whom the LORD has not execrated?**" | POEM | S4E19 | C |
+| N-23-09 | 9 | "**For from the top of the rocks I see him, and from the hills I behold him: lo, it is a people that shall dwell alone (*am le-vadad yishkon*), and shall not be reckoned among the nations**" | POEM, PROPH | S4E19 | C |
+| N-23-10 | 10 | "**Who has counted the dust of Jacob, or numbered the stock (*rova*) of Israel? Let me die the death of the righteous, and let my end be like his!**" | POEM | S4E19 | C |
+| N-23-11 | 11 | Balak: "**What have you done unto me? I took you to curse my enemies, and, behold, you have blessed them altogether**" | DIAL | S4E19 | C |
+| N-23-12 | 12 | Balaam: "**Must I not take heed to speak that which the LORD puts in my mouth?**" | DIAL | S4E19 | C |
+| N-23-13 | 13 | Balak: "**Come, I pray you, with me unto another place, from whence you may see them; you shall see but the utmost part of them, and shall not see them all; and curse me them from there**" | DIAL | S4E19 | C |
+| N-23-14 | 14 | **He took him into the field of Zophim (watchmen), to the top of Pisgah, and built seven altars, and offered up a bullock and a ram on every altar** **[T]** (Balaam foresaw Moses would die there; thought a breach was coming) | NARR, OFFR | S4E19 | C |
+| N-23-15 | 15 | Balaam: "**Stand here by your burnt offering, while I go toward a meeting yonder**" | DIAL | S4E19 | C |
+| N-23-16 | 16 | **The LORD met Balaam, and put a word in his mouth**: "**Return unto Balak, and thus shall you speak**" | DIAL | S4E19 | C |
+| N-23-17 | 17 | **He came to him; lo, he stood by his burnt offering, and the princes of Moab with him; Balak said unto him: "What has the LORD spoken?"** **[T]** (mocking) | DIAL | S4E19 | C |
+| N-23-18 | 18 | **Second oracle**: "**Arise, Balak, and hear; give ear unto me, you son of Zippor**" | POEM | S4E19 | C |
+| N-23-19 | 19 | "**God is not a man, that He should lie; neither the son of man, that He should repent; when He has said, will He not do it? Or when He has spoken, will He not make it good?**" | POEM | S4E19 | C |
+| N-23-20 | 20 | "**Behold, I am bidden to bless; and when He has blessed, I cannot call it back**" | POEM | S4E19 | C |
+| N-23-21 | 21 | "**None has beheld iniquity in Jacob, neither has one seen perverseness in Israel; the LORD his God is with him, and the shouting for the King (*teru'at melech*) is among them**" | POEM | S4E19 | C |
+| N-23-22 | 22 | "**God who brought them forth out of Egypt is for them like the lofty horns of the wild-ox (*re'em*)**" **[U]** | POEM | S4E19 | C |
+| N-23-23 | 23 | "**For there is no enchantment with Jacob, neither is there any divination with Israel; now is it said of Jacob and of Israel: What has God wrought! (*Mah pa'al El*)**" | POEM | S4E19 | C |
+| N-23-24 | 24 | "**Behold a people that rises up as a lioness, and as a lion does he lift himself up; he shall not lie down until he eat of the prey, and drink the blood of the slain**" **[T]** (rising each morning to the Shema, lying down only after it) | POEM | S4E19 | C |
+| N-23-25 | 25 | Balak: "**Neither curse them at all, nor bless them at all (*gam kov lo tikevenu gam barech lo tevarachenu*)**" | DIAL | S4E19 | C |
+| N-23-26 | 26 | Balaam: "**Told not I you, saying: All that the LORD speaks, that I must do?**" | DIAL | S4E19 | C |
+| N-23-27 | 27 | Balak: "**Come now, I will take you unto another place; peradventure it will please God that you may curse me them from there**" | DIAL | S4E19 | C |
+| N-23-28 | 28 | **Balak took Balaam unto the top of Peor, that looks down upon the desert** **[T]** (foreseeing the sin of Baal-peor there) | NARR, ITIN | S4E19 | C |
+| N-23-29 | 29 | Balaam: "**Build me here seven altars, and prepare me here seven bullocks and seven rams**" | DIAL | S4E19 | C |
+| N-23-30 | 30 | **Balak did as Balaam had said, and offered up a bullock and a ram on every altar** | OFFR | S4E19 | C |
 
 ### Numbers 24 (1–25): Third and Fourth Oracles
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-24-01 | 1 | **When Balaam saw that it pleased the LORD to bless Israel, he went not, as at the other times, to meet with enchantments, but he set his face toward the wilderness** (toward the Golden Calf site, to recall Israel's sins **[T]**) | NARR | S4E19 | NS |
-| N-24-02 | 2 | **Balaam lifted up his eyes, and he saw Israel dwelling tribe by tribe** **[T]** (tent doors not facing one another: modesty); **the spirit of God came upon him** | NARR | S4E19 | NS |
-| N-24-03 | 3 | **Third oracle**: "**The saying of Balaam the son of Beor, and the saying of the man whose eye is opened (*shetum ha-ayin*)**" **[U]** | POEM | S4E19 | NS |
-| N-24-04 | 4 | "**The saying of him who hears the words of God, who sees the vision of the Almighty, fallen down, yet with opened eyes**" | POEM | S4E19 | NS |
-| N-24-05 | 5 | "**How goodly are your tents, O Jacob, your dwellings, O Israel! (*Mah tovu ohalecha Yaakov, mishkenotecha Yisrael*)**" (recited on entering the synagogue **[T]**) | POEM, BLESS | S4E19 | NS |
-| N-24-06 | 6 | "**As valleys stretched out, as gardens by the river-side; as aloes which the LORD has planted, as cedars beside the waters**" | POEM | S4E19 | NS |
-| N-24-07 | 7 | "**Water shall flow from his branches, and his seed shall be in many waters; and his king shall be higher than Agag, and his kingdom shall be exalted**" | POEM, PROPH | S4E19 | NS |
-| N-24-08 | 8 | "**God who brought him forth out of Egypt is for him like the lofty horns of the wild-ox; he shall eat up the nations that are his adversaries, and shall break their bones in pieces, and pierce them through with his arrows**" | POEM | S4E19 | NS |
-| N-24-09 | 9 | "**He couched, he lay down as a lion, and as a lioness; who shall rouse him up? Blessed be every one that blesses you, and cursed be every one that curses you**" (echoing Gen 12:3 and 27:29) | POEM, BLESS | S4E19 | NS |
-| N-24-10 | 10 | **Balak's anger was kindled against Balaam, and he smote his hands together**: "**I called you to curse my enemies, and, behold, you have altogether blessed them these three times**" | DIAL | S4E19 | NS |
-| N-24-11 | 11 | "**Therefore now flee you to your place; I thought to promote you unto great honor; but, lo, the LORD has kept you back from honor**" | DIAL | S4E19 | NS |
-| N-24-12 | 12 | Balaam: "**Spoke I not also to your messengers whom you sent unto me, saying**" | DIAL | S4E19 | NS |
-| N-24-13 | 13 | "**If Balak would give me his house full of silver and gold, I cannot go beyond the word of the LORD, to do either good or bad of my own mind; what the LORD speaks, that will I speak?**" | DIAL | S4E19 | NS |
-| N-24-14 | 14 | "**And now, behold, I go unto my people; come, and I will announce to you what this people shall do to your people in the end of days**" **[T]** (here he gives the counsel of seduction: Num 31:16) | DIAL | S4E19 | NS |
-| N-24-15 | 15 | **Fourth oracle**: "**The saying of Balaam the son of Beor, and the saying of the man whose eye is opened**" | POEM | S4E19 | NS |
-| N-24-16 | 16 | "**The saying of him who hears the words of God, and knows the knowledge of the Most High, who sees the vision of the Almighty, fallen down, yet with opened eyes**" | POEM | S4E19 | NS |
-| N-24-17 | 17 | "**I see him, but not now; I behold him, but not nigh; there shall step forth a star (*kochav*) out of Jacob, and a scepter shall rise out of Israel, and shall smite through the corners of Moab, and break down all the sons of Seth**" **[T]** (David; the Messiah; Bar Kochba's name) | POEM, PROPH | S4E19 | NS |
-| N-24-18 | 18 | "**Edom shall be a possession, Seir also, even his enemies, shall be a possession; while Israel does valiantly**" | POEM, PROPH | S4E19 | NS |
-| N-24-19 | 19 | "**Out of Jacob shall one have dominion, and shall destroy the remnant from the city**" | POEM, PROPH | S4E19 | NS |
-| N-24-20 | 20 | **He looked on Amalek**: "**Amalek was the first of the nations; but his end shall come to destruction**" | POEM, PROPH | S4E19 | NS |
-| N-24-21 | 21 | **He looked on the Kenite (*ha-Keini*)** **[T]** (Jethro's descendants): "**Though firm be your dwelling-place, and though your nest (*kinecha*) be set in the rock**" | POEM | S4E19 | NS |
-| N-24-22 | 22 | "**Nevertheless Kain shall be wasted; how long? Asshur shall carry you away captive**" | POEM, PROPH | S4E19 | NS |
-| N-24-23 | 23 | "**Alas, who shall live after God has appointed him?**" | POEM | S4E19 | NS |
-| N-24-24 | 24 | "**But ships shall come from the coast of Kittim, and they shall afflict Asshur, and shall afflict Eber, and he also shall come to destruction**" **[U][T]** (Rome / Greece) | POEM, PROPH | S4E19 | NS |
-| N-24-25 | 25 | **Balaam rose up, and went and returned to his place; and Balak also went his way** | NARR | S4E19 | NS |
+| N-24-01 | 1 | **When Balaam saw that it pleased the LORD to bless Israel, he went not, as at the other times, to meet with enchantments, but he set his face toward the wilderness** (toward the Golden Calf site, to recall Israel's sins **[T]**) | NARR | S4E19 | C |
+| N-24-02 | 2 | **Balaam lifted up his eyes, and he saw Israel dwelling tribe by tribe** **[T]** (tent doors not facing one another: modesty); **the spirit of God came upon him** | NARR | S4E19 | C |
+| N-24-03 | 3 | **Third oracle**: "**The saying of Balaam the son of Beor, and the saying of the man whose eye is opened (*shetum ha-ayin*)**" **[U]** | POEM | S4E19 | C |
+| N-24-04 | 4 | "**The saying of him who hears the words of God, who sees the vision of the Almighty, fallen down, yet with opened eyes**" | POEM | S4E19 | C |
+| N-24-05 | 5 | "**How goodly are your tents, O Jacob, your dwellings, O Israel! (*Mah tovu ohalecha Yaakov, mishkenotecha Yisrael*)**" (recited on entering the synagogue **[T]**) | POEM, BLESS | S4E19 | C |
+| N-24-06 | 6 | "**As valleys stretched out, as gardens by the river-side; as aloes which the LORD has planted, as cedars beside the waters**" | POEM | S4E19 | C |
+| N-24-07 | 7 | "**Water shall flow from his branches, and his seed shall be in many waters; and his king shall be higher than Agag, and his kingdom shall be exalted**" | POEM, PROPH | S4E19 | C |
+| N-24-08 | 8 | "**God who brought him forth out of Egypt is for him like the lofty horns of the wild-ox; he shall eat up the nations that are his adversaries, and shall break their bones in pieces, and pierce them through with his arrows**" | POEM | S4E19 | C |
+| N-24-09 | 9 | "**He couched, he lay down as a lion, and as a lioness; who shall rouse him up? Blessed be every one that blesses you, and cursed be every one that curses you**" (echoing Gen 12:3 and 27:29) | POEM, BLESS | S4E19 | C |
+| N-24-10 | 10 | **Balak's anger was kindled against Balaam, and he smote his hands together**: "**I called you to curse my enemies, and, behold, you have altogether blessed them these three times**" | DIAL | S4E19 | C |
+| N-24-11 | 11 | "**Therefore now flee you to your place; I thought to promote you unto great honor; but, lo, the LORD has kept you back from honor**" | DIAL | S4E19 | C |
+| N-24-12 | 12 | Balaam: "**Spoke I not also to your messengers whom you sent unto me, saying**" | DIAL | S4E19 | C |
+| N-24-13 | 13 | "**If Balak would give me his house full of silver and gold, I cannot go beyond the word of the LORD, to do either good or bad of my own mind; what the LORD speaks, that will I speak?**" | DIAL | S4E19 | C |
+| N-24-14 | 14 | "**And now, behold, I go unto my people; come, and I will announce to you what this people shall do to your people in the end of days**" **[T]** (here he gives the counsel of seduction: Num 31:16) | DIAL | S4E19 | C |
+| N-24-15 | 15 | **Fourth oracle**: "**The saying of Balaam the son of Beor, and the saying of the man whose eye is opened**" | POEM | S4E19 | C |
+| N-24-16 | 16 | "**The saying of him who hears the words of God, and knows the knowledge of the Most High, who sees the vision of the Almighty, fallen down, yet with opened eyes**" | POEM | S4E19 | C |
+| N-24-17 | 17 | "**I see him, but not now; I behold him, but not nigh; there shall step forth a star (*kochav*) out of Jacob, and a scepter shall rise out of Israel, and shall smite through the corners of Moab, and break down all the sons of Seth**" **[T]** (David; the Messiah; Bar Kochba's name) | POEM, PROPH | S4E19 | C |
+| N-24-18 | 18 | "**Edom shall be a possession, Seir also, even his enemies, shall be a possession; while Israel does valiantly**" | POEM, PROPH | S4E19 | C |
+| N-24-19 | 19 | "**Out of Jacob shall one have dominion, and shall destroy the remnant from the city**" | POEM, PROPH | S4E19 | C |
+| N-24-20 | 20 | **He looked on Amalek**: "**Amalek was the first of the nations; but his end shall come to destruction**" | POEM, PROPH | S4E19 | C |
+| N-24-21 | 21 | **He looked on the Kenite (*ha-Keini*)** **[T]** (Jethro's descendants): "**Though firm be your dwelling-place, and though your nest (*kinecha*) be set in the rock**" | POEM | S4E19 | C |
+| N-24-22 | 22 | "**Nevertheless Kain shall be wasted; how long? Asshur shall carry you away captive**" | POEM, PROPH | S4E19 | C |
+| N-24-23 | 23 | "**Alas, who shall live after God has appointed him?**" | POEM | S4E19 | C |
+| N-24-24 | 24 | "**But ships shall come from the coast of Kittim, and they shall afflict Asshur, and shall afflict Eber, and he also shall come to destruction**" **[U][T]** (Rome / Greece) | POEM, PROPH | S4E19 | C |
+| N-24-25 | 25 | **Balaam rose up, and went and returned to his place; and Balak also went his way** | NARR | S4E19 | C |
 
 ### Numbers 25:1–9: Baal-peor **[S]**
 | ID | Vv. | Content | Tags | Ep | St |
