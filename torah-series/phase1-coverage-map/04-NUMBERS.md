@@ -1161,61 +1161,61 @@
 ### Numbers 33 (1–56): the 42 Journeys
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-33-01 | 1 | "**These are the stages (*masei*) of the children of Israel, by which they went forth out of the land of Egypt by their hosts under the hand of Moses and Aaron**" **[T]** (a king recounting to his ill son: "here we slept, here you had a fever") | NARR | S4E26 | NS |
-| N-33-02 | 2 | **Moses wrote their goings forth, stage by stage, by the commandment of the LORD** | NARR | S4E26 | NS |
-| N-33-03 | 3 | **They journeyed from Rameses in the first month, on the fifteenth day of the first month; on the morrow after the Passover the children of Israel went out with a high hand in the sight of all the Egyptians** | ITIN | S4E26 | NS |
-| N-33-04 | 4 | **While the Egyptians were burying them that the LORD had smitten among them, even all their firstborn; upon their gods also the LORD executed judgments** | NARR | S4E26 | NS |
-| N-33-05 | 5 | **Station 1: from Rameses to Succoth** | ITIN | S4E26 | NS |
-| N-33-06 | 6 | **2: Etham, which is in the edge of the wilderness** | ITIN | S4E26 | NS |
-| N-33-07 | 7 | **3: turned back unto Pi-hahiroth, which is before Baal-zephon; pitched before Migdol** | ITIN | S4E26 | NS |
-| N-33-08 | 8 | **Passed through the midst of the sea into the wilderness; three days' journey in the wilderness of Etham; 4: Marah** | ITIN | S4E26 | NS |
-| N-33-09 | 9 | **5: Elim; in Elim were twelve springs of water, and seventy palm trees** | ITIN | S4E26 | NS |
-| N-33-10 | 10 | **6: by the Reed Sea** (a stop not recorded in Exodus) | ITIN | S4E26 | NS |
-| N-33-11 | 11 | **7: the wilderness of Sin** | ITIN | S4E26 | NS |
-| N-33-12 | 12 | **8: Dophkah** (unrecorded elsewhere **[T]**: the manna first fell near here) | ITIN | S4E26 | NS |
-| N-33-13 | 13 | **9: Alush** **[T]** (Shabbat first kept) | ITIN | S4E26 | NS |
-| N-33-14 | 14 | **10: Rephidim, where was no water for the people to drink** | ITIN | S4E26 | NS |
-| N-33-15 | 15 | **11: the wilderness of Sinai** | ITIN | S4E26 | NS |
-| N-33-16 | 16 | **12: Kibroth-hattaavah** | ITIN | S4E26 | NS |
-| N-33-17 | 17 | **13: Hazeroth** | ITIN | S4E26 | NS |
-| N-33-18 | 18 | **14: Rithmah** **[T]** (= Kadesh of the spies; *rotem*, the broom-tree: coals of slander) | ITIN | S4E26 | NS |
-| N-33-19 | 19 | **15: Rimmon-perez** | ITIN | S4E26 | NS |
-| N-33-20 | 20 | **16: Libnah** | ITIN | S4E26 | NS |
-| N-33-21 | 21 | **17: Rissah** | ITIN | S4E26 | NS |
-| N-33-22 | 22 | **18: Kehelathah** **[T]** (Korah's gathering, *kehillah*) | ITIN | S4E26 | NS |
-| N-33-23 | 23 | **19: Mount Shepher** | ITIN | S4E26 | NS |
-| N-33-24 | 24 | **20: Haradah** **[T]** (trembling at the plague) | ITIN | S4E26 | NS |
-| N-33-25 | 25 | **21: Makheloth** | ITIN | S4E26 | NS |
-| N-33-26 | 26 | **22: Tahath** | ITIN | S4E26 | NS |
-| N-33-27 | 27 | **23: Terah** | ITIN | S4E26 | NS |
-| N-33-28 | 28 | **24: Mithkah** **[T]** (sweet waters) | ITIN | S4E26 | NS |
-| N-33-29 | 29 | **25: Hashmonah** | ITIN | S4E26 | NS |
-| N-33-30 | 30 | **26: Moseroth** | ITIN | S4E26 | NS |
-| N-33-31 | 31 | **27: Bene-jaakan** | ITIN | S4E26 | NS |
-| N-33-32 | 32 | **28: Hor-haggidgad** | ITIN | S4E26 | NS |
-| N-33-33 | 33 | **29: Jotbathah** | ITIN | S4E26 | NS |
-| N-33-34 | 34 | **30: Abronah** | ITIN | S4E26 | NS |
-| N-33-35 | 35 | **31: Ezion-geber** | ITIN | S4E26 | NS |
-| N-33-36 | 36 | **32: the wilderness of Zin, the same is Kadesh** | ITIN | S4E26 | NS |
-| N-33-37 | 37 | **33: Mount Hor, in the edge of the land of Edom** | ITIN | S4E26 | NS |
-| N-33-38 | 38 | **Aaron the priest went up into Mount Hor at the commandment of the LORD, and died there, in the fortieth year after the children of Israel were come out of the land of Egypt, in the fifth month, on the first day of the month** (the only death-date given in the Torah **[T]**; Rosh Chodesh Av) | DEATH, NARR | S4E26 | NS |
-| N-33-39 | 39 | **Aaron was 123 years old when he died in Mount Hor** | DEATH | S4E26 | NS |
-| N-33-40 | 40 | **The Canaanite, the king of Arad, who dwelt in the Negev in the land of Canaan, heard of the coming of the children of Israel** (heard that Aaron died **[T]**) | NARR | S4E26 | NS |
-| N-33-41 | 41 | **34: Zalmonah** **[T]** (the copper serpent, *tzelem*, image) | ITIN | S4E26 | NS |
-| N-33-42 | 42 | **35: Punon** | ITIN | S4E26 | NS |
-| N-33-43 | 43 | **36: Oboth** | ITIN | S4E26 | NS |
-| N-33-44 | 44 | **37: Iye-abarim, in the border of Moab** | ITIN | S4E26 | NS |
-| N-33-45 | 45 | **38: Dibon-gad** | ITIN | S4E26 | NS |
-| N-33-46 | 46 | **39: Almon-diblathaim** | ITIN | S4E26 | NS |
-| N-33-47 | 47 | **40: the mountains of Abarim, in front of Nebo** | ITIN | S4E26 | NS |
-| N-33-48 | 48 | **41: the plains of Moab by the Jordan at Jericho** (with Rameses counted, 42 stations **[T]**) | ITIN | S4E26 | NS |
-| N-33-49 | 49 | **They pitched by the Jordan, from Beth-jeshimoth even unto Abel-shittim in the plains of Moab** (the camp was 12 mil, about 12 km, square **[T]**) | ITIN, MEAS | S4E26 | NS |
-| N-33-50 | 50–51 | "**When you pass over the Jordan into the land of Canaan**" | LAW | S4E26 | NS |
-| N-33-51 | 52 | "**You shall drive out all the inhabitants of the land from before you, and destroy all their figured stones (*maskiyotam*), and destroy all their molten images, and demolish all their high places**" | LAW | S4E26 | NS |
-| N-33-52 | 53 | "**You shall drive out the inhabitants of the land, and dwell therein; for unto you have I given the land to possess it**" (Ramban: the commandment to settle the Land of Israel **[T]**) | LAW | S4E26 | NS |
-| N-33-53 | 54 | "**You shall inherit the land by lot according to your families: to the more you shall give the more inheritance, and to the fewer you shall give the less**; wheresoever the lot falls to any man, that shall be his" | LAW | S4E26 | NS |
-| N-33-54 | 55 | "**But if you will not drive out the inhabitants of the land from before you, then shall those that you let remain of them be as thorns (*sikim*) in your eyes, and as pricks (*tzeninim*) in your sides, and they shall harass you in the land wherein you dwell**" | LAW, PROPH | S4E26 | NS |
-| N-33-55 | 56 | "**And it shall come to pass, that as I thought to do unto them, so will I do unto you**" | LAW, PROPH | S4E26 | NS |
+| N-33-01 | 1 | "**These are the stages (*masei*) of the children of Israel, by which they went forth out of the land of Egypt by their hosts under the hand of Moses and Aaron**" **[T]** (a king recounting to his ill son: "here we slept, here you had a fever") | NARR | S4E26 | C |
+| N-33-02 | 2 | **Moses wrote their goings forth, stage by stage, by the commandment of the LORD** | NARR | S4E26 | C |
+| N-33-03 | 3 | **They journeyed from Rameses in the first month, on the fifteenth day of the first month; on the morrow after the Passover the children of Israel went out with a high hand in the sight of all the Egyptians** | ITIN | S4E26 | C |
+| N-33-04 | 4 | **While the Egyptians were burying them that the LORD had smitten among them, even all their firstborn; upon their gods also the LORD executed judgments** | NARR | S4E26 | C |
+| N-33-05 | 5 | **Station 1: from Rameses to Succoth** | ITIN | S4E26 | C |
+| N-33-06 | 6 | **2: Etham, which is in the edge of the wilderness** | ITIN | S4E26 | C |
+| N-33-07 | 7 | **3: turned back unto Pi-hahiroth, which is before Baal-zephon; pitched before Migdol** | ITIN | S4E26 | C |
+| N-33-08 | 8 | **Passed through the midst of the sea into the wilderness; three days' journey in the wilderness of Etham; 4: Marah** | ITIN | S4E26 | C |
+| N-33-09 | 9 | **5: Elim; in Elim were twelve springs of water, and seventy palm trees** | ITIN | S4E26 | C |
+| N-33-10 | 10 | **6: by the Reed Sea** (a stop not recorded in Exodus) | ITIN | S4E26 | C |
+| N-33-11 | 11 | **7: the wilderness of Sin** | ITIN | S4E26 | C |
+| N-33-12 | 12 | **8: Dophkah** (unrecorded elsewhere **[T]**: the manna first fell near here) | ITIN | S4E26 | C |
+| N-33-13 | 13 | **9: Alush** **[T]** (Shabbat first kept) | ITIN | S4E26 | C |
+| N-33-14 | 14 | **10: Rephidim, where was no water for the people to drink** | ITIN | S4E26 | C |
+| N-33-15 | 15 | **11: the wilderness of Sinai** | ITIN | S4E26 | C |
+| N-33-16 | 16 | **12: Kibroth-hattaavah** | ITIN | S4E26 | C |
+| N-33-17 | 17 | **13: Hazeroth** | ITIN | S4E26 | C |
+| N-33-18 | 18 | **14: Rithmah** **[T]** (= Kadesh of the spies; *rotem*, the broom-tree: coals of slander) | ITIN | S4E26 | C |
+| N-33-19 | 19 | **15: Rimmon-perez** | ITIN | S4E26 | C |
+| N-33-20 | 20 | **16: Libnah** | ITIN | S4E26 | C |
+| N-33-21 | 21 | **17: Rissah** | ITIN | S4E26 | C |
+| N-33-22 | 22 | **18: Kehelathah** **[T]** (Korah's gathering, *kehillah*) | ITIN | S4E26 | C |
+| N-33-23 | 23 | **19: Mount Shepher** | ITIN | S4E26 | C |
+| N-33-24 | 24 | **20: Haradah** **[T]** (trembling at the plague) | ITIN | S4E26 | C |
+| N-33-25 | 25 | **21: Makheloth** | ITIN | S4E26 | C |
+| N-33-26 | 26 | **22: Tahath** | ITIN | S4E26 | C |
+| N-33-27 | 27 | **23: Terah** | ITIN | S4E26 | C |
+| N-33-28 | 28 | **24: Mithkah** **[T]** (sweet waters) | ITIN | S4E26 | C |
+| N-33-29 | 29 | **25: Hashmonah** | ITIN | S4E26 | C |
+| N-33-30 | 30 | **26: Moseroth** | ITIN | S4E26 | C |
+| N-33-31 | 31 | **27: Bene-jaakan** | ITIN | S4E26 | C |
+| N-33-32 | 32 | **28: Hor-haggidgad** | ITIN | S4E26 | C |
+| N-33-33 | 33 | **29: Jotbathah** | ITIN | S4E26 | C |
+| N-33-34 | 34 | **30: Abronah** | ITIN | S4E26 | C |
+| N-33-35 | 35 | **31: Ezion-geber** | ITIN | S4E26 | C |
+| N-33-36 | 36 | **32: the wilderness of Zin, the same is Kadesh** | ITIN | S4E26 | C |
+| N-33-37 | 37 | **33: Mount Hor, in the edge of the land of Edom** | ITIN | S4E26 | C |
+| N-33-38 | 38 | **Aaron the priest went up into Mount Hor at the commandment of the LORD, and died there, in the fortieth year after the children of Israel were come out of the land of Egypt, in the fifth month, on the first day of the month** (the only death-date given in the Torah **[T]**; Rosh Chodesh Av) | DEATH, NARR | S4E26 | C |
+| N-33-39 | 39 | **Aaron was 123 years old when he died in Mount Hor** | DEATH | S4E26 | C |
+| N-33-40 | 40 | **The Canaanite, the king of Arad, who dwelt in the Negev in the land of Canaan, heard of the coming of the children of Israel** (heard that Aaron died **[T]**) | NARR | S4E26 | C |
+| N-33-41 | 41 | **34: Zalmonah** **[T]** (the copper serpent, *tzelem*, image) | ITIN | S4E26 | C |
+| N-33-42 | 42 | **35: Punon** | ITIN | S4E26 | C |
+| N-33-43 | 43 | **36: Oboth** | ITIN | S4E26 | C |
+| N-33-44 | 44 | **37: Iye-abarim, in the border of Moab** | ITIN | S4E26 | C |
+| N-33-45 | 45 | **38: Dibon-gad** | ITIN | S4E26 | C |
+| N-33-46 | 46 | **39: Almon-diblathaim** | ITIN | S4E26 | C |
+| N-33-47 | 47 | **40: the mountains of Abarim, in front of Nebo** | ITIN | S4E26 | C |
+| N-33-48 | 48 | **41: the plains of Moab by the Jordan at Jericho** (with Rameses counted, 42 stations **[T]**) | ITIN | S4E26 | C |
+| N-33-49 | 49 | **They pitched by the Jordan, from Beth-jeshimoth even unto Abel-shittim in the plains of Moab** (the camp was 12 mil, about 12 km, square **[T]**) | ITIN, MEAS | S4E26 | C |
+| N-33-50 | 50–51 | "**When you pass over the Jordan into the land of Canaan**" | LAW | S4E26 | C |
+| N-33-51 | 52 | "**You shall drive out all the inhabitants of the land from before you, and destroy all their figured stones (*maskiyotam*), and destroy all their molten images, and demolish all their high places**" | LAW | S4E26 | C |
+| N-33-52 | 53 | "**You shall drive out the inhabitants of the land, and dwell therein; for unto you have I given the land to possess it**" (Ramban: the commandment to settle the Land of Israel **[T]**) | LAW | S4E26 | C |
+| N-33-53 | 54 | "**You shall inherit the land by lot according to your families: to the more you shall give the more inheritance, and to the fewer you shall give the less**; wheresoever the lot falls to any man, that shall be his" | LAW | S4E26 | C |
+| N-33-54 | 55 | "**But if you will not drive out the inhabitants of the land from before you, then shall those that you let remain of them be as thorns (*sikim*) in your eyes, and as pricks (*tzeninim*) in your sides, and they shall harass you in the land wherein you dwell**" | LAW, PROPH | S4E26 | C |
+| N-33-55 | 56 | "**And it shall come to pass, that as I thought to do unto them, so will I do unto you**" | LAW, PROPH | S4E26 | C |
 
 ### Numbers 34 (1–29): Borders of the Land
 | ID | Vv. | Content | Tags | Ep | St |
