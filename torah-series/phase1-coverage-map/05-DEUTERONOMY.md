@@ -1043,58 +1043,58 @@
 
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-32-01 | 1 | "**Give ear (*Ha'azinu*), you heavens, and I will speak; and let the earth hear the words of my mouth**" (heavens close, earth far, to Moses; the reverse for Isaiah **[T]**) | POEM | S5E23 | NS |
-| D-32-02 | 2 | "**My doctrine shall drop as the rain, my speech shall distil as the dew; as the small rain upon the tender grass, and as the showers upon the herb**" | POEM | S5E23 | NS |
-| D-32-03 | 3 | "**For I will proclaim the name of the LORD; ascribe you greatness unto our God**" (responding "Blessed be the Name" to blessings **[T]**) | POEM | S5E23 | NS |
-| D-32-04 | 4 | "**The Rock (*ha-Tzur*), His work is perfect; for all His ways are justice; a God of faithfulness and without iniquity, just and right is He**" (recited at funerals, *Tzidduk ha-Din* **[T]**) | POEM | S5E23 | NS |
-| D-32-05 | 5 | "**Is corruption His? No; His children's is the blemish; a generation crooked and perverse**" | POEM | S5E23 | NS |
-| D-32-06 | 6 | "**Do you thus requite the LORD, O foolish people and unwise? Is not He your father that has gotten you? Has He not made you, and established you?**" (the large *heh* **[T]**) | POEM | S5E23 | NS |
-| D-32-07 | 7 | "**Remember the days of old, consider the years of many generations; ask your father, and he will declare unto you, your elders, and they will tell you**" | POEM | S5E23 | NS |
-| D-32-08 | 8 | "**When the Most High gave to the nations their inheritance, when He separated the children of men, He set the borders of the peoples according to the number of the children of Israel**" (the 70 nations / 70 souls **[T]**) | POEM | S5E23 | NS |
-| D-32-09 | 9 | "**For the portion of the LORD is His people, Jacob the lot of His inheritance**" | POEM | S5E23 | NS |
-| D-32-10 | 10 | "**He found him in a desert land, and in the waste, a howling wilderness; He compassed him about, He cared for him, He kept him as the apple of His eye**" | POEM | S5E23 | NS |
-| D-32-11 | 11 | "**As an eagle that stirs up her nest, hovers over her young, spreads abroad her wings, takes them, bears them on her pinions**" | POEM | S5E23 | NS |
-| D-32-12 | 12 | "**The LORD alone did lead him, and there was no strange god with him**" | POEM | S5E23 | NS |
-| D-32-13 | 13 | "**He made him ride on the high places of the earth, and he did eat the fruitage of the field; and He made him to suck honey out of the crag, and oil out of the flinty rock**" | POEM | S5E23 | NS |
-| D-32-14 | 14 | "**Curd of kine, and milk of sheep, with fat of lambs, and rams of the breed of Bashan, and he-goats, with the kidney-fat of wheat; and of the blood of the grape you drank foaming wine**" | POEM | S5E23 | NS |
-| D-32-15 | 15 | "**But Jeshurun waxed fat, and kicked (*Va-yishman Yeshurun va-yivat*); you did wax fat, you did grow thick, you did become gross; and he forsook God who made him, and contemned the Rock of his salvation**" | POEM, PROPH | S5E23 | NS |
-| D-32-16 | 16 | "**They roused Him to jealousy with strange gods, with abominations did they provoke Him**" | POEM | S5E23 | NS |
-| D-32-17 | 17 | "**They sacrificed unto demons (*shedim*), no-gods, gods that they knew not, new gods that came up of late, which your fathers dreaded not**" | POEM | S5E23 | NS |
-| D-32-18 | 18 | "**Of the Rock that begot you you were unmindful, and did forget God that bore you (*mecholelecha*)**" | POEM | S5E23 | NS |
-| D-32-19 | 19 | "**The LORD saw, and spurned, because of the provoking of His sons and His daughters**" | POEM | S5E23 | NS |
-| D-32-20 | 20 | "**He said: I will hide My face from them, I will see what their end shall be; for they are a very froward generation, children in whom is no faithfulness**" | POEM | S5E23 | NS |
-| D-32-21 | 21 | "**They have roused Me to jealousy with a no-god; they have provoked Me with their vanities; and I will rouse them to jealousy with a no-people; I will provoke them with a vile nation**" | POEM | S5E23 | NS |
-| D-32-22 | 22 | "**For a fire is kindled in My nostril, and burns unto the depths of the netherworld, and devours the earth with her produce, and sets ablaze the foundations of the mountains**" | POEM | S5E23 | NS |
-| D-32-23 | 23 | "**I will heap evils upon them; I will spend Mine arrows upon them**" ("My arrows will be spent, but they will not" **[T]**) | POEM | S5E23 | NS |
-| D-32-24 | 24 | "**The wasting of hunger, and the devouring of the fiery bolt, and bitter destruction; and the teeth of beasts will I send upon them, with the venom of crawling things of the dust**" | POEM | S5E23 | NS |
-| D-32-25 | 25 | "**Without shall the sword bereave, and in the chambers terror; slaying both young man and virgin, the suckling with the man of gray hairs**" | POEM | S5E23 | NS |
-| D-32-26 | 26 | "**I thought I would make an end of them, I would make their memory cease from among men**" | POEM | S5E23 | NS |
-| D-32-27 | 27 | "**Were it not that I dreaded the enemy's provocation, lest their adversaries should misdeem, lest they should say: Our hand is exalted, and not the LORD has wrought all this**" | POEM | S5E23 | NS |
-| D-32-28 | 28 | "**For they are a nation void of counsel, and there is no understanding in them**" | POEM | S5E23 | NS |
-| D-32-29 | 29 | "**If they were wise, they would understand this, they would discern their latter end**" | POEM | S5E23 | NS |
-| D-32-30 | 30 | "**How should one chase a thousand, and two put ten thousand to flight, except their Rock had given them over, and the LORD had delivered them up?**" | POEM | S5E23 | NS |
-| D-32-31 | 31 | "**For their rock is not as our Rock, even our enemies themselves being judges**" | POEM | S5E23 | NS |
-| D-32-32 | 32 | "**For their vine is of the vine of Sodom, and of the fields of Gomorrah; their grapes are grapes of gall, their clusters are bitter**" | POEM | S5E23 | NS |
-| D-32-33 | 33 | "**Their wine is the venom of serpents, and the cruel poison of asps**" | POEM | S5E23 | NS |
-| D-32-34 | 34 | "**Is not this laid up in store with Me, sealed up in My treasuries?**" | POEM | S5E23 | NS |
-| D-32-35 | 35 | "**Vengeance is Mine, and recompense, against the time when their foot shall slip; for the day of their calamity is at hand, and the things that are to come upon them shall make haste**" | POEM | S5E23 | NS |
-| D-32-36 | 36 | "**For the LORD will judge His people, and repent Himself for His servants; when He sees that their stay is gone, and there is none remaining, shut up or left at large**" | POEM | S5E23 | NS |
-| D-32-37 | 37 | "**And it is said: Where are their gods, the rock in whom they trusted**" | POEM | S5E23 | NS |
-| D-32-38 | 38 | "**Who did eat the fat of their sacrifices, and drank the wine of their drink offering? Let him rise up and help you, let him be your protection**" | POEM | S5E23 | NS |
-| D-32-39 | 39 | "**See now that I, even I, am He, and there is no god with Me; I kill, and I make alive; I have wounded, and I heal; and there is none that can deliver out of My hand**" (resurrection of the dead **[T]**: "I kill and I make alive" the same person) | POEM | S5E23 | NS |
-| D-32-40 | 40 | "**For I lift up My hand to heaven, and say: As I live forever**" | POEM | S5E23 | NS |
-| D-32-41 | 41 | "**If I whet My glittering sword, and My hand take hold on judgment; I will render vengeance to Mine adversaries, and will recompense them that hate Me**" | POEM | S5E23 | NS |
-| D-32-42 | 42 | "**I will make Mine arrows drunk with blood, and My sword shall devour flesh; with the blood of the slain and the captives, from the long-haired heads of the enemy**" | POEM | S5E23 | NS |
-| D-32-43 | 43 | "**Sing aloud, O you nations, of His people; for He does avenge the blood of His servants, and does render vengeance to His adversaries, and does make expiation for the land of His people**" | POEM | S5E23 | NS |
-| D-32-44 | 44 | **Moses came and spoke all the words of this song in the ears of the people, he, and Hoshea the son of Nun** (called Hoshea here: still humble in greatness **[T]**) | NARR | S5E23 | NS |
-| D-32-45 | 45 | **When Moses made an end of speaking all these words to all Israel** | NARR | S5E23 | NS |
-| D-32-46 | 46 | "**Set your heart unto all the words wherewith I testify against you this day; that you may charge your children therewith to observe to do all the words of this Torah**" | DIAL | S5E23 | NS |
-| D-32-47 | 47 | "**For it is no vain thing for you (*lo davar rek hu mi-kem*); because it is your life, and through this thing you shall prolong your days upon the land, whither you go over the Jordan to possess it**" ("if it seems empty, it is from you" **[T]**) | DIAL | S5E23 | NS |
-| D-32-48 | 48 | **The LORD spoke unto Moses that selfsame day (*be-etzem ha-yom ha-zeh*)** **[T]** (in broad daylight: "Let anyone who would stop him try") | NARR | S5E23 | NS |
-| D-32-49 | 49 | "**Get you up into this mountain of Abarim, unto Mount Nebo, which is in the land of Moab, that is over against Jericho; and behold the land of Canaan, which I give unto the children of Israel for a possession**" | DIAL | S5E23 | NS |
-| D-32-50 | 50 | "**And die in the mount whither you go up, and be gathered unto your people; as Aaron your brother died in Mount Hor, and was gathered unto his people**" (Moses saw Aaron's death and longed for such a death **[T]**) | DIAL | S5E23 | NS |
-| D-32-51 | 51 | "**Because you trespassed against Me in the midst of the children of Israel at the waters of Meribath-kadesh, in the wilderness of Zin; because you sanctified Me not in the midst of the children of Israel**" | DIAL | S5E23 | NS |
-| D-32-52 | 52 | "**For you shall see the land afar off (*mi-neged*); but you shall not go thither into the land which I give the children of Israel**" | DIAL | S5E23 | NS |
+| D-32-01 | 1 | "**Give ear (*Ha'azinu*), you heavens, and I will speak; and let the earth hear the words of my mouth**" (heavens close, earth far, to Moses; the reverse for Isaiah **[T]**) | POEM | S5E23 | C |
+| D-32-02 | 2 | "**My doctrine shall drop as the rain, my speech shall distil as the dew; as the small rain upon the tender grass, and as the showers upon the herb**" | POEM | S5E23 | C |
+| D-32-03 | 3 | "**For I will proclaim the name of the LORD; ascribe you greatness unto our God**" (responding "Blessed be the Name" to blessings **[T]**) | POEM | S5E23 | C |
+| D-32-04 | 4 | "**The Rock (*ha-Tzur*), His work is perfect; for all His ways are justice; a God of faithfulness and without iniquity, just and right is He**" (recited at funerals, *Tzidduk ha-Din* **[T]**) | POEM | S5E23 | C |
+| D-32-05 | 5 | "**Is corruption His? No; His children's is the blemish; a generation crooked and perverse**" | POEM | S5E23 | C |
+| D-32-06 | 6 | "**Do you thus requite the LORD, O foolish people and unwise? Is not He your father that has gotten you? Has He not made you, and established you?**" (the large *heh* **[T]**) | POEM | S5E23 | C |
+| D-32-07 | 7 | "**Remember the days of old, consider the years of many generations; ask your father, and he will declare unto you, your elders, and they will tell you**" | POEM | S5E23 | C |
+| D-32-08 | 8 | "**When the Most High gave to the nations their inheritance, when He separated the children of men, He set the borders of the peoples according to the number of the children of Israel**" (the 70 nations / 70 souls **[T]**) | POEM | S5E23 | C |
+| D-32-09 | 9 | "**For the portion of the LORD is His people, Jacob the lot of His inheritance**" | POEM | S5E23 | C |
+| D-32-10 | 10 | "**He found him in a desert land, and in the waste, a howling wilderness; He compassed him about, He cared for him, He kept him as the apple of His eye**" | POEM | S5E23 | C |
+| D-32-11 | 11 | "**As an eagle that stirs up her nest, hovers over her young, spreads abroad her wings, takes them, bears them on her pinions**" | POEM | S5E23 | C |
+| D-32-12 | 12 | "**The LORD alone did lead him, and there was no strange god with him**" | POEM | S5E23 | C |
+| D-32-13 | 13 | "**He made him ride on the high places of the earth, and he did eat the fruitage of the field; and He made him to suck honey out of the crag, and oil out of the flinty rock**" | POEM | S5E23 | C |
+| D-32-14 | 14 | "**Curd of kine, and milk of sheep, with fat of lambs, and rams of the breed of Bashan, and he-goats, with the kidney-fat of wheat; and of the blood of the grape you drank foaming wine**" | POEM | S5E23 | C |
+| D-32-15 | 15 | "**But Jeshurun waxed fat, and kicked (*Va-yishman Yeshurun va-yivat*); you did wax fat, you did grow thick, you did become gross; and he forsook God who made him, and contemned the Rock of his salvation**" | POEM, PROPH | S5E23 | C |
+| D-32-16 | 16 | "**They roused Him to jealousy with strange gods, with abominations did they provoke Him**" | POEM | S5E23 | C |
+| D-32-17 | 17 | "**They sacrificed unto demons (*shedim*), no-gods, gods that they knew not, new gods that came up of late, which your fathers dreaded not**" | POEM | S5E23 | C |
+| D-32-18 | 18 | "**Of the Rock that begot you you were unmindful, and did forget God that bore you (*mecholelecha*)**" | POEM | S5E23 | C |
+| D-32-19 | 19 | "**The LORD saw, and spurned, because of the provoking of His sons and His daughters**" | POEM | S5E23 | C |
+| D-32-20 | 20 | "**He said: I will hide My face from them, I will see what their end shall be; for they are a very froward generation, children in whom is no faithfulness**" | POEM | S5E23 | C |
+| D-32-21 | 21 | "**They have roused Me to jealousy with a no-god; they have provoked Me with their vanities; and I will rouse them to jealousy with a no-people; I will provoke them with a vile nation**" | POEM | S5E23 | C |
+| D-32-22 | 22 | "**For a fire is kindled in My nostril, and burns unto the depths of the netherworld, and devours the earth with her produce, and sets ablaze the foundations of the mountains**" | POEM | S5E23 | C |
+| D-32-23 | 23 | "**I will heap evils upon them; I will spend Mine arrows upon them**" ("My arrows will be spent, but they will not" **[T]**) | POEM | S5E23 | C |
+| D-32-24 | 24 | "**The wasting of hunger, and the devouring of the fiery bolt, and bitter destruction; and the teeth of beasts will I send upon them, with the venom of crawling things of the dust**" | POEM | S5E23 | C |
+| D-32-25 | 25 | "**Without shall the sword bereave, and in the chambers terror; slaying both young man and virgin, the suckling with the man of gray hairs**" | POEM | S5E23 | C |
+| D-32-26 | 26 | "**I thought I would make an end of them, I would make their memory cease from among men**" | POEM | S5E23 | C |
+| D-32-27 | 27 | "**Were it not that I dreaded the enemy's provocation, lest their adversaries should misdeem, lest they should say: Our hand is exalted, and not the LORD has wrought all this**" | POEM | S5E23 | C |
+| D-32-28 | 28 | "**For they are a nation void of counsel, and there is no understanding in them**" | POEM | S5E23 | C |
+| D-32-29 | 29 | "**If they were wise, they would understand this, they would discern their latter end**" | POEM | S5E23 | C |
+| D-32-30 | 30 | "**How should one chase a thousand, and two put ten thousand to flight, except their Rock had given them over, and the LORD had delivered them up?**" | POEM | S5E23 | C |
+| D-32-31 | 31 | "**For their rock is not as our Rock, even our enemies themselves being judges**" | POEM | S5E23 | C |
+| D-32-32 | 32 | "**For their vine is of the vine of Sodom, and of the fields of Gomorrah; their grapes are grapes of gall, their clusters are bitter**" | POEM | S5E23 | C |
+| D-32-33 | 33 | "**Their wine is the venom of serpents, and the cruel poison of asps**" | POEM | S5E23 | C |
+| D-32-34 | 34 | "**Is not this laid up in store with Me, sealed up in My treasuries?**" | POEM | S5E23 | C |
+| D-32-35 | 35 | "**Vengeance is Mine, and recompense, against the time when their foot shall slip; for the day of their calamity is at hand, and the things that are to come upon them shall make haste**" | POEM | S5E23 | C |
+| D-32-36 | 36 | "**For the LORD will judge His people, and repent Himself for His servants; when He sees that their stay is gone, and there is none remaining, shut up or left at large**" | POEM | S5E23 | C |
+| D-32-37 | 37 | "**And it is said: Where are their gods, the rock in whom they trusted**" | POEM | S5E23 | C |
+| D-32-38 | 38 | "**Who did eat the fat of their sacrifices, and drank the wine of their drink offering? Let him rise up and help you, let him be your protection**" | POEM | S5E23 | C |
+| D-32-39 | 39 | "**See now that I, even I, am He, and there is no god with Me; I kill, and I make alive; I have wounded, and I heal; and there is none that can deliver out of My hand**" (resurrection of the dead **[T]**: "I kill and I make alive" the same person) | POEM | S5E23 | C |
+| D-32-40 | 40 | "**For I lift up My hand to heaven, and say: As I live forever**" | POEM | S5E23 | C |
+| D-32-41 | 41 | "**If I whet My glittering sword, and My hand take hold on judgment; I will render vengeance to Mine adversaries, and will recompense them that hate Me**" | POEM | S5E23 | C |
+| D-32-42 | 42 | "**I will make Mine arrows drunk with blood, and My sword shall devour flesh; with the blood of the slain and the captives, from the long-haired heads of the enemy**" | POEM | S5E23 | C |
+| D-32-43 | 43 | "**Sing aloud, O you nations, of His people; for He does avenge the blood of His servants, and does render vengeance to His adversaries, and does make expiation for the land of His people**" | POEM | S5E23 | C |
+| D-32-44 | 44 | **Moses came and spoke all the words of this song in the ears of the people, he, and Hoshea the son of Nun** (called Hoshea here: still humble in greatness **[T]**) | NARR | S5E23 | C |
+| D-32-45 | 45 | **When Moses made an end of speaking all these words to all Israel** | NARR | S5E23 | C |
+| D-32-46 | 46 | "**Set your heart unto all the words wherewith I testify against you this day; that you may charge your children therewith to observe to do all the words of this Torah**" | DIAL | S5E23 | C |
+| D-32-47 | 47 | "**For it is no vain thing for you (*lo davar rek hu mi-kem*); because it is your life, and through this thing you shall prolong your days upon the land, whither you go over the Jordan to possess it**" ("if it seems empty, it is from you" **[T]**) | DIAL | S5E23 | C |
+| D-32-48 | 48 | **The LORD spoke unto Moses that selfsame day (*be-etzem ha-yom ha-zeh*)** **[T]** (in broad daylight: "Let anyone who would stop him try") | NARR | S5E23 | C |
+| D-32-49 | 49 | "**Get you up into this mountain of Abarim, unto Mount Nebo, which is in the land of Moab, that is over against Jericho; and behold the land of Canaan, which I give unto the children of Israel for a possession**" | DIAL | S5E23 | C |
+| D-32-50 | 50 | "**And die in the mount whither you go up, and be gathered unto your people; as Aaron your brother died in Mount Hor, and was gathered unto his people**" (Moses saw Aaron's death and longed for such a death **[T]**) | DIAL | S5E23 | C |
+| D-32-51 | 51 | "**Because you trespassed against Me in the midst of the children of Israel at the waters of Meribath-kadesh, in the wilderness of Zin; because you sanctified Me not in the midst of the children of Israel**" | DIAL | S5E23 | C |
+| D-32-52 | 52 | "**For you shall see the land afar off (*mi-neged*); but you shall not go thither into the land which I give the children of Israel**" | DIAL | S5E23 | C |
 
 ## PARASHAT VEZOT HABERACHAH (33:1–34:12)
 
