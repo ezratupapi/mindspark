@@ -861,54 +861,54 @@
 ### Genesis 46 (1–34): Descent to Egypt, the Seventy Souls
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-46-01 | 1 | Israel journeys with all he has; comes to **Beersheba**; offers sacrifices to the God of his father Isaac | OFFR, ITIN | S1E35 | NS |
-| G-46-02 | 2–4 | Visions of the night: "**Jacob, Jacob**" "Here I am"; "I am God, the God of your father; **fear not to go down to Egypt**; there I will make you a great nation; **I will go down with you, and I will surely bring you up**; **Joseph shall put his hand on your eyes**" | DIAL, PROPH | S1E35 | NS |
-| G-46-03 | 5–7 | Jacob rises from Beersheba; his sons carry Jacob, little ones and wives in Pharaoh's wagons; take cattle and goods acquired in Canaan; come to Egypt, Jacob and all his seed: sons, grandsons, daughters, granddaughters | NARR, ITIN | S1E35 | NS |
-| G-46-04 | 8–9 | Names of the sons of Israel who came into Egypt: **Reuben**, Jacob's firstborn; his sons **Hanoch, Pallu, Hezron, Carmi** | GEN | S1E35 | NS |
-| G-46-05 | 10 | **Simeon**: **Jemuel, Jamin, Ohad, Jachin, Zohar, Shaul son of the Canaanite woman** | GEN | S1E35 | NS |
-| G-46-06 | 11 | **Levi**: **Gershon, Kohath, Merari** | GEN | S1E35 | NS |
-| G-46-07 | 12 | **Judah**: **Er, Onan, Shelah, Perez, Zerah** (Er and Onan died in Canaan); Perez's sons **Hezron, Hamul** | GEN | S1E35 | NS |
-| G-46-08 | 13 | **Issachar**: **Tola, Puvah, Iob, Shimron** | GEN | S1E35 | NS |
-| G-46-09 | 14 | **Zebulun**: **Sered, Elon, Jahleel** | GEN | S1E35 | NS |
-| G-46-10 | 15 | Sons of **Leah** borne in Paddan-aram, with **Dinah**: **33 souls** | GEN, CENS | S1E35 | NS |
-| G-46-11 | 16 | **Gad**: **Ziphion, Haggi, Shuni, Ezbon, Eri, Arodi, Areli** | GEN | S1E35 | NS |
-| G-46-12 | 17 | **Asher**: **Imnah, Ishvah, Ishvi, Beriah**, their sister **Serah**; Beriah's sons **Heber, Malchiel** **[T]** (Serah's long life) | GEN | S1E35 | NS |
-| G-46-13 | 18 | Sons of **Zilpah** (given by Laban to Leah): **16 souls** | CENS | S1E35 | NS |
-| G-46-14 | 19–20 | Sons of **Rachel**, Jacob's wife: **Joseph, Benjamin**; to Joseph in Egypt **Manasseh and Ephraim**, born by **Asenath** daughter of Poti-phera, priest of On | GEN | S1E35 | NS |
-| G-46-15 | 21 | **Benjamin**: **Bela, Becher, Ashbel, Gera, Naaman, Ehi, Rosh, Muppim, Huppim, Ard** | GEN | S1E35 | NS |
-| G-46-16 | 22 | Sons of Rachel: **14 souls** | CENS | S1E35 | NS |
-| G-46-17 | 23 | **Dan**: **Hushim** | GEN | S1E35 | NS |
-| G-46-18 | 24 | **Naphtali**: **Jahzeel, Guni, Jezer, Shillem** | GEN | S1E35 | NS |
-| G-46-19 | 25 | Sons of **Bilhah** (given by Laban to Rachel): **7 souls** | CENS | S1E35 | NS |
-| G-46-20 | 26 | All souls coming with Jacob to Egypt, from his loins, besides sons' wives: **66** | CENS | S1E35 | NS |
-| G-46-21 | 27 | Joseph's two sons born in Egypt; all the souls of the house of Jacob who came to Egypt: **70** **[T]** (how the count reaches 70, e.g. Jochebed born at the border) | CENS | S1E35 | NS |
-| G-46-22 | 28 | Judah sent ahead to Joseph to **show the way (*lehorot* **[T]**: establish a house of study)** to Goshen; they come into Goshen | NARR | S1E35 | NS |
-| G-46-23 | 29 | Joseph harnesses his chariot; goes up to meet Israel his father in Goshen; appears to him; **falls on his neck and weeps on his neck a good while** **[T]** (Jacob recites the Shema) | NARR | S1E35 | NS |
-| G-46-24 | 30 | Israel: "**Now let me die, since I have seen your face, that you are still alive**" | DIAL | S1E35 | NS |
-| G-46-25 | 31–34 | Joseph to his brothers and father's house: "I will tell Pharaoh: 'My brothers… are come; they are **shepherds**, men of cattle'… when Pharaoh asks 'What is your occupation?' say: 'Your servants have been men of cattle from our youth until now, both we and our fathers', that you may dwell in Goshen, for **every shepherd is an abomination to the Egyptians**" | DIAL | S1E35 | NS |
+| G-46-01 | 1 | Israel journeys with all he has; comes to **Beersheba**; offers sacrifices to the God of his father Isaac | OFFR, ITIN | S1E35 | C |
+| G-46-02 | 2–4 | Visions of the night: "**Jacob, Jacob**" "Here I am"; "I am God, the God of your father; **fear not to go down to Egypt**; there I will make you a great nation; **I will go down with you, and I will surely bring you up**; **Joseph shall put his hand on your eyes**" | DIAL, PROPH | S1E35 | C |
+| G-46-03 | 5–7 | Jacob rises from Beersheba; his sons carry Jacob, little ones and wives in Pharaoh's wagons; take cattle and goods acquired in Canaan; come to Egypt, Jacob and all his seed: sons, grandsons, daughters, granddaughters | NARR, ITIN | S1E35 | C |
+| G-46-04 | 8–9 | Names of the sons of Israel who came into Egypt: **Reuben**, Jacob's firstborn; his sons **Hanoch, Pallu, Hezron, Carmi** | GEN | S1E35 | C |
+| G-46-05 | 10 | **Simeon**: **Jemuel, Jamin, Ohad, Jachin, Zohar, Shaul son of the Canaanite woman** | GEN | S1E35 | C |
+| G-46-06 | 11 | **Levi**: **Gershon, Kohath, Merari** | GEN | S1E35 | C |
+| G-46-07 | 12 | **Judah**: **Er, Onan, Shelah, Perez, Zerah** (Er and Onan died in Canaan); Perez's sons **Hezron, Hamul** | GEN | S1E35 | C |
+| G-46-08 | 13 | **Issachar**: **Tola, Puvah, Iob, Shimron** | GEN | S1E35 | C |
+| G-46-09 | 14 | **Zebulun**: **Sered, Elon, Jahleel** | GEN | S1E35 | C |
+| G-46-10 | 15 | Sons of **Leah** borne in Paddan-aram, with **Dinah**: **33 souls** | GEN, CENS | S1E35 | C |
+| G-46-11 | 16 | **Gad**: **Ziphion, Haggi, Shuni, Ezbon, Eri, Arodi, Areli** | GEN | S1E35 | C |
+| G-46-12 | 17 | **Asher**: **Imnah, Ishvah, Ishvi, Beriah**, their sister **Serah**; Beriah's sons **Heber, Malchiel** **[T]** (Serah's long life) | GEN | S1E35 | C |
+| G-46-13 | 18 | Sons of **Zilpah** (given by Laban to Leah): **16 souls** | CENS | S1E35 | C |
+| G-46-14 | 19–20 | Sons of **Rachel**, Jacob's wife: **Joseph, Benjamin**; to Joseph in Egypt **Manasseh and Ephraim**, born by **Asenath** daughter of Poti-phera, priest of On | GEN | S1E35 | C |
+| G-46-15 | 21 | **Benjamin**: **Bela, Becher, Ashbel, Gera, Naaman, Ehi, Rosh, Muppim, Huppim, Ard** | GEN | S1E35 | C |
+| G-46-16 | 22 | Sons of Rachel: **14 souls** | CENS | S1E35 | C |
+| G-46-17 | 23 | **Dan**: **Hushim** | GEN | S1E35 | C |
+| G-46-18 | 24 | **Naphtali**: **Jahzeel, Guni, Jezer, Shillem** | GEN | S1E35 | C |
+| G-46-19 | 25 | Sons of **Bilhah** (given by Laban to Rachel): **7 souls** | CENS | S1E35 | C |
+| G-46-20 | 26 | All souls coming with Jacob to Egypt, from his loins, besides sons' wives: **66** | CENS | S1E35 | C |
+| G-46-21 | 27 | Joseph's two sons born in Egypt; all the souls of the house of Jacob who came to Egypt: **70** **[T]** (how the count reaches 70, e.g. Jochebed born at the border) | CENS | S1E35 | C |
+| G-46-22 | 28 | Judah sent ahead to Joseph to **show the way (*lehorot* **[T]**: establish a house of study)** to Goshen; they come into Goshen | NARR | S1E35 | C |
+| G-46-23 | 29 | Joseph harnesses his chariot; goes up to meet Israel his father in Goshen; appears to him; **falls on his neck and weeps on his neck a good while** **[T]** (Jacob recites the Shema) | NARR | S1E35 | C |
+| G-46-24 | 30 | Israel: "**Now let me die, since I have seen your face, that you are still alive**" | DIAL | S1E35 | C |
+| G-46-25 | 31–34 | Joseph to his brothers and father's house: "I will tell Pharaoh: 'My brothers… are come; they are **shepherds**, men of cattle'… when Pharaoh asks 'What is your occupation?' say: 'Your servants have been men of cattle from our youth until now, both we and our fathers', that you may dwell in Goshen, for **every shepherd is an abomination to the Egyptians**" | DIAL | S1E35 | C |
 
 ### Genesis 47:1–27
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-47-01 | 1 | Joseph tells Pharaoh: "My father and brothers, flocks, herds and all they have are come from Canaan; they are in Goshen" | DIAL | S1E35 | NS |
-| G-47-02 | 2 | From among his brothers he takes **five men** and presents them to Pharaoh **[T]** (which five) | NARR | S1E35 | NS |
-| G-47-03 | 3–4 | "What is your occupation?" "**Your servants are shepherds**, we and our fathers; to sojourn we have come, for there is no pasture… let your servants dwell in the land of Goshen" | DIAL | S1E35 | NS |
-| G-47-04 | 5–6 | Pharaoh to Joseph: "Your father and brothers are come to you; the land of Egypt is before you; in the **best of the land** make them dwell; in Goshen let them dwell; if you know able men among them, make them **chief herdsmen over my cattle**" | DIAL | S1E35 | NS |
-| G-47-05 | 7 | Joseph brings in **Jacob his father**, sets him before Pharaoh; **Jacob blesses Pharaoh** | NARR, BLESS | S1E35 | NS |
-| G-47-06 | 8 | "**How many are the days of the years of your life?**" | DIAL | S1E35 | NS |
-| G-47-07 | 9 | "The days of the years of my sojournings are **130 years**; **few and evil** have been the days of the years of my life; they have not reached the days of my fathers' lives" | DIAL | S1E35 | NS |
-| G-47-08 | 10 | Jacob blesses Pharaoh **[T]** (that the Nile would rise at his approach) and goes out from before Pharaoh | NARR, BLESS | S1E35 | NS |
-| G-47-09 | 11 | Joseph settles his father and brothers; gives them a possession in the best of Egypt, in the **land of Rameses**, as Pharaoh commanded | NARR, ITIN | S1E35 | NS |
-| G-47-10 | 12 | Joseph sustains his father, brothers and all his father's house with bread, according to the **little ones** | NARR | S1E35 | NS |
-| G-47-11 | 13–14 | No bread in all the land; famine very sore; Egypt and Canaan faint; Joseph gathers **all the money** in Egypt and Canaan for grain; brings it into Pharaoh's house | NARR | S1E35 | NS |
-| G-47-12 | 15–17 | Money spent; Egyptians: "Give us bread; why should we die before you? The money fails"; "Give your **cattle**; I will give you for your cattle"; horses, flocks, herds, donkeys; fed with bread that year | DIAL | S1E35 | NS |
-| G-47-13 | 18–19 | The next year: "We will not hide from my lord… nothing left but **our bodies and our lands**; buy us and our land for bread; we will be servants to Pharaoh; give seed, that we live, and the land be not desolate" | DIAL | S1E35 | NS |
-| G-47-14 | 20–21 | Joseph buys **all the land of Egypt** for Pharaoh, for every Egyptian sold his field; the land becomes Pharaoh's; the people he **removes to the cities** from one end of Egypt's border to the other | NARR | S1E35 | NS |
-| G-47-15 | 22 | Only the **land of the priests** he did not buy; the priests had a **portion from Pharaoh** and ate their portion; did not sell their land | NARR, LAW | S1E35 | NS |
-| G-47-16 | 23–24 | "Behold, I have bought you and your land today for Pharaoh; here is **seed**, sow the land; at the harvests give **a fifth to Pharaoh**, four parts yours for seed of the field and food for you, your households and your little ones" | DIAL, MEAS | S1E35 | NS |
-| G-47-17 | 25 | "**You have saved our lives**; let us find favor in my lord's eyes; we will be Pharaoh's servants" | DIAL | S1E35 | NS |
-| G-47-18 | 26 | Joseph makes it a **statute to this day** over Egypt that Pharaoh should have the fifth; only the priests' land not Pharaoh's | LAW | S1E35 | NS |
-| G-47-19 | 27 | Israel dwells in Egypt, in the land of **Goshen**; they get possessions, are **fruitful and multiply exceedingly** | NARR | S1E35 | NS |
+| G-47-01 | 1 | Joseph tells Pharaoh: "My father and brothers, flocks, herds and all they have are come from Canaan; they are in Goshen" | DIAL | S1E35 | C |
+| G-47-02 | 2 | From among his brothers he takes **five men** and presents them to Pharaoh **[T]** (which five) | NARR | S1E35 | C |
+| G-47-03 | 3–4 | "What is your occupation?" "**Your servants are shepherds**, we and our fathers; to sojourn we have come, for there is no pasture… let your servants dwell in the land of Goshen" | DIAL | S1E35 | C |
+| G-47-04 | 5–6 | Pharaoh to Joseph: "Your father and brothers are come to you; the land of Egypt is before you; in the **best of the land** make them dwell; in Goshen let them dwell; if you know able men among them, make them **chief herdsmen over my cattle**" | DIAL | S1E35 | C |
+| G-47-05 | 7 | Joseph brings in **Jacob his father**, sets him before Pharaoh; **Jacob blesses Pharaoh** | NARR, BLESS | S1E35 | C |
+| G-47-06 | 8 | "**How many are the days of the years of your life?**" | DIAL | S1E35 | C |
+| G-47-07 | 9 | "The days of the years of my sojournings are **130 years**; **few and evil** have been the days of the years of my life; they have not reached the days of my fathers' lives" | DIAL | S1E35 | C |
+| G-47-08 | 10 | Jacob blesses Pharaoh **[T]** (that the Nile would rise at his approach) and goes out from before Pharaoh | NARR, BLESS | S1E35 | C |
+| G-47-09 | 11 | Joseph settles his father and brothers; gives them a possession in the best of Egypt, in the **land of Rameses**, as Pharaoh commanded | NARR, ITIN | S1E35 | C |
+| G-47-10 | 12 | Joseph sustains his father, brothers and all his father's house with bread, according to the **little ones** | NARR | S1E35 | C |
+| G-47-11 | 13–14 | No bread in all the land; famine very sore; Egypt and Canaan faint; Joseph gathers **all the money** in Egypt and Canaan for grain; brings it into Pharaoh's house | NARR | S1E35 | C |
+| G-47-12 | 15–17 | Money spent; Egyptians: "Give us bread; why should we die before you? The money fails"; "Give your **cattle**; I will give you for your cattle"; horses, flocks, herds, donkeys; fed with bread that year | DIAL | S1E35 | C |
+| G-47-13 | 18–19 | The next year: "We will not hide from my lord… nothing left but **our bodies and our lands**; buy us and our land for bread; we will be servants to Pharaoh; give seed, that we live, and the land be not desolate" | DIAL | S1E35 | C |
+| G-47-14 | 20–21 | Joseph buys **all the land of Egypt** for Pharaoh, for every Egyptian sold his field; the land becomes Pharaoh's; the people he **removes to the cities** from one end of Egypt's border to the other | NARR | S1E35 | C |
+| G-47-15 | 22 | Only the **land of the priests** he did not buy; the priests had a **portion from Pharaoh** and ate their portion; did not sell their land | NARR, LAW | S1E35 | C |
+| G-47-16 | 23–24 | "Behold, I have bought you and your land today for Pharaoh; here is **seed**, sow the land; at the harvests give **a fifth to Pharaoh**, four parts yours for seed of the field and food for you, your households and your little ones" | DIAL, MEAS | S1E35 | C |
+| G-47-17 | 25 | "**You have saved our lives**; let us find favor in my lord's eyes; we will be Pharaoh's servants" | DIAL | S1E35 | C |
+| G-47-18 | 26 | Joseph makes it a **statute to this day** over Egypt that Pharaoh should have the fifth; only the priests' land not Pharaoh's | LAW | S1E35 | C |
+| G-47-19 | 27 | Israel dwells in Egypt, in the land of **Goshen**; they get possessions, are **fruitful and multiply exceedingly** | NARR | S1E35 | C |
 
 ## PARASHAT VAYECHI (47:28–50:26)
 
