@@ -741,49 +741,49 @@
 | D-23-08 | 8a [7a] | "**You shall not abhor an Edomite, for he is your brother**" | LAW | S5E16 | C |
 | D-23-09 | 8b [7b] | "**You shall not abhor an Egyptian, because you were a stranger in his land**" (gratitude for hosting, despite the slavery **[T]**) | LAW | S5E16 | C |
 | D-23-10 | 9 [8] | "**The children of the third generation that are born unto them may enter into the assembly of the LORD**" | LAW | S5E16 | C |
-| D-23-11 | 10 [9] | **The camp at war**: "**When you go forth in camp against your enemies, then you shall keep you from every evil thing**" (including evil speech **[T]**) | LAW | S5E17 | NS |
-| D-23-12 | 11 [10] | "**If there be among you any man, that is not clean by reason of that which chances him by night, then shall he go abroad out of the camp, he shall not come within the camp**" | LAW | S5E17 | NS |
-| D-23-13 | 12 [11] | "**But it shall be, when evening comes on, he shall bathe himself in water; and when the sun is down, he may come within the camp**" | LAW | S5E17 | NS |
-| D-23-14 | 13 [12] | **Sanitation**: "**You shall have a place also without the camp, whither you shall go forth abroad**" | LAW | S5E17 | NS |
-| D-23-15 | 14 [13] | "**You shall have a paddle (*yated*) among your weapons; and it shall be, when you sit down abroad, you shall dig therewith, and shall turn back and cover that which comes from you**" | LAW | S5E17 | NS |
-| D-23-16 | 15 [14] | "**For the LORD your God walks in the midst of your camp, to deliver you, and to give up your enemies before you; therefore shall your camp be holy; that He see no unseemly thing (*ervat davar*) in you, and turn away from you**" (no prayer or Torah in an unclean place **[T]**) | LAW | S5E17 | NS |
-| D-23-17 | 16 [15] | **The escaped slave**: "**You shall not deliver unto his master a bondman that is escaped from his master unto you**" | LAW | S5E17 | NS |
-| D-23-18 | 17 [16] | "**He shall dwell with you, in the midst of you, in the place which he shall choose within one of your gates, where it likes him best; you shall not wrong him**" | LAW | S5E17 | NS |
-| D-23-19 | 18 [17] | "**There shall be no *kedeshah* (cult prostitute) of the daughters of Israel, neither shall there be a *kadesh* of the sons of Israel**" **[U]** | LAW | S5E17 | NS |
-| D-23-20 | 19 [18] | "**You shall not bring the hire of a harlot, or the price of a dog, into the house of the LORD your God for any vow; for even both these are an abomination unto the LORD your God**" | LAW | S5E17 | NS |
-| D-23-21 | 20 [19] | **Interest**: "**You shall not lend upon interest to your brother: interest of money, interest of victuals, interest of any thing that is lent upon interest**" (also forbidding the borrower, guarantor, witnesses and scribe **[T]**) | LAW | S5E17 | NS |
-| D-23-22 | 21 [20] | "**Unto a foreigner you may lend upon interest; but unto your brother you shall not lend upon interest; that the LORD your God may bless you in all that you put your hand unto, in the land whither you go in to possess it**" | LAW | S5E17 | NS |
-| D-23-23 | 22 [21] | **Vows**: "**When you shall vow a vow unto the LORD your God, you shall not be slack to pay it; for the LORD your God will surely require it of you; and it would be sin in you**" (by the next pilgrimage festival, *bal te'acher* **[T]**) | LAW | S5E17 | NS |
-| D-23-24 | 23 [22] | "**But if you shall forbear to vow, it shall be no sin in you**" | LAW | S5E17 | NS |
-| D-23-25 | 24 [23] | "**That which is gone out of your lips you shall observe and do; according as you have vowed freely unto the LORD your God, even that which you have promised with your mouth**" | LAW | S5E17 | NS |
-| D-23-26 | 25 [24] | **The worker's right to eat**: "**When you come into your neighbor's vineyard, then you may eat grapes until you have enough at your own pleasure; but you shall not put any in your vessel**" (only a hired worker, during work **[T]**) | LAW | S5E17 | NS |
-| D-23-27 | 26 [25] | "**When you come into your neighbor's standing grain, then you may pluck ears with your hand; but you shall not move a sickle unto your neighbor's standing grain**" | LAW | S5E17 | NS |
+| D-23-11 | 10 [9] | **The camp at war**: "**When you go forth in camp against your enemies, then you shall keep you from every evil thing**" (including evil speech **[T]**) | LAW | S5E17 | C |
+| D-23-12 | 11 [10] | "**If there be among you any man, that is not clean by reason of that which chances him by night, then shall he go abroad out of the camp, he shall not come within the camp**" | LAW | S5E17 | C |
+| D-23-13 | 12 [11] | "**But it shall be, when evening comes on, he shall bathe himself in water; and when the sun is down, he may come within the camp**" | LAW | S5E17 | C |
+| D-23-14 | 13 [12] | **Sanitation**: "**You shall have a place also without the camp, whither you shall go forth abroad**" | LAW | S5E17 | C |
+| D-23-15 | 14 [13] | "**You shall have a paddle (*yated*) among your weapons; and it shall be, when you sit down abroad, you shall dig therewith, and shall turn back and cover that which comes from you**" | LAW | S5E17 | C |
+| D-23-16 | 15 [14] | "**For the LORD your God walks in the midst of your camp, to deliver you, and to give up your enemies before you; therefore shall your camp be holy; that He see no unseemly thing (*ervat davar*) in you, and turn away from you**" (no prayer or Torah in an unclean place **[T]**) | LAW | S5E17 | C |
+| D-23-17 | 16 [15] | **The escaped slave**: "**You shall not deliver unto his master a bondman that is escaped from his master unto you**" | LAW | S5E17 | C |
+| D-23-18 | 17 [16] | "**He shall dwell with you, in the midst of you, in the place which he shall choose within one of your gates, where it likes him best; you shall not wrong him**" | LAW | S5E17 | C |
+| D-23-19 | 18 [17] | "**There shall be no *kedeshah* (cult prostitute) of the daughters of Israel, neither shall there be a *kadesh* of the sons of Israel**" **[U]** | LAW | S5E17 | C |
+| D-23-20 | 19 [18] | "**You shall not bring the hire of a harlot, or the price of a dog, into the house of the LORD your God for any vow; for even both these are an abomination unto the LORD your God**" | LAW | S5E17 | C |
+| D-23-21 | 20 [19] | **Interest**: "**You shall not lend upon interest to your brother: interest of money, interest of victuals, interest of any thing that is lent upon interest**" (also forbidding the borrower, guarantor, witnesses and scribe **[T]**) | LAW | S5E17 | C |
+| D-23-22 | 21 [20] | "**Unto a foreigner you may lend upon interest; but unto your brother you shall not lend upon interest; that the LORD your God may bless you in all that you put your hand unto, in the land whither you go in to possess it**" | LAW | S5E17 | C |
+| D-23-23 | 22 [21] | **Vows**: "**When you shall vow a vow unto the LORD your God, you shall not be slack to pay it; for the LORD your God will surely require it of you; and it would be sin in you**" (by the next pilgrimage festival, *bal te'acher* **[T]**) | LAW | S5E17 | C |
+| D-23-24 | 23 [22] | "**But if you shall forbear to vow, it shall be no sin in you**" | LAW | S5E17 | C |
+| D-23-25 | 24 [23] | "**That which is gone out of your lips you shall observe and do; according as you have vowed freely unto the LORD your God, even that which you have promised with your mouth**" | LAW | S5E17 | C |
+| D-23-26 | 25 [24] | **The worker's right to eat**: "**When you come into your neighbor's vineyard, then you may eat grapes until you have enough at your own pleasure; but you shall not put any in your vessel**" (only a hired worker, during work **[T]**) | LAW | S5E17 | C |
+| D-23-27 | 26 [25] | "**When you come into your neighbor's standing grain, then you may pluck ears with your hand; but you shall not move a sickle unto your neighbor's standing grain**" | LAW | S5E17 | C |
 
 ### Deuteronomy 24 (1–22)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-24-01 | 1 | **Divorce (*get*)**: "**When a man takes a wife, and marries her, then it comes to pass, if she find no favor in his eyes, because he has found some unseemly thing (*ervat davar*) in her, that he writes her a bill of divorcement (*sefer keritut*), and gives it in her hand, and sends her out of his house**" **[T]** (Beit Shammai vs Beit Hillel on the grounds; the ketubah protects her) | LAW | S5E17 | NS |
-| D-24-02 | 2 | "**And she departs out of his house, and goes and becomes another man's wife**" | LAW | S5E17 | NS |
-| D-24-03 | 3 | "**And the latter husband hate her, and write her a bill of divorcement… or if the latter husband die, who took her to be his wife**" | LAW | S5E17 | NS |
-| D-24-04 | 4 | "**Her former husband, who sent her away, may not take her again to be his wife, after that she is defiled; for that is abomination before the LORD; and you shall not cause the land to sin**" | LAW | S5E17 | NS |
-| D-24-05 | 5 | **The newlywed's exemption**: "**When a man takes a new wife, he shall not go out in the host, neither shall he be charged with any business; he shall be free for his house one year, and shall cheer his wife whom he has taken**" | LAW | S5E17 | NS |
-| D-24-06 | 6 | "**No man shall take the mill or the upper millstone to pledge; for he takes a man's life to pledge**" (tools of livelihood **[T]**) | LAW | S5E17 | NS |
-| D-24-07 | 7 | **Kidnapping**: "**If a man be found stealing any of his brethren of the children of Israel, and he deal with him as a slave, and sell him; then that thief shall die; so shall you put away the evil from the midst of you**" | LAW | S5E17 | NS |
-| D-24-08 | 8 | "**Take heed in the plague of tzara'at, that you observe diligently, and do according to all that the priests the Levites shall teach you; as I commanded them, so you shall observe to do**" (not to cut away the signs **[T]**) | LAW | S5E17 | NS |
-| D-24-09 | 9 | "**Remember what the LORD your God did unto Miriam, by the way as you came forth out of Egypt**" (one of the six remembrances; against evil speech **[T]**; callback: Num 12) | LAW | S5E17 | NS |
-| D-24-10 | 10 | **Pledges**: "**When you lend your neighbor any manner of loan, you shall not go into his house to fetch his pledge**" | LAW | S5E17 | NS |
-| D-24-11 | 11 | "**You shall stand without, and the man to whom you lend shall bring forth the pledge without unto you**" (dignity of the borrower **[T]**) | LAW | S5E17 | NS |
-| D-24-12 | 12 | "**If he be a poor man, you shall not sleep with his pledge**" | LAW | S5E17 | NS |
-| D-24-13 | 13 | "**You shall surely restore to him the pledge when the sun goes down, that he may sleep in his garment, and bless you; and it shall be righteousness unto you before the LORD your God**" | LAW | S5E17 | NS |
-| D-24-14 | 14 | **Wages**: "**You shall not oppress a hired servant that is poor and needy, whether he be of your brethren, or of your strangers that are in your land within your gates**" | LAW | S5E17 | NS |
-| D-24-15 | 15 | "**In the same day you shall give him his hire, neither shall the sun go down upon it; for he is poor, and sets his heart upon it (*elav hu nosei et nafsho*, risks his life for it **[T]**); lest he cry against you unto the LORD, and it be sin in you**" | LAW | S5E17 | NS |
-| D-24-16 | 16 | "**The fathers shall not be put to death for the children, neither shall the children be put to death for the fathers; every man shall be put to death for his own sin**" (also: relatives may not testify **[T]**) | LAW | S5E17 | NS |
-| D-24-17 | 17 | "**You shall not pervert the justice due to the stranger, or to the fatherless; nor take the widow's raiment to pledge**" | LAW | S5E17 | NS |
-| D-24-18 | 18 | "**But you shall remember that you were a bondman in Egypt, and the LORD your God redeemed you thence; therefore I command you to do this thing**" | LAW | S5E17 | NS |
-| D-24-19 | 19 | **The forgotten sheaf (*shichechah*)**: "**When you reap your harvest in your field, and have forgotten a sheaf in the field, you shall not go back to fetch it; it shall be for the stranger, for the fatherless, and for the widow; that the LORD your God may bless you in all the work of your hands**" **[T]** (blessed even for an unintentional good deed) | LAW | S5E17 | NS |
-| D-24-20 | 20 | "**When you beat your olive-tree, you shall not go over the boughs again; it shall be for the stranger, for the fatherless, and for the widow**" | LAW | S5E17 | NS |
-| D-24-21 | 21 | "**When you gather the grapes of your vineyard, you shall not glean it after you; it shall be for the stranger, for the fatherless, and for the widow**" | LAW | S5E17 | NS |
-| D-24-22 | 22 | "**You shall remember that you were a bondman in the land of Egypt; therefore I command you to do this thing**" | LAW | S5E17 | NS |
+| D-24-01 | 1 | **Divorce (*get*)**: "**When a man takes a wife, and marries her, then it comes to pass, if she find no favor in his eyes, because he has found some unseemly thing (*ervat davar*) in her, that he writes her a bill of divorcement (*sefer keritut*), and gives it in her hand, and sends her out of his house**" **[T]** (Beit Shammai vs Beit Hillel on the grounds; the ketubah protects her) | LAW | S5E17 | C |
+| D-24-02 | 2 | "**And she departs out of his house, and goes and becomes another man's wife**" | LAW | S5E17 | C |
+| D-24-03 | 3 | "**And the latter husband hate her, and write her a bill of divorcement… or if the latter husband die, who took her to be his wife**" | LAW | S5E17 | C |
+| D-24-04 | 4 | "**Her former husband, who sent her away, may not take her again to be his wife, after that she is defiled; for that is abomination before the LORD; and you shall not cause the land to sin**" | LAW | S5E17 | C |
+| D-24-05 | 5 | **The newlywed's exemption**: "**When a man takes a new wife, he shall not go out in the host, neither shall he be charged with any business; he shall be free for his house one year, and shall cheer his wife whom he has taken**" | LAW | S5E17 | C |
+| D-24-06 | 6 | "**No man shall take the mill or the upper millstone to pledge; for he takes a man's life to pledge**" (tools of livelihood **[T]**) | LAW | S5E17 | C |
+| D-24-07 | 7 | **Kidnapping**: "**If a man be found stealing any of his brethren of the children of Israel, and he deal with him as a slave, and sell him; then that thief shall die; so shall you put away the evil from the midst of you**" | LAW | S5E17 | C |
+| D-24-08 | 8 | "**Take heed in the plague of tzara'at, that you observe diligently, and do according to all that the priests the Levites shall teach you; as I commanded them, so you shall observe to do**" (not to cut away the signs **[T]**) | LAW | S5E17 | C |
+| D-24-09 | 9 | "**Remember what the LORD your God did unto Miriam, by the way as you came forth out of Egypt**" (one of the six remembrances; against evil speech **[T]**; callback: Num 12) | LAW | S5E17 | C |
+| D-24-10 | 10 | **Pledges**: "**When you lend your neighbor any manner of loan, you shall not go into his house to fetch his pledge**" | LAW | S5E17 | C |
+| D-24-11 | 11 | "**You shall stand without, and the man to whom you lend shall bring forth the pledge without unto you**" (dignity of the borrower **[T]**) | LAW | S5E17 | C |
+| D-24-12 | 12 | "**If he be a poor man, you shall not sleep with his pledge**" | LAW | S5E17 | C |
+| D-24-13 | 13 | "**You shall surely restore to him the pledge when the sun goes down, that he may sleep in his garment, and bless you; and it shall be righteousness unto you before the LORD your God**" | LAW | S5E17 | C |
+| D-24-14 | 14 | **Wages**: "**You shall not oppress a hired servant that is poor and needy, whether he be of your brethren, or of your strangers that are in your land within your gates**" | LAW | S5E17 | C |
+| D-24-15 | 15 | "**In the same day you shall give him his hire, neither shall the sun go down upon it; for he is poor, and sets his heart upon it (*elav hu nosei et nafsho*, risks his life for it **[T]**); lest he cry against you unto the LORD, and it be sin in you**" | LAW | S5E17 | C |
+| D-24-16 | 16 | "**The fathers shall not be put to death for the children, neither shall the children be put to death for the fathers; every man shall be put to death for his own sin**" (also: relatives may not testify **[T]**) | LAW | S5E17 | C |
+| D-24-17 | 17 | "**You shall not pervert the justice due to the stranger, or to the fatherless; nor take the widow's raiment to pledge**" | LAW | S5E17 | C |
+| D-24-18 | 18 | "**But you shall remember that you were a bondman in Egypt, and the LORD your God redeemed you thence; therefore I command you to do this thing**" | LAW | S5E17 | C |
+| D-24-19 | 19 | **The forgotten sheaf (*shichechah*)**: "**When you reap your harvest in your field, and have forgotten a sheaf in the field, you shall not go back to fetch it; it shall be for the stranger, for the fatherless, and for the widow; that the LORD your God may bless you in all the work of your hands**" **[T]** (blessed even for an unintentional good deed) | LAW | S5E17 | C |
+| D-24-20 | 20 | "**When you beat your olive-tree, you shall not go over the boughs again; it shall be for the stranger, for the fatherless, and for the widow**" | LAW | S5E17 | C |
+| D-24-21 | 21 | "**When you gather the grapes of your vineyard, you shall not glean it after you; it shall be for the stranger, for the fatherless, and for the widow**" | LAW | S5E17 | C |
+| D-24-22 | 22 | "**You shall remember that you were a bondman in the land of Egypt; therefore I command you to do this thing**" | LAW | S5E17 | C |
 
 ### Deuteronomy 25 (1–19)
 | ID | Vv. | Content | Tags | Ep | St |
