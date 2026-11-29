@@ -730,54 +730,54 @@
 ### Exodus 27:20–21
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-27-18 | 20 | "**Command (*Tetzaveh*)** Israel to bring you **pure olive oil, beaten (*zayit zach katit*), for the light**, to cause a lamp **to burn continually (*ner tamid*)**" **[T]** (the first drop; Moses's name absent from the parashah) | LAW | S2E21 | NS |
-| E-27-19 | 21 | "In the **Tent of Meeting, outside the veil before the Testimony**, **Aaron and his sons shall set it in order from evening to morning** before the LORD; a **statute forever** throughout their generations" | LAW | S2E21 | NS |
+| E-27-18 | 20 | "**Command (*Tetzaveh*)** Israel to bring you **pure olive oil, beaten (*zayit zach katit*), for the light**, to cause a lamp **to burn continually (*ner tamid*)**" **[T]** (the first drop; Moses's name absent from the parashah) | LAW | S2E21 | C |
+| E-27-19 | 21 | "In the **Tent of Meeting, outside the veil before the Testimony**, **Aaron and his sons shall set it in order from evening to morning** before the LORD; a **statute forever** throughout their generations" | LAW | S2E21 | C |
 
 ### Exodus 28 (1–43): the Priestly Garments
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-28-01 | 1 | "**Bring near to you Aaron your brother, and his sons with him**, from among Israel, to **minister to Me in the priest's office (*le-chahano*)**: **Aaron, Nadab, Abihu, Eleazar, Ithamar**" | LAW | S2E21 | NS |
-| E-28-02 | 2 | "Make **holy garments (*bigdei kodesh*)** for Aaron your brother, **for glory and for beauty (*le-chavod u-le-tifaret*)**" | LAW | S2E21 | NS |
-| E-28-03 | 3 | "Speak to **all the wise-hearted (*chachmei lev*)**, whom I have filled with the **spirit of wisdom**, that they make Aaron's garments **to sanctify him**" | LAW | S2E21 | NS |
-| E-28-04 | 4 | The garments: **a breastplate (*choshen*)**, **an ephod**, **a robe (*me'il*)**, **a tunic of checker work (*ketonet tashbetz*)**, **a mitre (*mitznefet*)**, **a girdle/sash (*avnet*)**; for Aaron and his sons | LAW, LIST | S2E21 | NS |
-| E-28-05 | 5 | They take **the gold, blue, purple, scarlet, and fine linen** | MEAS | S2E21 | NS |
-| E-28-06 | 6 | **The Ephod**: **gold, blue, purple, scarlet, fine twined linen**, **skilled work** **[U]** (apron-like garment) | MEAS | S2E21 | NS |
-| E-28-07 | 7 | **Two shoulder-pieces (*ketefot*)** joined at its two ends | MEAS | S2E21 | NS |
-| E-28-08 | 8 | **The skillfully woven band (*cheshev afudato*)**, of one piece with it, same materials | MEAS | S2E21 | NS |
-| E-28-09 | 9–10 | **Two shoham stones** **[U]**; engrave on them **the names of the sons of Israel**: **six names on one stone, six on the other, according to their birth** | MEAS | S2E21 | NS |
-| E-28-10 | 11 | **With the work of an engraver in stone, like the engravings of a signet (*pitucheh chotam*)**; enclose them in **settings (*mishbetzot*) of gold** | MEAS | S2E21 | NS |
-| E-28-11 | 12 | Put the two stones **upon the shoulder-pieces of the ephod**, **stones of memorial (*avnei zikaron*)**; **Aaron shall bear their names before the LORD upon his two shoulders** | MEAS, LAW | S2E21 | NS |
-| E-28-12 | 13–14 | **Settings of gold**; **two chains of pure gold, twisted like cords (*migbalot ma'aseh avot*)**; fasten the chains to the settings | MEAS | S2E21 | NS |
-| E-28-13 | 15 | **The Breastplate of Judgment (*Choshen Mishpat*)**: skilled work, like the ephod: gold, blue, purple, scarlet, fine twined linen | MEAS | S2E21 | NS |
-| E-28-14 | 16 | **Foursquare, doubled (*kaful*)**; **a span (*zeret*) its length, a span its breadth** | MEAS | S2E21 | NS |
-| E-28-15 | 17 | **Four rows of stones**; **Row 1: *odem* (carnelian/ruby?), *pitdah* (topaz?), *bareket* (emerald/smaragd?)** **[U]** | MEAS | S2E21 | NS |
-| E-28-16 | 18 | **Row 2: *nofech* (carbuncle/turquoise?), *sapir* (sapphire/lapis?), *yahalom* (emerald/diamond?)** **[U]** | MEAS | S2E21 | NS |
-| E-28-17 | 19 | **Row 3: *leshem* (jacinth?), *shevo* (agate?), *achlamah* (amethyst?)** **[U]** | MEAS | S2E21 | NS |
-| E-28-18 | 20 | **Row 4: *tarshish* (beryl/chrysolite?), *shoham* (onyx?), *yashfeh* (jasper?)**; enclosed in gold settings **[U]** | MEAS | S2E21 | NS |
-| E-28-19 | 21 | The stones **according to the names of the sons of Israel, twelve**; like signet engravings, **each according to his name, for the twelve tribes** | MEAS | S2E21 | NS |
-| E-28-20 | 22 | **Chains of plaited work (*sharshot gavlut*)** of pure gold on the breastplate | MEAS | S2E21 | NS |
-| E-28-21 | 23–24 | **Two rings of gold** on the two ends of the breastplate; put the **two golden cords** in the two rings | MEAS | S2E21 | NS |
-| E-28-22 | 25 | The other two ends of the cords to the **two settings**, upon the **shoulder-pieces of the ephod, in the forepart** | MEAS | S2E21 | NS |
-| E-28-23 | 26 | **Two rings of gold** on the two lower ends of the breastplate, on its **inward edge toward the ephod** | MEAS | S2E21 | NS |
-| E-28-24 | 27 | **Two more rings of gold** on the two shoulder-pieces underneath, toward its forepart, **near its coupling, above the band** | MEAS | S2E21 | NS |
-| E-28-25 | 28 | **Bind the breastplate by its rings to the rings of the ephod with a thread of blue (*petil tekhelet*)**; **the breastplate not be loosed from the ephod** (a prohibition **[T]**) | MEAS, LAW | S2E21 | NS |
-| E-28-26 | 29 | **Aaron shall bear the names of the sons of Israel in the breastplate of judgment upon his heart**, when he goes into the holy place, for a memorial continually | LAW | S2E21 | NS |
-| E-28-27 | 30 | "Put in the breastplate **the Urim and the Thummim** **[U][T]** (the Divine Name placed within, by which the letters lit up); they shall be upon Aaron's heart; **Aaron shall bear the judgment of Israel upon his heart** continually" | LAW | S2E21 | NS |
-| E-28-28 | 31 | **The Robe of the Ephod (*Me'il*)**: **all of blue (*kelil tekhelet*)** | MEAS | S2E21 | NS |
-| E-28-29 | 32 | **A hole for the head (*pi rosho*)** in the middle; **a binding of woven work round about the hole, like the hole of a coat of mail (*tachra*)**, **that it be not rent** (a prohibition **[T]**) | MEAS, LAW | S2E21 | NS |
-| E-28-30 | 33 | Upon its **skirts (hem)**: **pomegranates (*rimonim*) of blue, purple and scarlet** round about; and **bells (*pa'amonim*) of gold between them** round about | MEAS | S2E21 | NS |
-| E-28-31 | 34 | "**A golden bell and a pomegranate, a golden bell and a pomegranate**, upon the skirts of the robe round about" **[T]** (72 bells) | MEAS | S2E21 | NS |
-| E-28-32 | 35 | "It shall be upon Aaron to minister; **its sound shall be heard** when he goes into the holy place… **that he die not**" | LAW | S2E21 | NS |
-| E-28-33 | 36 | **The Plate (*Tzitz*)**: **pure gold**; engrave on it **like a signet**: "**HOLY TO THE LORD (*Kodesh la-Adonai*)**" | MEAS | S2E21 | NS |
-| E-28-34 | 37 | Put it **on a thread of blue**, upon **the mitre**, **upon the forefront of the mitre** | MEAS | S2E21 | NS |
-| E-28-35 | 38 | Upon **Aaron's forehead**; **Aaron shall bear the iniquity of the holy things** which Israel hallow; **always upon his forehead**, that they may be **accepted (*le-ratzon*)** before the LORD | LAW | S2E21 | NS |
-| E-28-36 | 39a | **The Tunic (*Ketonet*)**: **checker work (*shibatzta*) of fine linen** | MEAS | S2E21 | NS |
-| E-28-37 | 39b | **The Mitre (*Mitznefet*) of fine linen** | MEAS | S2E21 | NS |
-| E-28-38 | 39c | **The Sash (*Avnet*), the work of the embroiderer** | MEAS | S2E21 | NS |
-| E-28-39 | 40 | **For Aaron's sons**: **tunics, sashes, and headdresses (*migba'ot*)**, for glory and beauty | MEAS | S2E21 | NS |
-| E-28-40 | 41 | "Put them upon Aaron your brother and his sons; **anoint them (*u-mashachta*), consecrate them (*u-mileita et yadam*, "fill their hands"), sanctify them**, that they minister to Me" | LAW | S2E21 | NS |
-| E-28-41 | 42 | **Linen breeches (*michnesei vad*)** to cover the flesh of their nakedness, **from the loins even to the thighs** | MEAS | S2E21 | NS |
-| E-28-42 | 43 | Upon Aaron and his sons when they go into the Tent of Meeting or come near to the altar, **that they bear not iniquity and die**; a statute forever to him and his seed | LAW | S2E21 | NS |
+| E-28-01 | 1 | "**Bring near to you Aaron your brother, and his sons with him**, from among Israel, to **minister to Me in the priest's office (*le-chahano*)**: **Aaron, Nadab, Abihu, Eleazar, Ithamar**" | LAW | S2E21 | C |
+| E-28-02 | 2 | "Make **holy garments (*bigdei kodesh*)** for Aaron your brother, **for glory and for beauty (*le-chavod u-le-tifaret*)**" | LAW | S2E21 | C |
+| E-28-03 | 3 | "Speak to **all the wise-hearted (*chachmei lev*)**, whom I have filled with the **spirit of wisdom**, that they make Aaron's garments **to sanctify him**" | LAW | S2E21 | C |
+| E-28-04 | 4 | The garments: **a breastplate (*choshen*)**, **an ephod**, **a robe (*me'il*)**, **a tunic of checker work (*ketonet tashbetz*)**, **a mitre (*mitznefet*)**, **a girdle/sash (*avnet*)**; for Aaron and his sons | LAW, LIST | S2E21 | C |
+| E-28-05 | 5 | They take **the gold, blue, purple, scarlet, and fine linen** | MEAS | S2E21 | C |
+| E-28-06 | 6 | **The Ephod**: **gold, blue, purple, scarlet, fine twined linen**, **skilled work** **[U]** (apron-like garment) | MEAS | S2E21 | C |
+| E-28-07 | 7 | **Two shoulder-pieces (*ketefot*)** joined at its two ends | MEAS | S2E21 | C |
+| E-28-08 | 8 | **The skillfully woven band (*cheshev afudato*)**, of one piece with it, same materials | MEAS | S2E21 | C |
+| E-28-09 | 9–10 | **Two shoham stones** **[U]**; engrave on them **the names of the sons of Israel**: **six names on one stone, six on the other, according to their birth** | MEAS | S2E21 | C |
+| E-28-10 | 11 | **With the work of an engraver in stone, like the engravings of a signet (*pitucheh chotam*)**; enclose them in **settings (*mishbetzot*) of gold** | MEAS | S2E21 | C |
+| E-28-11 | 12 | Put the two stones **upon the shoulder-pieces of the ephod**, **stones of memorial (*avnei zikaron*)**; **Aaron shall bear their names before the LORD upon his two shoulders** | MEAS, LAW | S2E21 | C |
+| E-28-12 | 13–14 | **Settings of gold**; **two chains of pure gold, twisted like cords (*migbalot ma'aseh avot*)**; fasten the chains to the settings | MEAS | S2E21 | C |
+| E-28-13 | 15 | **The Breastplate of Judgment (*Choshen Mishpat*)**: skilled work, like the ephod: gold, blue, purple, scarlet, fine twined linen | MEAS | S2E21 | C |
+| E-28-14 | 16 | **Foursquare, doubled (*kaful*)**; **a span (*zeret*) its length, a span its breadth** | MEAS | S2E21 | C |
+| E-28-15 | 17 | **Four rows of stones**; **Row 1: *odem* (carnelian/ruby?), *pitdah* (topaz?), *bareket* (emerald/smaragd?)** **[U]** | MEAS | S2E21 | C |
+| E-28-16 | 18 | **Row 2: *nofech* (carbuncle/turquoise?), *sapir* (sapphire/lapis?), *yahalom* (emerald/diamond?)** **[U]** | MEAS | S2E21 | C |
+| E-28-17 | 19 | **Row 3: *leshem* (jacinth?), *shevo* (agate?), *achlamah* (amethyst?)** **[U]** | MEAS | S2E21 | C |
+| E-28-18 | 20 | **Row 4: *tarshish* (beryl/chrysolite?), *shoham* (onyx?), *yashfeh* (jasper?)**; enclosed in gold settings **[U]** | MEAS | S2E21 | C |
+| E-28-19 | 21 | The stones **according to the names of the sons of Israel, twelve**; like signet engravings, **each according to his name, for the twelve tribes** | MEAS | S2E21 | C |
+| E-28-20 | 22 | **Chains of plaited work (*sharshot gavlut*)** of pure gold on the breastplate | MEAS | S2E21 | C |
+| E-28-21 | 23–24 | **Two rings of gold** on the two ends of the breastplate; put the **two golden cords** in the two rings | MEAS | S2E21 | C |
+| E-28-22 | 25 | The other two ends of the cords to the **two settings**, upon the **shoulder-pieces of the ephod, in the forepart** | MEAS | S2E21 | C |
+| E-28-23 | 26 | **Two rings of gold** on the two lower ends of the breastplate, on its **inward edge toward the ephod** | MEAS | S2E21 | C |
+| E-28-24 | 27 | **Two more rings of gold** on the two shoulder-pieces underneath, toward its forepart, **near its coupling, above the band** | MEAS | S2E21 | C |
+| E-28-25 | 28 | **Bind the breastplate by its rings to the rings of the ephod with a thread of blue (*petil tekhelet*)**; **the breastplate not be loosed from the ephod** (a prohibition **[T]**) | MEAS, LAW | S2E21 | C |
+| E-28-26 | 29 | **Aaron shall bear the names of the sons of Israel in the breastplate of judgment upon his heart**, when he goes into the holy place, for a memorial continually | LAW | S2E21 | C |
+| E-28-27 | 30 | "Put in the breastplate **the Urim and the Thummim** **[U][T]** (the Divine Name placed within, by which the letters lit up); they shall be upon Aaron's heart; **Aaron shall bear the judgment of Israel upon his heart** continually" | LAW | S2E21 | C |
+| E-28-28 | 31 | **The Robe of the Ephod (*Me'il*)**: **all of blue (*kelil tekhelet*)** | MEAS | S2E21 | C |
+| E-28-29 | 32 | **A hole for the head (*pi rosho*)** in the middle; **a binding of woven work round about the hole, like the hole of a coat of mail (*tachra*)**, **that it be not rent** (a prohibition **[T]**) | MEAS, LAW | S2E21 | C |
+| E-28-30 | 33 | Upon its **skirts (hem)**: **pomegranates (*rimonim*) of blue, purple and scarlet** round about; and **bells (*pa'amonim*) of gold between them** round about | MEAS | S2E21 | C |
+| E-28-31 | 34 | "**A golden bell and a pomegranate, a golden bell and a pomegranate**, upon the skirts of the robe round about" **[T]** (72 bells) | MEAS | S2E21 | C |
+| E-28-32 | 35 | "It shall be upon Aaron to minister; **its sound shall be heard** when he goes into the holy place… **that he die not**" | LAW | S2E21 | C |
+| E-28-33 | 36 | **The Plate (*Tzitz*)**: **pure gold**; engrave on it **like a signet**: "**HOLY TO THE LORD (*Kodesh la-Adonai*)**" | MEAS | S2E21 | C |
+| E-28-34 | 37 | Put it **on a thread of blue**, upon **the mitre**, **upon the forefront of the mitre** | MEAS | S2E21 | C |
+| E-28-35 | 38 | Upon **Aaron's forehead**; **Aaron shall bear the iniquity of the holy things** which Israel hallow; **always upon his forehead**, that they may be **accepted (*le-ratzon*)** before the LORD | LAW | S2E21 | C |
+| E-28-36 | 39a | **The Tunic (*Ketonet*)**: **checker work (*shibatzta*) of fine linen** | MEAS | S2E21 | C |
+| E-28-37 | 39b | **The Mitre (*Mitznefet*) of fine linen** | MEAS | S2E21 | C |
+| E-28-38 | 39c | **The Sash (*Avnet*), the work of the embroiderer** | MEAS | S2E21 | C |
+| E-28-39 | 40 | **For Aaron's sons**: **tunics, sashes, and headdresses (*migba'ot*)**, for glory and beauty | MEAS | S2E21 | C |
+| E-28-40 | 41 | "Put them upon Aaron your brother and his sons; **anoint them (*u-mashachta*), consecrate them (*u-mileita et yadam*, "fill their hands"), sanctify them**, that they minister to Me" | LAW | S2E21 | C |
+| E-28-41 | 42 | **Linen breeches (*michnesei vad*)** to cover the flesh of their nakedness, **from the loins even to the thighs** | MEAS | S2E21 | C |
+| E-28-42 | 43 | Upon Aaron and his sons when they go into the Tent of Meeting or come near to the altar, **that they bear not iniquity and die**; a statute forever to him and his seed | LAW | S2E21 | C |
 
 ### Exodus 29 (1–46): Consecration of the Priests
 | ID | Vv. | Content | Tags | Ep | St |
