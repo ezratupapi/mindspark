@@ -170,31 +170,31 @@
 | E-08-06 | 8–9 [12–13] | Moses and Aaron go out; Moses cries to the LORD concerning the frogs; the frogs die out of houses, courts and fields | NARR | S2E05 | C |
 | E-08-07 | 10 [14] | They gather them in **heaps (*chomarim chomarim*)**; the land **stinks** | NARR | S2E05 | C |
 | E-08-08 | 11 [15] | Pharaoh sees there is **respite (*revachah*)**; hardens his heart; hearkens not | NARR | S2E05 | C |
-| E-08-09 | 12 [16] | **Plague 3 (Lice, *kinim*)**, no warning: "Say to Aaron: 'Stretch out your staff, smite the **dust of the earth**; it shall become lice throughout Egypt'" **[U]** (lice/gnats) | DIAL | S2E06 | NS |
-| E-08-10 | 13 [17] | They do so; lice on man and beast; **all the dust of the earth became lice** | NARR | S2E06 | NS |
-| E-08-11 | 14 [18] | The magicians try with their secret arts and **cannot**; lice on man and beast | NARR | S2E06 | NS |
-| E-08-12 | 15 [19] | Magicians to Pharaoh: "**This is the finger of God**"; Pharaoh's heart hardened | DIAL | S2E06 | NS |
-| E-08-13 | 16–17 [20–21] | **Plague 4 announced (*Arov*, swarms / wild beasts **[U]**):** "Rise early, stand before Pharaoh as he goes to the water: 'Let My people go… if not, I will send **swarms** upon you, servants, people, houses; houses full, and the ground'" | DIAL | S2E06 | NS |
-| E-08-14 | 18–19 [22–23] | "I will **set apart (*hifleiti*) the land of Goshen** where My people dwell; no swarms there… I will put **a division (*pedut*)** between My people and yours; **tomorrow** this sign" | DIAL | S2E06 | NS |
-| E-08-15 | 20 [24] | The LORD does so: grievous swarms into Pharaoh's house, servants' houses, all Egypt; the land **ruined (*tishachet*)** | NARR | S2E06 | NS |
-| E-08-16 | 21 [25] | Pharaoh calls Moses and Aaron: "Go, **sacrifice to your God in the land**" | DIAL | S2E06 | NS |
-| E-08-17 | 22–23 [26–27] | Moses: "It is not right; we sacrifice **the abomination of Egypt** (*to'avat mitzrayim*, their sacred animals) to the LORD our God; shall we sacrifice it before their eyes and they not **stone us**? **Three days' journey** into the wilderness, as He commands" | DIAL | S2E06 | NS |
-| E-08-18 | 24 [28] | Pharaoh: "I will let you go… only **you shall not go very far away**; **entreat for me**" | DIAL | S2E06 | NS |
-| E-08-19 | 25 [29] | Moses: "I go out and entreat; swarms depart **tomorrow**; only **let not Pharaoh deal deceitfully any more**" | DIAL | S2E06 | NS |
-| E-08-20 | 26–27 [30–31] | Moses entreats; the LORD removes the swarms; **not one remained** **[T]** (the animals left, not died, so their hides could not be used) | NARR | S2E06 | NS |
-| E-08-21 | 28 [32] | Pharaoh **hardens his heart this time also**; does not let the people go | NARR | S2E06 | NS |
+| E-08-09 | 12 [16] | **Plague 3 (Lice, *kinim*)**, no warning: "Say to Aaron: 'Stretch out your staff, smite the **dust of the earth**; it shall become lice throughout Egypt'" **[U]** (lice/gnats) | DIAL | S2E06 | C |
+| E-08-10 | 13 [17] | They do so; lice on man and beast; **all the dust of the earth became lice** | NARR | S2E06 | C |
+| E-08-11 | 14 [18] | The magicians try with their secret arts and **cannot**; lice on man and beast | NARR | S2E06 | C |
+| E-08-12 | 15 [19] | Magicians to Pharaoh: "**This is the finger of God**"; Pharaoh's heart hardened | DIAL | S2E06 | C |
+| E-08-13 | 16–17 [20–21] | **Plague 4 announced (*Arov*, swarms / wild beasts **[U]**):** "Rise early, stand before Pharaoh as he goes to the water: 'Let My people go… if not, I will send **swarms** upon you, servants, people, houses; houses full, and the ground'" | DIAL | S2E06 | C |
+| E-08-14 | 18–19 [22–23] | "I will **set apart (*hifleiti*) the land of Goshen** where My people dwell; no swarms there… I will put **a division (*pedut*)** between My people and yours; **tomorrow** this sign" | DIAL | S2E06 | C |
+| E-08-15 | 20 [24] | The LORD does so: grievous swarms into Pharaoh's house, servants' houses, all Egypt; the land **ruined (*tishachet*)** | NARR | S2E06 | C |
+| E-08-16 | 21 [25] | Pharaoh calls Moses and Aaron: "Go, **sacrifice to your God in the land**" | DIAL | S2E06 | C |
+| E-08-17 | 22–23 [26–27] | Moses: "It is not right; we sacrifice **the abomination of Egypt** (*to'avat mitzrayim*, their sacred animals) to the LORD our God; shall we sacrifice it before their eyes and they not **stone us**? **Three days' journey** into the wilderness, as He commands" | DIAL | S2E06 | C |
+| E-08-18 | 24 [28] | Pharaoh: "I will let you go… only **you shall not go very far away**; **entreat for me**" | DIAL | S2E06 | C |
+| E-08-19 | 25 [29] | Moses: "I go out and entreat; swarms depart **tomorrow**; only **let not Pharaoh deal deceitfully any more**" | DIAL | S2E06 | C |
+| E-08-20 | 26–27 [30–31] | Moses entreats; the LORD removes the swarms; **not one remained** **[T]** (the animals left, not died, so their hides could not be used) | NARR | S2E06 | C |
+| E-08-21 | 28 [32] | Pharaoh **hardens his heart this time also**; does not let the people go | NARR | S2E06 | C |
 
 ### Exodus 9 (1–35)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-09-01 | 1–4 | **Plague 5 announced (Pestilence, *dever*):** "Go in to Pharaoh: 'Let My people go… if you refuse, the **hand of the LORD** is upon your cattle in the field: **horses, donkeys, camels, herds, flocks**: a very grievous pestilence; the LORD shall **distinguish** Israel's cattle; nothing of Israel's shall die'" | DIAL | S2E06 | NS |
-| E-09-02 | 5 | "**Tomorrow** the LORD shall do this thing in the land" | DIAL | S2E06 | NS |
-| E-09-03 | 6 | Next day: all the cattle of Egypt die; of Israel's cattle **not one** dies | NARR | S2E06 | NS |
-| E-09-04 | 7 | Pharaoh **sends to check**: not even one of Israel's cattle dead; his heart heavy; does not let the people go | NARR | S2E06 | NS |
-| E-09-05 | 8–9 | **Plague 6 (Boils, *shechin*)**, no warning: "Take **handfuls of soot (*piach*) of the furnace (*kivshan*)**; let Moses throw it heavenward in sight of Pharaoh; it becomes fine dust over all Egypt, **boils breaking out in blisters (*avabu'ot*)** on man and beast" | DIAL | S2E06 | NS |
-| E-09-06 | 10 | They take soot of the furnace, stand before Pharaoh; Moses throws it heavenward; boils on man and beast | NARR | S2E06 | NS |
-| E-09-07 | 11 | **The magicians cannot stand before Moses because of the boils**, for the boils were upon the magicians and all the Egyptians | NARR | S2E06 | NS |
-| E-09-08 | 12 | **The LORD hardens Pharaoh's heart** (first time stated directly **[T]**) | NARR | S2E06 | NS |
+| E-09-01 | 1–4 | **Plague 5 announced (Pestilence, *dever*):** "Go in to Pharaoh: 'Let My people go… if you refuse, the **hand of the LORD** is upon your cattle in the field: **horses, donkeys, camels, herds, flocks**: a very grievous pestilence; the LORD shall **distinguish** Israel's cattle; nothing of Israel's shall die'" | DIAL | S2E06 | C |
+| E-09-02 | 5 | "**Tomorrow** the LORD shall do this thing in the land" | DIAL | S2E06 | C |
+| E-09-03 | 6 | Next day: all the cattle of Egypt die; of Israel's cattle **not one** dies | NARR | S2E06 | C |
+| E-09-04 | 7 | Pharaoh **sends to check**: not even one of Israel's cattle dead; his heart heavy; does not let the people go | NARR | S2E06 | C |
+| E-09-05 | 8–9 | **Plague 6 (Boils, *shechin*)**, no warning: "Take **handfuls of soot (*piach*) of the furnace (*kivshan*)**; let Moses throw it heavenward in sight of Pharaoh; it becomes fine dust over all Egypt, **boils breaking out in blisters (*avabu'ot*)** on man and beast" | DIAL | S2E06 | C |
+| E-09-06 | 10 | They take soot of the furnace, stand before Pharaoh; Moses throws it heavenward; boils on man and beast | NARR | S2E06 | C |
+| E-09-07 | 11 | **The magicians cannot stand before Moses because of the boils**, for the boils were upon the magicians and all the Egyptians | NARR | S2E06 | C |
+| E-09-08 | 12 | **The LORD hardens Pharaoh's heart** (first time stated directly **[T]**) | NARR | S2E06 | C |
 | E-09-09 | 13–14 | **Plague 7 announced (Hail, *barad*):** "Rise early… 'Let My people go… for **this time I will send all My plagues upon your heart**… that you may know **there is none like Me in all the earth**'" | DIAL | S2E07 | NS |
 | E-09-10 | 15–16 | "'For now I could have stretched out My hand and smitten you with pestilence, and you would be cut off; but **for this I have raised you up**: to show you My power, and that **My name be declared throughout all the earth**'" | DIAL | S2E07 | NS |
 | E-09-11 | 17–18 | "'Still you **exalt yourself (*mistolel*)** against My people… tomorrow about this time I will rain **a very grievous hail**, such as has **not been in Egypt since the day it was founded**'" | DIAL | S2E07 | NS |
