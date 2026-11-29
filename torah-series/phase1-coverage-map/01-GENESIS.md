@@ -737,29 +737,29 @@
 ### Genesis 41 (1–57): Pharaoh's Dreams and Joseph's Rise
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-41-01 | 1–4 | At the end of **two full years**: Pharaoh dreams he stands by the **Nile**; **seven cows**, handsome and fat, come up and graze in the reed-grass; **seven other cows**, ugly and lean, stand by them on the bank; the lean eat the fat; Pharaoh awakes | NARR | S1E31 | NS |
-| G-41-02 | 5–7 | Sleeps and dreams again: **seven ears** on one stalk, plump and good; **seven thin ears**, blasted by the **east wind**, sprout after them; the thin swallow the plump; awakes, "and behold, a dream" | NARR | S1E31 | NS |
-| G-41-03 | 8 | In the morning his spirit is troubled; calls all the **magicians (*chartumim*)** and wise men of Egypt; tells them his dream; none can interpret it for Pharaoh | NARR | S1E31 | NS |
-| G-41-04 | 9–13 | The chief butler: "**I remember my faults today**… a Hebrew lad, servant of the captain of the guard… interpreted… as he interpreted, so it was: me restored, him hanged" | DIAL | S1E31 | NS |
-| G-41-05 | 14 | Pharaoh sends; they **rush him from the dungeon**; he **shaves**, changes his clothes, comes to Pharaoh | NARR | S1E31 | NS |
-| G-41-06 | 15–16 | "I have heard you can hear a dream and interpret it"; "**It is not in me; God will answer Pharaoh's welfare**" | DIAL | S1E31 | NS |
-| G-41-07 | 17–24 | Pharaoh retells both dreams in full (adding: "I never saw such ugliness in all Egypt"; "when they had eaten them it could not be known they had") | DIAL | S1E31 | NS |
-| G-41-08 | 25–27 | "Pharaoh's dream is one; what God is about to do He has told Pharaoh; seven good cows and seven good ears are **seven years**; seven lean cows and empty ears seven years of **famine**" | DIAL | S1E31 | NS |
-| G-41-09 | 28–31 | "**Seven years of great plenty** throughout Egypt; after them **seven years of famine**; all the plenty forgotten; famine consumes the land; very grievous" | DIAL, PROPH | S1E31 | NS |
-| G-41-10 | 32 | "The dream was **doubled** because the thing is established by God, and God will shortly do it" | DIAL | S1E31 | NS |
-| G-41-11 | 33–36 | Advice: a discerning, wise man over Egypt; overseers; take up **one-fifth** of the produce in the seven plenteous years; gather all food; grain under Pharaoh's hand in the cities; a reserve so the land does not perish in the famine | DIAL, MEAS | S1E31 | NS |
-| G-41-12 | 37–38 | The thing is good in Pharaoh's eyes and his servants'; "Can we find such a man, **in whom is the spirit of God**?" | DIAL | S1E31 | NS |
-| G-41-13 | 39–40 | "Since God has shown you all this, there is none so discerning and wise as you; you shall be over my house; by your word all my people kiss (*yishak* **[U]**: be ruled); only in the throne will I be greater" | DIAL | S1E31 | NS |
-| G-41-14 | 41–43 | "I have set you over all the land of Egypt"; Pharaoh takes his **signet ring** off his hand and puts it on Joseph's; arrays him in **fine linen (*shesh*)**; a **gold chain** about his neck; rides in Pharaoh's **second chariot**; they cry before him "***Avrech***" **[U]**; set over all Egypt | NARR, DIAL | S1E31 | NS |
-| G-41-15 | 44 | "I am Pharaoh; without you no man shall lift his hand or foot in all Egypt" | DIAL | S1E31 | NS |
-| G-41-16 | 45 | Pharaoh names Joseph **Zaphenath-paneah** **[U]**; gives him **Asenath** daughter of **Poti-phera, priest of On**, as wife **[T]** (midrash: Asenath daughter of Dinah); Joseph goes out over the land | NARR | S1E31 | NS |
-| G-41-17 | 46 | Joseph is **30** when he stands before Pharaoh; goes throughout Egypt | NARR | S1E31 | NS |
-| G-41-18 | 47–49 | In the seven plenteous years the earth brings forth by handfuls; all food gathered and stored in the cities; each city's field-produce stored within it; grain **as the sand of the sea**, very much, until they **stopped counting**, for it was without number | NARR | S1E31 | NS |
-| G-41-19 | 50–51 | Before the famine, two sons by Asenath: firstborn **Manasseh**: "God has made me **forget** (*nashani*) all my toil and all my father's house" | GEN, DIAL | S1E31 | NS |
-| G-41-20 | 52 | Second: **Ephraim**: "God has made me **fruitful** (*hifrani*) in the land of my affliction" | GEN, DIAL | S1E31 | NS |
-| G-41-21 | 53–54 | The seven years of plenty end; seven years of famine begin, as Joseph said; famine in all lands, but in all Egypt there is bread | NARR | S1E31 | NS |
-| G-41-22 | 55 | All Egypt famished; people cry to Pharaoh for bread; Pharaoh: "**Go to Joseph; what he says to you, do**" | DIAL | S1E31 | NS |
-| G-41-23 | 56–57 | Famine over all the face of the earth; Joseph opens all the storehouses; sells to the Egyptians; famine sore; **all the earth** comes to Egypt to buy grain from Joseph | NARR | S1E31 | NS |
+| G-41-01 | 1–4 | At the end of **two full years**: Pharaoh dreams he stands by the **Nile**; **seven cows**, handsome and fat, come up and graze in the reed-grass; **seven other cows**, ugly and lean, stand by them on the bank; the lean eat the fat; Pharaoh awakes | NARR | S1E31 | C |
+| G-41-02 | 5–7 | Sleeps and dreams again: **seven ears** on one stalk, plump and good; **seven thin ears**, blasted by the **east wind**, sprout after them; the thin swallow the plump; awakes, "and behold, a dream" | NARR | S1E31 | C |
+| G-41-03 | 8 | In the morning his spirit is troubled; calls all the **magicians (*chartumim*)** and wise men of Egypt; tells them his dream; none can interpret it for Pharaoh | NARR | S1E31 | C |
+| G-41-04 | 9–13 | The chief butler: "**I remember my faults today**… a Hebrew lad, servant of the captain of the guard… interpreted… as he interpreted, so it was: me restored, him hanged" | DIAL | S1E31 | C |
+| G-41-05 | 14 | Pharaoh sends; they **rush him from the dungeon**; he **shaves**, changes his clothes, comes to Pharaoh | NARR | S1E31 | C |
+| G-41-06 | 15–16 | "I have heard you can hear a dream and interpret it"; "**It is not in me; God will answer Pharaoh's welfare**" | DIAL | S1E31 | C |
+| G-41-07 | 17–24 | Pharaoh retells both dreams in full (adding: "I never saw such ugliness in all Egypt"; "when they had eaten them it could not be known they had") | DIAL | S1E31 | C |
+| G-41-08 | 25–27 | "Pharaoh's dream is one; what God is about to do He has told Pharaoh; seven good cows and seven good ears are **seven years**; seven lean cows and empty ears seven years of **famine**" | DIAL | S1E31 | C |
+| G-41-09 | 28–31 | "**Seven years of great plenty** throughout Egypt; after them **seven years of famine**; all the plenty forgotten; famine consumes the land; very grievous" | DIAL, PROPH | S1E31 | C |
+| G-41-10 | 32 | "The dream was **doubled** because the thing is established by God, and God will shortly do it" | DIAL | S1E31 | C |
+| G-41-11 | 33–36 | Advice: a discerning, wise man over Egypt; overseers; take up **one-fifth** of the produce in the seven plenteous years; gather all food; grain under Pharaoh's hand in the cities; a reserve so the land does not perish in the famine | DIAL, MEAS | S1E31 | C |
+| G-41-12 | 37–38 | The thing is good in Pharaoh's eyes and his servants'; "Can we find such a man, **in whom is the spirit of God**?" | DIAL | S1E31 | C |
+| G-41-13 | 39–40 | "Since God has shown you all this, there is none so discerning and wise as you; you shall be over my house; by your word all my people kiss (*yishak* **[U]**: be ruled); only in the throne will I be greater" | DIAL | S1E31 | C |
+| G-41-14 | 41–43 | "I have set you over all the land of Egypt"; Pharaoh takes his **signet ring** off his hand and puts it on Joseph's; arrays him in **fine linen (*shesh*)**; a **gold chain** about his neck; rides in Pharaoh's **second chariot**; they cry before him "***Avrech***" **[U]**; set over all Egypt | NARR, DIAL | S1E31 | C |
+| G-41-15 | 44 | "I am Pharaoh; without you no man shall lift his hand or foot in all Egypt" | DIAL | S1E31 | C |
+| G-41-16 | 45 | Pharaoh names Joseph **Zaphenath-paneah** **[U]**; gives him **Asenath** daughter of **Poti-phera, priest of On**, as wife **[T]** (midrash: Asenath daughter of Dinah); Joseph goes out over the land | NARR | S1E31 | C |
+| G-41-17 | 46 | Joseph is **30** when he stands before Pharaoh; goes throughout Egypt | NARR | S1E31 | C |
+| G-41-18 | 47–49 | In the seven plenteous years the earth brings forth by handfuls; all food gathered and stored in the cities; each city's field-produce stored within it; grain **as the sand of the sea**, very much, until they **stopped counting**, for it was without number | NARR | S1E31 | C |
+| G-41-19 | 50–51 | Before the famine, two sons by Asenath: firstborn **Manasseh**: "God has made me **forget** (*nashani*) all my toil and all my father's house" | GEN, DIAL | S1E31 | C |
+| G-41-20 | 52 | Second: **Ephraim**: "God has made me **fruitful** (*hifrani*) in the land of my affliction" | GEN, DIAL | S1E31 | C |
+| G-41-21 | 53–54 | The seven years of plenty end; seven years of famine begin, as Joseph said; famine in all lands, but in all Egypt there is bread | NARR | S1E31 | C |
+| G-41-22 | 55 | All Egypt famished; people cry to Pharaoh for bread; Pharaoh: "**Go to Joseph; what he says to you, do**" | DIAL | S1E31 | C |
+| G-41-23 | 56–57 | Famine over all the face of the earth; Joseph opens all the storehouses; sells to the Egyptians; famine sore; **all the earth** comes to Egypt to buy grain from Joseph | NARR | S1E31 | C |
 
 ### Genesis 42 (1–38)
 | ID | Vv. | Content | Tags | Ep | St |
