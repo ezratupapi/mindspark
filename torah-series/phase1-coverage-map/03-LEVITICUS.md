@@ -456,37 +456,37 @@
 ### Leviticus 15 (1–33): Bodily Discharges
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-15-01 | 1–2 | **The LORD speaks to Moses and Aaron**: "**When any man has an issue (*zav*) out of his flesh, his issue is unclean**" **[S]** (handled as discreet teaching dialogue, no imagery) | LAW | S3E10 | NS |
-| L-15-02 | 3 | "**Whether his flesh runs with his issue, or his flesh be stopped from his issue**, it is his uncleanness" | LAW | S3E10 | NS |
-| L-15-03 | 4 | "**Every bed (*mishkav*) whereon he lies shall be unclean; everything whereon he sits (*moshav*) unclean**" | LAW | S3E10 | NS |
-| L-15-04 | 5 | "**Whoever touches his bed shall wash his clothes, bathe in water, unclean until evening**" | LAW | S3E10 | NS |
-| L-15-05 | 6 | "**He who sits on anything whereon the zav sat**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | NS |
-| L-15-06 | 7 | "**He who touches the flesh of the zav**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | NS |
-| L-15-07 | 8 | "**If the zav spits upon one that is clean**: he washes clothes, bathes, unclean until evening" | LAW | S3E10 | NS |
-| L-15-08 | 9 | "**Whatever saddle (*merkav*) the zav rides upon shall be unclean**" | LAW | S3E10 | NS |
-| L-15-09 | 10 | "**Whoever touches anything that was under him** shall be unclean until evening; **he who carries those things**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | NS |
-| L-15-10 | 11 | "**Whomever the zav touches without having rinsed his hands in water**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | NS |
-| L-15-11 | 12 | "**The earthen vessel which the zav touches shall be broken; every vessel of wood shall be rinsed in water**" | LAW | S3E10 | NS |
-| L-15-12 | 13 | **Purification of the zav**: "When cleansed of his issue, **he shall number to himself seven days (*shiv'at yamim*) for his cleansing**, wash his clothes, **bathe his flesh in living water (*mayim chayim*)**; clean" | LAW | S3E10 | NS |
-| L-15-13 | 14 | "**On the eighth day he takes two turtledoves or two young pigeons**, comes before the LORD to the door of the Tent, gives them to the priest" | OFFR | S3E10 | NS |
-| L-15-14 | 15 | "**One for a sin offering, the other for a burnt offering**; atonement for his issue" | OFFR | S3E10 | NS |
-| L-15-15 | 16 | **Seminal emission (*keri*)**: "**If the flow of seed go out from a man, he shall bathe all his flesh in water, and be unclean until the evening**" | LAW | S3E10 | NS |
-| L-15-16 | 17 | "**Every garment and every skin whereon is the flow of seed** shall be washed with water, unclean until evening" | LAW | S3E10 | NS |
-| L-15-17 | 18 | "**The woman also with whom a man shall lie carnally, they shall both bathe, and be unclean until the evening**" | LAW | S3E10 | NS |
-| L-15-18 | 19 | **The menstruant (*niddah*)**: "**If a woman have an issue, and her issue in her flesh be blood, she shall be in her impurity seven days**; whoever touches her unclean until evening" | LAW | S3E10 | NS |
-| L-15-19 | 20 | "**Everything she lies upon in her impurity shall be unclean; everything she sits upon unclean**" | LAW | S3E10 | NS |
-| L-15-20 | 21 | "**Whoever touches her bed**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | NS |
-| L-15-21 | 22 | "**Whoever touches anything that she sits upon**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | NS |
-| L-15-22 | 23 | "**If it be on the bed, or anything whereon she sits, when he touches it**, unclean until evening" | LAW | S3E10 | NS |
-| L-15-23 | 24 | "**If any man lie with her, her impurity be upon him, he shall be unclean seven days; every bed whereon he lies unclean**" | LAW | S3E10 | NS |
-| L-15-24 | 25 | **The *zavah***: "**If a woman have an issue of her blood many days not in the time of her impurity, or if beyond the time**: all the days of the issue as in the days of her impurity" | LAW | S3E10 | NS |
-| L-15-25 | 26 | "**Every bed whereon she lies all the days of her issue shall be as the bed of her impurity**; everything she sits on unclean" | LAW | S3E10 | NS |
-| L-15-26 | 27 | "**Whoever touches those things**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | NS |
-| L-15-27 | 28 | "**If cleansed of her issue, she shall number to herself seven days**, after that clean" | LAW | S3E10 | NS |
-| L-15-28 | 29 | "**On the eighth day two turtledoves or two young pigeons** to the priest at the door of the Tent" | OFFR | S3E10 | NS |
-| L-15-29 | 30 | "**One a sin offering, the other a burnt offering**; atonement for the issue of her impurity" | OFFR | S3E10 | NS |
-| L-15-30 | 31 | "**Thus shall you separate the children of Israel from their uncleanness, that they die not in their uncleanness, when they defile My Mishkan that is in their midst**" | LAW | S3E10 | NS |
-| L-15-31 | 32–33 | Summary: "**This is the law of the zav, of him whose seed goes from him, of her that is sick with her impurity, of a man or woman with an issue, and of him that lies with her that is unclean**" | LAW | S3E10 | NS |
+| L-15-01 | 1–2 | **The LORD speaks to Moses and Aaron**: "**When any man has an issue (*zav*) out of his flesh, his issue is unclean**" **[S]** (handled as discreet teaching dialogue, no imagery) | LAW | S3E10 | C |
+| L-15-02 | 3 | "**Whether his flesh runs with his issue, or his flesh be stopped from his issue**, it is his uncleanness" | LAW | S3E10 | C |
+| L-15-03 | 4 | "**Every bed (*mishkav*) whereon he lies shall be unclean; everything whereon he sits (*moshav*) unclean**" | LAW | S3E10 | C |
+| L-15-04 | 5 | "**Whoever touches his bed shall wash his clothes, bathe in water, unclean until evening**" | LAW | S3E10 | C |
+| L-15-05 | 6 | "**He who sits on anything whereon the zav sat**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | C |
+| L-15-06 | 7 | "**He who touches the flesh of the zav**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | C |
+| L-15-07 | 8 | "**If the zav spits upon one that is clean**: he washes clothes, bathes, unclean until evening" | LAW | S3E10 | C |
+| L-15-08 | 9 | "**Whatever saddle (*merkav*) the zav rides upon shall be unclean**" | LAW | S3E10 | C |
+| L-15-09 | 10 | "**Whoever touches anything that was under him** shall be unclean until evening; **he who carries those things**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | C |
+| L-15-10 | 11 | "**Whomever the zav touches without having rinsed his hands in water**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | C |
+| L-15-11 | 12 | "**The earthen vessel which the zav touches shall be broken; every vessel of wood shall be rinsed in water**" | LAW | S3E10 | C |
+| L-15-12 | 13 | **Purification of the zav**: "When cleansed of his issue, **he shall number to himself seven days (*shiv'at yamim*) for his cleansing**, wash his clothes, **bathe his flesh in living water (*mayim chayim*)**; clean" | LAW | S3E10 | C |
+| L-15-13 | 14 | "**On the eighth day he takes two turtledoves or two young pigeons**, comes before the LORD to the door of the Tent, gives them to the priest" | OFFR | S3E10 | C |
+| L-15-14 | 15 | "**One for a sin offering, the other for a burnt offering**; atonement for his issue" | OFFR | S3E10 | C |
+| L-15-15 | 16 | **Seminal emission (*keri*)**: "**If the flow of seed go out from a man, he shall bathe all his flesh in water, and be unclean until the evening**" | LAW | S3E10 | C |
+| L-15-16 | 17 | "**Every garment and every skin whereon is the flow of seed** shall be washed with water, unclean until evening" | LAW | S3E10 | C |
+| L-15-17 | 18 | "**The woman also with whom a man shall lie carnally, they shall both bathe, and be unclean until the evening**" | LAW | S3E10 | C |
+| L-15-18 | 19 | **The menstruant (*niddah*)**: "**If a woman have an issue, and her issue in her flesh be blood, she shall be in her impurity seven days**; whoever touches her unclean until evening" | LAW | S3E10 | C |
+| L-15-19 | 20 | "**Everything she lies upon in her impurity shall be unclean; everything she sits upon unclean**" | LAW | S3E10 | C |
+| L-15-20 | 21 | "**Whoever touches her bed**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | C |
+| L-15-21 | 22 | "**Whoever touches anything that she sits upon**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | C |
+| L-15-22 | 23 | "**If it be on the bed, or anything whereon she sits, when he touches it**, unclean until evening" | LAW | S3E10 | C |
+| L-15-23 | 24 | "**If any man lie with her, her impurity be upon him, he shall be unclean seven days; every bed whereon he lies unclean**" | LAW | S3E10 | C |
+| L-15-24 | 25 | **The *zavah***: "**If a woman have an issue of her blood many days not in the time of her impurity, or if beyond the time**: all the days of the issue as in the days of her impurity" | LAW | S3E10 | C |
+| L-15-25 | 26 | "**Every bed whereon she lies all the days of her issue shall be as the bed of her impurity**; everything she sits on unclean" | LAW | S3E10 | C |
+| L-15-26 | 27 | "**Whoever touches those things**: wash clothes, bathe, unclean until evening" | LAW | S3E10 | C |
+| L-15-27 | 28 | "**If cleansed of her issue, she shall number to herself seven days**, after that clean" | LAW | S3E10 | C |
+| L-15-28 | 29 | "**On the eighth day two turtledoves or two young pigeons** to the priest at the door of the Tent" | OFFR | S3E10 | C |
+| L-15-29 | 30 | "**One a sin offering, the other a burnt offering**; atonement for the issue of her impurity" | OFFR | S3E10 | C |
+| L-15-30 | 31 | "**Thus shall you separate the children of Israel from their uncleanness, that they die not in their uncleanness, when they defile My Mishkan that is in their midst**" | LAW | S3E10 | C |
+| L-15-31 | 32–33 | Summary: "**This is the law of the zav, of him whose seed goes from him, of her that is sick with her impurity, of a man or woman with an issue, and of him that lies with her that is unclean**" | LAW | S3E10 | C |
 
 ## PARASHAT ACHAREI MOT (16:1–18:30)
 
