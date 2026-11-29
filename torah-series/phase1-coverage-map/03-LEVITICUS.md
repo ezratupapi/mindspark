@@ -51,56 +51,56 @@
 ### Leviticus 3 (1–17): the Peace Offering (*Shelamim*)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-03-01 | 1 | **Zevach shelamim from the herd**: **male or female, without blemish** **[T]** (*shelamim*: brings peace; shared by altar, priest and owner) | OFFR | S3E02 | NS |
-| L-03-02 | 2 | **Lays his hand on its head; slaughters it at the door of the Tent of Meeting**; priests dash the blood round about | OFFR | S3E02 | NS |
-| L-03-03 | 3 | Offers the fire offering: **the fat (*chelev*) that covers the inwards (*ha-kerev*)**, and **all the fat that is upon the inwards** | OFFR | S3E02 | NS |
-| L-03-04 | 4 | **The two kidneys and the fat on them, which is by the loins (*kesalim*)**, and **the lobe (*yoteret*) above the liver**, with the kidneys he shall take away | OFFR | S3E02 | NS |
-| L-03-05 | 5 | Aaron's sons burn it on the altar **upon the burnt offering** on the wood on the fire; sweet savor | OFFR | S3E02 | NS |
-| L-03-06 | 6 | **Shelamim from the flock**: **male or female, without blemish** | OFFR | S3E02 | NS |
-| L-03-07 | 7 | **If a lamb (*kesev*)**: presented before the LORD | OFFR | S3E02 | NS |
-| L-03-08 | 8 | Lays hand; slaughters **before the Tent of Meeting**; blood dashed | OFFR | S3E02 | NS |
-| L-03-09 | 9 | The fat: **the whole fat tail (*ha-alyah temimah*), taken off hard by the backbone (*le-umat he-atzeh*)**; the fat covering the inwards; all the fat on the inwards | OFFR | S3E02 | NS |
-| L-03-10 | 10 | **The two kidneys with their fat by the loins; the lobe above the liver** | OFFR | S3E02 | NS |
-| L-03-11 | 11 | The priest burns it: **the food (*lechem*) of the fire offering** to the LORD | OFFR | S3E02 | NS |
-| L-03-12 | 12 | **If a goat (*ez*)**: presented before the LORD | OFFR | S3E02 | NS |
-| L-03-13 | 13 | Lays hand; slaughters before the Tent; blood dashed | OFFR | S3E02 | NS |
-| L-03-14 | 14 | Offers: **the fat covering the inwards, all the fat on the inwards** | OFFR | S3E02 | NS |
-| L-03-15 | 15 | **The two kidneys, their fat by the loins; the lobe above the liver** | OFFR | S3E02 | NS |
-| L-03-16 | 16 | Burnt: food of the fire offering, sweet savor; "**All the fat is the LORD's**" | OFFR, LAW | S3E02 | NS |
-| L-03-17 | 17 | "**A perpetual statute throughout your generations in all your dwellings: you shall eat neither fat (*chelev*) nor blood (*dam*)**" | LAW | S3E02 | NS |
+| L-03-01 | 1 | **Zevach shelamim from the herd**: **male or female, without blemish** **[T]** (*shelamim*: brings peace; shared by altar, priest and owner) | OFFR | S3E02 | C |
+| L-03-02 | 2 | **Lays his hand on its head; slaughters it at the door of the Tent of Meeting**; priests dash the blood round about | OFFR | S3E02 | C |
+| L-03-03 | 3 | Offers the fire offering: **the fat (*chelev*) that covers the inwards (*ha-kerev*)**, and **all the fat that is upon the inwards** | OFFR | S3E02 | C |
+| L-03-04 | 4 | **The two kidneys and the fat on them, which is by the loins (*kesalim*)**, and **the lobe (*yoteret*) above the liver**, with the kidneys he shall take away | OFFR | S3E02 | C |
+| L-03-05 | 5 | Aaron's sons burn it on the altar **upon the burnt offering** on the wood on the fire; sweet savor | OFFR | S3E02 | C |
+| L-03-06 | 6 | **Shelamim from the flock**: **male or female, without blemish** | OFFR | S3E02 | C |
+| L-03-07 | 7 | **If a lamb (*kesev*)**: presented before the LORD | OFFR | S3E02 | C |
+| L-03-08 | 8 | Lays hand; slaughters **before the Tent of Meeting**; blood dashed | OFFR | S3E02 | C |
+| L-03-09 | 9 | The fat: **the whole fat tail (*ha-alyah temimah*), taken off hard by the backbone (*le-umat he-atzeh*)**; the fat covering the inwards; all the fat on the inwards | OFFR | S3E02 | C |
+| L-03-10 | 10 | **The two kidneys with their fat by the loins; the lobe above the liver** | OFFR | S3E02 | C |
+| L-03-11 | 11 | The priest burns it: **the food (*lechem*) of the fire offering** to the LORD | OFFR | S3E02 | C |
+| L-03-12 | 12 | **If a goat (*ez*)**: presented before the LORD | OFFR | S3E02 | C |
+| L-03-13 | 13 | Lays hand; slaughters before the Tent; blood dashed | OFFR | S3E02 | C |
+| L-03-14 | 14 | Offers: **the fat covering the inwards, all the fat on the inwards** | OFFR | S3E02 | C |
+| L-03-15 | 15 | **The two kidneys, their fat by the loins; the lobe above the liver** | OFFR | S3E02 | C |
+| L-03-16 | 16 | Burnt: food of the fire offering, sweet savor; "**All the fat is the LORD's**" | OFFR, LAW | S3E02 | C |
+| L-03-17 | 17 | "**A perpetual statute throughout your generations in all your dwellings: you shall eat neither fat (*chelev*) nor blood (*dam*)**" | LAW | S3E02 | C |
 
 ### Leviticus 4 (1–35): the Sin Offering (*Chatat*)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-04-01 | 1–2 | "**If any soul shall sin through error (*bi-shgagah*)** in any of the things the LORD has commanded **not to be done**" **[T]** (a sin carrying *karet* if done intentionally) | LAW | S3E02 | NS |
-| L-04-02 | 3 | **(a) The anointed priest (*kohen mashiach*, High Priest)**: if he sins **so as to bring guilt on the people**: a **young bullock without blemish**, for a sin offering | OFFR | S3E02 | NS |
-| L-04-03 | 4 | Brings the bullock to the door of the Tent; **lays his hand on its head**; slaughters it | OFFR | S3E02 | NS |
-| L-04-04 | 5 | **Takes of the blood and brings it into the Tent of Meeting** | OFFR | S3E02 | NS |
-| L-04-05 | 6 | **Dips his finger in the blood; sprinkles seven times before the LORD, before the veil of the sanctuary** | OFFR | S3E02 | NS |
-| L-04-06 | 7a | **Puts of the blood on the horns of the altar of sweet incense** in the Tent | OFFR | S3E02 | NS |
-| L-04-07 | 7b | **All the remaining blood poured at the base of the altar of burnt offering**, at the door of the Tent | OFFR | S3E02 | NS |
-| L-04-08 | 8–10 | **All the fat** taken off: the fat covering the inwards, all fat on the inwards, the two kidneys and their fat, the lobe of the liver, **as from the ox of the peace offerings**; burnt on the altar of burnt offering | OFFR | S3E02 | NS |
-| L-04-09 | 11–12 | **The skin, all its flesh, head, legs, inwards, dung: the whole bullock carried outside the camp to a clean place, where the ashes are poured out (*shefech ha-deshen*)**; **burnt on wood with fire** | OFFR | S3E02 | NS |
-| L-04-10 | 13 | **(b) The whole congregation (*kol adat Yisrael*)**: if they err, **the thing hidden from the eyes of the assembly (*ha-kahal*)** **[T]** (the Sanhedrin rules wrongly and the people act on it) | LAW | S3E02 | NS |
-| L-04-11 | 14 | When the sin becomes known: **the assembly offers a young bullock** for a sin offering | OFFR | S3E02 | NS |
-| L-04-12 | 15 | **The elders of the congregation lay their hands upon the head of the bullock** | OFFR | S3E02 | NS |
-| L-04-13 | 16–18 | The anointed priest brings the blood into the Tent; **sprinkles seven times before the veil**; puts blood on the **horns of the incense altar**; remainder at the base of the outer altar | OFFR | S3E02 | NS |
-| L-04-14 | 19–20 | All its fat burnt; **as with the bullock of the sin offering**; atonement; **they shall be forgiven** | OFFR | S3E02 | NS |
-| L-04-15 | 21 | Bullock carried **outside the camp and burnt as the first**; **the sin offering for the assembly** | OFFR | S3E02 | NS |
-| L-04-16 | 22 | **(c) A ruler (*nasi*, the king **[T]**)**: "**When (*asher*) a ruler sins**" **[T]** (*ashrei*: happy the generation whose ruler admits his sin) | LAW | S3E02 | NS |
-| L-04-17 | 23 | Made known to him: **a male goat (*se'ir izim*) without blemish** | OFFR | S3E02 | NS |
-| L-04-18 | 24 | Lays his hand on its head; **slaughters it where they kill the burnt offering** | OFFR | S3E02 | NS |
-| L-04-19 | 25 | The priest takes of the blood **with his finger; puts it on the horns of the altar of burnt offering**; pours out the rest at its base | OFFR | S3E02 | NS |
-| L-04-20 | 26 | **Burns all its fat as the fat of the peace offerings**; atonement; **forgiven** | OFFR | S3E02 | NS |
-| L-04-21 | 27 | **(d) One of the common people (*am ha-aretz*)**: sins through error | LAW | S3E02 | NS |
-| L-04-22 | 28 | Made known: **a female goat (*se'irat izim*) without blemish** | OFFR | S3E02 | NS |
-| L-04-23 | 29 | **Lays his hand; slaughters it in the place of the burnt offering** | OFFR | S3E02 | NS |
-| L-04-24 | 30 | Blood **on the horns of the altar of burnt offering**; rest at its base | OFFR | S3E02 | NS |
-| L-04-25 | 31 | **All its fat taken away as the fat from the peace offerings**; burnt for a sweet savor; atonement; forgiven | OFFR | S3E02 | NS |
-| L-04-26 | 32 | **Or a lamb (*kevess*)**: **a female without blemish** | OFFR | S3E02 | NS |
-| L-04-27 | 33 | **Lays his hand; slaughters it for a sin offering in the place of the burnt offering** | OFFR | S3E02 | NS |
-| L-04-28 | 34 | Blood on the horns of the altar of burnt offering; rest at the base | OFFR | S3E02 | NS |
-| L-04-29 | 35 | **All its fat as the fat of the lamb of the peace offerings**; burnt; atonement; forgiven | OFFR | S3E02 | NS |
+| L-04-01 | 1–2 | "**If any soul shall sin through error (*bi-shgagah*)** in any of the things the LORD has commanded **not to be done**" **[T]** (a sin carrying *karet* if done intentionally) | LAW | S3E02 | C |
+| L-04-02 | 3 | **(a) The anointed priest (*kohen mashiach*, High Priest)**: if he sins **so as to bring guilt on the people**: a **young bullock without blemish**, for a sin offering | OFFR | S3E02 | C |
+| L-04-03 | 4 | Brings the bullock to the door of the Tent; **lays his hand on its head**; slaughters it | OFFR | S3E02 | C |
+| L-04-04 | 5 | **Takes of the blood and brings it into the Tent of Meeting** | OFFR | S3E02 | C |
+| L-04-05 | 6 | **Dips his finger in the blood; sprinkles seven times before the LORD, before the veil of the sanctuary** | OFFR | S3E02 | C |
+| L-04-06 | 7a | **Puts of the blood on the horns of the altar of sweet incense** in the Tent | OFFR | S3E02 | C |
+| L-04-07 | 7b | **All the remaining blood poured at the base of the altar of burnt offering**, at the door of the Tent | OFFR | S3E02 | C |
+| L-04-08 | 8–10 | **All the fat** taken off: the fat covering the inwards, all fat on the inwards, the two kidneys and their fat, the lobe of the liver, **as from the ox of the peace offerings**; burnt on the altar of burnt offering | OFFR | S3E02 | C |
+| L-04-09 | 11–12 | **The skin, all its flesh, head, legs, inwards, dung: the whole bullock carried outside the camp to a clean place, where the ashes are poured out (*shefech ha-deshen*)**; **burnt on wood with fire** | OFFR | S3E02 | C |
+| L-04-10 | 13 | **(b) The whole congregation (*kol adat Yisrael*)**: if they err, **the thing hidden from the eyes of the assembly (*ha-kahal*)** **[T]** (the Sanhedrin rules wrongly and the people act on it) | LAW | S3E02 | C |
+| L-04-11 | 14 | When the sin becomes known: **the assembly offers a young bullock** for a sin offering | OFFR | S3E02 | C |
+| L-04-12 | 15 | **The elders of the congregation lay their hands upon the head of the bullock** | OFFR | S3E02 | C |
+| L-04-13 | 16–18 | The anointed priest brings the blood into the Tent; **sprinkles seven times before the veil**; puts blood on the **horns of the incense altar**; remainder at the base of the outer altar | OFFR | S3E02 | C |
+| L-04-14 | 19–20 | All its fat burnt; **as with the bullock of the sin offering**; atonement; **they shall be forgiven** | OFFR | S3E02 | C |
+| L-04-15 | 21 | Bullock carried **outside the camp and burnt as the first**; **the sin offering for the assembly** | OFFR | S3E02 | C |
+| L-04-16 | 22 | **(c) A ruler (*nasi*, the king **[T]**)**: "**When (*asher*) a ruler sins**" **[T]** (*ashrei*: happy the generation whose ruler admits his sin) | LAW | S3E02 | C |
+| L-04-17 | 23 | Made known to him: **a male goat (*se'ir izim*) without blemish** | OFFR | S3E02 | C |
+| L-04-18 | 24 | Lays his hand on its head; **slaughters it where they kill the burnt offering** | OFFR | S3E02 | C |
+| L-04-19 | 25 | The priest takes of the blood **with his finger; puts it on the horns of the altar of burnt offering**; pours out the rest at its base | OFFR | S3E02 | C |
+| L-04-20 | 26 | **Burns all its fat as the fat of the peace offerings**; atonement; **forgiven** | OFFR | S3E02 | C |
+| L-04-21 | 27 | **(d) One of the common people (*am ha-aretz*)**: sins through error | LAW | S3E02 | C |
+| L-04-22 | 28 | Made known: **a female goat (*se'irat izim*) without blemish** | OFFR | S3E02 | C |
+| L-04-23 | 29 | **Lays his hand; slaughters it in the place of the burnt offering** | OFFR | S3E02 | C |
+| L-04-24 | 30 | Blood **on the horns of the altar of burnt offering**; rest at its base | OFFR | S3E02 | C |
+| L-04-25 | 31 | **All its fat taken away as the fat from the peace offerings**; burnt for a sweet savor; atonement; forgiven | OFFR | S3E02 | C |
+| L-04-26 | 32 | **Or a lamb (*kevess*)**: **a female without blemish** | OFFR | S3E02 | C |
+| L-04-27 | 33 | **Lays his hand; slaughters it for a sin offering in the place of the burnt offering** | OFFR | S3E02 | C |
+| L-04-28 | 34 | Blood on the horns of the altar of burnt offering; rest at the base | OFFR | S3E02 | C |
+| L-04-29 | 35 | **All its fat as the fat of the lamb of the peace offerings**; burnt; atonement; forgiven | OFFR | S3E02 | C |
 
 ### Leviticus 5 (1–26) [Eng 5:1–19, 6:1–7]: the Graded and Guilt Offerings
 | ID | Vv. | Content | Tags | Ep | St |
