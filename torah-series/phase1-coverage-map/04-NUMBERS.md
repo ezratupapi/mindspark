@@ -1220,34 +1220,34 @@
 ### Numbers 34 (1–29): Borders of the Land
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-34-01 | 1–2 | "**When you come into the land of Canaan, this shall be the land that shall fall unto you for an inheritance, even the land of Canaan according to the borders thereof**" (Torah-law borders for the land-based commandments **[T]**) | LAW, ITIN | S4E27 | NS |
-| N-34-02 | 3 | **South border**: "**from the wilderness of Zin along by the side of Edom; your south border shall begin at the end of the Salt Sea eastward**" | ITIN | S4E27 | NS |
-| N-34-03 | 4 | "**Turn about southward of the ascent of Akrabbim (scorpions), pass along to Zin; go out southward of Kadesh-barnea; go forth to Hazar-addar, pass along to Azmon**" | ITIN | S4E27 | NS |
-| N-34-04 | 5 | "**Turn about from Azmon unto the Brook of Egypt, and the goings out thereof shall be at the Sea**" **[U]** (Wadi el-Arish) | ITIN | S4E27 | NS |
-| N-34-05 | 6 | **West border**: "**the Great Sea and its coast; this shall be your west border**" | ITIN | S4E27 | NS |
-| N-34-06 | 7 | **North border**: "**from the Great Sea you shall mark out your line unto Mount Hor (*Hor ha-Har*, the northern one)**" **[U]** | ITIN | S4E27 | NS |
-| N-34-07 | 8 | "**From Mount Hor you shall mark out a line unto the entrance to Hamath; the goings out of the border shall be at Zedad**" | ITIN | S4E27 | NS |
-| N-34-08 | 9 | "**The border shall go forth to Ziphron, and the goings out thereof shall be at Hazar-enan**; this shall be your north border" | ITIN | S4E27 | NS |
-| N-34-09 | 10 | **East border**: "**from Hazar-enan to Shepham**" | ITIN | S4E27 | NS |
-| N-34-10 | 11a | "**The border shall go down from Shepham to Riblah, on the east side of Ain**" | ITIN | S4E27 | NS |
-| N-34-11 | 11b | "**The border shall go down, and shall strike upon the slope of the sea of Chinnereth (*Kinneret*) eastward**" | ITIN | S4E27 | NS |
-| N-34-12 | 12 | "**The border shall go down to the Jordan, and the goings out thereof shall be at the Salt Sea; this shall be your land according to the borders thereof round about**" | ITIN | S4E27 | NS |
-| N-34-13 | 13 | **Moses**: "**This is the land wherein you shall receive inheritance by lot, which the LORD has commanded to give unto the nine tribes, and to the half-tribe**" | DIAL | S4E27 | NS |
-| N-34-14 | 14 | "**For the tribe of the children of Reuben according to their fathers' houses, and the tribe of the children of Gad according to their fathers' houses, have received, and the half-tribe of Manasseh have received, their inheritance**" | DIAL | S4E27 | NS |
-| N-34-15 | 15 | "**The two tribes and the half-tribe have received their inheritance beyond the Jordan at Jericho eastward, toward the sunrising**" | DIAL | S4E27 | NS |
-| N-34-16 | 16–17 | **The land commission**: "**These are the names of the men that shall take possession of the land for you: Eleazar the priest, and Joshua the son of Nun**" | LIST | S4E27 | NS |
-| N-34-17 | 18 | "**You shall take one prince of every tribe, to take possession of the land**" (as agents for each tribe **[T]**) | LAW | S4E27 | NS |
-| N-34-18 | 19 | **Judah: Caleb son of Jephunneh** | LIST | S4E27 | NS |
-| N-34-19 | 20 | **Simeon: Shemuel son of Ammihud** | LIST | S4E27 | NS |
-| N-34-20 | 21 | **Benjamin: Elidad son of Chislon** | LIST | S4E27 | NS |
-| N-34-21 | 22 | **Dan: Bukki son of Jogli** | LIST | S4E27 | NS |
-| N-34-22 | 23 | **Joseph, Manasseh: Hanniel son of Ephod** | LIST | S4E27 | NS |
-| N-34-23 | 24 | **Ephraim: Kemuel son of Shiphtan** | LIST | S4E27 | NS |
-| N-34-24 | 25 | **Zebulun: Elizaphan son of Parnach** | LIST | S4E27 | NS |
-| N-34-25 | 26 | **Issachar: Paltiel son of Azzan** | LIST | S4E27 | NS |
-| N-34-26 | 27 | **Asher: Ahihud son of Shelomi** | LIST | S4E27 | NS |
-| N-34-27 | 28 | **Naphtali: Pedahel son of Ammihud** | LIST | S4E27 | NS |
-| N-34-28 | 29 | "**These are they whom the LORD commanded to divide the inheritance unto the children of Israel in the land of Canaan**" | NARR | S4E27 | NS |
+| N-34-01 | 1–2 | "**When you come into the land of Canaan, this shall be the land that shall fall unto you for an inheritance, even the land of Canaan according to the borders thereof**" (Torah-law borders for the land-based commandments **[T]**) | LAW, ITIN | S4E27 | C |
+| N-34-02 | 3 | **South border**: "**from the wilderness of Zin along by the side of Edom; your south border shall begin at the end of the Salt Sea eastward**" | ITIN | S4E27 | C |
+| N-34-03 | 4 | "**Turn about southward of the ascent of Akrabbim (scorpions), pass along to Zin; go out southward of Kadesh-barnea; go forth to Hazar-addar, pass along to Azmon**" | ITIN | S4E27 | C |
+| N-34-04 | 5 | "**Turn about from Azmon unto the Brook of Egypt, and the goings out thereof shall be at the Sea**" **[U]** (Wadi el-Arish) | ITIN | S4E27 | C |
+| N-34-05 | 6 | **West border**: "**the Great Sea and its coast; this shall be your west border**" | ITIN | S4E27 | C |
+| N-34-06 | 7 | **North border**: "**from the Great Sea you shall mark out your line unto Mount Hor (*Hor ha-Har*, the northern one)**" **[U]** | ITIN | S4E27 | C |
+| N-34-07 | 8 | "**From Mount Hor you shall mark out a line unto the entrance to Hamath; the goings out of the border shall be at Zedad**" | ITIN | S4E27 | C |
+| N-34-08 | 9 | "**The border shall go forth to Ziphron, and the goings out thereof shall be at Hazar-enan**; this shall be your north border" | ITIN | S4E27 | C |
+| N-34-09 | 10 | **East border**: "**from Hazar-enan to Shepham**" | ITIN | S4E27 | C |
+| N-34-10 | 11a | "**The border shall go down from Shepham to Riblah, on the east side of Ain**" | ITIN | S4E27 | C |
+| N-34-11 | 11b | "**The border shall go down, and shall strike upon the slope of the sea of Chinnereth (*Kinneret*) eastward**" | ITIN | S4E27 | C |
+| N-34-12 | 12 | "**The border shall go down to the Jordan, and the goings out thereof shall be at the Salt Sea; this shall be your land according to the borders thereof round about**" | ITIN | S4E27 | C |
+| N-34-13 | 13 | **Moses**: "**This is the land wherein you shall receive inheritance by lot, which the LORD has commanded to give unto the nine tribes, and to the half-tribe**" | DIAL | S4E27 | C |
+| N-34-14 | 14 | "**For the tribe of the children of Reuben according to their fathers' houses, and the tribe of the children of Gad according to their fathers' houses, have received, and the half-tribe of Manasseh have received, their inheritance**" | DIAL | S4E27 | C |
+| N-34-15 | 15 | "**The two tribes and the half-tribe have received their inheritance beyond the Jordan at Jericho eastward, toward the sunrising**" | DIAL | S4E27 | C |
+| N-34-16 | 16–17 | **The land commission**: "**These are the names of the men that shall take possession of the land for you: Eleazar the priest, and Joshua the son of Nun**" | LIST | S4E27 | C |
+| N-34-17 | 18 | "**You shall take one prince of every tribe, to take possession of the land**" (as agents for each tribe **[T]**) | LAW | S4E27 | C |
+| N-34-18 | 19 | **Judah: Caleb son of Jephunneh** | LIST | S4E27 | C |
+| N-34-19 | 20 | **Simeon: Shemuel son of Ammihud** | LIST | S4E27 | C |
+| N-34-20 | 21 | **Benjamin: Elidad son of Chislon** | LIST | S4E27 | C |
+| N-34-21 | 22 | **Dan: Bukki son of Jogli** | LIST | S4E27 | C |
+| N-34-22 | 23 | **Joseph, Manasseh: Hanniel son of Ephod** | LIST | S4E27 | C |
+| N-34-23 | 24 | **Ephraim: Kemuel son of Shiphtan** | LIST | S4E27 | C |
+| N-34-24 | 25 | **Zebulun: Elizaphan son of Parnach** | LIST | S4E27 | C |
+| N-34-25 | 26 | **Issachar: Paltiel son of Azzan** | LIST | S4E27 | C |
+| N-34-26 | 27 | **Asher: Ahihud son of Shelomi** | LIST | S4E27 | C |
+| N-34-27 | 28 | **Naphtali: Pedahel son of Ammihud** | LIST | S4E27 | C |
+| N-34-28 | 29 | "**These are they whom the LORD commanded to divide the inheritance unto the children of Israel in the land of Canaan**" | NARR | S4E27 | C |
 
 ### Numbers 35 (1–34): Levitical Cities and Cities of Refuge
 | ID | Vv. | Content | Tags | Ep | St |
