@@ -813,55 +813,55 @@
 ### Deuteronomy 26 (1–19)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-26-01 | 1 | "**When you are come in (*Ki tavo*) unto the land which the LORD your God gives you for an inheritance, and do possess it, and dwell therein**" (after the 14 years of conquest and settlement **[T]**) | LAW | S5E19 | NS |
-| D-26-02 | 2 | **First fruits (*bikkurim*)**: "**You shall take of the first of all the fruit of the ground, which you shall bring in from your land… and you shall put it in a basket (*tene*), and shall go unto the place which the LORD your God shall choose to cause His name to dwell there**" (of the seven species; tied with reed when it ripens **[T]**; the festive procession to Jerusalem with flute and ox with gilded horns) | LAW | S5E19 | NS |
-| D-26-03 | 3 | "**You shall come unto the priest that shall be in those days, and say unto him: I profess this day unto the LORD your God, that I am come unto the land which the LORD swore unto our fathers to give us**" | DIAL, LAW | S5E19 | NS |
-| D-26-04 | 4 | "**The priest shall take the basket out of your hand, and set it down before the altar of the LORD your God**" (waving it together, priest's hands under the owner's **[T]**) | LAW | S5E19 | NS |
-| D-26-05 | 5 | **The declaration (*mikra bikkurim*)**: "**You shall speak and say before the LORD your God: A wandering Aramean was my father (*Arami oved avi*)** **[U][T]** (or "an Aramean (Laban) sought to destroy my father": the Haggadah), **and he went down into Egypt, and sojourned there, few in number; and he became there a nation, great, mighty, and populous**" | DIAL, POEM | S5E19 | NS |
-| D-26-06 | 6 | "**The Egyptians dealt ill with us, and afflicted us, and laid upon us hard bondage**" | DIAL, POEM | S5E19 | NS |
-| D-26-07 | 7 | "**We cried unto the LORD, the God of our fathers, and the LORD heard our voice, and saw our affliction, and our toil, and our oppression**" | DIAL, POEM | S5E19 | NS |
-| D-26-08 | 8 | "**The LORD brought us forth out of Egypt with a mighty hand, and with an outstretched arm, and with great terribleness, and with signs, and with wonders**" | DIAL, POEM | S5E19 | NS |
-| D-26-09 | 9 | "**He has brought us into this place, and has given us this land, a land flowing with milk and honey**" | DIAL, POEM | S5E19 | NS |
-| D-26-10 | 10 | "**And now, behold, I have brought the first of the fruit of the land, which You, O LORD, have given me.' And you shall set it down before the LORD your God, and worship before the LORD your God**" | DIAL | S5E19 | NS |
-| D-26-11 | 11 | "**You shall rejoice in all the good which the LORD your God has given unto you, and unto your house, you, and the Levite, and the stranger that is in the midst of you**" | LAW | S5E19 | NS |
-| D-26-12 | 12 | **The tithe declaration (*viduy ma'aser*)**: "**When you have made an end of tithing all the tithe of your increase in the third year, which is the year of tithing, and have given it unto the Levite, to the stranger, to the fatherless, and to the widow, that they may eat within your gates, and be satisfied**" (said on the last day of Pesach of years 4 and 7 **[T]**) | LAW | S5E19 | NS |
-| D-26-13 | 13 | "**Then you shall say before the LORD your God: I have put away the hallowed things out of my house, and also have given them unto the Levite, and unto the stranger, to the fatherless, and to the widow, according to all Your commandment which You have commanded me; I have not transgressed any of Your commandments, neither have I forgotten them**" | DIAL | S5E19 | NS |
-| D-26-14 | 14 | "**I have not eaten thereof in my mourning, neither have I put away thereof, being unclean, nor given thereof for the dead; I have hearkened to the voice of the LORD my God, I have done according to all that You have commanded me**" | DIAL | S5E19 | NS |
-| D-26-15 | 15 | "**Look forth from Your holy habitation, from heaven, and bless Your people Israel, and the land which You have given us, as You swore unto our fathers, a land flowing with milk and honey**" | DIAL, BLESS | S5E19 | NS |
-| D-26-16 | 16 | "**This day the LORD your God commands you to do these statutes and ordinances; you shall therefore observe and do them with all your heart, and with all your soul**" ("this day": as if new each day **[T]**) | LAW | S5E19 | NS |
-| D-26-17 | 17 | "**You have avouched (*he'emarta*) the LORD this day to be your God, and that you would walk in His ways, and keep His statutes, and His commandments, and His ordinances, and hearken unto His voice**" | DIAL | S5E19 | NS |
-| D-26-18 | 18 | "**The LORD has avouched you this day to be His own treasure, as He has promised you, and that you should keep all His commandments**" | DIAL | S5E19 | NS |
-| D-26-19 | 19 | "**To make you high above all nations that He has made, in praise, and in name, and in glory; and that you may be a holy people unto the LORD your God, as He has spoken**" | BLESS | S5E19 | NS |
+| D-26-01 | 1 | "**When you are come in (*Ki tavo*) unto the land which the LORD your God gives you for an inheritance, and do possess it, and dwell therein**" (after the 14 years of conquest and settlement **[T]**) | LAW | S5E19 | C |
+| D-26-02 | 2 | **First fruits (*bikkurim*)**: "**You shall take of the first of all the fruit of the ground, which you shall bring in from your land… and you shall put it in a basket (*tene*), and shall go unto the place which the LORD your God shall choose to cause His name to dwell there**" (of the seven species; tied with reed when it ripens **[T]**; the festive procession to Jerusalem with flute and ox with gilded horns) | LAW | S5E19 | C |
+| D-26-03 | 3 | "**You shall come unto the priest that shall be in those days, and say unto him: I profess this day unto the LORD your God, that I am come unto the land which the LORD swore unto our fathers to give us**" | DIAL, LAW | S5E19 | C |
+| D-26-04 | 4 | "**The priest shall take the basket out of your hand, and set it down before the altar of the LORD your God**" (waving it together, priest's hands under the owner's **[T]**) | LAW | S5E19 | C |
+| D-26-05 | 5 | **The declaration (*mikra bikkurim*)**: "**You shall speak and say before the LORD your God: A wandering Aramean was my father (*Arami oved avi*)** **[U][T]** (or "an Aramean (Laban) sought to destroy my father": the Haggadah), **and he went down into Egypt, and sojourned there, few in number; and he became there a nation, great, mighty, and populous**" | DIAL, POEM | S5E19 | C |
+| D-26-06 | 6 | "**The Egyptians dealt ill with us, and afflicted us, and laid upon us hard bondage**" | DIAL, POEM | S5E19 | C |
+| D-26-07 | 7 | "**We cried unto the LORD, the God of our fathers, and the LORD heard our voice, and saw our affliction, and our toil, and our oppression**" | DIAL, POEM | S5E19 | C |
+| D-26-08 | 8 | "**The LORD brought us forth out of Egypt with a mighty hand, and with an outstretched arm, and with great terribleness, and with signs, and with wonders**" | DIAL, POEM | S5E19 | C |
+| D-26-09 | 9 | "**He has brought us into this place, and has given us this land, a land flowing with milk and honey**" | DIAL, POEM | S5E19 | C |
+| D-26-10 | 10 | "**And now, behold, I have brought the first of the fruit of the land, which You, O LORD, have given me.' And you shall set it down before the LORD your God, and worship before the LORD your God**" | DIAL | S5E19 | C |
+| D-26-11 | 11 | "**You shall rejoice in all the good which the LORD your God has given unto you, and unto your house, you, and the Levite, and the stranger that is in the midst of you**" | LAW | S5E19 | C |
+| D-26-12 | 12 | **The tithe declaration (*viduy ma'aser*)**: "**When you have made an end of tithing all the tithe of your increase in the third year, which is the year of tithing, and have given it unto the Levite, to the stranger, to the fatherless, and to the widow, that they may eat within your gates, and be satisfied**" (said on the last day of Pesach of years 4 and 7 **[T]**) | LAW | S5E19 | C |
+| D-26-13 | 13 | "**Then you shall say before the LORD your God: I have put away the hallowed things out of my house, and also have given them unto the Levite, and unto the stranger, to the fatherless, and to the widow, according to all Your commandment which You have commanded me; I have not transgressed any of Your commandments, neither have I forgotten them**" | DIAL | S5E19 | C |
+| D-26-14 | 14 | "**I have not eaten thereof in my mourning, neither have I put away thereof, being unclean, nor given thereof for the dead; I have hearkened to the voice of the LORD my God, I have done according to all that You have commanded me**" | DIAL | S5E19 | C |
+| D-26-15 | 15 | "**Look forth from Your holy habitation, from heaven, and bless Your people Israel, and the land which You have given us, as You swore unto our fathers, a land flowing with milk and honey**" | DIAL, BLESS | S5E19 | C |
+| D-26-16 | 16 | "**This day the LORD your God commands you to do these statutes and ordinances; you shall therefore observe and do them with all your heart, and with all your soul**" ("this day": as if new each day **[T]**) | LAW | S5E19 | C |
+| D-26-17 | 17 | "**You have avouched (*he'emarta*) the LORD this day to be your God, and that you would walk in His ways, and keep His statutes, and His commandments, and His ordinances, and hearken unto His voice**" | DIAL | S5E19 | C |
+| D-26-18 | 18 | "**The LORD has avouched you this day to be His own treasure, as He has promised you, and that you should keep all His commandments**" | DIAL | S5E19 | C |
+| D-26-19 | 19 | "**To make you high above all nations that He has made, in praise, and in name, and in glory; and that you may be a holy people unto the LORD your God, as He has spoken**" | BLESS | S5E19 | C |
 
 ### Deuteronomy 27 (1–26): Stones on Ebal; the Twelve Curses
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-27-01 | 1 | **Moses and the elders of Israel commanded the people**: "**Keep all the commandment which I command you this day**" | DIAL | S5E19 | NS |
-| D-27-02 | 2 | "**On the day when you shall pass over the Jordan unto the land which the LORD your God gives you, you shall set you up great stones, and plaster them with plaster (*sid*)**" | LAW | S5E19 | NS |
-| D-27-03 | 3 | "**You shall write upon them all the words of this Torah, when you are passed over; that you may go in unto the land which the LORD your God gives you, a land flowing with milk and honey**" | LAW | S5E19 | NS |
-| D-27-04 | 4 | "**When you are passed over the Jordan, you shall set up these stones, which I command you this day, in Mount Ebal, and you shall plaster them with plaster**" (fulfilled in Joshua 8 **[T]**) | LAW | S5E19 | NS |
-| D-27-05 | 5 | "**There shall you build an altar unto the LORD your God, an altar of stones; you shall lift up no iron tool upon them**" | LAW | S5E19 | NS |
-| D-27-06 | 6 | "**You shall build the altar of the LORD your God of unhewn stones (*avanim shelemot*); and you shall offer burnt offerings thereon unto the LORD your God**" | LAW | S5E19 | NS |
-| D-27-07 | 7 | "**You shall sacrifice peace offerings, and shall eat there; and you shall rejoice before the LORD your God**" | LAW | S5E19 | NS |
-| D-27-08 | 8 | "**You shall write upon the stones all the words of this Torah very plainly (*ba'er hetev*)**" (in seventy languages **[T]**) | LAW | S5E19 | NS |
-| D-27-09 | 9 | **Moses and the priests the Levites spoke unto all Israel**: "**Keep silence (*haskeit*), and hear, O Israel; this day you are become a people unto the LORD your God**" (*haskeit*: form groups to study **[T]**) | DIAL | S5E19 | NS |
-| D-27-10 | 10 | "**You shall therefore hearken to the voice of the LORD your God, and do His commandments and His statutes, which I command you this day**" | DIAL | S5E19 | NS |
-| D-27-11 | 11 | **Moses charged the people the same day**: | NARR | S5E19 | NS |
-| D-27-12 | 12 | "**These shall stand upon Mount Gerizim to bless the people, when you are passed over the Jordan: Simeon, and Levi, and Judah, and Issachar, and Joseph, and Benjamin**" | LAW, LIST | S5E19 | NS |
-| D-27-13 | 13 | "**And these shall stand upon Mount Ebal for the curse: Reuben, Gad, and Asher, and Zebulun, Dan, and Naphtali**" (the priests and Levites with the Ark in the valley between, turning to face each mountain **[T]**) | LAW, LIST | S5E19 | NS |
-| D-27-14 | 14 | "**The Levites shall speak, and say unto all the men of Israel with a loud voice**" (each curse preceded by its matching blessing **[T]**) | LAW | S5E19 | NS |
-| D-27-15 | 15 | **Curse 1**: "**Cursed be the man that makes a graven or molten image, an abomination unto the LORD, the work of the hands of the craftsman, and sets it up in secret.' And all the people shall answer and say: Amen**" | CURSE | S5E19 | NS |
-| D-27-16 | 16 | **Curse 2**: "**Cursed be he that dishonors (*makleh*) his father or his mother.' And all the people shall say: Amen**" | CURSE | S5E19 | NS |
-| D-27-17 | 17 | **Curse 3**: "**Cursed be he that removes his neighbor's landmark.' Amen**" | CURSE | S5E19 | NS |
-| D-27-18 | 18 | **Curse 4**: "**Cursed be he that makes the blind to go astray in the way.' Amen**" | CURSE | S5E19 | NS |
-| D-27-19 | 19 | **Curse 5**: "**Cursed be he that perverts the justice due to the stranger, fatherless, and widow.' Amen**" | CURSE | S5E19 | NS |
-| D-27-20 | 20 | **Curse 6**: "**Cursed be he that lies with his father's wife; because he has uncovered his father's skirt.' Amen**" | CURSE | S5E19 | NS |
-| D-27-21 | 21 | **Curse 7**: "**Cursed be he that lies with any manner of beast.' Amen**" | CURSE | S5E19 | NS |
-| D-27-22 | 22 | **Curse 8**: "**Cursed be he that lies with his sister, the daughter of his father, or the daughter of his mother.' Amen**" | CURSE | S5E19 | NS |
-| D-27-23 | 23 | **Curse 9**: "**Cursed be he that lies with his mother-in-law.' Amen**" | CURSE | S5E19 | NS |
-| D-27-24 | 24 | **Curse 10**: "**Cursed be he that smites his neighbor in secret.' Amen**" (slander **[T]**) | CURSE | S5E19 | NS |
-| D-27-25 | 25 | **Curse 11**: "**Cursed be he that takes a bribe to slay an innocent person.' Amen**" | CURSE | S5E19 | NS |
-| D-27-26 | 26 | **Curse 12**: "**Cursed be he that confirms not (*lo yakim*) the words of this Torah to do them.' And all the people shall say: Amen**" (upholding Torah publicly; lifting the Torah, *hagbahah* **[T]**) | CURSE | S5E19 | NS |
+| D-27-01 | 1 | **Moses and the elders of Israel commanded the people**: "**Keep all the commandment which I command you this day**" | DIAL | S5E19 | C |
+| D-27-02 | 2 | "**On the day when you shall pass over the Jordan unto the land which the LORD your God gives you, you shall set you up great stones, and plaster them with plaster (*sid*)**" | LAW | S5E19 | C |
+| D-27-03 | 3 | "**You shall write upon them all the words of this Torah, when you are passed over; that you may go in unto the land which the LORD your God gives you, a land flowing with milk and honey**" | LAW | S5E19 | C |
+| D-27-04 | 4 | "**When you are passed over the Jordan, you shall set up these stones, which I command you this day, in Mount Ebal, and you shall plaster them with plaster**" (fulfilled in Joshua 8 **[T]**) | LAW | S5E19 | C |
+| D-27-05 | 5 | "**There shall you build an altar unto the LORD your God, an altar of stones; you shall lift up no iron tool upon them**" | LAW | S5E19 | C |
+| D-27-06 | 6 | "**You shall build the altar of the LORD your God of unhewn stones (*avanim shelemot*); and you shall offer burnt offerings thereon unto the LORD your God**" | LAW | S5E19 | C |
+| D-27-07 | 7 | "**You shall sacrifice peace offerings, and shall eat there; and you shall rejoice before the LORD your God**" | LAW | S5E19 | C |
+| D-27-08 | 8 | "**You shall write upon the stones all the words of this Torah very plainly (*ba'er hetev*)**" (in seventy languages **[T]**) | LAW | S5E19 | C |
+| D-27-09 | 9 | **Moses and the priests the Levites spoke unto all Israel**: "**Keep silence (*haskeit*), and hear, O Israel; this day you are become a people unto the LORD your God**" (*haskeit*: form groups to study **[T]**) | DIAL | S5E19 | C |
+| D-27-10 | 10 | "**You shall therefore hearken to the voice of the LORD your God, and do His commandments and His statutes, which I command you this day**" | DIAL | S5E19 | C |
+| D-27-11 | 11 | **Moses charged the people the same day**: | NARR | S5E19 | C |
+| D-27-12 | 12 | "**These shall stand upon Mount Gerizim to bless the people, when you are passed over the Jordan: Simeon, and Levi, and Judah, and Issachar, and Joseph, and Benjamin**" | LAW, LIST | S5E19 | C |
+| D-27-13 | 13 | "**And these shall stand upon Mount Ebal for the curse: Reuben, Gad, and Asher, and Zebulun, Dan, and Naphtali**" (the priests and Levites with the Ark in the valley between, turning to face each mountain **[T]**) | LAW, LIST | S5E19 | C |
+| D-27-14 | 14 | "**The Levites shall speak, and say unto all the men of Israel with a loud voice**" (each curse preceded by its matching blessing **[T]**) | LAW | S5E19 | C |
+| D-27-15 | 15 | **Curse 1**: "**Cursed be the man that makes a graven or molten image, an abomination unto the LORD, the work of the hands of the craftsman, and sets it up in secret.' And all the people shall answer and say: Amen**" | CURSE | S5E19 | C |
+| D-27-16 | 16 | **Curse 2**: "**Cursed be he that dishonors (*makleh*) his father or his mother.' And all the people shall say: Amen**" | CURSE | S5E19 | C |
+| D-27-17 | 17 | **Curse 3**: "**Cursed be he that removes his neighbor's landmark.' Amen**" | CURSE | S5E19 | C |
+| D-27-18 | 18 | **Curse 4**: "**Cursed be he that makes the blind to go astray in the way.' Amen**" | CURSE | S5E19 | C |
+| D-27-19 | 19 | **Curse 5**: "**Cursed be he that perverts the justice due to the stranger, fatherless, and widow.' Amen**" | CURSE | S5E19 | C |
+| D-27-20 | 20 | **Curse 6**: "**Cursed be he that lies with his father's wife; because he has uncovered his father's skirt.' Amen**" | CURSE | S5E19 | C |
+| D-27-21 | 21 | **Curse 7**: "**Cursed be he that lies with any manner of beast.' Amen**" | CURSE | S5E19 | C |
+| D-27-22 | 22 | **Curse 8**: "**Cursed be he that lies with his sister, the daughter of his father, or the daughter of his mother.' Amen**" | CURSE | S5E19 | C |
+| D-27-23 | 23 | **Curse 9**: "**Cursed be he that lies with his mother-in-law.' Amen**" | CURSE | S5E19 | C |
+| D-27-24 | 24 | **Curse 10**: "**Cursed be he that smites his neighbor in secret.' Amen**" (slander **[T]**) | CURSE | S5E19 | C |
+| D-27-25 | 25 | **Curse 11**: "**Cursed be he that takes a bribe to slay an innocent person.' Amen**" | CURSE | S5E19 | C |
+| D-27-26 | 26 | **Curse 12**: "**Cursed be he that confirms not (*lo yakim*) the words of this Torah to do them.' And all the people shall say: Amen**" (upholding Torah publicly; lifting the Torah, *hagbahah* **[T]**) | CURSE | S5E19 | C |
 
 ### Deuteronomy 28 (1–69) [Eng 28:1–68, 29:1]: Blessings and Curses
 *Production note: read in synagogue in a hushed, rapid undertone **[T]**. The screenplay will mirror that: Moses' voice, near-silent crowd, imagery evoked through landscape, weather and empty cities, never graphic.*
