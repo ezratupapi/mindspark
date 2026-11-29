@@ -209,7 +209,7 @@ Joseph dies. The last thing he looks at is the faded scrap of the striped coat *
 ### 17. EXT. THE NILE: NIGHT. FINAL IMAGE
 A heavy metal coffin lowered into the river on chains, down into the dark water **[T]**.
 
-> **TRADITION CARD:** *Sotah 13a: the Egyptians sank Joseph's coffin in the Nile so the river would be blessed, and so that Israel could never leave without it. Moses will raise it from the water (S2E13).*
+> **TRADITION CARD:** *Sotah 13a: the Egyptians sank Joseph's coffin in the Nile so the river would be blessed, and so that Israel could never leave without it. Moses will raise it from the water (S2E10).*
 
 The ripples settle. The camera rises above the Nile, above Goshen, now crowded with the homes of a growing people. Then the dark comes in.
 

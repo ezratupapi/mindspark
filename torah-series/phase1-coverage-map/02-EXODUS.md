@@ -408,44 +408,44 @@
 ### Exodus 17 (1–16)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-17-01 | 1 | The congregation journeys from the wilderness of Sin **by their stages**, by the LORD's commandment; encamps in **Rephidim**; **no water** for the people to drink | NARR, ITIN | S2E13 | NS |
-| E-17-02 | 2 | The people **strive (*vayarev*)** with Moses: "**Give us water**"; Moses: "Why strive with me? **Why do you test the LORD?**" | DIAL | S2E13 | NS |
-| E-17-03 | 3 | The people thirst; murmur: "Why have you brought us up out of Egypt **to kill us, our children and our cattle with thirst**?" | DIAL | S2E13 | NS |
-| E-17-04 | 4 | Moses cries to the LORD: "What shall I do with this people? **They are almost ready to stone me**" | DIAL | S2E13 | NS |
-| E-17-05 | 5–6 | "Pass on before the people; take **of the elders** with you; **your staff with which you smote the river** in your hand; I will stand before you there **upon the rock in Horeb**; **smite the rock**; water shall come out, that the people may drink"; Moses does so in the sight of the elders | DIAL, NARR | S2E13 | NS |
-| E-17-06 | 7 | He names the place **Massah (testing) and Meribah (strife)**, because they strove and tested the LORD, saying: "**Is the LORD among us or not?**" | NARR, DIAL | S2E13 | NS |
-| E-17-07 | 8 | **Then came Amalek** and fought with Israel in Rephidim **[T]** (juxtaposed with "Is the LORD among us?") | NARR | S2E13 | NS |
-| E-17-08 | 9 | Moses to **Joshua** (first appearance): "**Choose us men**, go out, fight with Amalek; **tomorrow I will stand on the top of the hill with the staff of God in my hand**" | DIAL | S2E13 | NS |
-| E-17-09 | 10 | Joshua does as Moses said and fights Amalek; **Moses, Aaron and Hur** go up to the top of the hill | NARR | S2E13 | NS |
-| E-17-10 | 11 | When Moses **holds up his hand**, Israel prevails; when he **lets down his hand**, Amalek prevails **[T]** ("Do Moses' hands make war? But when Israel looked upward…") | NARR | S2E13 | NS |
-| E-17-11 | 12 | Moses' hands are **heavy**; they take **a stone**, put it under him, he sits on it; **Aaron and Hur hold up his hands, one on one side, one on the other**; his hands **steady (*emunah*) until the going down of the sun** | NARR | S2E13 | NS |
-| E-17-12 | 13 | **Joshua weakens (*vayachalosh*) Amalek and his people with the edge of the sword** | NARR | S2E13 | NS |
-| E-17-13 | 14 | "**Write this for a memorial in a book**, and rehearse it in the ears of Joshua: **I will utterly blot out the remembrance of Amalek from under heaven**" | DIAL | S2E13 | NS |
-| E-17-14 | 15 | Moses builds an altar; names it **Adonai-nissi** (the LORD is my banner) | NARR | S2E13 | NS |
-| E-17-15 | 16 | "**Hand upon the throne of the LORD (*kes Yah*)** **[U][T]**: the LORD will have war with Amalek **from generation to generation**" | DIAL | S2E13 | NS |
+| E-17-01 | 1 | The congregation journeys from the wilderness of Sin **by their stages**, by the LORD's commandment; encamps in **Rephidim**; **no water** for the people to drink | NARR, ITIN | S2E13 | C |
+| E-17-02 | 2 | The people **strive (*vayarev*)** with Moses: "**Give us water**"; Moses: "Why strive with me? **Why do you test the LORD?**" | DIAL | S2E13 | C |
+| E-17-03 | 3 | The people thirst; murmur: "Why have you brought us up out of Egypt **to kill us, our children and our cattle with thirst**?" | DIAL | S2E13 | C |
+| E-17-04 | 4 | Moses cries to the LORD: "What shall I do with this people? **They are almost ready to stone me**" | DIAL | S2E13 | C |
+| E-17-05 | 5–6 | "Pass on before the people; take **of the elders** with you; **your staff with which you smote the river** in your hand; I will stand before you there **upon the rock in Horeb**; **smite the rock**; water shall come out, that the people may drink"; Moses does so in the sight of the elders | DIAL, NARR | S2E13 | C |
+| E-17-06 | 7 | He names the place **Massah (testing) and Meribah (strife)**, because they strove and tested the LORD, saying: "**Is the LORD among us or not?**" | NARR, DIAL | S2E13 | C |
+| E-17-07 | 8 | **Then came Amalek** and fought with Israel in Rephidim **[T]** (juxtaposed with "Is the LORD among us?") | NARR | S2E13 | C |
+| E-17-08 | 9 | Moses to **Joshua** (first appearance): "**Choose us men**, go out, fight with Amalek; **tomorrow I will stand on the top of the hill with the staff of God in my hand**" | DIAL | S2E13 | C |
+| E-17-09 | 10 | Joshua does as Moses said and fights Amalek; **Moses, Aaron and Hur** go up to the top of the hill | NARR | S2E13 | C |
+| E-17-10 | 11 | When Moses **holds up his hand**, Israel prevails; when he **lets down his hand**, Amalek prevails **[T]** ("Do Moses' hands make war? But when Israel looked upward…") | NARR | S2E13 | C |
+| E-17-11 | 12 | Moses' hands are **heavy**; they take **a stone**, put it under him, he sits on it; **Aaron and Hur hold up his hands, one on one side, one on the other**; his hands **steady (*emunah*) until the going down of the sun** | NARR | S2E13 | C |
+| E-17-12 | 13 | **Joshua weakens (*vayachalosh*) Amalek and his people with the edge of the sword** | NARR | S2E13 | C |
+| E-17-13 | 14 | "**Write this for a memorial in a book**, and rehearse it in the ears of Joshua: **I will utterly blot out the remembrance of Amalek from under heaven**" | DIAL | S2E13 | C |
+| E-17-14 | 15 | Moses builds an altar; names it **Adonai-nissi** (the LORD is my banner) | NARR | S2E13 | C |
+| E-17-15 | 16 | "**Hand upon the throne of the LORD (*kes Yah*)** **[U][T]**: the LORD will have war with Amalek **from generation to generation**" | DIAL | S2E13 | C |
 
 ## PARASHAT YITRO (18:1–20:23)
 
 ### Exodus 18 (1–27): Jethro
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-18-01 | 1 | **Jethro**, priest of Midian, Moses' father-in-law, **hears** all God did for Moses and Israel, how the LORD brought Israel out of Egypt **[T]** (he heard of the Sea and Amalek) | NARR | S2E13 | NS |
-| E-18-02 | 2–4 | Jethro takes **Zipporah**, Moses' wife, **after he had sent her away**, and her **two sons**: **Gershom** ("I have been a stranger in a strange land") and **Eliezer** ("**the God of my father was my help, and delivered me from the sword of Pharaoh**") | GEN, NARR | S2E13 | NS |
-| E-18-03 | 5–6 | Jethro comes with Moses' sons and wife into the wilderness where he is encamped **at the mountain of God**; sends word: "**I, your father-in-law Jethro, am coming to you**, and your wife and her two sons with her" | DIAL, NARR | S2E13 | NS |
-| E-18-04 | 7 | Moses goes out to meet his father-in-law, **bows and kisses him**; they ask each other of their **welfare (*shalom*)**; come into the tent | NARR | S2E13 | NS |
-| E-18-05 | 8 | Moses tells all the LORD did to Pharaoh and Egypt for Israel's sake, **all the travail (*hatela'ah*)** on the way, how the LORD delivered them | DIAL | S2E13 | NS |
-| E-18-06 | 9 | Jethro **rejoices (*vayichad*)** **[T]** (his flesh crawled) for all the goodness | NARR | S2E13 | NS |
-| E-18-07 | 10–11 | Jethro: "**Blessed be the LORD** who delivered you out of the hand of Egypt and Pharaoh… **Now I know that the LORD is greater than all gods**; for in the very thing in which they dealt proudly, He was above them" **[T]** (measure for measure: drowned those who drowned) | DIAL | S2E13 | NS |
-| E-18-08 | 12 | Jethro takes a **burnt offering and sacrifices** for God; **Aaron and all the elders of Israel** come **to eat bread with Moses' father-in-law before God** | OFFR, NARR | S2E13 | NS |
-| E-18-09 | 13 | **On the morrow** Moses sits to judge the people; the people stand about Moses **from morning unto evening** | NARR | S2E13 | NS |
-| E-18-10 | 14 | Jethro sees: "**What is this thing you do to the people?** Why do you sit alone, and all the people stand about you from morning to evening?" | DIAL | S2E13 | NS |
-| E-18-11 | 15–16 | Moses: "Because the people come to me **to inquire of God**; when they have a matter, they come to me; I judge between a man and his neighbor; **I make them know the statutes of God and His laws**" | DIAL | S2E13 | NS |
-| E-18-12 | 17–18 | "**The thing you do is not good (*lo tov*)**; you will surely **wear away (*navol tibol*)**, both you and this people; the thing is too heavy for you; you are not able to perform it yourself alone" | DIAL | S2E13 | NS |
-| E-18-13 | 19–20 | "Hearken to my voice, I will give you counsel, and God be with you: **be for the people toward God**, bring the causes to God; **teach them the statutes and the laws**, show them **the way wherein they must walk** and the **work that they must do**" | DIAL | S2E13 | NS |
-| E-18-14 | 21 | "**Provide out of all the people able men (*anshei chayil*), such as fear God, men of truth, hating unjust gain**; place them to be **rulers of thousands, rulers of hundreds, rulers of fifties, rulers of tens**" | DIAL, LAW | S2E13 | NS |
-| E-18-15 | 22–23 | "Let them judge the people **at all seasons**; every **great matter** they shall bring to you, every **small matter** they shall judge; so shall it be easier, they shall bear the burden with you; if you do this, and God commands you, **you shall be able to endure**, and all this people shall go to their place **in peace**" | DIAL | S2E13 | NS |
-| E-18-16 | 24–26 | Moses hearkens; chooses able men out of all Israel; makes them heads: rulers of thousands, hundreds, fifties, tens; they judge at all seasons; **hard causes they bring to Moses**, every small matter they judge themselves | NARR | S2E13 | NS |
-| E-18-17 | 27 | Moses lets his father-in-law depart; **he goes his way into his own land** | NARR | S2E13 | NS |
+| E-18-01 | 1 | **Jethro**, priest of Midian, Moses' father-in-law, **hears** all God did for Moses and Israel, how the LORD brought Israel out of Egypt **[T]** (he heard of the Sea and Amalek) | NARR | S2E13 | C |
+| E-18-02 | 2–4 | Jethro takes **Zipporah**, Moses' wife, **after he had sent her away**, and her **two sons**: **Gershom** ("I have been a stranger in a strange land") and **Eliezer** ("**the God of my father was my help, and delivered me from the sword of Pharaoh**") | GEN, NARR | S2E13 | C |
+| E-18-03 | 5–6 | Jethro comes with Moses' sons and wife into the wilderness where he is encamped **at the mountain of God**; sends word: "**I, your father-in-law Jethro, am coming to you**, and your wife and her two sons with her" | DIAL, NARR | S2E13 | C |
+| E-18-04 | 7 | Moses goes out to meet his father-in-law, **bows and kisses him**; they ask each other of their **welfare (*shalom*)**; come into the tent | NARR | S2E13 | C |
+| E-18-05 | 8 | Moses tells all the LORD did to Pharaoh and Egypt for Israel's sake, **all the travail (*hatela'ah*)** on the way, how the LORD delivered them | DIAL | S2E13 | C |
+| E-18-06 | 9 | Jethro **rejoices (*vayichad*)** **[T]** (his flesh crawled) for all the goodness | NARR | S2E13 | C |
+| E-18-07 | 10–11 | Jethro: "**Blessed be the LORD** who delivered you out of the hand of Egypt and Pharaoh… **Now I know that the LORD is greater than all gods**; for in the very thing in which they dealt proudly, He was above them" **[T]** (measure for measure: drowned those who drowned) | DIAL | S2E13 | C |
+| E-18-08 | 12 | Jethro takes a **burnt offering and sacrifices** for God; **Aaron and all the elders of Israel** come **to eat bread with Moses' father-in-law before God** | OFFR, NARR | S2E13 | C |
+| E-18-09 | 13 | **On the morrow** Moses sits to judge the people; the people stand about Moses **from morning unto evening** | NARR | S2E13 | C |
+| E-18-10 | 14 | Jethro sees: "**What is this thing you do to the people?** Why do you sit alone, and all the people stand about you from morning to evening?" | DIAL | S2E13 | C |
+| E-18-11 | 15–16 | Moses: "Because the people come to me **to inquire of God**; when they have a matter, they come to me; I judge between a man and his neighbor; **I make them know the statutes of God and His laws**" | DIAL | S2E13 | C |
+| E-18-12 | 17–18 | "**The thing you do is not good (*lo tov*)**; you will surely **wear away (*navol tibol*)**, both you and this people; the thing is too heavy for you; you are not able to perform it yourself alone" | DIAL | S2E13 | C |
+| E-18-13 | 19–20 | "Hearken to my voice, I will give you counsel, and God be with you: **be for the people toward God**, bring the causes to God; **teach them the statutes and the laws**, show them **the way wherein they must walk** and the **work that they must do**" | DIAL | S2E13 | C |
+| E-18-14 | 21 | "**Provide out of all the people able men (*anshei chayil*), such as fear God, men of truth, hating unjust gain**; place them to be **rulers of thousands, rulers of hundreds, rulers of fifties, rulers of tens**" | DIAL, LAW | S2E13 | C |
+| E-18-15 | 22–23 | "Let them judge the people **at all seasons**; every **great matter** they shall bring to you, every **small matter** they shall judge; so shall it be easier, they shall bear the burden with you; if you do this, and God commands you, **you shall be able to endure**, and all this people shall go to their place **in peace**" | DIAL | S2E13 | C |
+| E-18-16 | 24–26 | Moses hearkens; chooses able men out of all Israel; makes them heads: rulers of thousands, hundreds, fifties, tens; they judge at all seasons; **hard causes they bring to Moses**, every small matter they judge themselves | NARR | S2E13 | C |
+| E-18-17 | 27 | Moses lets his father-in-law depart; **he goes his way into his own land** | NARR | S2E13 | C |
 
 ### Exodus 19 (1–25): Arrival at Sinai
 | ID | Vv. | Content | Tags | Ep | St |
