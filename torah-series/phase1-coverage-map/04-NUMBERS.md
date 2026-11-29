@@ -1252,55 +1252,55 @@
 ### Numbers 35 (1–34): Levitical Cities and Cities of Refuge
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-35-01 | 1–2 | **In the plains of Moab by the Jordan at Jericho**: "**Command the children of Israel, that they give unto the Levites of the inheritance of their possession cities to dwell in; and open land (*migrash*) round about the cities shall you give unto the Levites**" | LAW | S4E28 | NS |
-| N-35-02 | 3 | "**The cities shall they have to dwell in; and their open land shall be for their cattle, and for their substance, and for all their beasts**" | LAW | S4E28 | NS |
-| N-35-03 | 4 | "**The open land of the cities… shall be from the wall of the city and outward a thousand cubits round about**" | LAW, MEAS | S4E28 | NS |
-| N-35-04 | 5 | "**You shall measure without the city for the east side two thousand cubits, and for the south side two thousand cubits, and for the west side two thousand cubits, and for the north side two thousand cubits, the city being in the midst**" **[T]** (1,000 open land + 1,000 fields and vineyards; the 2,000-cubit Shabbat boundary, *techum Shabbat*) | LAW, MEAS | S4E28 | NS |
-| N-35-05 | 6 | "**The cities which you shall give unto the Levites, the six cities of refuge (*arei miklat*), which you shall give for the manslayer to flee thither; and beside them you shall give forty-two cities**" | LAW, CENS | S4E28 | NS |
-| N-35-06 | 7 | "**All the cities which you shall give to the Levites shall be forty-eight cities; them shall you give with the open land about them**" | LAW, CENS | S4E28 | NS |
-| N-35-07 | 8 | "**From the many you shall take many, and from the few you shall take few; every tribe according to its inheritance which it inherits shall give of its cities unto the Levites**" | LAW | S4E28 | NS |
-| N-35-08 | 9–10 | "**When you pass over the Jordan into the land of Canaan**" | LAW | S4E28 | NS |
-| N-35-09 | 11 | "**You shall appoint you cities to be cities of refuge for you, that the manslayer that kills any person through error (*bi-shgagah*) may flee thither**" | LAW | S4E28 | NS |
-| N-35-10 | 12 | "**The cities shall be unto you for refuge from the avenger (*go'el*), that the manslayer die not, until he stand before the congregation for judgment**" | LAW | S4E28 | NS |
-| N-35-11 | 13 | "**The cities which you shall give shall be for you six cities of refuge**" | LAW | S4E28 | NS |
-| N-35-12 | 14 | "**You shall give three cities beyond the Jordan, and three cities shall you give in the land of Canaan**" **[T]** (three for two-and-a-half tribes; many murderers in Gilead) | LAW | S4E28 | NS |
-| N-35-13 | 15 | "**For the children of Israel, and for the stranger and for the settler among them, shall these six cities be for refuge, that every one that kills any person through error may flee thither**" | LAW | S4E28 | NS |
-| N-35-14 | 16 | **Defining murder: the weapon**: "**If he smote him with an instrument of iron, so that he died, he is a murderer; the murderer shall surely be put to death**" | LAW | S4E28 | NS |
-| N-35-15 | 17 | "**If he smote him with a stone in the hand, whereby a man may die, and he died, he is a murderer**" | LAW | S4E28 | NS |
-| N-35-16 | 18 | "**Or if he smote him with a weapon of wood in the hand, whereby a man may die, and he died, he is a murderer**" | LAW | S4E28 | NS |
-| N-35-17 | 19 | "**The avenger of blood (*go'el ha-dam*) shall himself put the murderer to death; when he meets him, he shall put him to death**" **[T]** (after a court verdict) | LAW | S4E28 | NS |
-| N-35-18 | 20 | **The intent**: "**If he thrust him of hatred, or hurled at him any thing, lying in wait (*bi-tzediyah*), so that he died**" | LAW | S4E28 | NS |
-| N-35-19 | 21 | "**Or in enmity smote him with his hand, that he died; he that smote him shall surely be put to death; he is a murderer**" | LAW | S4E28 | NS |
-| N-35-20 | 22 | **Manslaughter**: "**But if he thrust him suddenly (*be-feta*) without enmity, or hurled upon him any thing without lying in wait**" | LAW | S4E28 | NS |
-| N-35-21 | 23 | "**Or with any stone, whereby a man may die, seeing him not, and cast it upon him, so that he died, and he was not his enemy, neither sought his harm**" | LAW | S4E28 | NS |
-| N-35-22 | 24 | "**Then the congregation shall judge between the smiter and the avenger of blood according to these ordinances**" | LAW | S4E28 | NS |
-| N-35-23 | 25a | "**The congregation shall deliver the manslayer out of the hand of the avenger of blood, and the congregation shall restore him to his city of refuge, whither he was fled**" | LAW | S4E28 | NS |
-| N-35-24 | 25b | "**He shall dwell therein until the death of the high priest, who was anointed with the holy oil**" **[T]** (the High Priest should have prayed to prevent such tragedies; the priest's mother fed the exiles so they would not pray for his death) | LAW | S4E28 | NS |
-| N-35-25 | 26–27 | "**But if the manslayer shall at any time go beyond the border of his city of refuge, and the avenger of blood find him without the border, and the avenger of blood slay the manslayer; there shall be no bloodguiltiness for him**" | LAW | S4E28 | NS |
-| N-35-26 | 28 | "**Because he must remain in his city of refuge until the death of the high priest; but after the death of the high priest the manslayer may return into the land of his possession**" | LAW | S4E28 | NS |
-| N-35-27 | 29 | "**These things shall be for a statute of judgment unto you throughout your generations in all your dwellings**" | LAW | S4E28 | NS |
-| N-35-28 | 30 | **Witnesses**: "**Whoso kills any person, the murderer shall be slain at the mouth of witnesses; but one witness shall not testify against any person that he die**" | LAW | S4E28 | NS |
-| N-35-29 | 31 | **No ransom**: "**Moreover you shall take no ransom (*kofer*) for the life of a murderer, that is guilty of death; but he shall surely be put to death**" | LAW | S4E28 | NS |
-| N-35-30 | 32 | "**You shall take no ransom for him that is fled to his city of refuge, that he should come again to dwell in the land, until the death of the priest**" | LAW | S4E28 | NS |
-| N-35-31 | 33 | "**So you shall not pollute the land wherein you are; for blood, it pollutes the land; and no expiation can be made for the land for the blood that is shed therein, but by the blood of him that shed it**" | LAW | S4E28 | NS |
-| N-35-32 | 34 | "**You shall not defile the land which you inhabit, in the midst of which I dwell; for I the LORD dwell in the midst of the children of Israel**" | LAW | S4E28 | NS |
+| N-35-01 | 1–2 | **In the plains of Moab by the Jordan at Jericho**: "**Command the children of Israel, that they give unto the Levites of the inheritance of their possession cities to dwell in; and open land (*migrash*) round about the cities shall you give unto the Levites**" | LAW | S4E28 | C |
+| N-35-02 | 3 | "**The cities shall they have to dwell in; and their open land shall be for their cattle, and for their substance, and for all their beasts**" | LAW | S4E28 | C |
+| N-35-03 | 4 | "**The open land of the cities… shall be from the wall of the city and outward a thousand cubits round about**" | LAW, MEAS | S4E28 | C |
+| N-35-04 | 5 | "**You shall measure without the city for the east side two thousand cubits, and for the south side two thousand cubits, and for the west side two thousand cubits, and for the north side two thousand cubits, the city being in the midst**" **[T]** (1,000 open land + 1,000 fields and vineyards; the 2,000-cubit Shabbat boundary, *techum Shabbat*) | LAW, MEAS | S4E28 | C |
+| N-35-05 | 6 | "**The cities which you shall give unto the Levites, the six cities of refuge (*arei miklat*), which you shall give for the manslayer to flee thither; and beside them you shall give forty-two cities**" | LAW, CENS | S4E28 | C |
+| N-35-06 | 7 | "**All the cities which you shall give to the Levites shall be forty-eight cities; them shall you give with the open land about them**" | LAW, CENS | S4E28 | C |
+| N-35-07 | 8 | "**From the many you shall take many, and from the few you shall take few; every tribe according to its inheritance which it inherits shall give of its cities unto the Levites**" | LAW | S4E28 | C |
+| N-35-08 | 9–10 | "**When you pass over the Jordan into the land of Canaan**" | LAW | S4E28 | C |
+| N-35-09 | 11 | "**You shall appoint you cities to be cities of refuge for you, that the manslayer that kills any person through error (*bi-shgagah*) may flee thither**" | LAW | S4E28 | C |
+| N-35-10 | 12 | "**The cities shall be unto you for refuge from the avenger (*go'el*), that the manslayer die not, until he stand before the congregation for judgment**" | LAW | S4E28 | C |
+| N-35-11 | 13 | "**The cities which you shall give shall be for you six cities of refuge**" | LAW | S4E28 | C |
+| N-35-12 | 14 | "**You shall give three cities beyond the Jordan, and three cities shall you give in the land of Canaan**" **[T]** (three for two-and-a-half tribes; many murderers in Gilead) | LAW | S4E28 | C |
+| N-35-13 | 15 | "**For the children of Israel, and for the stranger and for the settler among them, shall these six cities be for refuge, that every one that kills any person through error may flee thither**" | LAW | S4E28 | C |
+| N-35-14 | 16 | **Defining murder: the weapon**: "**If he smote him with an instrument of iron, so that he died, he is a murderer; the murderer shall surely be put to death**" | LAW | S4E28 | C |
+| N-35-15 | 17 | "**If he smote him with a stone in the hand, whereby a man may die, and he died, he is a murderer**" | LAW | S4E28 | C |
+| N-35-16 | 18 | "**Or if he smote him with a weapon of wood in the hand, whereby a man may die, and he died, he is a murderer**" | LAW | S4E28 | C |
+| N-35-17 | 19 | "**The avenger of blood (*go'el ha-dam*) shall himself put the murderer to death; when he meets him, he shall put him to death**" **[T]** (after a court verdict) | LAW | S4E28 | C |
+| N-35-18 | 20 | **The intent**: "**If he thrust him of hatred, or hurled at him any thing, lying in wait (*bi-tzediyah*), so that he died**" | LAW | S4E28 | C |
+| N-35-19 | 21 | "**Or in enmity smote him with his hand, that he died; he that smote him shall surely be put to death; he is a murderer**" | LAW | S4E28 | C |
+| N-35-20 | 22 | **Manslaughter**: "**But if he thrust him suddenly (*be-feta*) without enmity, or hurled upon him any thing without lying in wait**" | LAW | S4E28 | C |
+| N-35-21 | 23 | "**Or with any stone, whereby a man may die, seeing him not, and cast it upon him, so that he died, and he was not his enemy, neither sought his harm**" | LAW | S4E28 | C |
+| N-35-22 | 24 | "**Then the congregation shall judge between the smiter and the avenger of blood according to these ordinances**" | LAW | S4E28 | C |
+| N-35-23 | 25a | "**The congregation shall deliver the manslayer out of the hand of the avenger of blood, and the congregation shall restore him to his city of refuge, whither he was fled**" | LAW | S4E28 | C |
+| N-35-24 | 25b | "**He shall dwell therein until the death of the high priest, who was anointed with the holy oil**" **[T]** (the High Priest should have prayed to prevent such tragedies; the priest's mother fed the exiles so they would not pray for his death) | LAW | S4E28 | C |
+| N-35-25 | 26–27 | "**But if the manslayer shall at any time go beyond the border of his city of refuge, and the avenger of blood find him without the border, and the avenger of blood slay the manslayer; there shall be no bloodguiltiness for him**" | LAW | S4E28 | C |
+| N-35-26 | 28 | "**Because he must remain in his city of refuge until the death of the high priest; but after the death of the high priest the manslayer may return into the land of his possession**" | LAW | S4E28 | C |
+| N-35-27 | 29 | "**These things shall be for a statute of judgment unto you throughout your generations in all your dwellings**" | LAW | S4E28 | C |
+| N-35-28 | 30 | **Witnesses**: "**Whoso kills any person, the murderer shall be slain at the mouth of witnesses; but one witness shall not testify against any person that he die**" | LAW | S4E28 | C |
+| N-35-29 | 31 | **No ransom**: "**Moreover you shall take no ransom (*kofer*) for the life of a murderer, that is guilty of death; but he shall surely be put to death**" | LAW | S4E28 | C |
+| N-35-30 | 32 | "**You shall take no ransom for him that is fled to his city of refuge, that he should come again to dwell in the land, until the death of the priest**" | LAW | S4E28 | C |
+| N-35-31 | 33 | "**So you shall not pollute the land wherein you are; for blood, it pollutes the land; and no expiation can be made for the land for the blood that is shed therein, but by the blood of him that shed it**" | LAW | S4E28 | C |
+| N-35-32 | 34 | "**You shall not defile the land which you inhabit, in the midst of which I dwell; for I the LORD dwell in the midst of the children of Israel**" | LAW | S4E28 | C |
 
 ### Numbers 36 (1–13): Heiresses Marry within the Tribe
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-36-01 | 1 | **The heads of the fathers' houses of the family of the children of Gilead, the son of Machir, the son of Manasseh, of the families of the sons of Joseph, came near, and spoke before Moses, and before the princes, the heads of the fathers' houses of the children of Israel** | NARR | S4E28 | NS |
-| N-36-02 | 2 | "**The LORD commanded my lord to give the land for inheritance by lot to the children of Israel; and my lord was commanded by the LORD to give the inheritance of Zelophehad our brother unto his daughters**" | DIAL | S4E28 | NS |
-| N-36-03 | 3 | "**If they be married to any of the sons of the other tribes, then will their inheritance be taken away from the inheritance of our fathers, and will be added to the inheritance of the tribe whereunto they shall belong; so will it be taken away from the lot of our inheritance**" | DIAL | S4E28 | NS |
-| N-36-04 | 4 | "**When the jubilee of the children of Israel shall be, then will their inheritance be added unto the inheritance of the tribe whereunto they shall belong; so will their inheritance be taken away from the inheritance of the tribe of our fathers**" | DIAL | S4E28 | NS |
-| N-36-05 | 5 | **Moses commanded according to the word of the LORD**: "**The tribe of the sons of Joseph speaks right (*ken*)**" | DIAL | S4E28 | NS |
-| N-36-06 | 6 | "**This is the thing which the LORD has commanded concerning the daughters of Zelophehad: Let them be married to whom they think best (*la-tov be-eineihem*); only into the family of the tribe of their father shall they be married**" | LAW | S4E28 | NS |
-| N-36-07 | 7 | "**So shall no inheritance of the children of Israel remove from tribe to tribe; for the children of Israel shall cleave every one to the inheritance of the tribe of his fathers**" | LAW | S4E28 | NS |
-| N-36-08 | 8 | "**Every daughter that possesses an inheritance in any tribe of the children of Israel shall be wife unto one of the family of the tribe of her father, that the children of Israel may possess every man the inheritance of his fathers**" (applied only to that generation **[T]**; the lifting of this restriction celebrated on the 15th of Av) | LAW | S4E28 | NS |
-| N-36-09 | 9 | "**So shall no inheritance remove from one tribe to another tribe; for the tribes of the children of Israel shall cleave every one to its own inheritance**" | LAW | S4E28 | NS |
-| N-36-10 | 10 | **Even as the LORD commanded Moses, so did the daughters of Zelophehad** | NARR | S4E28 | NS |
-| N-36-11 | 11 | **For Mahlah, Tirzah, and Hoglah, and Milcah, and Noa, the daughters of Zelophehad, were married unto their father's brothers' sons** (order by age here, by wisdom in 27:1 **[T]**) | NARR | S4E28 | NS |
-| N-36-12 | 12 | **They were married into the families of the sons of Manasseh the son of Joseph, and their inheritance remained in the tribe of the family of their father** | NARR | S4E28 | NS |
-| N-36-13 | 13 | "**These are the commandments and the ordinances, which the LORD commanded by the hand of Moses unto the children of Israel in the plains of Moab by the Jordan at Jericho**" | NARR | S4E28 | NS |
+| N-36-01 | 1 | **The heads of the fathers' houses of the family of the children of Gilead, the son of Machir, the son of Manasseh, of the families of the sons of Joseph, came near, and spoke before Moses, and before the princes, the heads of the fathers' houses of the children of Israel** | NARR | S4E28 | C |
+| N-36-02 | 2 | "**The LORD commanded my lord to give the land for inheritance by lot to the children of Israel; and my lord was commanded by the LORD to give the inheritance of Zelophehad our brother unto his daughters**" | DIAL | S4E28 | C |
+| N-36-03 | 3 | "**If they be married to any of the sons of the other tribes, then will their inheritance be taken away from the inheritance of our fathers, and will be added to the inheritance of the tribe whereunto they shall belong; so will it be taken away from the lot of our inheritance**" | DIAL | S4E28 | C |
+| N-36-04 | 4 | "**When the jubilee of the children of Israel shall be, then will their inheritance be added unto the inheritance of the tribe whereunto they shall belong; so will their inheritance be taken away from the inheritance of the tribe of our fathers**" | DIAL | S4E28 | C |
+| N-36-05 | 5 | **Moses commanded according to the word of the LORD**: "**The tribe of the sons of Joseph speaks right (*ken*)**" | DIAL | S4E28 | C |
+| N-36-06 | 6 | "**This is the thing which the LORD has commanded concerning the daughters of Zelophehad: Let them be married to whom they think best (*la-tov be-eineihem*); only into the family of the tribe of their father shall they be married**" | LAW | S4E28 | C |
+| N-36-07 | 7 | "**So shall no inheritance of the children of Israel remove from tribe to tribe; for the children of Israel shall cleave every one to the inheritance of the tribe of his fathers**" | LAW | S4E28 | C |
+| N-36-08 | 8 | "**Every daughter that possesses an inheritance in any tribe of the children of Israel shall be wife unto one of the family of the tribe of her father, that the children of Israel may possess every man the inheritance of his fathers**" (applied only to that generation **[T]**; the lifting of this restriction celebrated on the 15th of Av) | LAW | S4E28 | C |
+| N-36-09 | 9 | "**So shall no inheritance remove from one tribe to another tribe; for the tribes of the children of Israel shall cleave every one to its own inheritance**" | LAW | S4E28 | C |
+| N-36-10 | 10 | **Even as the LORD commanded Moses, so did the daughters of Zelophehad** | NARR | S4E28 | C |
+| N-36-11 | 11 | **For Mahlah, Tirzah, and Hoglah, and Milcah, and Noa, the daughters of Zelophehad, were married unto their father's brothers' sons** (order by age here, by wisdom in 27:1 **[T]**) | NARR | S4E28 | C |
+| N-36-12 | 12 | **They were married into the families of the sons of Manasseh the son of Joseph, and their inheritance remained in the tribe of the family of their father** | NARR | S4E28 | C |
+| N-36-13 | 13 | "**These are the commandments and the ordinances, which the LORD commanded by the hand of Moses unto the children of Israel in the plains of Moab by the Jordan at Jericho**" | NARR | S4E28 | C |
 
 ---
 **END OF NUMBERS · CHAZAK CHAZAK V'NITCHAZEK**
