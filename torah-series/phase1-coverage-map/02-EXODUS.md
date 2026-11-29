@@ -239,40 +239,40 @@
 ### Exodus 11 (1–10)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-11-01 | 1 | The LORD to Moses: "**One plague more** I bring upon Pharaoh and Egypt; afterward he will let you go; when he lets you go, he will surely **thrust you out altogether**" | DIAL | S2E08 | NS |
-| E-11-02 | 2 | "Speak now in the ears of the people: let every man **ask** of his neighbor, and every woman of her neighbor, **jewels of silver and jewels of gold**" | DIAL | S2E08 | NS |
-| E-11-03 | 3 | The LORD gives the people favor in Egypt's eyes; **the man Moses very great** in Egypt, in the sight of Pharaoh's servants and the people | NARR | S2E08 | NS |
-| E-11-04 | 4–6 | Moses (to Pharaoh **[T]**): "Thus says the LORD: '**About midnight** I go out into the midst of Egypt; **all the firstborn** in Egypt shall die, from the firstborn of Pharaoh on his throne to the firstborn of the **maidservant behind the mill**, and all the firstborn of cattle; **a great cry** throughout all Egypt, such as there has been none like, nor shall be any more'" | DIAL, PROPH | S2E08 | NS |
-| E-11-05 | 7 | "'But against any of the children of Israel **not a dog shall whet its tongue**, against man or beast, that you may know how the LORD **distinguishes** between Egypt and Israel'" | DIAL | S2E08 | NS |
-| E-11-06 | 8 | "'All these your servants shall come down to me and bow: **Get out, you and all the people that follow you**'; and after that I will go out"; he goes out from Pharaoh **in hot anger** | DIAL | S2E08 | NS |
-| E-11-07 | 9 | The LORD: "Pharaoh will not hearken to you, that My wonders may be multiplied in Egypt" | DIAL | S2E08 | NS |
-| E-11-08 | 10 | Moses and Aaron did all these wonders before Pharaoh; the LORD hardened Pharaoh's heart; he did not let Israel go | NARR | S2E08 | NS |
+| E-11-01 | 1 | The LORD to Moses: "**One plague more** I bring upon Pharaoh and Egypt; afterward he will let you go; when he lets you go, he will surely **thrust you out altogether**" | DIAL | S2E08 | C |
+| E-11-02 | 2 | "Speak now in the ears of the people: let every man **ask** of his neighbor, and every woman of her neighbor, **jewels of silver and jewels of gold**" | DIAL | S2E08 | C |
+| E-11-03 | 3 | The LORD gives the people favor in Egypt's eyes; **the man Moses very great** in Egypt, in the sight of Pharaoh's servants and the people | NARR | S2E08 | C |
+| E-11-04 | 4–6 | Moses (to Pharaoh **[T]**): "Thus says the LORD: '**About midnight** I go out into the midst of Egypt; **all the firstborn** in Egypt shall die, from the firstborn of Pharaoh on his throne to the firstborn of the **maidservant behind the mill**, and all the firstborn of cattle; **a great cry** throughout all Egypt, such as there has been none like, nor shall be any more'" | DIAL, PROPH | S2E08 | C |
+| E-11-05 | 7 | "'But against any of the children of Israel **not a dog shall whet its tongue**, against man or beast, that you may know how the LORD **distinguishes** between Egypt and Israel'" | DIAL | S2E08 | C |
+| E-11-06 | 8 | "'All these your servants shall come down to me and bow: **Get out, you and all the people that follow you**'; and after that I will go out"; he goes out from Pharaoh **in hot anger** | DIAL | S2E08 | C |
+| E-11-07 | 9 | The LORD: "Pharaoh will not hearken to you, that My wonders may be multiplied in Egypt" | DIAL | S2E08 | C |
+| E-11-08 | 10 | Moses and Aaron did all these wonders before Pharaoh; the LORD hardened Pharaoh's heart; he did not let Israel go | NARR | S2E08 | C |
 
 ### Exodus 12 (1–51): the Passover and the Exodus
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-12-01 | 1–2 | In the land of Egypt: "**This month shall be to you the beginning of months**; the first month of the year" (first commandment to Israel as a nation **[T]**; sanctifying the new moon) | LAW | S2E08 | NS |
-| E-12-02 | 3–4 | "On the **10th of this month** each man take **a lamb (*seh*)** per father's house, a lamb per household; if the household is **too little** for a lamb, he and his nearest neighbor take it by the number of souls; **according to every man's eating** you shall make your count" | LAW | S2E08 | NS |
-| E-12-03 | 5 | "**Without blemish, a male, a yearling**; take it from the **sheep or the goats**" | LAW | S2E08 | NS |
-| E-12-04 | 6 | "Keep it until the **14th day**; the whole assembly of the congregation slaughters it **at dusk (*bein ha-arbayim*)**" | LAW, OFFR | S2E08 | NS |
-| E-12-05 | 7 | "Take of the **blood**; put it on the **two doorposts (*mezuzot*)** and the **lintel (*mashkof*)** of the houses where they eat it" | LAW | S2E08 | NS |
-| E-12-06 | 8 | "Eat the flesh **that night**, **roasted with fire**, with **matzot**; with **bitter herbs (*merorim*)** they shall eat it" | LAW | S2E08 | NS |
-| E-12-07 | 9 | "Eat not of it **raw (*na*)**, nor **boiled in water**, but roast with fire; its **head with its legs and its inwards**" | LAW | S2E08 | NS |
-| E-12-08 | 10 | "Let nothing remain **until morning**; what remains until morning **burn with fire**" | LAW | S2E08 | NS |
-| E-12-09 | 11 | "Thus shall you eat it: **loins girded, shoes on your feet, staff in your hand**; eat it **in haste (*chipazon*)**; it is the LORD's **Passover (*Pesach*)**" | LAW | S2E08 | NS |
-| E-12-10 | 12–13 | "I will pass through Egypt this night; smite all the firstborn, man and beast; **against all the gods of Egypt I will execute judgments**; I am the LORD; the blood shall be **a sign** for you upon the houses; **when I see the blood I will pass over you (*u-fasachti*)**; no plague to destroy you" | DIAL | S2E08 | NS |
-| E-12-11 | 14 | "This day a **memorial**; keep it a **feast to the LORD** throughout your generations, an **ordinance forever**" | LAW | S2E08 | NS |
-| E-12-12 | 15 | "**Seven days** eat matzot; on the **first day** remove **leaven (*se'or*)** from your houses; whoever eats **leavened bread (*chametz*)** from the first to the seventh day, that soul **cut off** from Israel" | LAW | S2E08 | NS |
-| E-12-13 | 16 | "First day a **holy convocation (*mikra kodesh*)**, seventh day a holy convocation; **no manner of work** done in them, **save that which every man must eat** (*ochel nefesh*)" | LAW | S2E08 | NS |
-| E-12-14 | 17 | "**Guard the matzot (*u-shmartem et ha-matzot*)** **[T]**; on this selfsame day I brought your hosts out; observe this day throughout your generations, an ordinance forever" | LAW | S2E08 | NS |
-| E-12-15 | 18 | "In the first month, **14th day at evening**, eat matzot until the **21st day at evening**" | LAW | S2E08 | NS |
-| E-12-16 | 19–20 | "Seven days **no leaven found in your houses**; whoever eats what is leavened (*machmetzet*), cut off, **whether stranger or native**; eat nothing leavened; **in all your dwellings eat matzot**" | LAW | S2E08 | NS |
-| E-12-17 | 21 | Moses calls the elders: "**Draw out (*mishchu*) and take lambs** for your families; slaughter the Passover" | DIAL | S2E08 | NS |
-| E-12-18 | 22 | "Take a bunch of **hyssop (*ezov*)**, dip it in the blood **in the basin (*saf*)**; strike the lintel and two doorposts; **none of you go out of the door of his house until morning**" | DIAL, LAW | S2E08 | NS |
-| E-12-19 | 23 | "The LORD will pass through to smite Egypt; when He sees the blood… He will pass over the door, and **not suffer the destroyer (*ha-mashchit*)** to come into your houses" | DIAL | S2E08 | NS |
-| E-12-20 | 24–25 | "Observe this thing as an ordinance for you and your sons forever; when you come to the land… **keep this service**" | LAW | S2E08 | NS |
-| E-12-21 | 26–27a | "When your children say, '**What do you mean by this service?**' say: 'It is the sacrifice of the LORD's Passover, who passed over the houses of Israel in Egypt when He smote the Egyptians and **delivered our houses**'" | LAW, DIAL | S2E08 | NS |
-| E-12-22 | 27b–28 | The people **bow and prostrate**; Israel goes and does as commanded | NARR | S2E08 | NS |
+| E-12-01 | 1–2 | In the land of Egypt: "**This month shall be to you the beginning of months**; the first month of the year" (first commandment to Israel as a nation **[T]**; sanctifying the new moon) | LAW | S2E08 | C |
+| E-12-02 | 3–4 | "On the **10th of this month** each man take **a lamb (*seh*)** per father's house, a lamb per household; if the household is **too little** for a lamb, he and his nearest neighbor take it by the number of souls; **according to every man's eating** you shall make your count" | LAW | S2E08 | C |
+| E-12-03 | 5 | "**Without blemish, a male, a yearling**; take it from the **sheep or the goats**" | LAW | S2E08 | C |
+| E-12-04 | 6 | "Keep it until the **14th day**; the whole assembly of the congregation slaughters it **at dusk (*bein ha-arbayim*)**" | LAW, OFFR | S2E08 | C |
+| E-12-05 | 7 | "Take of the **blood**; put it on the **two doorposts (*mezuzot*)** and the **lintel (*mashkof*)** of the houses where they eat it" | LAW | S2E08 | C |
+| E-12-06 | 8 | "Eat the flesh **that night**, **roasted with fire**, with **matzot**; with **bitter herbs (*merorim*)** they shall eat it" | LAW | S2E08 | C |
+| E-12-07 | 9 | "Eat not of it **raw (*na*)**, nor **boiled in water**, but roast with fire; its **head with its legs and its inwards**" | LAW | S2E08 | C |
+| E-12-08 | 10 | "Let nothing remain **until morning**; what remains until morning **burn with fire**" | LAW | S2E08 | C |
+| E-12-09 | 11 | "Thus shall you eat it: **loins girded, shoes on your feet, staff in your hand**; eat it **in haste (*chipazon*)**; it is the LORD's **Passover (*Pesach*)**" | LAW | S2E08 | C |
+| E-12-10 | 12–13 | "I will pass through Egypt this night; smite all the firstborn, man and beast; **against all the gods of Egypt I will execute judgments**; I am the LORD; the blood shall be **a sign** for you upon the houses; **when I see the blood I will pass over you (*u-fasachti*)**; no plague to destroy you" | DIAL | S2E08 | C |
+| E-12-11 | 14 | "This day a **memorial**; keep it a **feast to the LORD** throughout your generations, an **ordinance forever**" | LAW | S2E08 | C |
+| E-12-12 | 15 | "**Seven days** eat matzot; on the **first day** remove **leaven (*se'or*)** from your houses; whoever eats **leavened bread (*chametz*)** from the first to the seventh day, that soul **cut off** from Israel" | LAW | S2E08 | C |
+| E-12-13 | 16 | "First day a **holy convocation (*mikra kodesh*)**, seventh day a holy convocation; **no manner of work** done in them, **save that which every man must eat** (*ochel nefesh*)" | LAW | S2E08 | C |
+| E-12-14 | 17 | "**Guard the matzot (*u-shmartem et ha-matzot*)** **[T]**; on this selfsame day I brought your hosts out; observe this day throughout your generations, an ordinance forever" | LAW | S2E08 | C |
+| E-12-15 | 18 | "In the first month, **14th day at evening**, eat matzot until the **21st day at evening**" | LAW | S2E08 | C |
+| E-12-16 | 19–20 | "Seven days **no leaven found in your houses**; whoever eats what is leavened (*machmetzet*), cut off, **whether stranger or native**; eat nothing leavened; **in all your dwellings eat matzot**" | LAW | S2E08 | C |
+| E-12-17 | 21 | Moses calls the elders: "**Draw out (*mishchu*) and take lambs** for your families; slaughter the Passover" | DIAL | S2E08 | C |
+| E-12-18 | 22 | "Take a bunch of **hyssop (*ezov*)**, dip it in the blood **in the basin (*saf*)**; strike the lintel and two doorposts; **none of you go out of the door of his house until morning**" | DIAL, LAW | S2E08 | C |
+| E-12-19 | 23 | "The LORD will pass through to smite Egypt; when He sees the blood… He will pass over the door, and **not suffer the destroyer (*ha-mashchit*)** to come into your houses" | DIAL | S2E08 | C |
+| E-12-20 | 24–25 | "Observe this thing as an ordinance for you and your sons forever; when you come to the land… **keep this service**" | LAW | S2E08 | C |
+| E-12-21 | 26–27a | "When your children say, '**What do you mean by this service?**' say: 'It is the sacrifice of the LORD's Passover, who passed over the houses of Israel in Egypt when He smote the Egyptians and **delivered our houses**'" | LAW, DIAL | S2E08 | C |
+| E-12-22 | 27b–28 | The people **bow and prostrate**; Israel goes and does as commanded | NARR | S2E08 | C |
 | E-12-23 | 29 | **Plague 10 (Death of the Firstborn):** **at midnight** the LORD smites all the firstborn in Egypt, from Pharaoh's firstborn on his throne to the firstborn of the **captive in the dungeon**, and all the firstborn of cattle **[S]** (no graphic imagery; shown through sound, dread and grief) | NARR, DEATH | S2E09 | NS |
 | E-12-24 | 30 | Pharaoh **rises up in the night**, he and all his servants and all Egypt; **a great cry**; **not a house where there was not one dead** | NARR | S2E09 | NS |
 | E-12-25 | 31–32 | Pharaoh calls Moses and Aaron **by night** **[T]** (searching the streets himself): "**Rise up, get out from among my people**, you and the children of Israel; go, serve the LORD as you said; take your flocks and herds as you said, and be gone; **and bless me also**" | DIAL | S2E09 | NS |
