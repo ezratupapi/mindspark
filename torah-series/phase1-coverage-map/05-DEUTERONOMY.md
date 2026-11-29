@@ -868,75 +868,75 @@
 
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-28-01 | 1 | "**It shall come to pass, if you shall hearken diligently unto the voice of the LORD your God, to observe to do all His commandments which I command you this day, that the LORD your God will set you on high above all the nations of the earth**" | BLESS | S5E20 | NS |
-| D-28-02 | 2 | "**All these blessings shall come upon you, and overtake you (*ve-hisigucha*), if you shall hearken unto the voice of the LORD your God**" | BLESS | S5E20 | NS |
-| D-28-03 | 3 | "**Blessed shall you be in the city, and blessed shall you be in the field**" | BLESS | S5E20 | NS |
-| D-28-04 | 4 | "**Blessed shall be the fruit of your body, and the fruit of your land, and the fruit of your cattle, the increase of your kine, and the young of your flock**" | BLESS | S5E20 | NS |
-| D-28-05 | 5 | "**Blessed shall be your basket and your kneading-trough**" | BLESS | S5E20 | NS |
-| D-28-06 | 6 | "**Blessed shall you be when you come in, and blessed shall you be when you go out**" | BLESS | S5E20 | NS |
-| D-28-07 | 7 | "**The LORD will cause your enemies that rise up against you to be smitten before you; they shall come out against you one way, and shall flee before you seven ways**" | BLESS | S5E20 | NS |
-| D-28-08 | 8 | "**The LORD will command the blessing with you in your barns, and in all that you put your hand unto; and He will bless you in the land which the LORD your God gives you**" | BLESS | S5E20 | NS |
-| D-28-09 | 9 | "**The LORD will establish you for a holy people unto Himself, as He has sworn unto you; if you shall keep the commandments of the LORD your God, and walk in His ways**" | BLESS | S5E20 | NS |
-| D-28-10 | 10 | "**All the peoples of the earth shall see that the name of the LORD is called upon you; and they shall be afraid of you**" (the head tefillin **[T]**) | BLESS | S5E20 | NS |
-| D-28-11 | 11 | "**The LORD will make you overabundant for good, in the fruit of your body, and in the fruit of your cattle, and in the fruit of your land**" | BLESS | S5E20 | NS |
-| D-28-12 | 12 | "**The LORD will open unto you His good treasure the heaven to give the rain of your land in its season, and to bless all the work of your hand; and you shall lend unto many nations, but you shall not borrow**" | BLESS | S5E20 | NS |
-| D-28-13 | 13 | "**The LORD will make you the head, and not the tail; and you shall be above only, and you shall not be beneath; if you shall hearken unto the commandments of the LORD your God**" (Rosh Hashanah symbolic food **[T]**) | BLESS | S5E20 | NS |
-| D-28-14 | 14 | "**And shall not turn aside from any of the words which I command you this day, to the right hand, or to the left, to go after other gods to serve them**" | BLESS | S5E20 | NS |
-| D-28-15 | 15 | **The curses**: "**But it shall come to pass, if you will not hearken unto the voice of the LORD your God, to observe to do all His commandments and His statutes which I command you this day, that all these curses shall come upon you, and overtake you**" | CURSE | S5E20 | NS |
-| D-28-16 | 16 | "**Cursed shall you be in the city, and cursed shall you be in the field**" | CURSE | S5E20 | NS |
-| D-28-17 | 17 | "**Cursed shall be your basket and your kneading-trough**" | CURSE | S5E20 | NS |
-| D-28-18 | 18 | "**Cursed shall be the fruit of your body, and the fruit of your land, the increase of your kine, and the young of your flock**" | CURSE | S5E20 | NS |
-| D-28-19 | 19 | "**Cursed shall you be when you come in, and cursed shall you be when you go out**" | CURSE | S5E20 | NS |
-| D-28-20 | 20 | "**The LORD will send upon you cursing, discomfiture, and rebuke, in all that you put your hand unto to do, until you be destroyed, and until you perish quickly; because of the evil of your doings, whereby you have forsaken Me**" | CURSE | S5E20 | NS |
-| D-28-21 | 21 | "**The LORD will make the pestilence cleave unto you, until He have consumed you from off the land**" | CURSE | S5E20 | NS |
-| D-28-22 | 22 | "**The LORD will smite you with consumption, and with fever, and with inflammation, and with fiery heat, and with drought (or sword **[U]**), and with blasting, and with mildew; and they shall pursue you until you perish**" | CURSE | S5E20 | NS |
-| D-28-23 | 23 | "**Your heaven that is over your head shall be brass, and the earth that is under you shall be iron**" | CURSE | S5E20 | NS |
-| D-28-24 | 24 | "**The LORD will make the rain of your land powder and dust; from heaven shall it come down upon you, until you be destroyed**" | CURSE | S5E20 | NS |
-| D-28-25 | 25 | "**The LORD will cause you to be smitten before your enemies; you shall go out one way against them, and shall flee seven ways before them; and you shall be a horror unto all the kingdoms of the earth**" | CURSE | S5E20 | NS |
-| D-28-26 | 26 | "**Your carcasses shall be food unto all fowls of the air, and unto the beasts of the earth, and there shall be none to frighten them away**" | CURSE | S5E20 | NS |
-| D-28-27 | 27 | "**The LORD will smite you with the boil of Egypt, and with the emerods, and with the scab, and with the itch, whereof you can not be healed**" | CURSE | S5E20 | NS |
-| D-28-28 | 28 | "**The LORD will smite you with madness, and with blindness, and with astonishment of heart**" | CURSE | S5E20 | NS |
-| D-28-29 | 29 | "**You shall grope at noonday, as the blind gropes in darkness, and you shall not make your ways prosperous; and you shall be only oppressed and robbed always, and there shall be none to save you**" | CURSE | S5E20 | NS |
-| D-28-30 | 30 | "**You shall betroth a wife, and another man shall lie with her** **[S]**; **you shall build a house, and you shall not dwell therein; you shall plant a vineyard, and shall not use the fruit thereof**" | CURSE | S5E20 | NS |
-| D-28-31 | 31 | "**Your ox shall be slain before your eyes, and you shall not eat thereof; your donkey shall be violently taken away from before your face, and shall not be restored to you; your sheep shall be given unto your enemies; and you shall have none to save you**" | CURSE | S5E20 | NS |
-| D-28-32 | 32 | "**Your sons and your daughters shall be given unto another people, and your eyes shall look, and fail with longing for them all the day; and there shall be nought in the power of your hand**" | CURSE | S5E20 | NS |
-| D-28-33 | 33 | "**The fruit of your land, and all your labors, shall a nation which you know not eat up; and you shall be only oppressed and crushed always**" | CURSE | S5E20 | NS |
-| D-28-34 | 34 | "**So that you shall be mad for the sight of your eyes which you shall see**" | CURSE | S5E20 | NS |
-| D-28-35 | 35 | "**The LORD will smite you in the knees, and in the legs, with a sore boil, whereof you can not be healed, from the sole of your foot unto the crown of your head**" | CURSE | S5E20 | NS |
-| D-28-36 | 36 | "**The LORD will bring you, and your king whom you shall set over you, unto a nation that you have not known, you nor your fathers; and there shall you serve other gods, wood and stone**" (exile of King Jehoiachin and Zedekiah **[T]**) | CURSE, PROPH | S5E20 | NS |
-| D-28-37 | 37 | "**You shall become an astonishment, a proverb, and a byword, among all the peoples whither the LORD shall lead you away**" | CURSE, PROPH | S5E20 | NS |
-| D-28-38 | 38 | "**You shall carry much seed out into the field, and shall gather little in; for the locust shall consume it**" | CURSE | S5E20 | NS |
-| D-28-39 | 39 | "**You shall plant vineyards and dress them, but you shall neither drink of the wine, nor gather the grapes; for the worm shall eat them**" | CURSE | S5E20 | NS |
-| D-28-40 | 40 | "**You shall have olive-trees throughout all your borders, but you shall not anoint yourself with the oil; for your olives shall drop off**" | CURSE | S5E20 | NS |
-| D-28-41 | 41 | "**You shall beget sons and daughters, but they shall not be yours; for they shall go into captivity**" | CURSE | S5E20 | NS |
-| D-28-42 | 42 | "**All your trees and the fruit of your land shall the locust possess**" | CURSE | S5E20 | NS |
-| D-28-43 | 43 | "**The stranger that is in the midst of you shall mount up above you higher and higher; and you shall come down lower and lower**" | CURSE | S5E20 | NS |
-| D-28-44 | 44 | "**He shall lend to you, and you shall not lend to him; he shall be the head, and you shall be the tail**" | CURSE | S5E20 | NS |
-| D-28-45 | 45 | "**All these curses shall come upon you, and shall pursue you, and overtake you, till you be destroyed; because you did not hearken unto the voice of the LORD your God, to keep His commandments and His statutes which He commanded you**" | CURSE | S5E20 | NS |
-| D-28-46 | 46 | "**They shall be upon you for a sign and for a wonder, and upon your seed forever**" | CURSE | S5E20 | NS |
-| D-28-47 | 47 | "**Because you did not serve the LORD your God with joyfulness, and with gladness of heart, by reason of the abundance of all things**" (the key verse for serving God in joy **[T]**: the Ari) | CURSE | S5E20 | NS |
-| D-28-48 | 48 | "**Therefore shall you serve your enemy whom the LORD shall send against you, in hunger, and in thirst, and in nakedness, and in want of all things; and he shall put a yoke of iron upon your neck, until he have destroyed you**" | CURSE | S5E20 | NS |
-| D-28-49 | 49 | "**The LORD will bring a nation against you from far, from the end of the earth, as the vulture swoops down; a nation whose tongue you shall not understand**" (Rome **[T]**, its eagle standards) | CURSE, PROPH | S5E20 | NS |
-| D-28-50 | 50 | "**A nation of fierce countenance, that shall not regard the person of the old, nor show favor to the young**" | CURSE, PROPH | S5E20 | NS |
-| D-28-51 | 51 | "**He shall eat the fruit of your cattle, and the fruit of your land, until you be destroyed; that also shall not leave you grain, wine, or oil, the increase of your kine, or the young of your flock, until he have caused you to perish**" | CURSE | S5E20 | NS |
-| D-28-52 | 52 | "**He shall besiege you in all your gates, until your high and fortified walls come down, wherein you did trust, throughout all your land**" | CURSE, PROPH | S5E20 | NS |
-| D-28-53 | 53 | "**You shall eat the fruit of your own body, the flesh of your sons and of your daughters… in the siege and in the straitness, wherewith your enemies shall straiten you**" **[S]** (spoken only; never depicted) | CURSE | S5E20 | NS |
-| D-28-54 | 54 | "**The man that is tender among you, and very delicate, his eye shall be evil against his brother, and against the wife of his bosom, and against the remnant of his children whom he has remaining**" **[S]** | CURSE | S5E20 | NS |
-| D-28-55 | 55 | "**So that he will not give to any of them of the flesh of his children whom he shall eat, because he has nothing left him; in the siege and in the straitness**" **[S]** | CURSE | S5E20 | NS |
-| D-28-56 | 56 | "**The tender and delicate woman among you, who would not adventure to set the sole of her foot upon the ground for delicateness and tenderness, her eye shall be evil against the husband of her bosom, and against her son, and against her daughter**" **[S]** | CURSE | S5E20 | NS |
-| D-28-57 | 57 | "**And against her afterbirth that comes out from between her feet, and against her children whom she shall bear; for she shall eat them for want of all things secretly; in the siege and in the straitness**" **[S]** (fulfilled per Lamentations 4:10 **[T]**; spoken only) | CURSE | S5E20 | NS |
-| D-28-58 | 58 | "**If you will not observe to do all the words of this Torah that are written in this book, that you may fear this glorious and awesome Name, the LORD your God**" | CURSE | S5E20 | NS |
-| D-28-59 | 59 | "**Then the LORD will make your plagues wonderful, and the plagues of your seed, even great plagues, and of long continuance, and sore sicknesses, and of long continuance**" | CURSE | S5E20 | NS |
-| D-28-60 | 60 | "**He will bring back upon you all the diseases of Egypt, which you were in dread of; and they shall cleave unto you**" | CURSE | S5E20 | NS |
-| D-28-61 | 61 | "**Also every sickness, and every plague, which is not written in the book of this Torah, them will the LORD bring upon you, until you be destroyed**" | CURSE | S5E20 | NS |
-| D-28-62 | 62 | "**You shall be left few in number, whereas you were as the stars of heaven for multitude; because you did not hearken unto the voice of the LORD your God**" | CURSE | S5E20 | NS |
-| D-28-63 | 63 | "**And it shall come to pass, that as the LORD rejoiced over you to do you good, and to multiply you; so the LORD will cause to rejoice over you to cause you to perish, and to destroy you; and you shall be plucked from off the land whither you go in to possess it**" ("He does not rejoice, but causes others to rejoice" **[T]**) | CURSE | S5E20 | NS |
-| D-28-64 | 64 | "**The LORD shall scatter you among all peoples, from the one end of the earth even unto the other end of the earth; and there you shall serve other gods, which you have not known, you nor your fathers, even wood and stone**" | CURSE, PROPH | S5E20 | NS |
-| D-28-65 | 65 | "**Among these nations shall you have no repose, and there shall be no rest for the sole of your foot; but the LORD shall give you there a trembling heart, and failing of eyes, and languishing of soul**" | CURSE, PROPH | S5E20 | NS |
-| D-28-66 | 66 | "**Your life shall hang in doubt before you; and you shall fear night and day, and shall have no assurance of your life**" | CURSE | S5E20 | NS |
-| D-28-67 | 67 | "**In the morning you shall say: Would it were even! And at even you shall say: Would it were morning! For the fear of your heart which you shall fear, and for the sight of your eyes which you shall see**" | CURSE | S5E20 | NS |
-| D-28-68 | 68 | "**The LORD shall bring you back into Egypt in ships, by the way whereof I said unto you: You shall see it no more again; and there you shall sell yourselves unto your enemies for bondmen and for bondwomen, and no man shall buy you**" | CURSE, PROPH | S5E20 | NS |
-| D-28-69 | 69 [Eng 29:1] | "**These are the words of the covenant which the LORD commanded Moses to make with the children of Israel in the land of Moab, beside the covenant which He made with them in Horeb**" | NARR | S5E20 | NS |
+| D-28-01 | 1 | "**It shall come to pass, if you shall hearken diligently unto the voice of the LORD your God, to observe to do all His commandments which I command you this day, that the LORD your God will set you on high above all the nations of the earth**" | BLESS | S5E20 | C |
+| D-28-02 | 2 | "**All these blessings shall come upon you, and overtake you (*ve-hisigucha*), if you shall hearken unto the voice of the LORD your God**" | BLESS | S5E20 | C |
+| D-28-03 | 3 | "**Blessed shall you be in the city, and blessed shall you be in the field**" | BLESS | S5E20 | C |
+| D-28-04 | 4 | "**Blessed shall be the fruit of your body, and the fruit of your land, and the fruit of your cattle, the increase of your kine, and the young of your flock**" | BLESS | S5E20 | C |
+| D-28-05 | 5 | "**Blessed shall be your basket and your kneading-trough**" | BLESS | S5E20 | C |
+| D-28-06 | 6 | "**Blessed shall you be when you come in, and blessed shall you be when you go out**" | BLESS | S5E20 | C |
+| D-28-07 | 7 | "**The LORD will cause your enemies that rise up against you to be smitten before you; they shall come out against you one way, and shall flee before you seven ways**" | BLESS | S5E20 | C |
+| D-28-08 | 8 | "**The LORD will command the blessing with you in your barns, and in all that you put your hand unto; and He will bless you in the land which the LORD your God gives you**" | BLESS | S5E20 | C |
+| D-28-09 | 9 | "**The LORD will establish you for a holy people unto Himself, as He has sworn unto you; if you shall keep the commandments of the LORD your God, and walk in His ways**" | BLESS | S5E20 | C |
+| D-28-10 | 10 | "**All the peoples of the earth shall see that the name of the LORD is called upon you; and they shall be afraid of you**" (the head tefillin **[T]**) | BLESS | S5E20 | C |
+| D-28-11 | 11 | "**The LORD will make you overabundant for good, in the fruit of your body, and in the fruit of your cattle, and in the fruit of your land**" | BLESS | S5E20 | C |
+| D-28-12 | 12 | "**The LORD will open unto you His good treasure the heaven to give the rain of your land in its season, and to bless all the work of your hand; and you shall lend unto many nations, but you shall not borrow**" | BLESS | S5E20 | C |
+| D-28-13 | 13 | "**The LORD will make you the head, and not the tail; and you shall be above only, and you shall not be beneath; if you shall hearken unto the commandments of the LORD your God**" (Rosh Hashanah symbolic food **[T]**) | BLESS | S5E20 | C |
+| D-28-14 | 14 | "**And shall not turn aside from any of the words which I command you this day, to the right hand, or to the left, to go after other gods to serve them**" | BLESS | S5E20 | C |
+| D-28-15 | 15 | **The curses**: "**But it shall come to pass, if you will not hearken unto the voice of the LORD your God, to observe to do all His commandments and His statutes which I command you this day, that all these curses shall come upon you, and overtake you**" | CURSE | S5E20 | C |
+| D-28-16 | 16 | "**Cursed shall you be in the city, and cursed shall you be in the field**" | CURSE | S5E20 | C |
+| D-28-17 | 17 | "**Cursed shall be your basket and your kneading-trough**" | CURSE | S5E20 | C |
+| D-28-18 | 18 | "**Cursed shall be the fruit of your body, and the fruit of your land, the increase of your kine, and the young of your flock**" | CURSE | S5E20 | C |
+| D-28-19 | 19 | "**Cursed shall you be when you come in, and cursed shall you be when you go out**" | CURSE | S5E20 | C |
+| D-28-20 | 20 | "**The LORD will send upon you cursing, discomfiture, and rebuke, in all that you put your hand unto to do, until you be destroyed, and until you perish quickly; because of the evil of your doings, whereby you have forsaken Me**" | CURSE | S5E20 | C |
+| D-28-21 | 21 | "**The LORD will make the pestilence cleave unto you, until He have consumed you from off the land**" | CURSE | S5E20 | C |
+| D-28-22 | 22 | "**The LORD will smite you with consumption, and with fever, and with inflammation, and with fiery heat, and with drought (or sword **[U]**), and with blasting, and with mildew; and they shall pursue you until you perish**" | CURSE | S5E20 | C |
+| D-28-23 | 23 | "**Your heaven that is over your head shall be brass, and the earth that is under you shall be iron**" | CURSE | S5E20 | C |
+| D-28-24 | 24 | "**The LORD will make the rain of your land powder and dust; from heaven shall it come down upon you, until you be destroyed**" | CURSE | S5E20 | C |
+| D-28-25 | 25 | "**The LORD will cause you to be smitten before your enemies; you shall go out one way against them, and shall flee seven ways before them; and you shall be a horror unto all the kingdoms of the earth**" | CURSE | S5E20 | C |
+| D-28-26 | 26 | "**Your carcasses shall be food unto all fowls of the air, and unto the beasts of the earth, and there shall be none to frighten them away**" | CURSE | S5E20 | C |
+| D-28-27 | 27 | "**The LORD will smite you with the boil of Egypt, and with the emerods, and with the scab, and with the itch, whereof you can not be healed**" | CURSE | S5E20 | C |
+| D-28-28 | 28 | "**The LORD will smite you with madness, and with blindness, and with astonishment of heart**" | CURSE | S5E20 | C |
+| D-28-29 | 29 | "**You shall grope at noonday, as the blind gropes in darkness, and you shall not make your ways prosperous; and you shall be only oppressed and robbed always, and there shall be none to save you**" | CURSE | S5E20 | C |
+| D-28-30 | 30 | "**You shall betroth a wife, and another man shall lie with her** **[S]**; **you shall build a house, and you shall not dwell therein; you shall plant a vineyard, and shall not use the fruit thereof**" | CURSE | S5E20 | C |
+| D-28-31 | 31 | "**Your ox shall be slain before your eyes, and you shall not eat thereof; your donkey shall be violently taken away from before your face, and shall not be restored to you; your sheep shall be given unto your enemies; and you shall have none to save you**" | CURSE | S5E20 | C |
+| D-28-32 | 32 | "**Your sons and your daughters shall be given unto another people, and your eyes shall look, and fail with longing for them all the day; and there shall be nought in the power of your hand**" | CURSE | S5E20 | C |
+| D-28-33 | 33 | "**The fruit of your land, and all your labors, shall a nation which you know not eat up; and you shall be only oppressed and crushed always**" | CURSE | S5E20 | C |
+| D-28-34 | 34 | "**So that you shall be mad for the sight of your eyes which you shall see**" | CURSE | S5E20 | C |
+| D-28-35 | 35 | "**The LORD will smite you in the knees, and in the legs, with a sore boil, whereof you can not be healed, from the sole of your foot unto the crown of your head**" | CURSE | S5E20 | C |
+| D-28-36 | 36 | "**The LORD will bring you, and your king whom you shall set over you, unto a nation that you have not known, you nor your fathers; and there shall you serve other gods, wood and stone**" (exile of King Jehoiachin and Zedekiah **[T]**) | CURSE, PROPH | S5E20 | C |
+| D-28-37 | 37 | "**You shall become an astonishment, a proverb, and a byword, among all the peoples whither the LORD shall lead you away**" | CURSE, PROPH | S5E20 | C |
+| D-28-38 | 38 | "**You shall carry much seed out into the field, and shall gather little in; for the locust shall consume it**" | CURSE | S5E20 | C |
+| D-28-39 | 39 | "**You shall plant vineyards and dress them, but you shall neither drink of the wine, nor gather the grapes; for the worm shall eat them**" | CURSE | S5E20 | C |
+| D-28-40 | 40 | "**You shall have olive-trees throughout all your borders, but you shall not anoint yourself with the oil; for your olives shall drop off**" | CURSE | S5E20 | C |
+| D-28-41 | 41 | "**You shall beget sons and daughters, but they shall not be yours; for they shall go into captivity**" | CURSE | S5E20 | C |
+| D-28-42 | 42 | "**All your trees and the fruit of your land shall the locust possess**" | CURSE | S5E20 | C |
+| D-28-43 | 43 | "**The stranger that is in the midst of you shall mount up above you higher and higher; and you shall come down lower and lower**" | CURSE | S5E20 | C |
+| D-28-44 | 44 | "**He shall lend to you, and you shall not lend to him; he shall be the head, and you shall be the tail**" | CURSE | S5E20 | C |
+| D-28-45 | 45 | "**All these curses shall come upon you, and shall pursue you, and overtake you, till you be destroyed; because you did not hearken unto the voice of the LORD your God, to keep His commandments and His statutes which He commanded you**" | CURSE | S5E20 | C |
+| D-28-46 | 46 | "**They shall be upon you for a sign and for a wonder, and upon your seed forever**" | CURSE | S5E20 | C |
+| D-28-47 | 47 | "**Because you did not serve the LORD your God with joyfulness, and with gladness of heart, by reason of the abundance of all things**" (the key verse for serving God in joy **[T]**: the Ari) | CURSE | S5E20 | C |
+| D-28-48 | 48 | "**Therefore shall you serve your enemy whom the LORD shall send against you, in hunger, and in thirst, and in nakedness, and in want of all things; and he shall put a yoke of iron upon your neck, until he have destroyed you**" | CURSE | S5E20 | C |
+| D-28-49 | 49 | "**The LORD will bring a nation against you from far, from the end of the earth, as the vulture swoops down; a nation whose tongue you shall not understand**" (Rome **[T]**, its eagle standards) | CURSE, PROPH | S5E20 | C |
+| D-28-50 | 50 | "**A nation of fierce countenance, that shall not regard the person of the old, nor show favor to the young**" | CURSE, PROPH | S5E20 | C |
+| D-28-51 | 51 | "**He shall eat the fruit of your cattle, and the fruit of your land, until you be destroyed; that also shall not leave you grain, wine, or oil, the increase of your kine, or the young of your flock, until he have caused you to perish**" | CURSE | S5E20 | C |
+| D-28-52 | 52 | "**He shall besiege you in all your gates, until your high and fortified walls come down, wherein you did trust, throughout all your land**" | CURSE, PROPH | S5E20 | C |
+| D-28-53 | 53 | "**You shall eat the fruit of your own body, the flesh of your sons and of your daughters… in the siege and in the straitness, wherewith your enemies shall straiten you**" **[S]** (spoken only; never depicted) | CURSE | S5E20 | C |
+| D-28-54 | 54 | "**The man that is tender among you, and very delicate, his eye shall be evil against his brother, and against the wife of his bosom, and against the remnant of his children whom he has remaining**" **[S]** | CURSE | S5E20 | C |
+| D-28-55 | 55 | "**So that he will not give to any of them of the flesh of his children whom he shall eat, because he has nothing left him; in the siege and in the straitness**" **[S]** | CURSE | S5E20 | C |
+| D-28-56 | 56 | "**The tender and delicate woman among you, who would not adventure to set the sole of her foot upon the ground for delicateness and tenderness, her eye shall be evil against the husband of her bosom, and against her son, and against her daughter**" **[S]** | CURSE | S5E20 | C |
+| D-28-57 | 57 | "**And against her afterbirth that comes out from between her feet, and against her children whom she shall bear; for she shall eat them for want of all things secretly; in the siege and in the straitness**" **[S]** (fulfilled per Lamentations 4:10 **[T]**; spoken only) | CURSE | S5E20 | C |
+| D-28-58 | 58 | "**If you will not observe to do all the words of this Torah that are written in this book, that you may fear this glorious and awesome Name, the LORD your God**" | CURSE | S5E20 | C |
+| D-28-59 | 59 | "**Then the LORD will make your plagues wonderful, and the plagues of your seed, even great plagues, and of long continuance, and sore sicknesses, and of long continuance**" | CURSE | S5E20 | C |
+| D-28-60 | 60 | "**He will bring back upon you all the diseases of Egypt, which you were in dread of; and they shall cleave unto you**" | CURSE | S5E20 | C |
+| D-28-61 | 61 | "**Also every sickness, and every plague, which is not written in the book of this Torah, them will the LORD bring upon you, until you be destroyed**" | CURSE | S5E20 | C |
+| D-28-62 | 62 | "**You shall be left few in number, whereas you were as the stars of heaven for multitude; because you did not hearken unto the voice of the LORD your God**" | CURSE | S5E20 | C |
+| D-28-63 | 63 | "**And it shall come to pass, that as the LORD rejoiced over you to do you good, and to multiply you; so the LORD will cause to rejoice over you to cause you to perish, and to destroy you; and you shall be plucked from off the land whither you go in to possess it**" ("He does not rejoice, but causes others to rejoice" **[T]**) | CURSE | S5E20 | C |
+| D-28-64 | 64 | "**The LORD shall scatter you among all peoples, from the one end of the earth even unto the other end of the earth; and there you shall serve other gods, which you have not known, you nor your fathers, even wood and stone**" | CURSE, PROPH | S5E20 | C |
+| D-28-65 | 65 | "**Among these nations shall you have no repose, and there shall be no rest for the sole of your foot; but the LORD shall give you there a trembling heart, and failing of eyes, and languishing of soul**" | CURSE, PROPH | S5E20 | C |
+| D-28-66 | 66 | "**Your life shall hang in doubt before you; and you shall fear night and day, and shall have no assurance of your life**" | CURSE | S5E20 | C |
+| D-28-67 | 67 | "**In the morning you shall say: Would it were even! And at even you shall say: Would it were morning! For the fear of your heart which you shall fear, and for the sight of your eyes which you shall see**" | CURSE | S5E20 | C |
+| D-28-68 | 68 | "**The LORD shall bring you back into Egypt in ships, by the way whereof I said unto you: You shall see it no more again; and there you shall sell yourselves unto your enemies for bondmen and for bondwomen, and no man shall buy you**" | CURSE, PROPH | S5E20 | C |
+| D-28-69 | 69 [Eng 29:1] | "**These are the words of the covenant which the LORD commanded Moses to make with the children of Israel in the land of Moab, beside the covenant which He made with them in Horeb**" | NARR | S5E20 | C |
 
 ### Deuteronomy 29:1–8 [Eng 29:2–9]
 | ID | Vv. | Content | Tags | Ep | St |
