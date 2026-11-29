@@ -224,46 +224,46 @@
 ### Deuteronomy 6 (1–25): the Shema
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-06-01 | 1 | "**This is the commandment, the statutes, and the ordinances, which the LORD your God commanded to teach you, that you might do them in the land whither you go over to possess it**" | DIAL | S5E05 | NS |
-| D-06-02 | 2 | "**That you might fear the LORD your God, to keep all His statutes and His commandments, which I command you, you, and your son, and your son's son, all the days of your life; and that your days may be prolonged**" | DIAL | S5E05 | NS |
-| D-06-03 | 3 | "**Hear therefore, O Israel, and observe to do it; that it may be well with you, and that you may increase mightily, as the LORD, the God of your fathers, has promised unto you, a land flowing with milk and honey**" | DIAL | S5E05 | NS |
-| D-06-04 | 4 | "**Hear, O Israel: the LORD our God, the LORD is One (*Shema Yisrael, Adonai Eloheinu, Adonai Echad*)**" (large *ayin* and *dalet* in the scroll spelling *ed*, "witness" **[T]**; Jacob's sons on his deathbed; "Blessed be the Name of His glorious kingdom forever and ever", said silently) | LAW, POEM | S5E05 | NS |
-| D-06-05 | 5 | "**You shall love the LORD your God with all your heart (*levavcha*, both inclinations **[T]**), and with all your soul (even if He takes your life **[T]**: Rabbi Akiva's martyrdom), and with all your might (*me'odecha*, your wealth / every measure **[T]**)**" | LAW | S5E05 | NS |
-| D-06-06 | 6 | "**These words, which I command you this day, shall be upon your heart**" | LAW | S5E05 | NS |
-| D-06-07 | 7 | "**You shall teach them diligently (*ve-shinantam*) unto your children** (Torah study and teaching **[T]**), **and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up**" (reciting the Shema evening and morning **[T]**) | LAW | S5E05 | NS |
-| D-06-08 | 8 | "**You shall bind them for a sign upon your hand, and they shall be for frontlets (*totafot*) between your eyes**" (tefillin of the arm and head **[T]**) | LAW | S5E05 | NS |
-| D-06-09 | 9 | "**You shall write them upon the door-posts (*mezuzot*) of your house, and upon your gates**" (the mezuzah **[T]**) | LAW | S5E05 | NS |
-| D-06-10 | 10 | "**When the LORD your God shall bring you into the land which He swore unto your fathers… to give you: great and goodly cities, which you did not build**" | DIAL | S5E05 | NS |
-| D-06-11 | 11 | "**Houses full of all good things, which you did not fill, and cisterns hewn out, which you did not hew, vineyards and olive-trees, which you did not plant, and you shall eat and be satisfied**" | DIAL | S5E05 | NS |
-| D-06-12 | 12 | "**Then beware lest you forget the LORD, who brought you forth out of the land of Egypt, out of the house of bondage**" | LAW | S5E05 | NS |
-| D-06-13 | 13 | "**You shall fear the LORD your God; and Him shall you serve, and by His name shall you swear**" | LAW | S5E05 | NS |
-| D-06-14 | 14 | "**You shall not go after other gods, of the gods of the peoples that are round about you**" | LAW | S5E05 | NS |
-| D-06-15 | 15 | "**For a jealous God, even the LORD your God, is in the midst of you; lest the anger of the LORD your God be kindled against you, and He destroy you from off the face of the earth**" | LAW | S5E05 | NS |
-| D-06-16 | 16 | "**You shall not try the LORD your God, as you tried Him in Massah**" (callback: Ex 17) | LAW | S5E05 | NS |
-| D-06-17 | 17 | "**You shall diligently keep the commandments of the LORD your God, and His testimonies, and His statutes, which He has commanded you**" | LAW | S5E05 | NS |
-| D-06-18 | 18 | "**You shall do that which is right and good (*ha-yashar ve-ha-tov*) in the sight of the LORD**" **[T]** (going beyond the letter of the law, *lifnim mi-shurat ha-din*; the neighbor's right of first purchase, *bar metzra*), "**that it may be well with you, and that you may go in and possess the good land**" | LAW | S5E05 | NS |
-| D-06-19 | 19 | "**To thrust out all your enemies from before you, as the LORD has spoken**" | DIAL | S5E05 | NS |
-| D-06-20 | 20 | "**When your son asks you in time to come, saying: What mean the testimonies, and the statutes, and the ordinances, which the LORD our God has commanded you?**" (the "wise son" of the Haggadah **[T]**) | LAW, DIAL | S5E05 | NS |
-| D-06-21 | 21 | "**Then you shall say unto your son: We were Pharaoh's bondmen in Egypt (*Avadim hayinu*); and the LORD brought us out of Egypt with a mighty hand**" | DIAL | S5E05 | NS |
-| D-06-22 | 22 | "**The LORD showed signs and wonders, great and sore, upon Egypt, upon Pharaoh, and upon all his house, before our eyes**" | DIAL | S5E05 | NS |
-| D-06-23 | 23 | "**He brought us out from thence, that He might bring us in, to give us the land which He swore unto our fathers**" | DIAL | S5E05 | NS |
-| D-06-24 | 24 | "**The LORD commanded us to do all these statutes, to fear the LORD our God, for our good always, that He might preserve us alive, as it is at this day**" | DIAL | S5E05 | NS |
-| D-06-25 | 25 | "**It shall be righteousness (*tzedakah*) unto us, if we observe to do all this commandment before the LORD our God, as He has commanded us**" | DIAL | S5E05 | NS |
+| D-06-01 | 1 | "**This is the commandment, the statutes, and the ordinances, which the LORD your God commanded to teach you, that you might do them in the land whither you go over to possess it**" | DIAL | S5E05 | C |
+| D-06-02 | 2 | "**That you might fear the LORD your God, to keep all His statutes and His commandments, which I command you, you, and your son, and your son's son, all the days of your life; and that your days may be prolonged**" | DIAL | S5E05 | C |
+| D-06-03 | 3 | "**Hear therefore, O Israel, and observe to do it; that it may be well with you, and that you may increase mightily, as the LORD, the God of your fathers, has promised unto you, a land flowing with milk and honey**" | DIAL | S5E05 | C |
+| D-06-04 | 4 | "**Hear, O Israel: the LORD our God, the LORD is One (*Shema Yisrael, Adonai Eloheinu, Adonai Echad*)**" (large *ayin* and *dalet* in the scroll spelling *ed*, "witness" **[T]**; Jacob's sons on his deathbed; "Blessed be the Name of His glorious kingdom forever and ever", said silently) | LAW, POEM | S5E05 | C |
+| D-06-05 | 5 | "**You shall love the LORD your God with all your heart (*levavcha*, both inclinations **[T]**), and with all your soul (even if He takes your life **[T]**: Rabbi Akiva's martyrdom), and with all your might (*me'odecha*, your wealth / every measure **[T]**)**" | LAW | S5E05 | C |
+| D-06-06 | 6 | "**These words, which I command you this day, shall be upon your heart**" | LAW | S5E05 | C |
+| D-06-07 | 7 | "**You shall teach them diligently (*ve-shinantam*) unto your children** (Torah study and teaching **[T]**), **and shall talk of them when you sit in your house, and when you walk by the way, and when you lie down, and when you rise up**" (reciting the Shema evening and morning **[T]**) | LAW | S5E05 | C |
+| D-06-08 | 8 | "**You shall bind them for a sign upon your hand, and they shall be for frontlets (*totafot*) between your eyes**" (tefillin of the arm and head **[T]**) | LAW | S5E05 | C |
+| D-06-09 | 9 | "**You shall write them upon the door-posts (*mezuzot*) of your house, and upon your gates**" (the mezuzah **[T]**) | LAW | S5E05 | C |
+| D-06-10 | 10 | "**When the LORD your God shall bring you into the land which He swore unto your fathers… to give you: great and goodly cities, which you did not build**" | DIAL | S5E05 | C |
+| D-06-11 | 11 | "**Houses full of all good things, which you did not fill, and cisterns hewn out, which you did not hew, vineyards and olive-trees, which you did not plant, and you shall eat and be satisfied**" | DIAL | S5E05 | C |
+| D-06-12 | 12 | "**Then beware lest you forget the LORD, who brought you forth out of the land of Egypt, out of the house of bondage**" | LAW | S5E05 | C |
+| D-06-13 | 13 | "**You shall fear the LORD your God; and Him shall you serve, and by His name shall you swear**" | LAW | S5E05 | C |
+| D-06-14 | 14 | "**You shall not go after other gods, of the gods of the peoples that are round about you**" | LAW | S5E05 | C |
+| D-06-15 | 15 | "**For a jealous God, even the LORD your God, is in the midst of you; lest the anger of the LORD your God be kindled against you, and He destroy you from off the face of the earth**" | LAW | S5E05 | C |
+| D-06-16 | 16 | "**You shall not try the LORD your God, as you tried Him in Massah**" (callback: Ex 17) | LAW | S5E05 | C |
+| D-06-17 | 17 | "**You shall diligently keep the commandments of the LORD your God, and His testimonies, and His statutes, which He has commanded you**" | LAW | S5E05 | C |
+| D-06-18 | 18 | "**You shall do that which is right and good (*ha-yashar ve-ha-tov*) in the sight of the LORD**" **[T]** (going beyond the letter of the law, *lifnim mi-shurat ha-din*; the neighbor's right of first purchase, *bar metzra*), "**that it may be well with you, and that you may go in and possess the good land**" | LAW | S5E05 | C |
+| D-06-19 | 19 | "**To thrust out all your enemies from before you, as the LORD has spoken**" | DIAL | S5E05 | C |
+| D-06-20 | 20 | "**When your son asks you in time to come, saying: What mean the testimonies, and the statutes, and the ordinances, which the LORD our God has commanded you?**" (the "wise son" of the Haggadah **[T]**) | LAW, DIAL | S5E05 | C |
+| D-06-21 | 21 | "**Then you shall say unto your son: We were Pharaoh's bondmen in Egypt (*Avadim hayinu*); and the LORD brought us out of Egypt with a mighty hand**" | DIAL | S5E05 | C |
+| D-06-22 | 22 | "**The LORD showed signs and wonders, great and sore, upon Egypt, upon Pharaoh, and upon all his house, before our eyes**" | DIAL | S5E05 | C |
+| D-06-23 | 23 | "**He brought us out from thence, that He might bring us in, to give us the land which He swore unto our fathers**" | DIAL | S5E05 | C |
+| D-06-24 | 24 | "**The LORD commanded us to do all these statutes, to fear the LORD our God, for our good always, that He might preserve us alive, as it is at this day**" | DIAL | S5E05 | C |
+| D-06-25 | 25 | "**It shall be righteousness (*tzedakah*) unto us, if we observe to do all this commandment before the LORD our God, as He has commanded us**" | DIAL | S5E05 | C |
 
 ### Deuteronomy 7:1–11
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-07-01 | 1 | "**When the LORD your God shall bring you into the land… and shall cast out many nations before you: the Hittite, and the Girgashite, and the Amorite, and the Canaanite, and the Perizzite, and the Hivite, and the Jebusite, seven nations greater and mightier than you**" | DIAL, LIST | S5E05 | NS |
-| D-07-02 | 2 | "**When the LORD your God shall deliver them up before you, and you shall smite them; then you shall utterly destroy them (*hacharem tacharim*); you shall make no covenant with them, nor show mercy unto them (*lo techonem*)**" **[S][T]** (Rambam: peace terms offered first; Joshua's three letters to the Canaanites; *lo techonem*: not to give them a foothold or gifts) | LAW | S5E05 | NS |
-| D-07-03 | 3 | "**Neither shall you make marriages with them: your daughter you shall not give unto his son, nor his daughter shall you take unto your son**" | LAW | S5E05 | NS |
-| D-07-04 | 4 | "**For he will turn away your son from following Me, that they may serve other gods; so will the anger of the LORD be kindled against you, and He will destroy you quickly**" (source of matrilineal descent **[T]**: "*your* son" through your daughter) | LAW | S5E05 | NS |
-| D-07-05 | 5 | "**But thus shall you deal with them: you shall break down their altars, and dash in pieces their pillars, and hew down their Asherim, and burn their graven images with fire**" | LAW | S5E05 | NS |
-| D-07-06 | 6 | "**For you are a holy people unto the LORD your God: the LORD your God has chosen you to be His own treasure (*am segulah*), out of all peoples that are upon the face of the earth**" | DIAL | S5E05 | NS |
-| D-07-07 | 7 | "**The LORD did not set His love upon you, nor choose you, because you were more in number than any people; for you were the fewest of all peoples**" **[T]** (humble: Abraham "I am dust and ashes", Moses "what are we") | DIAL | S5E05 | NS |
-| D-07-08 | 8 | "**But because the LORD loved you, and because He would keep the oath which He swore unto your fathers, has the LORD brought you out with a mighty hand, and redeemed you out of the house of bondage, from the hand of Pharaoh king of Egypt**" | DIAL | S5E05 | NS |
-| D-07-09 | 9 | "**Know therefore that the LORD your God, He is God; the faithful God (*ha-El ha-ne'eman*), who keeps covenant and mercy with them that love Him and keep His commandments to a thousand generations**" | DIAL | S5E05 | NS |
-| D-07-10 | 10 | "**And repays them that hate Him to their face, to destroy them; He will not be slack to him that hates Him, He will repay him to his face**" **[T]** (rewarding the wicked's few good deeds in this world) | DIAL | S5E05 | NS |
-| D-07-11 | 11 | "**You shall therefore keep the commandment, and the statutes, and the ordinances, which I command you this day, to do them**" ("today to do them, tomorrow to receive reward" **[T]**) | LAW | S5E05 | NS |
+| D-07-01 | 1 | "**When the LORD your God shall bring you into the land… and shall cast out many nations before you: the Hittite, and the Girgashite, and the Amorite, and the Canaanite, and the Perizzite, and the Hivite, and the Jebusite, seven nations greater and mightier than you**" | DIAL, LIST | S5E05 | C |
+| D-07-02 | 2 | "**When the LORD your God shall deliver them up before you, and you shall smite them; then you shall utterly destroy them (*hacharem tacharim*); you shall make no covenant with them, nor show mercy unto them (*lo techonem*)**" **[S][T]** (Rambam: peace terms offered first; Joshua's three letters to the Canaanites; *lo techonem*: not to give them a foothold or gifts) | LAW | S5E05 | C |
+| D-07-03 | 3 | "**Neither shall you make marriages with them: your daughter you shall not give unto his son, nor his daughter shall you take unto your son**" | LAW | S5E05 | C |
+| D-07-04 | 4 | "**For he will turn away your son from following Me, that they may serve other gods; so will the anger of the LORD be kindled against you, and He will destroy you quickly**" (source of matrilineal descent **[T]**: "*your* son" through your daughter) | LAW | S5E05 | C |
+| D-07-05 | 5 | "**But thus shall you deal with them: you shall break down their altars, and dash in pieces their pillars, and hew down their Asherim, and burn their graven images with fire**" | LAW | S5E05 | C |
+| D-07-06 | 6 | "**For you are a holy people unto the LORD your God: the LORD your God has chosen you to be His own treasure (*am segulah*), out of all peoples that are upon the face of the earth**" | DIAL | S5E05 | C |
+| D-07-07 | 7 | "**The LORD did not set His love upon you, nor choose you, because you were more in number than any people; for you were the fewest of all peoples**" **[T]** (humble: Abraham "I am dust and ashes", Moses "what are we") | DIAL | S5E05 | C |
+| D-07-08 | 8 | "**But because the LORD loved you, and because He would keep the oath which He swore unto your fathers, has the LORD brought you out with a mighty hand, and redeemed you out of the house of bondage, from the hand of Pharaoh king of Egypt**" | DIAL | S5E05 | C |
+| D-07-09 | 9 | "**Know therefore that the LORD your God, He is God; the faithful God (*ha-El ha-ne'eman*), who keeps covenant and mercy with them that love Him and keep His commandments to a thousand generations**" | DIAL | S5E05 | C |
+| D-07-10 | 10 | "**And repays them that hate Him to their face, to destroy them; He will not be slack to him that hates Him, He will repay him to his face**" **[T]** (rewarding the wicked's few good deeds in this world) | DIAL | S5E05 | C |
+| D-07-11 | 11 | "**You shall therefore keep the commandment, and the statutes, and the ordinances, which I command you this day, to do them**" ("today to do them, tomorrow to receive reward" **[T]**) | LAW | S5E05 | C |
 
 ## PARASHAT EIKEV (7:12–11:25)
 
