@@ -75,48 +75,48 @@
 ### Numbers 3 (1–51): the Levites
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-03-01 | 1 | "**These are the generations of Aaron and Moses in the day that the LORD spoke with Moses in Mount Sinai**" **[T]** (Moses' sons not listed: whoever teaches his fellow's children Torah is as if he begot them) | GEN | S4E03 | NS |
-| N-03-02 | 2 | **Sons of Aaron: Nadab the firstborn, Abihu, Eleazar, Ithamar** | GEN | S4E03 | NS |
-| N-03-03 | 3 | "**These are the names of the sons of Aaron, the priests that were anointed, whom he consecrated to minister in the priest's office**" | GEN | S4E03 | NS |
-| N-03-04 | 4 | "**Nadab and Abihu died before the LORD, when they offered strange fire before the LORD in the wilderness of Sinai, and they had no children; Eleazar and Ithamar ministered in the priest's office in the presence of Aaron their father**" | DEATH, NARR | S4E03 | NS |
-| N-03-05 | 5–6 | "**Bring the tribe of Levi near, and set them before Aaron the priest, that they may minister unto him**" | LAW | S4E03 | NS |
-| N-03-06 | 7 | "**They shall keep his charge, and the charge of the whole congregation before the Tent of Meeting, to do the service of the Mishkan**" | LAW | S4E03 | NS |
-| N-03-07 | 8 | "**They shall keep all the furniture of the Tent of Meeting**, and the charge of the children of Israel" | LAW | S4E03 | NS |
-| N-03-08 | 9 | "**You shall give the Levites unto Aaron and to his sons; they are wholly given (*netunim netunim*) unto him from the children of Israel**" | LAW | S4E03 | NS |
-| N-03-09 | 10 | "**You shall appoint Aaron and his sons, that they may keep their priesthood; the common man that draws nigh shall be put to death**" | LAW | S4E03 | NS |
-| N-03-10 | 11–12 | "**I have taken the Levites from among the children of Israel instead of every firstborn that opens the womb; the Levites shall be Mine**" | LAW | S4E03 | NS |
-| N-03-11 | 13 | "**For all the firstborn are Mine: on the day I smote all the firstborn in Egypt I hallowed to Me all the firstborn in Israel, both man and beast; Mine they shall be**" | LAW | S4E03 | NS |
-| N-03-12 | 14–15 | **In the wilderness of Sinai**: "**Number the children of Levi by their fathers' houses, by their families; every male from a month old and upward**" **[T]** (Jochebed counted, born at the border) | LAW, CENS | S4E03 | NS |
-| N-03-13 | 16 | **Moses numbered them according to the word of the LORD (*al pi Adonai*)** **[T]** (the Voice from the tent announced each infant's count) | NARR | S4E03 | NS |
-| N-03-14 | 17 | **The sons of Levi: Gershon, Kohath, Merari** | GEN | S4E03 | NS |
-| N-03-15 | 18 | **Gershon: Libni, Shimei** | GEN | S4E03 | NS |
-| N-03-16 | 19 | **Kohath: Amram, Izhar, Hebron, Uzziel** | GEN | S4E03 | NS |
-| N-03-17 | 20 | **Merari: Mahli, Mushi**; these are the families of the Levites | GEN | S4E03 | NS |
-| N-03-18 | 21–22 | **Gershonites (Libnites, Shimeites): 7,500** | CENS | S4E03 | NS |
-| N-03-19 | 23 | **They pitch behind the Mishkan westward** | MEAS | S4E03 | NS |
-| N-03-20 | 24 | **Prince of the Gershonites: Eliasaph son of Lael** | LIST | S4E03 | NS |
-| N-03-21 | 25–26 | **Gershonite charge**: **the Mishkan (curtains), the Tent, its covering, the screen for the door of the Tent; the hangings of the court, the screen for the court gate, round about the Mishkan and altar; and its cords** | LAW, LIST | S4E03 | NS |
-| N-03-22 | 27 | **Kohathites (Amramites, Izharites, Hebronites, Uzzielites)** | GEN | S4E03 | NS |
-| N-03-23 | 28 | **Kohathites from a month old: 8,600, keeping the charge of the sanctuary** **[U]** (the 8,300 vs 8,600 sum puzzle: 300 Levite firstborn) | CENS | S4E03 | NS |
-| N-03-24 | 29 | **They pitch on the side of the Mishkan southward** **[T]** (near Reuben: Korah's influence on Dathan and Abiram) | MEAS | S4E03 | NS |
-| N-03-25 | 30 | **Prince of the Kohathites: Elizaphan son of Uzziel** **[T]** (Korah resents this appointment) | LIST | S4E03 | NS |
-| N-03-26 | 31 | **Kohathite charge**: **the Ark, the Table, the Menorah, the altars, the vessels of the sanctuary wherewith they minister, the screen (veil)**, and all its service | LAW, LIST | S4E03 | NS |
-| N-03-27 | 32 | **Eleazar son of Aaron the priest: prince of the princes of the Levites (*nesi nesi'ei ha-Levi*)**, oversight of them that keep the charge of the sanctuary | LAW | S4E03 | NS |
-| N-03-28 | 33–34 | **Merarites (Mahlites, Mushites): 6,200** | CENS | S4E03 | NS |
-| N-03-29 | 35a | **Prince of the Merarites: Zuriel son of Abihail** | LIST | S4E03 | NS |
-| N-03-30 | 35b | **They pitch on the side of the Mishkan northward** | MEAS | S4E03 | NS |
-| N-03-31 | 36–37 | **Merarite charge**: **the boards of the Mishkan, its bars, pillars, sockets, all its instruments; the pillars of the court round about, their sockets, pegs, cords** | LAW, LIST | S4E03 | NS |
-| N-03-32 | 38 | **EAST, before the Tent of Meeting toward the sunrise: Moses, Aaron and his sons**, keeping the charge of the sanctuary for Israel; the common man that draws nigh put to death **[T]** (Judah, Issachar and Zebulun beside them become Torah scholars) | MEAS, LAW | S4E03 | NS |
-| N-03-33 | 39 | **All the Levites numbered: 22,000** (dotted *ve-Aharon* in the scroll **[T]**) | CENS | S4E03 | NS |
-| N-03-34 | 40 | "**Number all the firstborn males of the children of Israel from a month old and upward, and take the number of their names**" | LAW | S4E03 | NS |
-| N-03-35 | 41 | "**Take the Levites for Me instead of all the firstborn among the children of Israel; and the cattle of the Levites instead of all the firstlings among the cattle**" | LAW | S4E03 | NS |
-| N-03-36 | 42–43 | Moses numbers all the firstborn: **22,273** | CENS | S4E03 | NS |
-| N-03-37 | 44–45 | "**Take the Levites instead of all the firstborn… the Levites shall be Mine**" | LAW | S4E03 | NS |
-| N-03-38 | 46 | "**For the redemption of the 273 of the firstborn who are over and above the number of the Levites**" | LAW, CENS | S4E03 | NS |
-| N-03-39 | 47 | "**Take five shekels apiece by the poll; after the shekel of the sanctuary (the shekel is twenty gerahs)**" **[T]** (Joseph sold for 20 silver: 5 × 4 brothers' shares; the lottery of slips) | LAW, MEAS | S4E03 | NS |
-| N-03-40 | 48 | "**Give the money to Aaron and his sons**" | LAW | S4E03 | NS |
-| N-03-41 | 49–50 | Moses takes the redemption money from those over and above; **from the firstborn of Israel: 1,365 shekels**, after the sanctuary shekel | MEAS | S4E03 | NS |
-| N-03-42 | 51 | **Moses gave the redemption money unto Aaron and to his sons**, according to the word of the LORD | NARR | S4E03 | NS |
+| N-03-01 | 1 | "**These are the generations of Aaron and Moses in the day that the LORD spoke with Moses in Mount Sinai**" **[T]** (Moses' sons not listed: whoever teaches his fellow's children Torah is as if he begot them) | GEN | S4E03 | C |
+| N-03-02 | 2 | **Sons of Aaron: Nadab the firstborn, Abihu, Eleazar, Ithamar** | GEN | S4E03 | C |
+| N-03-03 | 3 | "**These are the names of the sons of Aaron, the priests that were anointed, whom he consecrated to minister in the priest's office**" | GEN | S4E03 | C |
+| N-03-04 | 4 | "**Nadab and Abihu died before the LORD, when they offered strange fire before the LORD in the wilderness of Sinai, and they had no children; Eleazar and Ithamar ministered in the priest's office in the presence of Aaron their father**" | DEATH, NARR | S4E03 | C |
+| N-03-05 | 5–6 | "**Bring the tribe of Levi near, and set them before Aaron the priest, that they may minister unto him**" | LAW | S4E03 | C |
+| N-03-06 | 7 | "**They shall keep his charge, and the charge of the whole congregation before the Tent of Meeting, to do the service of the Mishkan**" | LAW | S4E03 | C |
+| N-03-07 | 8 | "**They shall keep all the furniture of the Tent of Meeting**, and the charge of the children of Israel" | LAW | S4E03 | C |
+| N-03-08 | 9 | "**You shall give the Levites unto Aaron and to his sons; they are wholly given (*netunim netunim*) unto him from the children of Israel**" | LAW | S4E03 | C |
+| N-03-09 | 10 | "**You shall appoint Aaron and his sons, that they may keep their priesthood; the common man that draws nigh shall be put to death**" | LAW | S4E03 | C |
+| N-03-10 | 11–12 | "**I have taken the Levites from among the children of Israel instead of every firstborn that opens the womb; the Levites shall be Mine**" | LAW | S4E03 | C |
+| N-03-11 | 13 | "**For all the firstborn are Mine: on the day I smote all the firstborn in Egypt I hallowed to Me all the firstborn in Israel, both man and beast; Mine they shall be**" | LAW | S4E03 | C |
+| N-03-12 | 14–15 | **In the wilderness of Sinai**: "**Number the children of Levi by their fathers' houses, by their families; every male from a month old and upward**" **[T]** (Jochebed counted, born at the border) | LAW, CENS | S4E03 | C |
+| N-03-13 | 16 | **Moses numbered them according to the word of the LORD (*al pi Adonai*)** **[T]** (the Voice from the tent announced each infant's count) | NARR | S4E03 | C |
+| N-03-14 | 17 | **The sons of Levi: Gershon, Kohath, Merari** | GEN | S4E03 | C |
+| N-03-15 | 18 | **Gershon: Libni, Shimei** | GEN | S4E03 | C |
+| N-03-16 | 19 | **Kohath: Amram, Izhar, Hebron, Uzziel** | GEN | S4E03 | C |
+| N-03-17 | 20 | **Merari: Mahli, Mushi**; these are the families of the Levites | GEN | S4E03 | C |
+| N-03-18 | 21–22 | **Gershonites (Libnites, Shimeites): 7,500** | CENS | S4E03 | C |
+| N-03-19 | 23 | **They pitch behind the Mishkan westward** | MEAS | S4E03 | C |
+| N-03-20 | 24 | **Prince of the Gershonites: Eliasaph son of Lael** | LIST | S4E03 | C |
+| N-03-21 | 25–26 | **Gershonite charge**: **the Mishkan (curtains), the Tent, its covering, the screen for the door of the Tent; the hangings of the court, the screen for the court gate, round about the Mishkan and altar; and its cords** | LAW, LIST | S4E03 | C |
+| N-03-22 | 27 | **Kohathites (Amramites, Izharites, Hebronites, Uzzielites)** | GEN | S4E03 | C |
+| N-03-23 | 28 | **Kohathites from a month old: 8,600, keeping the charge of the sanctuary** **[U]** (the 8,300 vs 8,600 sum puzzle: 300 Levite firstborn) | CENS | S4E03 | C |
+| N-03-24 | 29 | **They pitch on the side of the Mishkan southward** **[T]** (near Reuben: Korah's influence on Dathan and Abiram) | MEAS | S4E03 | C |
+| N-03-25 | 30 | **Prince of the Kohathites: Elizaphan son of Uzziel** **[T]** (Korah resents this appointment) | LIST | S4E03 | C |
+| N-03-26 | 31 | **Kohathite charge**: **the Ark, the Table, the Menorah, the altars, the vessels of the sanctuary wherewith they minister, the screen (veil)**, and all its service | LAW, LIST | S4E03 | C |
+| N-03-27 | 32 | **Eleazar son of Aaron the priest: prince of the princes of the Levites (*nesi nesi'ei ha-Levi*)**, oversight of them that keep the charge of the sanctuary | LAW | S4E03 | C |
+| N-03-28 | 33–34 | **Merarites (Mahlites, Mushites): 6,200** | CENS | S4E03 | C |
+| N-03-29 | 35a | **Prince of the Merarites: Zuriel son of Abihail** | LIST | S4E03 | C |
+| N-03-30 | 35b | **They pitch on the side of the Mishkan northward** | MEAS | S4E03 | C |
+| N-03-31 | 36–37 | **Merarite charge**: **the boards of the Mishkan, its bars, pillars, sockets, all its instruments; the pillars of the court round about, their sockets, pegs, cords** | LAW, LIST | S4E03 | C |
+| N-03-32 | 38 | **EAST, before the Tent of Meeting toward the sunrise: Moses, Aaron and his sons**, keeping the charge of the sanctuary for Israel; the common man that draws nigh put to death **[T]** (Judah, Issachar and Zebulun beside them become Torah scholars) | MEAS, LAW | S4E03 | C |
+| N-03-33 | 39 | **All the Levites numbered: 22,000** (dotted *ve-Aharon* in the scroll **[T]**) | CENS | S4E03 | C |
+| N-03-34 | 40 | "**Number all the firstborn males of the children of Israel from a month old and upward, and take the number of their names**" | LAW | S4E03 | C |
+| N-03-35 | 41 | "**Take the Levites for Me instead of all the firstborn among the children of Israel; and the cattle of the Levites instead of all the firstlings among the cattle**" | LAW | S4E03 | C |
+| N-03-36 | 42–43 | Moses numbers all the firstborn: **22,273** | CENS | S4E03 | C |
+| N-03-37 | 44–45 | "**Take the Levites instead of all the firstborn… the Levites shall be Mine**" | LAW | S4E03 | C |
+| N-03-38 | 46 | "**For the redemption of the 273 of the firstborn who are over and above the number of the Levites**" | LAW, CENS | S4E03 | C |
+| N-03-39 | 47 | "**Take five shekels apiece by the poll; after the shekel of the sanctuary (the shekel is twenty gerahs)**" **[T]** (Joseph sold for 20 silver: 5 × 4 brothers' shares; the lottery of slips) | LAW, MEAS | S4E03 | C |
+| N-03-40 | 48 | "**Give the money to Aaron and his sons**" | LAW | S4E03 | C |
+| N-03-41 | 49–50 | Moses takes the redemption money from those over and above; **from the firstborn of Israel: 1,365 shekels**, after the sanctuary shekel | MEAS | S4E03 | C |
+| N-03-42 | 51 | **Moses gave the redemption money unto Aaron and to his sons**, according to the word of the LORD | NARR | S4E03 | C |
 
 ### Numbers 4:1–20: the Kohathites
 | ID | Vv. | Content | Tags | Ep | St |
