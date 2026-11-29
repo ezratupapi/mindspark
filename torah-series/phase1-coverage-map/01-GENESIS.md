@@ -623,35 +623,35 @@
 ### Genesis 36 (1–43): Esau / Edom
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-36-01 | 1 | "These are the generations of Esau, that is, Edom" | GEN | S1E27 | NS |
-| G-36-02 | 2–3 | Esau's wives: **Adah** daughter of Elon the Hittite; **Oholibamah** daughter of Anah, daughter of Zibeon the Hivite; **Basemath** daughter of Ishmael, sister of Nebaioth **[U]** (name variations vs 26:34, 28:9) | GEN | S1E27 | NS |
-| G-36-03 | 4–5 | Adah bears **Eliphaz**; Basemath bears **Reuel**; Oholibamah bears **Jeush, Jalam, Korah**; born in Canaan | GEN | S1E27 | NS |
-| G-36-04 | 6–8 | Esau takes his wives, sons, daughters, all souls of his house, cattle and possessions; goes to a land away from Jacob; "their substance too great to dwell together"; Esau dwells in **Mount Seir**; Esau is Edom | NARR, ITIN | S1E27 | NS |
-| G-36-05 | 9–11 | Generations of Esau, father of Edom in Mount Seir: **Eliphaz's** sons: **Teman, Omar, Zepho, Gatam, Kenaz** | GEN | S1E27 | NS |
-| G-36-06 | 12 | **Timna**, concubine of Eliphaz, bears **Amalek** | GEN | S1E27 | NS |
-| G-36-07 | 13 | **Reuel's** sons: **Nahath, Zerah, Shammah, Mizzah** | GEN | S1E27 | NS |
-| G-36-08 | 14 | Oholibamah's sons listed again: Jeush, Jalam, Korah | GEN | S1E27 | NS |
-| G-36-09 | 15–16 | **Chiefs (*alufim*) of Eliphaz**: Teman, Omar, Zepho, Kenaz, **Korah**, Gatam, Amalek | GEN | S1E27 | NS |
-| G-36-10 | 17 | **Chiefs of Reuel**: Nahath, Zerah, Shammah, Mizzah | GEN | S1E27 | NS |
-| G-36-11 | 18–19 | **Chiefs of Oholibamah**: Jeush, Jalam, Korah | GEN | S1E27 | NS |
-| G-36-12 | 20–21 | **Seir the Horite**, inhabitants of the land: **Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, Dishan**; chiefs of the Horites | GEN | S1E27 | NS |
-| G-36-13 | 22 | **Lotan**: Hori, Hemam (Heman); Lotan's sister **Timna** | GEN | S1E27 | NS |
-| G-36-14 | 23 | **Shobal**: Alvan, Manahath, Ebal, Shepho, Onam | GEN | S1E27 | NS |
-| G-36-15 | 24 | **Zibeon**: Aiah, Anah, the Anah who found the ***yemim*** **[U]** (hot springs or mules) in the wilderness while pasturing his father's donkeys | GEN | S1E27 | NS |
-| G-36-16 | 25 | **Anah**: Dishon, and **Oholibamah** daughter of Anah | GEN | S1E27 | NS |
-| G-36-17 | 26 | **Dishon**: Hemdan, Eshban, Ithran, Cheran | GEN | S1E27 | NS |
-| G-36-18 | 27 | **Ezer**: Bilhan, Zaavan, Akan | GEN | S1E27 | NS |
-| G-36-19 | 28 | **Dishan**: Uz, Aran | GEN | S1E27 | NS |
-| G-36-20 | 29–30 | Horite chiefs: Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, Dishan | GEN | S1E27 | NS |
-| G-36-21 | 31 | "These are the kings who reigned in Edom **before any king reigned over the children of Israel**" | GEN | S1E27 | NS |
-| G-36-22 | 32 | **Bela son of Beor**; his city **Dinhabah** | GEN | S1E27 | NS |
-| G-36-23 | 33 | **Jobab son of Zerah** of **Bozrah** | GEN | S1E27 | NS |
-| G-36-24 | 34 | **Husham** of the land of the **Temanites** | GEN | S1E27 | NS |
-| G-36-25 | 35 | **Hadad son of Bedad**, who smote **Midian** in the field of **Moab**; his city **Avith** | GEN | S1E27 | NS |
-| G-36-26 | 36 | **Samlah** of **Masrekah** | GEN | S1E27 | NS |
-| G-36-27 | 37 | **Shaul** of **Rehoboth by the River** | GEN | S1E27 | NS |
-| G-36-28 | 38–39 | **Baal-hanan son of Achbor**; then **Hadar**, his city **Pau**; his wife **Mehetabel** daughter of **Matred**, daughter of **Me-zahab** | GEN | S1E27 | NS |
-| G-36-29 | 40–43 | Chiefs of Esau by families and places: **Timna, Alvah, Jetheth, Oholibamah, Elah, Pinon, Kenaz, Teman, Mibzar, Magdiel, Iram**; "This is Esau, the father of Edom" | GEN | S1E27 | NS |
+| G-36-01 | 1 | "These are the generations of Esau, that is, Edom" | GEN | S1E27 | C |
+| G-36-02 | 2–3 | Esau's wives: **Adah** daughter of Elon the Hittite; **Oholibamah** daughter of Anah, daughter of Zibeon the Hivite; **Basemath** daughter of Ishmael, sister of Nebaioth **[U]** (name variations vs 26:34, 28:9) | GEN | S1E27 | C |
+| G-36-03 | 4–5 | Adah bears **Eliphaz**; Basemath bears **Reuel**; Oholibamah bears **Jeush, Jalam, Korah**; born in Canaan | GEN | S1E27 | C |
+| G-36-04 | 6–8 | Esau takes his wives, sons, daughters, all souls of his house, cattle and possessions; goes to a land away from Jacob; "their substance too great to dwell together"; Esau dwells in **Mount Seir**; Esau is Edom | NARR, ITIN | S1E27 | C |
+| G-36-05 | 9–11 | Generations of Esau, father of Edom in Mount Seir: **Eliphaz's** sons: **Teman, Omar, Zepho, Gatam, Kenaz** | GEN | S1E27 | C |
+| G-36-06 | 12 | **Timna**, concubine of Eliphaz, bears **Amalek** | GEN | S1E27 | C |
+| G-36-07 | 13 | **Reuel's** sons: **Nahath, Zerah, Shammah, Mizzah** | GEN | S1E27 | C |
+| G-36-08 | 14 | Oholibamah's sons listed again: Jeush, Jalam, Korah | GEN | S1E27 | C |
+| G-36-09 | 15–16 | **Chiefs (*alufim*) of Eliphaz**: Teman, Omar, Zepho, Kenaz, **Korah**, Gatam, Amalek | GEN | S1E27 | C |
+| G-36-10 | 17 | **Chiefs of Reuel**: Nahath, Zerah, Shammah, Mizzah | GEN | S1E27 | C |
+| G-36-11 | 18–19 | **Chiefs of Oholibamah**: Jeush, Jalam, Korah | GEN | S1E27 | C |
+| G-36-12 | 20–21 | **Seir the Horite**, inhabitants of the land: **Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, Dishan**; chiefs of the Horites | GEN | S1E27 | C |
+| G-36-13 | 22 | **Lotan**: Hori, Hemam (Heman); Lotan's sister **Timna** | GEN | S1E27 | C |
+| G-36-14 | 23 | **Shobal**: Alvan, Manahath, Ebal, Shepho, Onam | GEN | S1E27 | C |
+| G-36-15 | 24 | **Zibeon**: Aiah, Anah, the Anah who found the ***yemim*** **[U]** (hot springs or mules) in the wilderness while pasturing his father's donkeys | GEN | S1E27 | C |
+| G-36-16 | 25 | **Anah**: Dishon, and **Oholibamah** daughter of Anah | GEN | S1E27 | C |
+| G-36-17 | 26 | **Dishon**: Hemdan, Eshban, Ithran, Cheran | GEN | S1E27 | C |
+| G-36-18 | 27 | **Ezer**: Bilhan, Zaavan, Akan | GEN | S1E27 | C |
+| G-36-19 | 28 | **Dishan**: Uz, Aran | GEN | S1E27 | C |
+| G-36-20 | 29–30 | Horite chiefs: Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, Dishan | GEN | S1E27 | C |
+| G-36-21 | 31 | "These are the kings who reigned in Edom **before any king reigned over the children of Israel**" | GEN | S1E27 | C |
+| G-36-22 | 32 | **Bela son of Beor**; his city **Dinhabah** | GEN | S1E27 | C |
+| G-36-23 | 33 | **Jobab son of Zerah** of **Bozrah** | GEN | S1E27 | C |
+| G-36-24 | 34 | **Husham** of the land of the **Temanites** | GEN | S1E27 | C |
+| G-36-25 | 35 | **Hadad son of Bedad**, who smote **Midian** in the field of **Moab**; his city **Avith** | GEN | S1E27 | C |
+| G-36-26 | 36 | **Samlah** of **Masrekah** | GEN | S1E27 | C |
+| G-36-27 | 37 | **Shaul** of **Rehoboth by the River** | GEN | S1E27 | C |
+| G-36-28 | 38–39 | **Baal-hanan son of Achbor**; then **Hadar**, his city **Pau**; his wife **Mehetabel** daughter of **Matred**, daughter of **Me-zahab** | GEN | S1E27 | C |
+| G-36-29 | 40–43 | Chiefs of Esau by families and places: **Timna, Alvah, Jetheth, Oholibamah, Elah, Pinon, Kenaz, Teman, Mibzar, Magdiel, Iram**; "This is Esau, the father of Edom" | GEN | S1E27 | C |
 
 ## PARASHAT VAYESHEV (37:1–40:23)
 
