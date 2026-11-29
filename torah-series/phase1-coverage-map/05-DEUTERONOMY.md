@@ -10,48 +10,48 @@
 ### Deuteronomy 1 (1–46)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-01-01 | 1 | "**These are the words (*Eleh ha-devarim*) which Moses spoke unto all Israel beyond the Jordan; in the wilderness, in the Arabah, over against Suph, between Paran and Tophel, and Laban, and Hazeroth, and Di-zahab**" **[T]** (place names as veiled rebukes: Tophel/Laban for the manna complaints, Hazeroth for Korah, Di-zahab "enough gold" for the Calf) | NARR, ITIN | S5E01 | NS |
-| D-01-02 | 2 | "**It is eleven days' journey from Horeb by the way of Mount Seir unto Kadesh-barnea**" (yet it took 40 years **[T]**) | NARR, ITIN | S5E01 | NS |
-| D-01-03 | 3 | **In the fortieth year, in the eleventh month, on the first day of the month, Moses spoke unto the children of Israel, according unto all that the LORD had given him in commandment** | NARR | S5E01 | NS |
-| D-01-04 | 4 | **After he had smitten Sihon the king of the Amorites, who dwelt in Heshbon, and Og the king of Bashan, who dwelt in Ashtaroth, at Edrei** | NARR | S5E01 | NS |
-| D-01-05 | 5 | **Beyond the Jordan, in the land of Moab, Moses began to expound this Torah (*ho'il Moshe be'er et ha-Torah ha-zot*)** **[T]** (in seventy languages) | NARR | S5E01 | NS |
-| D-01-06 | 6 | "**The LORD our God spoke unto us in Horeb, saying: You have dwelt long enough (*rav lachem*) at this mountain**" | DIAL | S5E01 | NS |
-| D-01-07 | 7 | "**Turn, and take your journey, and go to the hill-country of the Amorites and unto all the places nigh thereunto, in the Arabah, in the hill-country, and in the Lowland (*Shefelah*), and in the Negev, and by the sea-shore; the land of the Canaanites, and Lebanon, as far as the great river, the river Euphrates**" | DIAL, ITIN | S5E01 | NS |
-| D-01-08 | 8 | "**Behold, I have set the land before you: go in and possess the land which the LORD swore unto your fathers, to Abraham, to Isaac, and to Jacob, to give unto them and to their seed after them**" | DIAL | S5E01 | NS |
-| D-01-09 | 9 | "**I spoke unto you at that time, saying: I am not able to bear you myself alone**" | DIAL | S5E01 | NS |
-| D-01-10 | 10 | "**The LORD your God has multiplied you, and, behold, you are this day as the stars of heaven for multitude**" | DIAL | S5E01 | NS |
-| D-01-11 | 11 | "**The LORD, the God of your fathers, make you a thousand times so many more as you are, and bless you, as He has promised you!**" | DIAL, BLESS | S5E01 | NS |
-| D-01-12 | 12 | "**How can I myself alone bear your cumbrance (*torchachem*), and your burden (*masa'achem*), and your strife (*rivchem*)?**" (*Eichah* (how), chanted to the melody of Lamentations **[T]**) | DIAL | S5E01 | NS |
-| D-01-13 | 13 | "**Get you, from each one of your tribes, wise men, and understanding, and full of knowledge (*yedu'im*), and I will make them heads over you**" | DIAL | S5E01 | NS |
-| D-01-14 | 14 | "**You answered me: The thing which you have spoken is good for us to do**" **[T]** (Moses gently notes they were too eager to avoid learning directly from him) | DIAL | S5E01 | NS |
-| D-01-15 | 15 | "**I took the heads of your tribes, wise men, and full of knowledge, and made them heads over you, captains of thousands, captains of hundreds, captains of fifties, captains of tens, and officers (*shoterim*), tribe by tribe**" (callback: Ex 18) | NARR | S5E01 | NS |
-| D-01-16 | 16 | "**I charged your judges at that time: Hear the causes between your brethren, and judge righteously between a man and his brother, and the stranger that is with him**" | LAW | S5E01 | NS |
-| D-01-17 | 17 | "**You shall not respect persons in judgment; you shall hear the small and the great alike; you shall not be afraid of the face of any man; for the judgment is God's; and the cause that is too hard for you you shall bring unto me, and I will hear it**" **[T]** (Moses rebuked for "I will hear it": the case of Zelophehad's daughters) | LAW | S5E01 | NS |
-| D-01-18 | 18 | "**I commanded you at that time all the things which you should do**" | DIAL | S5E01 | NS |
-| D-01-19 | 19 | "**We journeyed from Horeb, and went through all that great and dreadful wilderness which you saw, by the way to the hill-country of the Amorites, as the LORD our God commanded us; and we came to Kadesh-barnea**" | NARR, ITIN | S5E01 | NS |
-| D-01-20 | 20–21 | "**You are come unto the hill-country of the Amorites, which the LORD our God gives unto us; behold, the LORD your God has set the land before you; go up, take possession; fear not, neither be dismayed**" | DIAL | S5E01 | NS |
-| D-01-21 | 22 | "**You came near unto me every one of you, and said: Let us send men before us, that they may search the land for us, and bring us back word of the way by which we must go up, and the cities unto which we shall come**" (the spies were the people's idea **[T]**; reconciled with Num 13) | DIAL | S5E01 | NS |
-| D-01-22 | 23 | "**The thing pleased me well; and I took twelve men of you, one man for every tribe**" | NARR | S5E01 | NS |
-| D-01-23 | 24 | "**They turned and went up into the mountains, and came unto the valley of Eshcol, and spied it out**" | NARR | S5E01 | NS |
-| D-01-24 | 25 | "**They took of the fruit of the land in their hands, and brought it down unto us, and brought us back word, and said: Good is the land which the LORD our God gives unto us**" | DIAL | S5E01 | NS |
-| D-01-25 | 26 | "**Yet you would not go up, but rebelled against the commandment of the LORD your God**" | DIAL | S5E01 | NS |
-| D-01-26 | 27 | "**You murmured in your tents, and said: Because the LORD hated us, He has brought us forth out of the land of Egypt, to deliver us into the hand of the Amorites, to destroy us**" | DIAL | S5E01 | NS |
-| D-01-27 | 28 | "**Whither are we going up? Our brethren have made our heart to melt, saying: The people is greater and taller than we; the cities are great and fortified up to heaven; and moreover we have seen the sons of the Anakim there**" | DIAL | S5E01 | NS |
-| D-01-28 | 29–30 | "**Then I said unto you: Dread not, neither be afraid of them. The LORD your God who goes before you, He shall fight for you, according to all that He did for you in Egypt before your eyes**" | DIAL | S5E01 | NS |
-| D-01-29 | 31 | "**And in the wilderness, where you have seen how that the LORD your God bore you, as a man does bear his son, in all the way that you went, until you came unto this place**" | DIAL | S5E01 | NS |
-| D-01-30 | 32–33 | "**Yet in this thing you do not believe the LORD your God, who went before you in the way, to seek you out a place to pitch your tents in, in fire by night, that you might see by what way you should go, and in the cloud by day**" | DIAL | S5E01 | NS |
-| D-01-31 | 34–35 | "**The LORD heard the voice of your words, and was wroth, and swore, saying: Surely there shall not one of these men, even this evil generation, see the good land, which I swore to give unto your fathers**" | DIAL | S5E01 | NS |
-| D-01-32 | 36 | "**Save Caleb the son of Jephunneh, he shall see it; and to him will I give the land that he has trodden upon, and to his children; because he has wholly followed the LORD**" (Hebron **[T]**) | DIAL | S5E01 | NS |
-| D-01-33 | 37 | "**Also the LORD was angry with me for your sakes, saying: You also shall not go in thither**" | DIAL | S5E01 | NS |
-| D-01-34 | 38 | "**Joshua the son of Nun, who stands before you, he shall go in thither; encourage you him, for he shall cause Israel to inherit it**" | DIAL | S5E01 | NS |
-| D-01-35 | 39 | "**Moreover your little ones, that you said should be a prey, and your children, that this day have no knowledge of good or evil, they shall go in thither, and unto them will I give it, and they shall possess it**" | DIAL | S5E01 | NS |
-| D-01-36 | 40 | "**But as for you, turn you, and take your journey into the wilderness by the way to the Reed Sea**" | DIAL | S5E01 | NS |
-| D-01-37 | 41 | "**Then you answered and said unto me: We have sinned against the LORD, we will go up and fight**"; **you girded on every man his weapons of war, and deemed it a light thing (*vatahinu*) to go up into the hill-country** | DIAL | S5E01 | NS |
-| D-01-38 | 42 | "**The LORD said unto me: Say unto them: Go not up, neither fight; for I am not among you; lest you be smitten before your enemies**" | DIAL | S5E01 | NS |
-| D-01-39 | 43 | "**So I spoke unto you, and you hearkened not; but you rebelled against the commandment of the LORD, and were presumptuous (*vatazidu*), and went up into the hill-country**" | DIAL | S5E01 | NS |
-| D-01-40 | 44 | "**The Amorites, that dwell in that hill-country, came out against you, and chased you, as bees do, and beat you down in Seir, even unto Hormah**" (the Amorites here, Amalekites and Canaanites in Num 14 **[T]**) | DIAL | S5E01 | NS |
-| D-01-41 | 45 | "**You returned and wept before the LORD; but the LORD hearkened not to your voice, nor gave ear unto you**" | DIAL | S5E01 | NS |
-| D-01-42 | 46 | "**So you abode in Kadesh many days, according unto the days that you abode there**" **[T]** (19 years) | DIAL | S5E01 | NS |
+| D-01-01 | 1 | "**These are the words (*Eleh ha-devarim*) which Moses spoke unto all Israel beyond the Jordan; in the wilderness, in the Arabah, over against Suph, between Paran and Tophel, and Laban, and Hazeroth, and Di-zahab**" **[T]** (place names as veiled rebukes: Tophel/Laban for the manna complaints, Hazeroth for Korah, Di-zahab "enough gold" for the Calf) | NARR, ITIN | S5E01 | C |
+| D-01-02 | 2 | "**It is eleven days' journey from Horeb by the way of Mount Seir unto Kadesh-barnea**" (yet it took 40 years **[T]**) | NARR, ITIN | S5E01 | C |
+| D-01-03 | 3 | **In the fortieth year, in the eleventh month, on the first day of the month, Moses spoke unto the children of Israel, according unto all that the LORD had given him in commandment** | NARR | S5E01 | C |
+| D-01-04 | 4 | **After he had smitten Sihon the king of the Amorites, who dwelt in Heshbon, and Og the king of Bashan, who dwelt in Ashtaroth, at Edrei** | NARR | S5E01 | C |
+| D-01-05 | 5 | **Beyond the Jordan, in the land of Moab, Moses began to expound this Torah (*ho'il Moshe be'er et ha-Torah ha-zot*)** **[T]** (in seventy languages) | NARR | S5E01 | C |
+| D-01-06 | 6 | "**The LORD our God spoke unto us in Horeb, saying: You have dwelt long enough (*rav lachem*) at this mountain**" | DIAL | S5E01 | C |
+| D-01-07 | 7 | "**Turn, and take your journey, and go to the hill-country of the Amorites and unto all the places nigh thereunto, in the Arabah, in the hill-country, and in the Lowland (*Shefelah*), and in the Negev, and by the sea-shore; the land of the Canaanites, and Lebanon, as far as the great river, the river Euphrates**" | DIAL, ITIN | S5E01 | C |
+| D-01-08 | 8 | "**Behold, I have set the land before you: go in and possess the land which the LORD swore unto your fathers, to Abraham, to Isaac, and to Jacob, to give unto them and to their seed after them**" | DIAL | S5E01 | C |
+| D-01-09 | 9 | "**I spoke unto you at that time, saying: I am not able to bear you myself alone**" | DIAL | S5E01 | C |
+| D-01-10 | 10 | "**The LORD your God has multiplied you, and, behold, you are this day as the stars of heaven for multitude**" | DIAL | S5E01 | C |
+| D-01-11 | 11 | "**The LORD, the God of your fathers, make you a thousand times so many more as you are, and bless you, as He has promised you!**" | DIAL, BLESS | S5E01 | C |
+| D-01-12 | 12 | "**How can I myself alone bear your cumbrance (*torchachem*), and your burden (*masa'achem*), and your strife (*rivchem*)?**" (*Eichah* (how), chanted to the melody of Lamentations **[T]**) | DIAL | S5E01 | C |
+| D-01-13 | 13 | "**Get you, from each one of your tribes, wise men, and understanding, and full of knowledge (*yedu'im*), and I will make them heads over you**" | DIAL | S5E01 | C |
+| D-01-14 | 14 | "**You answered me: The thing which you have spoken is good for us to do**" **[T]** (Moses gently notes they were too eager to avoid learning directly from him) | DIAL | S5E01 | C |
+| D-01-15 | 15 | "**I took the heads of your tribes, wise men, and full of knowledge, and made them heads over you, captains of thousands, captains of hundreds, captains of fifties, captains of tens, and officers (*shoterim*), tribe by tribe**" (callback: Ex 18) | NARR | S5E01 | C |
+| D-01-16 | 16 | "**I charged your judges at that time: Hear the causes between your brethren, and judge righteously between a man and his brother, and the stranger that is with him**" | LAW | S5E01 | C |
+| D-01-17 | 17 | "**You shall not respect persons in judgment; you shall hear the small and the great alike; you shall not be afraid of the face of any man; for the judgment is God's; and the cause that is too hard for you you shall bring unto me, and I will hear it**" **[T]** (Moses rebuked for "I will hear it": the case of Zelophehad's daughters) | LAW | S5E01 | C |
+| D-01-18 | 18 | "**I commanded you at that time all the things which you should do**" | DIAL | S5E01 | C |
+| D-01-19 | 19 | "**We journeyed from Horeb, and went through all that great and dreadful wilderness which you saw, by the way to the hill-country of the Amorites, as the LORD our God commanded us; and we came to Kadesh-barnea**" | NARR, ITIN | S5E01 | C |
+| D-01-20 | 20–21 | "**You are come unto the hill-country of the Amorites, which the LORD our God gives unto us; behold, the LORD your God has set the land before you; go up, take possession; fear not, neither be dismayed**" | DIAL | S5E01 | C |
+| D-01-21 | 22 | "**You came near unto me every one of you, and said: Let us send men before us, that they may search the land for us, and bring us back word of the way by which we must go up, and the cities unto which we shall come**" (the spies were the people's idea **[T]**; reconciled with Num 13) | DIAL | S5E01 | C |
+| D-01-22 | 23 | "**The thing pleased me well; and I took twelve men of you, one man for every tribe**" | NARR | S5E01 | C |
+| D-01-23 | 24 | "**They turned and went up into the mountains, and came unto the valley of Eshcol, and spied it out**" | NARR | S5E01 | C |
+| D-01-24 | 25 | "**They took of the fruit of the land in their hands, and brought it down unto us, and brought us back word, and said: Good is the land which the LORD our God gives unto us**" | DIAL | S5E01 | C |
+| D-01-25 | 26 | "**Yet you would not go up, but rebelled against the commandment of the LORD your God**" | DIAL | S5E01 | C |
+| D-01-26 | 27 | "**You murmured in your tents, and said: Because the LORD hated us, He has brought us forth out of the land of Egypt, to deliver us into the hand of the Amorites, to destroy us**" | DIAL | S5E01 | C |
+| D-01-27 | 28 | "**Whither are we going up? Our brethren have made our heart to melt, saying: The people is greater and taller than we; the cities are great and fortified up to heaven; and moreover we have seen the sons of the Anakim there**" | DIAL | S5E01 | C |
+| D-01-28 | 29–30 | "**Then I said unto you: Dread not, neither be afraid of them. The LORD your God who goes before you, He shall fight for you, according to all that He did for you in Egypt before your eyes**" | DIAL | S5E01 | C |
+| D-01-29 | 31 | "**And in the wilderness, where you have seen how that the LORD your God bore you, as a man does bear his son, in all the way that you went, until you came unto this place**" | DIAL | S5E01 | C |
+| D-01-30 | 32–33 | "**Yet in this thing you do not believe the LORD your God, who went before you in the way, to seek you out a place to pitch your tents in, in fire by night, that you might see by what way you should go, and in the cloud by day**" | DIAL | S5E01 | C |
+| D-01-31 | 34–35 | "**The LORD heard the voice of your words, and was wroth, and swore, saying: Surely there shall not one of these men, even this evil generation, see the good land, which I swore to give unto your fathers**" | DIAL | S5E01 | C |
+| D-01-32 | 36 | "**Save Caleb the son of Jephunneh, he shall see it; and to him will I give the land that he has trodden upon, and to his children; because he has wholly followed the LORD**" (Hebron **[T]**) | DIAL | S5E01 | C |
+| D-01-33 | 37 | "**Also the LORD was angry with me for your sakes, saying: You also shall not go in thither**" | DIAL | S5E01 | C |
+| D-01-34 | 38 | "**Joshua the son of Nun, who stands before you, he shall go in thither; encourage you him, for he shall cause Israel to inherit it**" | DIAL | S5E01 | C |
+| D-01-35 | 39 | "**Moreover your little ones, that you said should be a prey, and your children, that this day have no knowledge of good or evil, they shall go in thither, and unto them will I give it, and they shall possess it**" | DIAL | S5E01 | C |
+| D-01-36 | 40 | "**But as for you, turn you, and take your journey into the wilderness by the way to the Reed Sea**" | DIAL | S5E01 | C |
+| D-01-37 | 41 | "**Then you answered and said unto me: We have sinned against the LORD, we will go up and fight**"; **you girded on every man his weapons of war, and deemed it a light thing (*vatahinu*) to go up into the hill-country** | DIAL | S5E01 | C |
+| D-01-38 | 42 | "**The LORD said unto me: Say unto them: Go not up, neither fight; for I am not among you; lest you be smitten before your enemies**" | DIAL | S5E01 | C |
+| D-01-39 | 43 | "**So I spoke unto you, and you hearkened not; but you rebelled against the commandment of the LORD, and were presumptuous (*vatazidu*), and went up into the hill-country**" | DIAL | S5E01 | C |
+| D-01-40 | 44 | "**The Amorites, that dwell in that hill-country, came out against you, and chased you, as bees do, and beat you down in Seir, even unto Hormah**" (the Amorites here, Amalekites and Canaanites in Num 14 **[T]**) | DIAL | S5E01 | C |
+| D-01-41 | 45 | "**You returned and wept before the LORD; but the LORD hearkened not to your voice, nor gave ear unto you**" | DIAL | S5E01 | C |
+| D-01-42 | 46 | "**So you abode in Kadesh many days, according unto the days that you abode there**" **[T]** (19 years) | DIAL | S5E01 | C |
 
 ### Deuteronomy 2 (1–37)
 | ID | Vv. | Content | Tags | Ep | St |
