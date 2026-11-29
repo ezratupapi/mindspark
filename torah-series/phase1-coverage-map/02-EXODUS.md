@@ -475,30 +475,30 @@
 ### Exodus 20 (1–23) [Eng 1–26]: the Ten Commandments
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-20-01 | 1 | "**God spoke all these words, saying**" (heard by the entire nation **[T]**) | NARR | S2E15 | NS |
-| E-20-02 | 2 | **[1] "I am the LORD your God, who brought you out of the land of Egypt, out of the house of bondage"** | LAW, DIAL | S2E15 | NS |
-| E-20-03 | 3 | **[2] "You shall have no other gods before Me"** | LAW | S2E15 | NS |
-| E-20-04 | 4 | "You shall not make for yourself **a graven image (*pesel*), nor any likeness** of anything in heaven above, the earth beneath, or the water under the earth" | LAW | S2E15 | NS |
-| E-20-05 | 5–6 | "You shall **not bow down to them nor serve them**; for I the LORD your God am **a jealous God (*El kana*)**, visiting the iniquity of the fathers upon the children to the **third and fourth generation of those who hate Me**; **showing kindness to the thousandth generation** of those who love Me and keep My commandments" | LAW | S2E15 | NS |
-| E-20-06 | 7 | **[3] "You shall not take the name of the LORD your God in vain**; for the LORD will not hold him guiltless who takes His name in vain" | LAW | S2E15 | NS |
-| E-20-07 | 8 | **[4] "Remember (*Zachor*) the Shabbat day, to keep it holy"** | LAW | S2E15 | NS |
-| E-20-08 | 9–10 | "**Six days you shall labor and do all your work; the seventh day is a Shabbat to the LORD your God**; you shall not do any work: you, your son, your daughter, your manservant, your maidservant, your cattle, your stranger within your gates" | LAW | S2E15 | NS |
-| E-20-09 | 11 | "For **in six days the LORD made heaven and earth, the sea and all in them, and rested on the seventh day**; therefore the LORD blessed the Shabbat day and hallowed it" | LAW | S2E15 | NS |
-| E-20-10 | 12 | **[5] "Honor your father and your mother**, that your days may be long upon the land the LORD your God gives you" | LAW | S2E15 | NS |
-| E-20-11 | 13 [Eng 13] | **[6] "You shall not murder"** | LAW | S2E15 | NS |
-| E-20-12 | 13 [Eng 14] | **[7] "You shall not commit adultery"** | LAW | S2E15 | NS |
-| E-20-13 | 13 [Eng 15] | **[8] "You shall not steal"** **[T]** (kidnapping, in context) | LAW | S2E15 | NS |
-| E-20-14 | 13 [Eng 16] | **[9] "You shall not bear false witness against your neighbor"** | LAW | S2E15 | NS |
-| E-20-15 | 14 [Eng 17] | **[10] "You shall not covet your neighbor's house; you shall not covet your neighbor's wife, nor his manservant, nor his maidservant, nor his ox, nor his donkey, nor anything that is your neighbor's"** | LAW | S2E15 | NS |
-| E-20-16 | 15 [18] | **All the people see the thunderings (*ro'im et ha-kolot*), the lightnings (*lapidim*), the voice of the shofar, and the mountain smoking**; they tremble and **stand afar off** **[T]** (they "saw the sounds") | NARR | S2E15 | NS |
-| E-20-17 | 16 [19] | To Moses: "**You speak with us, and we will hear; but let not God speak with us, lest we die**" | DIAL | S2E15 | NS |
-| E-20-18 | 17 [20] | Moses: "**Fear not**; God has come **to prove you**, and that **His fear may be before you, that you sin not**" | DIAL | S2E15 | NS |
-| E-20-19 | 18 [21] | The people stand afar off; **Moses draws near to the thick darkness (*arafel*) where God was** | NARR | S2E15 | NS |
-| E-20-20 | 19 [22] | "Thus shall you say to Israel: **You yourselves have seen that I have talked with you from heaven**" | DIAL | S2E15 | NS |
-| E-20-21 | 20 [23] | "You shall not make with Me **gods of silver, or gods of gold**; you shall not make them for yourselves" | LAW | S2E15 | NS |
-| E-20-22 | 21 [24] | "**An altar of earth (*mizbach adamah*)** you shall make to Me; sacrifice thereon your **burnt offerings and peace offerings**, sheep and oxen; **in every place where I cause My name to be mentioned I will come to you and bless you**" | LAW | S2E15 | NS |
-| E-20-23 | 22 [25] | "If you make Me an **altar of stone, you shall not build it of hewn stone (*gazit*)**; for **if you lift up your tool (*charbecha*) upon it, you have profaned it**" **[T]** (iron shortens life; the altar lengthens it) | LAW, MEAS | S2E15 | NS |
-| E-20-24 | 23 [26] | "Neither shall you **go up by steps to My altar**, that your **nakedness be not exposed** thereon" (hence a ramp, *kevesh* **[T]**) | LAW | S2E15 | NS |
+| E-20-01 | 1 | "**God spoke all these words, saying**" (heard by the entire nation **[T]**) | NARR | S2E15 | C |
+| E-20-02 | 2 | **[1] "I am the LORD your God, who brought you out of the land of Egypt, out of the house of bondage"** | LAW, DIAL | S2E15 | C |
+| E-20-03 | 3 | **[2] "You shall have no other gods before Me"** | LAW | S2E15 | C |
+| E-20-04 | 4 | "You shall not make for yourself **a graven image (*pesel*), nor any likeness** of anything in heaven above, the earth beneath, or the water under the earth" | LAW | S2E15 | C |
+| E-20-05 | 5–6 | "You shall **not bow down to them nor serve them**; for I the LORD your God am **a jealous God (*El kana*)**, visiting the iniquity of the fathers upon the children to the **third and fourth generation of those who hate Me**; **showing kindness to the thousandth generation** of those who love Me and keep My commandments" | LAW | S2E15 | C |
+| E-20-06 | 7 | **[3] "You shall not take the name of the LORD your God in vain**; for the LORD will not hold him guiltless who takes His name in vain" | LAW | S2E15 | C |
+| E-20-07 | 8 | **[4] "Remember (*Zachor*) the Shabbat day, to keep it holy"** | LAW | S2E15 | C |
+| E-20-08 | 9–10 | "**Six days you shall labor and do all your work; the seventh day is a Shabbat to the LORD your God**; you shall not do any work: you, your son, your daughter, your manservant, your maidservant, your cattle, your stranger within your gates" | LAW | S2E15 | C |
+| E-20-09 | 11 | "For **in six days the LORD made heaven and earth, the sea and all in them, and rested on the seventh day**; therefore the LORD blessed the Shabbat day and hallowed it" | LAW | S2E15 | C |
+| E-20-10 | 12 | **[5] "Honor your father and your mother**, that your days may be long upon the land the LORD your God gives you" | LAW | S2E15 | C |
+| E-20-11 | 13 [Eng 13] | **[6] "You shall not murder"** | LAW | S2E15 | C |
+| E-20-12 | 13 [Eng 14] | **[7] "You shall not commit adultery"** | LAW | S2E15 | C |
+| E-20-13 | 13 [Eng 15] | **[8] "You shall not steal"** **[T]** (kidnapping, in context) | LAW | S2E15 | C |
+| E-20-14 | 13 [Eng 16] | **[9] "You shall not bear false witness against your neighbor"** | LAW | S2E15 | C |
+| E-20-15 | 14 [Eng 17] | **[10] "You shall not covet your neighbor's house; you shall not covet your neighbor's wife, nor his manservant, nor his maidservant, nor his ox, nor his donkey, nor anything that is your neighbor's"** | LAW | S2E15 | C |
+| E-20-16 | 15 [18] | **All the people see the thunderings (*ro'im et ha-kolot*), the lightnings (*lapidim*), the voice of the shofar, and the mountain smoking**; they tremble and **stand afar off** **[T]** (they "saw the sounds") | NARR | S2E15 | C |
+| E-20-17 | 16 [19] | To Moses: "**You speak with us, and we will hear; but let not God speak with us, lest we die**" | DIAL | S2E15 | C |
+| E-20-18 | 17 [20] | Moses: "**Fear not**; God has come **to prove you**, and that **His fear may be before you, that you sin not**" | DIAL | S2E15 | C |
+| E-20-19 | 18 [21] | The people stand afar off; **Moses draws near to the thick darkness (*arafel*) where God was** | NARR | S2E15 | C |
+| E-20-20 | 19 [22] | "Thus shall you say to Israel: **You yourselves have seen that I have talked with you from heaven**" | DIAL | S2E15 | C |
+| E-20-21 | 20 [23] | "You shall not make with Me **gods of silver, or gods of gold**; you shall not make them for yourselves" | LAW | S2E15 | C |
+| E-20-22 | 21 [24] | "**An altar of earth (*mizbach adamah*)** you shall make to Me; sacrifice thereon your **burnt offerings and peace offerings**, sheep and oxen; **in every place where I cause My name to be mentioned I will come to you and bless you**" | LAW | S2E15 | C |
+| E-20-23 | 22 [25] | "If you make Me an **altar of stone, you shall not build it of hewn stone (*gazit*)**; for **if you lift up your tool (*charbecha*) upon it, you have profaned it**" **[T]** (iron shortens life; the altar lengthens it) | LAW, MEAS | S2E15 | C |
+| E-20-24 | 23 [26] | "Neither shall you **go up by steps to My altar**, that your **nakedness be not exposed** thereon" (hence a ramp, *kevesh* **[T]**) | LAW | S2E15 | C |
 
 ## PARASHAT MISHPATIM (21:1–24:18)
 
