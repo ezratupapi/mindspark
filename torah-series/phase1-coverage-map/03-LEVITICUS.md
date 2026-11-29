@@ -666,63 +666,63 @@
 ### Leviticus 21 (1–24): Laws of the Priests
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-21-01 | 1 | "**Speak (*Emor*) to the priests, the sons of Aaron, and say (*ve-amarta*) to them** **[T]** (doubled: the elders must teach the young): **there shall none defile himself for the dead among his people**" | LAW | S3E15 | NS |
-| L-21-02 | 2 | "**Except for his kin that is near to him (*she'ero*)** **[T]** (his wife): **for his mother, for his father, for his son, for his daughter, for his brother**" | LAW | S3E15 | NS |
-| L-21-03 | 3 | "**For his sister a virgin, that is near to him, that has had no husband; for her may he defile himself**" | LAW | S3E15 | NS |
-| L-21-04 | 4 | "**He shall not defile himself, being a chief man (*ba'al*) among his people, to profane himself**" **[U]** | LAW | S3E15 | NS |
-| L-21-05 | 5 | "**They shall not make baldness upon their head, neither shall they shave off the corners of their beard, nor make any cuttings in their flesh**" | LAW | S3E15 | NS |
-| L-21-06 | 6 | "**They shall be holy to their God, and not profane the name of their God**; for the fire offerings of the LORD, **the bread of their God (*lechem Eloheihem*)**, they offer; therefore they shall be holy" | LAW | S3E15 | NS |
-| L-21-07 | 7a | "**They shall not take a woman that is a harlot (*zonah*), or profaned (*chalalah*)**" | LAW | S3E15 | NS |
-| L-21-08 | 7b | "**Neither shall they take a woman put away from her husband (*grushah*, divorcee)**; for he is holy to his God" | LAW | S3E15 | NS |
-| L-21-09 | 8 | "**You shall sanctify him (*ve-kidashto*)** therefore **[T]** (give the kohen precedence: first to read from the Torah, first to lead grace); he offers the bread of your God; he shall be holy to you; for I the LORD who sanctifies you am holy" | LAW | S3E15 | NS |
-| L-21-10 | 9 | "**The daughter of any priest, if she profane herself by playing the harlot, she profanes her father; she shall be burnt with fire**" **[S]** | LAW | S3E15 | NS |
-| L-21-11 | 10 | **The High Priest (*ha-kohen ha-gadol me-echav*)**, upon whose head the anointing oil is poured, consecrated to put on the garments: "**shall not let the hair of his head go loose, nor rend his clothes**" | LAW | S3E15 | NS |
-| L-21-12 | 11 | "**Neither shall he go in to any dead body, nor defile himself for his father or for his mother**" | LAW | S3E15 | NS |
-| L-21-13 | 12 | "**Neither shall he go out of the sanctuary**, nor profane the sanctuary of his God; for **the consecration of the anointing oil of his God is upon him**" | LAW | S3E15 | NS |
-| L-21-14 | 13 | "**He shall take a wife in her virginity**" | LAW | S3E15 | NS |
-| L-21-15 | 14 | "**A widow, or one divorced, or a profaned woman, or a harlot, these shall he not take**; but a virgin of his own people shall he take to wife" | LAW | S3E15 | NS |
-| L-21-16 | 15 | "**He shall not profane his seed among his people**; for I am the LORD who sanctifies him" | LAW | S3E15 | NS |
-| L-21-17 | 16–17 | **Blemished priests**: "Speak to Aaron: **Whoever of your seed throughout their generations has a blemish (*mum*), let him not approach to offer the bread of his God**" | LAW | S3E15 | NS |
-| L-21-18 | 18 | "**A blind man, or a lame, or he that has a flat nose (*charum*), or anything too long (*sarua*)**" | LAW, LIST | S3E15 | NS |
-| L-21-19 | 19 | "**A man that is broken-footed, or broken-handed**" | LAW, LIST | S3E15 | NS |
-| L-21-20 | 20 | "**Crook-backed (*giben*), or a dwarf (*dak*), or that has a blemish in his eye (*teval be-eino*), or is scabbed (*garav*), or scurvy (*yalefet*), or has his stones crushed (*meroach ashech*)**" **[U]** | LAW, LIST | S3E15 | NS |
-| L-21-21 | 21 | "**No man of the seed of Aaron that has a blemish shall come near to offer the fire offerings**" | LAW | S3E15 | NS |
-| L-21-22 | 22 | "**He may eat the bread of his God, both of the most holy and of the holy**" (they remain priests in dignity **[T]**) | LAW | S3E15 | NS |
-| L-21-23 | 23 | "**Only he shall not go in to the veil, nor come near to the altar, because he has a blemish; that he profane not My holy places**" | LAW | S3E15 | NS |
-| L-21-24 | 24 | **So Moses spoke to Aaron, to his sons, and to all the children of Israel** | NARR | S3E15 | NS |
+| L-21-01 | 1 | "**Speak (*Emor*) to the priests, the sons of Aaron, and say (*ve-amarta*) to them** **[T]** (doubled: the elders must teach the young): **there shall none defile himself for the dead among his people**" | LAW | S3E15 | C |
+| L-21-02 | 2 | "**Except for his kin that is near to him (*she'ero*)** **[T]** (his wife): **for his mother, for his father, for his son, for his daughter, for his brother**" | LAW | S3E15 | C |
+| L-21-03 | 3 | "**For his sister a virgin, that is near to him, that has had no husband; for her may he defile himself**" | LAW | S3E15 | C |
+| L-21-04 | 4 | "**He shall not defile himself, being a chief man (*ba'al*) among his people, to profane himself**" **[U]** | LAW | S3E15 | C |
+| L-21-05 | 5 | "**They shall not make baldness upon their head, neither shall they shave off the corners of their beard, nor make any cuttings in their flesh**" | LAW | S3E15 | C |
+| L-21-06 | 6 | "**They shall be holy to their God, and not profane the name of their God**; for the fire offerings of the LORD, **the bread of their God (*lechem Eloheihem*)**, they offer; therefore they shall be holy" | LAW | S3E15 | C |
+| L-21-07 | 7a | "**They shall not take a woman that is a harlot (*zonah*), or profaned (*chalalah*)**" | LAW | S3E15 | C |
+| L-21-08 | 7b | "**Neither shall they take a woman put away from her husband (*grushah*, divorcee)**; for he is holy to his God" | LAW | S3E15 | C |
+| L-21-09 | 8 | "**You shall sanctify him (*ve-kidashto*)** therefore **[T]** (give the kohen precedence: first to read from the Torah, first to lead grace); he offers the bread of your God; he shall be holy to you; for I the LORD who sanctifies you am holy" | LAW | S3E15 | C |
+| L-21-10 | 9 | "**The daughter of any priest, if she profane herself by playing the harlot, she profanes her father; she shall be burnt with fire**" **[S]** | LAW | S3E15 | C |
+| L-21-11 | 10 | **The High Priest (*ha-kohen ha-gadol me-echav*)**, upon whose head the anointing oil is poured, consecrated to put on the garments: "**shall not let the hair of his head go loose, nor rend his clothes**" | LAW | S3E15 | C |
+| L-21-12 | 11 | "**Neither shall he go in to any dead body, nor defile himself for his father or for his mother**" | LAW | S3E15 | C |
+| L-21-13 | 12 | "**Neither shall he go out of the sanctuary**, nor profane the sanctuary of his God; for **the consecration of the anointing oil of his God is upon him**" | LAW | S3E15 | C |
+| L-21-14 | 13 | "**He shall take a wife in her virginity**" | LAW | S3E15 | C |
+| L-21-15 | 14 | "**A widow, or one divorced, or a profaned woman, or a harlot, these shall he not take**; but a virgin of his own people shall he take to wife" | LAW | S3E15 | C |
+| L-21-16 | 15 | "**He shall not profane his seed among his people**; for I am the LORD who sanctifies him" | LAW | S3E15 | C |
+| L-21-17 | 16–17 | **Blemished priests**: "Speak to Aaron: **Whoever of your seed throughout their generations has a blemish (*mum*), let him not approach to offer the bread of his God**" | LAW | S3E15 | C |
+| L-21-18 | 18 | "**A blind man, or a lame, or he that has a flat nose (*charum*), or anything too long (*sarua*)**" | LAW, LIST | S3E15 | C |
+| L-21-19 | 19 | "**A man that is broken-footed, or broken-handed**" | LAW, LIST | S3E15 | C |
+| L-21-20 | 20 | "**Crook-backed (*giben*), or a dwarf (*dak*), or that has a blemish in his eye (*teval be-eino*), or is scabbed (*garav*), or scurvy (*yalefet*), or has his stones crushed (*meroach ashech*)**" **[U]** | LAW, LIST | S3E15 | C |
+| L-21-21 | 21 | "**No man of the seed of Aaron that has a blemish shall come near to offer the fire offerings**" | LAW | S3E15 | C |
+| L-21-22 | 22 | "**He may eat the bread of his God, both of the most holy and of the holy**" (they remain priests in dignity **[T]**) | LAW | S3E15 | C |
+| L-21-23 | 23 | "**Only he shall not go in to the veil, nor come near to the altar, because he has a blemish; that he profane not My holy places**" | LAW | S3E15 | C |
+| L-21-24 | 24 | **So Moses spoke to Aaron, to his sons, and to all the children of Israel** | NARR | S3E15 | C |
 
 ### Leviticus 22 (1–33)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-22-01 | 1–2 | "**Speak to Aaron and his sons, that they separate themselves (*ve-yinazru*) from the holy things of the children of Israel**, which they hallow to Me, **and that they profane not My holy name**" (when unclean **[T]**) | LAW | S3E15 | NS |
-| L-22-02 | 3 | "**Whoever of your seed approaches to the holy things, having his uncleanness upon him, that soul shall be cut off from before Me**" | LAW | S3E15 | NS |
-| L-22-03 | 4a | "**Whatever man of the seed of Aaron is a metzora or a zav shall not eat of the holy things until he is clean**" | LAW | S3E15 | NS |
-| L-22-04 | 4b–5 | "**Whoever touches anything unclean by the dead, or a man whose seed goes from him, or touches any swarming thing, or a man of whom he may take uncleanness**" | LAW | S3E15 | NS |
-| L-22-05 | 6 | "**The soul that touches any such shall be unclean until the evening; shall not eat of the holy things unless he bathe his flesh in water**" | LAW | S3E15 | NS |
-| L-22-06 | 7 | "**When the sun is down (*u-va ha-shemesh*), he shall be clean; afterward he may eat of the holy things, because it is his bread**" (source of the evening time for the Shema **[T]**) | LAW | S3E15 | NS |
-| L-22-07 | 8 | "**That which dies of itself, or is torn of beasts, he shall not eat to defile himself therewith**" | LAW | S3E15 | NS |
-| L-22-08 | 9 | "**They shall keep My charge, lest they bear sin for it, and die therein**, if they profane it" | LAW | S3E15 | NS |
-| L-22-09 | 10 | **Who may eat *terumah***: "**There shall no stranger (*zar*) eat of the holy thing; a sojourner (*toshav*) of the priest, or a hired servant (*sachir*), shall not eat**" | LAW | S3E15 | NS |
-| L-22-10 | 11 | "**But if a priest buy any soul, the purchase of his money, he may eat of it; and such as are born in his house**" | LAW | S3E15 | NS |
-| L-22-11 | 12 | "**If a priest's daughter be married to a common man (*ish zar*), she shall not eat of the heave offering of the holy things**" | LAW | S3E15 | NS |
-| L-22-12 | 13 | "**But if a priest's daughter be a widow, or divorced, and have no child, and is returned to her father's house, as in her youth, she may eat of her father's bread**; but there shall no common man eat thereof" | LAW | S3E15 | NS |
-| L-22-13 | 14 | "**If a man eat of the holy thing through error (*bi-shgagah*), he shall put the fifth part thereof unto it, and shall give unto the priest the holy thing**" | LAW | S3E15 | NS |
-| L-22-14 | 15–16 | "**They shall not profane the holy things of Israel**… nor cause them to bear the iniquity that brings guilt, when they eat their holy things; I am the LORD who sanctifies them" | LAW | S3E15 | NS |
-| L-22-15 | 17–18 | **Blemished sacrifices**: "**Whoever of the house of Israel, or of the strangers in Israel** **[T]** (gentiles may offer), brings his offering, of their vows or freewill offerings, which they bring for a burnt offering" | LAW | S3E15 | NS |
-| L-22-16 | 19 | "**That you may be accepted, a male without blemish, of the beeves, sheep, or goats**" | LAW | S3E15 | NS |
-| L-22-17 | 20 | "**Whatever has a blemish, that shall you not bring; for it shall not be acceptable for you**" | LAW | S3E15 | NS |
-| L-22-18 | 21 | "**Whoever brings a sacrifice of peace offerings… to fulfill a vow, or for a freewill offering, it shall be perfect to be accepted; there shall be no blemish therein**" | LAW | S3E15 | NS |
-| L-22-19 | 22 | **Disqualifying blemishes**: "**Blind (*avveret*), or broken (*shavur*), or maimed (*charutz*), or having a wen (*yabelet*), or scabbed (*garav*), or scurvy (*yalefet*)**: you shall not offer these, nor make a fire offering of them upon the altar" **[U]** | LAW, LIST | S3E15 | NS |
-| L-22-20 | 23 | "**Either a bullock or a lamb that has anything too long (*sarua*) or too short (*kalut*), that may you offer for a freewill offering; but for a vow it shall not be accepted**" (for Temple upkeep, *bedek ha-bayit* **[T]**) | LAW | S3E15 | NS |
-| L-22-21 | 24 | "**That which has its stones bruised, or crushed, or torn, or cut, you shall not offer; neither shall you do thus in your land**" **[T]** (prohibition of castrating any creature) | LAW | S3E15 | NS |
-| L-22-22 | 25 | "**Neither from the hand of a foreigner shall you offer the bread of your God of any of these** (blemished); because their corruption is in them" | LAW | S3E15 | NS |
-| L-22-23 | 26–27 | **Minimum age**: "**When a bullock, or a sheep, or a goat, is brought forth, it shall be seven days under the dam; from the eighth day and thenceforth it may be accepted**" | LAW | S3E15 | NS |
-| L-22-24 | 28 | "**Whether it be cow or ewe, you shall not kill it and its young both in one day (*oto ve-et beno*)**" | LAW | S3E15 | NS |
-| L-22-25 | 29–30 | "**When you sacrifice a sacrifice of thanksgiving, you shall sacrifice it that you may be accepted; on the same day it shall be eaten; you shall leave none of it until the morning**" | LAW | S3E15 | NS |
-| L-22-26 | 31 | "**You shall keep My commandments, and do them**; I am the LORD" | LAW | S3E15 | NS |
-| L-22-27 | 32a | "**You shall not profane My holy name (*chillul Hashem*)**" | LAW | S3E15 | NS |
-| L-22-28 | 32b | "**But I will be hallowed among the children of Israel (*ve-nikdashti*)**" (*kiddush Hashem*: sanctifying the Name, even unto martyrdom **[T]**); I am the LORD who hallows you | LAW | S3E15 | NS |
-| L-22-29 | 33 | "**That brought you out of the land of Egypt, to be your God**; I am the LORD" | LAW | S3E15 | NS |
+| L-22-01 | 1–2 | "**Speak to Aaron and his sons, that they separate themselves (*ve-yinazru*) from the holy things of the children of Israel**, which they hallow to Me, **and that they profane not My holy name**" (when unclean **[T]**) | LAW | S3E15 | C |
+| L-22-02 | 3 | "**Whoever of your seed approaches to the holy things, having his uncleanness upon him, that soul shall be cut off from before Me**" | LAW | S3E15 | C |
+| L-22-03 | 4a | "**Whatever man of the seed of Aaron is a metzora or a zav shall not eat of the holy things until he is clean**" | LAW | S3E15 | C |
+| L-22-04 | 4b–5 | "**Whoever touches anything unclean by the dead, or a man whose seed goes from him, or touches any swarming thing, or a man of whom he may take uncleanness**" | LAW | S3E15 | C |
+| L-22-05 | 6 | "**The soul that touches any such shall be unclean until the evening; shall not eat of the holy things unless he bathe his flesh in water**" | LAW | S3E15 | C |
+| L-22-06 | 7 | "**When the sun is down (*u-va ha-shemesh*), he shall be clean; afterward he may eat of the holy things, because it is his bread**" (source of the evening time for the Shema **[T]**) | LAW | S3E15 | C |
+| L-22-07 | 8 | "**That which dies of itself, or is torn of beasts, he shall not eat to defile himself therewith**" | LAW | S3E15 | C |
+| L-22-08 | 9 | "**They shall keep My charge, lest they bear sin for it, and die therein**, if they profane it" | LAW | S3E15 | C |
+| L-22-09 | 10 | **Who may eat *terumah***: "**There shall no stranger (*zar*) eat of the holy thing; a sojourner (*toshav*) of the priest, or a hired servant (*sachir*), shall not eat**" | LAW | S3E15 | C |
+| L-22-10 | 11 | "**But if a priest buy any soul, the purchase of his money, he may eat of it; and such as are born in his house**" | LAW | S3E15 | C |
+| L-22-11 | 12 | "**If a priest's daughter be married to a common man (*ish zar*), she shall not eat of the heave offering of the holy things**" | LAW | S3E15 | C |
+| L-22-12 | 13 | "**But if a priest's daughter be a widow, or divorced, and have no child, and is returned to her father's house, as in her youth, she may eat of her father's bread**; but there shall no common man eat thereof" | LAW | S3E15 | C |
+| L-22-13 | 14 | "**If a man eat of the holy thing through error (*bi-shgagah*), he shall put the fifth part thereof unto it, and shall give unto the priest the holy thing**" | LAW | S3E15 | C |
+| L-22-14 | 15–16 | "**They shall not profane the holy things of Israel**… nor cause them to bear the iniquity that brings guilt, when they eat their holy things; I am the LORD who sanctifies them" | LAW | S3E15 | C |
+| L-22-15 | 17–18 | **Blemished sacrifices**: "**Whoever of the house of Israel, or of the strangers in Israel** **[T]** (gentiles may offer), brings his offering, of their vows or freewill offerings, which they bring for a burnt offering" | LAW | S3E15 | C |
+| L-22-16 | 19 | "**That you may be accepted, a male without blemish, of the beeves, sheep, or goats**" | LAW | S3E15 | C |
+| L-22-17 | 20 | "**Whatever has a blemish, that shall you not bring; for it shall not be acceptable for you**" | LAW | S3E15 | C |
+| L-22-18 | 21 | "**Whoever brings a sacrifice of peace offerings… to fulfill a vow, or for a freewill offering, it shall be perfect to be accepted; there shall be no blemish therein**" | LAW | S3E15 | C |
+| L-22-19 | 22 | **Disqualifying blemishes**: "**Blind (*avveret*), or broken (*shavur*), or maimed (*charutz*), or having a wen (*yabelet*), or scabbed (*garav*), or scurvy (*yalefet*)**: you shall not offer these, nor make a fire offering of them upon the altar" **[U]** | LAW, LIST | S3E15 | C |
+| L-22-20 | 23 | "**Either a bullock or a lamb that has anything too long (*sarua*) or too short (*kalut*), that may you offer for a freewill offering; but for a vow it shall not be accepted**" (for Temple upkeep, *bedek ha-bayit* **[T]**) | LAW | S3E15 | C |
+| L-22-21 | 24 | "**That which has its stones bruised, or crushed, or torn, or cut, you shall not offer; neither shall you do thus in your land**" **[T]** (prohibition of castrating any creature) | LAW | S3E15 | C |
+| L-22-22 | 25 | "**Neither from the hand of a foreigner shall you offer the bread of your God of any of these** (blemished); because their corruption is in them" | LAW | S3E15 | C |
+| L-22-23 | 26–27 | **Minimum age**: "**When a bullock, or a sheep, or a goat, is brought forth, it shall be seven days under the dam; from the eighth day and thenceforth it may be accepted**" | LAW | S3E15 | C |
+| L-22-24 | 28 | "**Whether it be cow or ewe, you shall not kill it and its young both in one day (*oto ve-et beno*)**" | LAW | S3E15 | C |
+| L-22-25 | 29–30 | "**When you sacrifice a sacrifice of thanksgiving, you shall sacrifice it that you may be accepted; on the same day it shall be eaten; you shall leave none of it until the morning**" | LAW | S3E15 | C |
+| L-22-26 | 31 | "**You shall keep My commandments, and do them**; I am the LORD" | LAW | S3E15 | C |
+| L-22-27 | 32a | "**You shall not profane My holy name (*chillul Hashem*)**" | LAW | S3E15 | C |
+| L-22-28 | 32b | "**But I will be hallowed among the children of Israel (*ve-nikdashti*)**" (*kiddush Hashem*: sanctifying the Name, even unto martyrdom **[T]**); I am the LORD who hallows you | LAW | S3E15 | C |
+| L-22-29 | 33 | "**That brought you out of the land of Egypt, to be your God**; I am the LORD" | LAW | S3E15 | C |
 
 ### Leviticus 23 (1–44): the Appointed Times (*Mo'adim*)
 | ID | Vv. | Content | Tags | Ep | St |
