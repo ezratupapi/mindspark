@@ -239,56 +239,56 @@
 ### Leviticus 9 (1–24): the Eighth Day
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-09-01 | 1 | **On the eighth day (*ba-yom ha-shemini*)** **[T]** (1 Nisan; ten crowns of that day) Moses calls **Aaron, his sons, and the elders of Israel** | NARR | S3E06 | NS |
-| L-09-02 | 2 | To Aaron: "**Take a calf (*egel*) for a sin offering**, and **a ram for a burnt offering**, without blemish" **[T]** (a calf, to atone for the Golden Calf) | DIAL | S3E06 | NS |
-| L-09-03 | 3 | "To Israel: **take a male goat for a sin offering; a calf and a lamb, both yearlings, without blemish, for a burnt offering**" | DIAL | S3E06 | NS |
-| L-09-04 | 4 | "**An ox and a ram for peace offerings**; **a meal offering mixed with oil**; **for today the LORD appears to you**" | DIAL | S3E06 | NS |
-| L-09-05 | 5 | They bring what Moses commanded before the Tent; **all the congregation draws near and stands before the LORD** | NARR | S3E06 | NS |
-| L-09-06 | 6 | Moses: "**This is the thing which the LORD commanded that you should do, that the glory of the LORD may appear to you**" | DIAL | S3E06 | NS |
-| L-09-07 | 7 | Moses to Aaron: "**Draw near to the altar**, offer your sin offering and burnt offering, make atonement for yourself and for the people" **[T]** (Aaron hesitated, ashamed, seeing the altar shaped like the calf; Moses: "Why are you ashamed? For this you were chosen") | DIAL | S3E06 | NS |
-| L-09-08 | 8 | **Aaron draws near to the altar; slaughters the calf of the sin offering** for himself | OFFR | S3E06 | NS |
-| L-09-09 | 9 | **His sons present the blood**; he dips his finger, **puts it on the horns of the altar**, pours out the blood at the base | OFFR | S3E06 | NS |
-| L-09-10 | 10 | **The fat, the kidneys, the lobe of the liver** burnt on the altar, as commanded | OFFR | S3E06 | NS |
-| L-09-11 | 11 | **The flesh and the skin burnt with fire outside the camp** | OFFR | S3E06 | NS |
-| L-09-12 | 12 | **Slaughters the burnt offering**; his sons deliver the blood; dashed round about | OFFR | S3E06 | NS |
-| L-09-13 | 13 | They deliver the burnt offering **piece by piece, and the head**; burnt on the altar | OFFR | S3E06 | NS |
-| L-09-14 | 14 | **Washes the inwards and legs**; burns them upon the burnt offering | OFFR | S3E06 | NS |
-| L-09-15 | 15 | Presents **the people's offering**; takes the goat of the sin offering; **slaughters it, offers it for sin, as the first** | OFFR | S3E06 | NS |
-| L-09-16 | 16 | Presents **the burnt offering**; offers it **according to the ordinance** | OFFR | S3E06 | NS |
-| L-09-17 | 17 | Presents **the meal offering; fills his hand therefrom**; burns it on the altar, **besides the burnt offering of the morning** | OFFR | S3E06 | NS |
-| L-09-18 | 18 | **Slaughters the ox and the ram, the sacrifice of peace offerings for the people**; his sons deliver the blood; dashed round about | OFFR | S3E06 | NS |
-| L-09-19 | 19 | **The fat of the ox and of the ram: the fat tail, the covering fat, the kidneys, the lobe of the liver** | OFFR | S3E06 | NS |
-| L-09-20 | 20 | They put the fat **upon the breasts**; he burns the fat on the altar | OFFR | S3E06 | NS |
-| L-09-21 | 21 | **The breasts and the right thigh Aaron waves for a wave offering**, as Moses commanded | OFFR | S3E06 | NS |
-| L-09-22 | 22 | **Aaron lifts up his hands toward the people and blesses them** **[T]** (the Priestly Blessing of Num 6, first recited here); **comes down** from offering the sin offering, burnt offering, and peace offerings | BLESS | S3E06 | NS |
-| L-09-23 | 23a | **Moses and Aaron go into the Tent of Meeting; come out, and bless the people** **[T]** ("May the pleasantness of the Lord be upon us", Ps 90:17) | BLESS | S3E06 | NS |
-| L-09-24 | 23b | **The glory of the LORD appears to all the people** | NARR | S3E06 | NS |
-| L-09-25 | 24 | **There came forth fire from before the LORD, and consumed upon the altar the burnt offering and the fat**; **when all the people saw it, they shouted (*vayaronu*), and fell on their faces** | NARR | S3E06 | NS |
+| L-09-01 | 1 | **On the eighth day (*ba-yom ha-shemini*)** **[T]** (1 Nisan; ten crowns of that day) Moses calls **Aaron, his sons, and the elders of Israel** | NARR | S3E06 | C |
+| L-09-02 | 2 | To Aaron: "**Take a calf (*egel*) for a sin offering**, and **a ram for a burnt offering**, without blemish" **[T]** (a calf, to atone for the Golden Calf) | DIAL | S3E06 | C |
+| L-09-03 | 3 | "To Israel: **take a male goat for a sin offering; a calf and a lamb, both yearlings, without blemish, for a burnt offering**" | DIAL | S3E06 | C |
+| L-09-04 | 4 | "**An ox and a ram for peace offerings**; **a meal offering mixed with oil**; **for today the LORD appears to you**" | DIAL | S3E06 | C |
+| L-09-05 | 5 | They bring what Moses commanded before the Tent; **all the congregation draws near and stands before the LORD** | NARR | S3E06 | C |
+| L-09-06 | 6 | Moses: "**This is the thing which the LORD commanded that you should do, that the glory of the LORD may appear to you**" | DIAL | S3E06 | C |
+| L-09-07 | 7 | Moses to Aaron: "**Draw near to the altar**, offer your sin offering and burnt offering, make atonement for yourself and for the people" **[T]** (Aaron hesitated, ashamed, seeing the altar shaped like the calf; Moses: "Why are you ashamed? For this you were chosen") | DIAL | S3E06 | C |
+| L-09-08 | 8 | **Aaron draws near to the altar; slaughters the calf of the sin offering** for himself | OFFR | S3E06 | C |
+| L-09-09 | 9 | **His sons present the blood**; he dips his finger, **puts it on the horns of the altar**, pours out the blood at the base | OFFR | S3E06 | C |
+| L-09-10 | 10 | **The fat, the kidneys, the lobe of the liver** burnt on the altar, as commanded | OFFR | S3E06 | C |
+| L-09-11 | 11 | **The flesh and the skin burnt with fire outside the camp** | OFFR | S3E06 | C |
+| L-09-12 | 12 | **Slaughters the burnt offering**; his sons deliver the blood; dashed round about | OFFR | S3E06 | C |
+| L-09-13 | 13 | They deliver the burnt offering **piece by piece, and the head**; burnt on the altar | OFFR | S3E06 | C |
+| L-09-14 | 14 | **Washes the inwards and legs**; burns them upon the burnt offering | OFFR | S3E06 | C |
+| L-09-15 | 15 | Presents **the people's offering**; takes the goat of the sin offering; **slaughters it, offers it for sin, as the first** | OFFR | S3E06 | C |
+| L-09-16 | 16 | Presents **the burnt offering**; offers it **according to the ordinance** | OFFR | S3E06 | C |
+| L-09-17 | 17 | Presents **the meal offering; fills his hand therefrom**; burns it on the altar, **besides the burnt offering of the morning** | OFFR | S3E06 | C |
+| L-09-18 | 18 | **Slaughters the ox and the ram, the sacrifice of peace offerings for the people**; his sons deliver the blood; dashed round about | OFFR | S3E06 | C |
+| L-09-19 | 19 | **The fat of the ox and of the ram: the fat tail, the covering fat, the kidneys, the lobe of the liver** | OFFR | S3E06 | C |
+| L-09-20 | 20 | They put the fat **upon the breasts**; he burns the fat on the altar | OFFR | S3E06 | C |
+| L-09-21 | 21 | **The breasts and the right thigh Aaron waves for a wave offering**, as Moses commanded | OFFR | S3E06 | C |
+| L-09-22 | 22 | **Aaron lifts up his hands toward the people and blesses them** **[T]** (the Priestly Blessing of Num 6, first recited here); **comes down** from offering the sin offering, burnt offering, and peace offerings | BLESS | S3E06 | C |
+| L-09-23 | 23a | **Moses and Aaron go into the Tent of Meeting; come out, and bless the people** **[T]** ("May the pleasantness of the Lord be upon us", Ps 90:17) | BLESS | S3E06 | C |
+| L-09-24 | 23b | **The glory of the LORD appears to all the people** | NARR | S3E06 | C |
+| L-09-25 | 24 | **There came forth fire from before the LORD, and consumed upon the altar the burnt offering and the fat**; **when all the people saw it, they shouted (*vayaronu*), and fell on their faces** | NARR | S3E06 | C |
 
 ### Leviticus 10 (1–20): Death of Nadab and Abihu
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-10-01 | 1 | **Nadab and Abihu, the sons of Aaron, took each of them his censer (*machtah*), put fire therein, laid incense thereon, and offered strange fire (*esh zarah*) before the LORD, which He had not commanded them** **[T]** (theories: drunk; ruled law before their teacher; entered the Holy of Holies; unmarried; eager to die in ecstasy) | NARR | S3E06 | NS |
-| L-10-02 | 2 | **There came forth fire from before the LORD, and devoured them; they died before the LORD** **[S][T]** (souls burned, bodies intact) | NARR, DEATH | S3E06 | NS |
-| L-10-03 | 3a | Moses to Aaron: "**This is what the LORD spoke, saying: 'Through them that are near to Me I will be sanctified, and before all the people I will be glorified'**" | DIAL | S3E06 | NS |
-| L-10-04 | 3b | "**And Aaron held his peace (*Vayidom Aharon*)**" | NARR | S3E06 | NS |
-| L-10-05 | 4 | Moses calls **Mishael and Elzaphan, sons of Uzziel the uncle of Aaron**: "**Draw near, carry your brethren from before the sanctuary out of the camp**" | DIAL | S3E06 | NS |
-| L-10-06 | 5 | They draw near, **carry them in their tunics** out of the camp, as Moses said | NARR | S3E06 | NS |
-| L-10-07 | 6a | Moses to Aaron, **Eleazar and Ithamar**: "**Let not the hair of your heads go loose, neither rend your clothes, that you die not**, and that He be not wroth with all the congregation" | DIAL, LAW | S3E06 | NS |
-| L-10-08 | 6b | "**But let your brethren, the whole house of Israel, bewail the burning which the LORD has kindled**" | DIAL | S3E06 | NS |
-| L-10-09 | 7 | "**You shall not go out from the door of the Tent of Meeting, lest you die; for the anointing oil of the LORD is upon you**"; they do so | DIAL, LAW | S3E06 | NS |
-| L-10-10 | 8–9 | **The LORD speaks to Aaron directly**: "**Drink no wine nor strong drink (*shechar*), you nor your sons with you, when you go into the Tent of Meeting, that you die not**; a statute forever" | LAW | S3E06 | NS |
-| L-10-11 | 10 | "**That you may put difference between the holy and the common, and between the unclean and the clean**" | LAW | S3E06 | NS |
-| L-10-12 | 11 | "**That you may teach the children of Israel all the statutes which the LORD has spoken to them by the hand of Moses**" **[T]** (no rendering halachic rulings while intoxicated) | LAW | S3E06 | NS |
-| L-10-13 | 12 | Moses to Aaron, Eleazar, Ithamar, **his sons that were left**: "**Take the meal offering that remains of the fire offerings; eat it without leaven beside the altar; it is most holy**" | DIAL | S3E06 | NS |
-| L-10-14 | 13 | "**Eat it in a holy place**, because it is your due and your sons' due, of the fire offerings; for so I am commanded" | DIAL | S3E06 | NS |
-| L-10-15 | 14 | "**The breast of waving and the thigh of heaving you shall eat in a clean place**, you, **your sons and your daughters** with you" | DIAL, LAW | S3E06 | NS |
-| L-10-16 | 15 | "**The thigh of heaving and the breast of waving** they shall bring with the fire offerings of the fat, to wave; **yours and your sons' as a due forever**" | DIAL, LAW | S3E06 | NS |
-| L-10-17 | 16 | **Moses diligently inquired (*darosh darash*)** **[T]** (the midpoint of the Torah's words) **for the goat of the sin offering, and behold, it was burnt**; he is **angry with Eleazar and Ithamar**: | NARR | S3E06 | NS |
-| L-10-18 | 17 | "**Why have you not eaten the sin offering in the place of the sanctuary**, seeing it is most holy, and He has given it you **to bear the iniquity of the congregation**, to make atonement?" | DIAL | S3E06 | NS |
-| L-10-19 | 18 | "**Behold, its blood was not brought into the sanctuary within; you should certainly have eaten it in the sanctuary, as I commanded**" | DIAL | S3E06 | NS |
-| L-10-20 | 19 | **Aaron speaks to Moses**: "**Behold, this day they have offered their sin offering and their burnt offering before the LORD, and there have befallen me such things as these; if I had eaten the sin offering today, would it have been well-pleasing in the sight of the LORD?**" **[T]** (an *onen*, a mourner before burial, may not eat sacrifices of the generations) | DIAL | S3E06 | NS |
-| L-10-21 | 20 | **When Moses heard that, it was well-pleasing in his sight (*vayitav be-einav*)** **[T]** ("Moses was not ashamed to say 'I did not hear'") | NARR | S3E06 | NS |
+| L-10-01 | 1 | **Nadab and Abihu, the sons of Aaron, took each of them his censer (*machtah*), put fire therein, laid incense thereon, and offered strange fire (*esh zarah*) before the LORD, which He had not commanded them** **[T]** (theories: drunk; ruled law before their teacher; entered the Holy of Holies; unmarried; eager to die in ecstasy) | NARR | S3E06 | C |
+| L-10-02 | 2 | **There came forth fire from before the LORD, and devoured them; they died before the LORD** **[S][T]** (souls burned, bodies intact) | NARR, DEATH | S3E06 | C |
+| L-10-03 | 3a | Moses to Aaron: "**This is what the LORD spoke, saying: 'Through them that are near to Me I will be sanctified, and before all the people I will be glorified'**" | DIAL | S3E06 | C |
+| L-10-04 | 3b | "**And Aaron held his peace (*Vayidom Aharon*)**" | NARR | S3E06 | C |
+| L-10-05 | 4 | Moses calls **Mishael and Elzaphan, sons of Uzziel the uncle of Aaron**: "**Draw near, carry your brethren from before the sanctuary out of the camp**" | DIAL | S3E06 | C |
+| L-10-06 | 5 | They draw near, **carry them in their tunics** out of the camp, as Moses said | NARR | S3E06 | C |
+| L-10-07 | 6a | Moses to Aaron, **Eleazar and Ithamar**: "**Let not the hair of your heads go loose, neither rend your clothes, that you die not**, and that He be not wroth with all the congregation" | DIAL, LAW | S3E06 | C |
+| L-10-08 | 6b | "**But let your brethren, the whole house of Israel, bewail the burning which the LORD has kindled**" | DIAL | S3E06 | C |
+| L-10-09 | 7 | "**You shall not go out from the door of the Tent of Meeting, lest you die; for the anointing oil of the LORD is upon you**"; they do so | DIAL, LAW | S3E06 | C |
+| L-10-10 | 8–9 | **The LORD speaks to Aaron directly**: "**Drink no wine nor strong drink (*shechar*), you nor your sons with you, when you go into the Tent of Meeting, that you die not**; a statute forever" | LAW | S3E06 | C |
+| L-10-11 | 10 | "**That you may put difference between the holy and the common, and between the unclean and the clean**" | LAW | S3E06 | C |
+| L-10-12 | 11 | "**That you may teach the children of Israel all the statutes which the LORD has spoken to them by the hand of Moses**" **[T]** (no rendering halachic rulings while intoxicated) | LAW | S3E06 | C |
+| L-10-13 | 12 | Moses to Aaron, Eleazar, Ithamar, **his sons that were left**: "**Take the meal offering that remains of the fire offerings; eat it without leaven beside the altar; it is most holy**" | DIAL | S3E06 | C |
+| L-10-14 | 13 | "**Eat it in a holy place**, because it is your due and your sons' due, of the fire offerings; for so I am commanded" | DIAL | S3E06 | C |
+| L-10-15 | 14 | "**The breast of waving and the thigh of heaving you shall eat in a clean place**, you, **your sons and your daughters** with you" | DIAL, LAW | S3E06 | C |
+| L-10-16 | 15 | "**The thigh of heaving and the breast of waving** they shall bring with the fire offerings of the fat, to wave; **yours and your sons' as a due forever**" | DIAL, LAW | S3E06 | C |
+| L-10-17 | 16 | **Moses diligently inquired (*darosh darash*)** **[T]** (the midpoint of the Torah's words) **for the goat of the sin offering, and behold, it was burnt**; he is **angry with Eleazar and Ithamar**: | NARR | S3E06 | C |
+| L-10-18 | 17 | "**Why have you not eaten the sin offering in the place of the sanctuary**, seeing it is most holy, and He has given it you **to bear the iniquity of the congregation**, to make atonement?" | DIAL | S3E06 | C |
+| L-10-19 | 18 | "**Behold, its blood was not brought into the sanctuary within; you should certainly have eaten it in the sanctuary, as I commanded**" | DIAL | S3E06 | C |
+| L-10-20 | 19 | **Aaron speaks to Moses**: "**Behold, this day they have offered their sin offering and their burnt offering before the LORD, and there have befallen me such things as these; if I had eaten the sin offering today, would it have been well-pleasing in the sight of the LORD?**" **[T]** (an *onen*, a mourner before burial, may not eat sacrifices of the generations) | DIAL | S3E06 | C |
+| L-10-21 | 20 | **When Moses heard that, it was well-pleasing in his sight (*vayitav be-einav*)** **[T]** ("Moses was not ashamed to say 'I did not hear'") | NARR | S3E06 | C |
 
 ### Leviticus 11 (1–47): Clean and Unclean Animals (Kashrut)
 | ID | Vv. | Content | Tags | Ep | St |
