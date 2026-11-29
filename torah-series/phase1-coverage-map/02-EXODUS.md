@@ -315,37 +315,37 @@
 ### Exodus 13:17–22
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-13-14 | 17 | When Pharaoh let the people go, God led them **not by way of the land of the Philistines**, though it was near: "Lest the people **repent when they see war** and return to Egypt" | NARR, DIAL | S2E10 | NS |
-| E-13-15 | 18 | God leads them round **by way of the wilderness by the Reed Sea**; Israel goes up **armed (*chamushim*)** **[U][T]** (or "one in five") | NARR, ITIN | S2E10 | NS |
-| E-13-16 | 19 | Moses takes **the bones of Joseph** with him, for Joseph had made Israel swear: "God will surely remember you; carry up my bones from here with you" **[T]** (Serah bat Asher shows where the coffin lies) | NARR | S2E10 | NS |
-| E-13-17 | 20 | They journey from **Succoth**; encamp in **Etham**, at the edge of the wilderness | ITIN | S2E10 | NS |
-| E-13-18 | 21–22 | The LORD goes before them **by day in a pillar of cloud** to lead the way, **by night in a pillar of fire** to give light, to go by day and night; the pillar of cloud by day and of fire by night **departs not** from before the people | NARR | S2E10 | NS |
+| E-13-14 | 17 | When Pharaoh let the people go, God led them **not by way of the land of the Philistines**, though it was near: "Lest the people **repent when they see war** and return to Egypt" | NARR, DIAL | S2E10 | C |
+| E-13-15 | 18 | God leads them round **by way of the wilderness by the Reed Sea**; Israel goes up **armed (*chamushim*)** **[U][T]** (or "one in five") | NARR, ITIN | S2E10 | C |
+| E-13-16 | 19 | Moses takes **the bones of Joseph** with him, for Joseph had made Israel swear: "God will surely remember you; carry up my bones from here with you" **[T]** (Serah bat Asher shows where the coffin lies) | NARR | S2E10 | C |
+| E-13-17 | 20 | They journey from **Succoth**; encamp in **Etham**, at the edge of the wilderness | ITIN | S2E10 | C |
+| E-13-18 | 21–22 | The LORD goes before them **by day in a pillar of cloud** to lead the way, **by night in a pillar of fire** to give light, to go by day and night; the pillar of cloud by day and of fire by night **departs not** from before the people | NARR | S2E10 | C |
 
 ### Exodus 14 (1–31): Splitting of the Sea
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-14-01 | 1–2 | "Speak to Israel, that they **turn back** and encamp before **Pi-hahiroth**, between **Migdol** and the sea, before **Baal-zephon**; encamp over against it by the sea" | DIAL, ITIN | S2E10 | NS |
-| E-14-02 | 3–4 | "Pharaoh will say of Israel: '**They are entangled (*nevuchim*) in the land; the wilderness has shut them in**'; I will harden Pharaoh's heart; he will pursue; **I will be honored (*ve-ikavdah*) upon Pharaoh and all his host**; Egypt shall know I am the LORD"; they do so | DIAL | S2E10 | NS |
-| E-14-03 | 5 | The king of Egypt is told the people **fled**; Pharaoh's and his servants' heart turns: "**What is this we have done, that we let Israel go from serving us?**" | DIAL | S2E10 | NS |
-| E-14-04 | 6–7 | He **makes ready his chariot himself**; takes his people; **600 chosen chariots**, and all the chariots of Egypt, **captains (*shalishim*) over all of them** | NARR, MEAS | S2E10 | NS |
-| E-14-05 | 8–9 | The LORD hardens Pharaoh; he pursues Israel, who go out **with a high hand (*be-yad ramah*)**; Egyptians pursue: all Pharaoh's **horses, chariots, horsemen and army**; overtake them encamped by the sea beside Pi-hahiroth before Baal-zephon | NARR | S2E10 | NS |
-| E-14-06 | 10 | Pharaoh draws near; Israel lifts their eyes: **Egypt marching after them**; very afraid; **cry out to the LORD** | NARR | S2E10 | NS |
-| E-14-07 | 11–12 | To Moses: "**Because there were no graves in Egypt**, have you taken us to die in the wilderness? What is this you have done… Is not this what we told you in Egypt: '**Let us alone, that we may serve the Egyptians**'? Better to serve Egypt than die in the wilderness" | DIAL | S2E10 | NS |
-| E-14-08 | 13–14 | Moses: "**Fear not; stand still and see the salvation of the LORD** which He will work for you today; the Egyptians you see today, **you shall see them again no more forever**; **the LORD will fight for you, and you shall hold your peace**" | DIAL | S2E10 | NS |
-| E-14-09 | 15–16 | The LORD to Moses: "**Why do you cry to Me? Speak to the children of Israel that they go forward**; lift up your staff, stretch out your hand over the sea, **divide it**; Israel shall go into the midst of the sea **on dry ground**" **[T]** (Nahshon son of Amminadab wades in first) | DIAL | S2E10 | NS |
-| E-14-10 | 17–18 | "I will harden the hearts of the Egyptians; they shall go in after them; I will be honored upon Pharaoh… Egypt shall know I am the LORD" | DIAL | S2E10 | NS |
-| E-14-11 | 19–20 | The **angel of God** who went before the camp **removes and goes behind**; the **pillar of cloud** moves from before and stands behind; it comes **between the camp of Egypt and the camp of Israel**: **cloud and darkness** to one, **giving light by night** to the other; one comes not near the other **all the night** | NARR | S2E10 | NS |
-| E-14-12 | 21 | Moses stretches out his hand over the sea; the LORD causes the sea to go back by a **strong east wind all the night**; makes the sea dry land; **the waters are divided** | NARR | S2E10 | NS |
-| E-14-13 | 22 | Israel goes into the midst of the sea **upon dry ground**; the waters **a wall to them on their right and on their left** | NARR | S2E10 | NS |
-| E-14-14 | 23 | Egyptians pursue into the midst of the sea: all Pharaoh's horses, chariots, horsemen | NARR | S2E10 | NS |
-| E-14-15 | 24 | In the **morning watch (*ashmoret ha-boker*)** the LORD looks forth upon the Egyptian host **through the pillar of fire and cloud**; **discomfits (*vayaham*)** the host | NARR | S2E10 | NS |
-| E-14-16 | 25 | **Takes off (or binds **[U]**) their chariot wheels**; they drive heavily; Egyptians: "**Let us flee from the face of Israel, for the LORD fights for them against Egypt**" | NARR, DIAL | S2E10 | NS |
-| E-14-17 | 26 | "Stretch out your hand over the sea, that the waters come back upon the Egyptians, their chariots and horsemen" | DIAL | S2E10 | NS |
-| E-14-18 | 27 | Moses stretches forth his hand; **the sea returns to its strength (*le-eitano*) at morning**; Egyptians flee against it; the LORD **overthrows the Egyptians in the midst of the sea** | NARR | S2E10 | NS |
-| E-14-19 | 28 | The waters return, cover chariots, horsemen, all Pharaoh's host that went in after them; **not so much as one remained** **[S]** | NARR, DEATH | S2E10 | NS |
-| E-14-20 | 29 | But Israel walked upon dry land in the midst of the sea; waters a wall on right and left | NARR | S2E10 | NS |
-| E-14-21 | 30 | Thus the LORD saved Israel that day; **Israel saw the Egyptians dead upon the seashore** | NARR | S2E10 | NS |
-| E-14-22 | 31 | Israel sees **the great hand (*ha-yad ha-gedolah*)**; the people **fear the LORD**; they **believe in the LORD and in Moses His servant** | NARR | S2E10 | NS |
+| E-14-01 | 1–2 | "Speak to Israel, that they **turn back** and encamp before **Pi-hahiroth**, between **Migdol** and the sea, before **Baal-zephon**; encamp over against it by the sea" | DIAL, ITIN | S2E10 | C |
+| E-14-02 | 3–4 | "Pharaoh will say of Israel: '**They are entangled (*nevuchim*) in the land; the wilderness has shut them in**'; I will harden Pharaoh's heart; he will pursue; **I will be honored (*ve-ikavdah*) upon Pharaoh and all his host**; Egypt shall know I am the LORD"; they do so | DIAL | S2E10 | C |
+| E-14-03 | 5 | The king of Egypt is told the people **fled**; Pharaoh's and his servants' heart turns: "**What is this we have done, that we let Israel go from serving us?**" | DIAL | S2E10 | C |
+| E-14-04 | 6–7 | He **makes ready his chariot himself**; takes his people; **600 chosen chariots**, and all the chariots of Egypt, **captains (*shalishim*) over all of them** | NARR, MEAS | S2E10 | C |
+| E-14-05 | 8–9 | The LORD hardens Pharaoh; he pursues Israel, who go out **with a high hand (*be-yad ramah*)**; Egyptians pursue: all Pharaoh's **horses, chariots, horsemen and army**; overtake them encamped by the sea beside Pi-hahiroth before Baal-zephon | NARR | S2E10 | C |
+| E-14-06 | 10 | Pharaoh draws near; Israel lifts their eyes: **Egypt marching after them**; very afraid; **cry out to the LORD** | NARR | S2E10 | C |
+| E-14-07 | 11–12 | To Moses: "**Because there were no graves in Egypt**, have you taken us to die in the wilderness? What is this you have done… Is not this what we told you in Egypt: '**Let us alone, that we may serve the Egyptians**'? Better to serve Egypt than die in the wilderness" | DIAL | S2E10 | C |
+| E-14-08 | 13–14 | Moses: "**Fear not; stand still and see the salvation of the LORD** which He will work for you today; the Egyptians you see today, **you shall see them again no more forever**; **the LORD will fight for you, and you shall hold your peace**" | DIAL | S2E10 | C |
+| E-14-09 | 15–16 | The LORD to Moses: "**Why do you cry to Me? Speak to the children of Israel that they go forward**; lift up your staff, stretch out your hand over the sea, **divide it**; Israel shall go into the midst of the sea **on dry ground**" **[T]** (Nahshon son of Amminadab wades in first) | DIAL | S2E10 | C |
+| E-14-10 | 17–18 | "I will harden the hearts of the Egyptians; they shall go in after them; I will be honored upon Pharaoh… Egypt shall know I am the LORD" | DIAL | S2E10 | C |
+| E-14-11 | 19–20 | The **angel of God** who went before the camp **removes and goes behind**; the **pillar of cloud** moves from before and stands behind; it comes **between the camp of Egypt and the camp of Israel**: **cloud and darkness** to one, **giving light by night** to the other; one comes not near the other **all the night** | NARR | S2E10 | C |
+| E-14-12 | 21 | Moses stretches out his hand over the sea; the LORD causes the sea to go back by a **strong east wind all the night**; makes the sea dry land; **the waters are divided** | NARR | S2E10 | C |
+| E-14-13 | 22 | Israel goes into the midst of the sea **upon dry ground**; the waters **a wall to them on their right and on their left** | NARR | S2E10 | C |
+| E-14-14 | 23 | Egyptians pursue into the midst of the sea: all Pharaoh's horses, chariots, horsemen | NARR | S2E10 | C |
+| E-14-15 | 24 | In the **morning watch (*ashmoret ha-boker*)** the LORD looks forth upon the Egyptian host **through the pillar of fire and cloud**; **discomfits (*vayaham*)** the host | NARR | S2E10 | C |
+| E-14-16 | 25 | **Takes off (or binds **[U]**) their chariot wheels**; they drive heavily; Egyptians: "**Let us flee from the face of Israel, for the LORD fights for them against Egypt**" | NARR, DIAL | S2E10 | C |
+| E-14-17 | 26 | "Stretch out your hand over the sea, that the waters come back upon the Egyptians, their chariots and horsemen" | DIAL | S2E10 | C |
+| E-14-18 | 27 | Moses stretches forth his hand; **the sea returns to its strength (*le-eitano*) at morning**; Egyptians flee against it; the LORD **overthrows the Egyptians in the midst of the sea** | NARR | S2E10 | C |
+| E-14-19 | 28 | The waters return, cover chariots, horsemen, all Pharaoh's host that went in after them; **not so much as one remained** **[S]** | NARR, DEATH | S2E10 | C |
+| E-14-20 | 29 | But Israel walked upon dry land in the midst of the sea; waters a wall on right and left | NARR | S2E10 | C |
+| E-14-21 | 30 | Thus the LORD saved Israel that day; **Israel saw the Egyptians dead upon the seashore** | NARR | S2E10 | C |
+| E-14-22 | 31 | Israel sees **the great hand (*ha-yad ha-gedolah*)**; the people **fear the LORD**; they **believe in the LORD and in Moses His servant** | NARR | S2E10 | C |
 
 ### Exodus 15 (1–27): the Song at the Sea
 | ID | Vv. | Content | Tags | Ep | St |
