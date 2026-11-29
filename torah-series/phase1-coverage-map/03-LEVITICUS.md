@@ -199,40 +199,40 @@
 ### Leviticus 8 (1–36): the Seven Days of Consecration (*Milu'im*)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-08-01 | 1–2 | "**Take Aaron and his sons with him, the garments, the anointing oil, the bullock of the sin offering, the two rams, the basket of unleavened bread**" | DIAL | S3E05 | NS |
-| L-08-02 | 3–4 | "**Assemble all the congregation at the door of the Tent of Meeting**" **[T]** (miraculously contained in the small space); Moses does so | NARR | S3E05 | NS |
-| L-08-03 | 5 | Moses to the congregation: "**This is the thing which the LORD has commanded to be done**" | DIAL | S3E05 | NS |
-| L-08-04 | 6 | Moses brings Aaron and his sons; **washes them with water** | OFFR | S3E05 | NS |
-| L-08-05 | 7 | **Puts upon him the tunic, girds him with the sash, clothes him with the robe, puts the ephod upon him, girds him with the band of the ephod** | NARR | S3E05 | NS |
-| L-08-06 | 8 | **Puts the breastplate upon him; in the breastplate puts the Urim and the Thummim** | NARR | S3E05 | NS |
-| L-08-07 | 9 | **Sets the mitre upon his head; upon the mitre, in front, sets the golden plate, the holy crown**, as commanded | NARR | S3E05 | NS |
-| L-08-08 | 10 | Moses takes the anointing oil, **anoints the Mishkan and all therein**, sanctifies them | OFFR | S3E05 | NS |
-| L-08-09 | 11 | **Sprinkles thereof upon the altar seven times**; anoints the altar and all its vessels, **the laver and its base**, to sanctify them | OFFR | S3E05 | NS |
-| L-08-10 | 12 | **Pours of the anointing oil upon Aaron's head; anoints him** to sanctify him | OFFR | S3E05 | NS |
-| L-08-11 | 13 | Brings Aaron's sons, **clothes them with tunics, girds them with sashes, binds headdresses upon them** | NARR | S3E05 | NS |
-| L-08-12 | 14 | Brings **the bullock of the sin offering**; **Aaron and his sons lay their hands** upon its head | OFFR | S3E05 | NS |
-| L-08-13 | 15 | Slaughtered; **Moses takes the blood, puts it on the horns of the altar round about with his finger, purifies (*vayechate*) the altar; pours out the blood at the base; sanctifies it to make atonement** | OFFR | S3E05 | NS |
-| L-08-14 | 16 | **The fat on the inwards, the lobe of the liver, the two kidneys and their fat**: burnt on the altar | OFFR | S3E05 | NS |
-| L-08-15 | 17 | **The bullock, its skin, flesh and dung burnt outside the camp**, as commanded | OFFR | S3E05 | NS |
-| L-08-16 | 18 | Presents **the ram of the burnt offering**; Aaron and his sons lay their hands on its head | OFFR | S3E05 | NS |
-| L-08-17 | 19 | Slaughtered; **Moses dashes the blood round about** | OFFR | S3E05 | NS |
-| L-08-18 | 20 | **Cut into its pieces; Moses burns the head, the pieces, and the suet** | OFFR | S3E05 | NS |
-| L-08-19 | 21 | **Washes the inwards and the legs**; burns **the whole ram**: a burnt offering, sweet savor, fire offering | OFFR | S3E05 | NS |
-| L-08-20 | 22 | Presents **the other ram, the ram of consecration**; Aaron and his sons lay their hands | OFFR | S3E05 | NS |
-| L-08-21 | 23 | Slaughtered; **Moses puts of its blood upon the tip of Aaron's right ear, the thumb of his right hand, the great toe of his right foot** | OFFR | S3E05 | NS |
-| L-08-22 | 24 | Brings Aaron's sons; **blood on the tip of their right ear, their right thumb, their right great toe**; dashes the blood round about | OFFR | S3E05 | NS |
-| L-08-23 | 25 | Takes **the fat, the fat tail, all the fat on the inwards, the lobe of the liver, the two kidneys and their fat, and the right thigh** | OFFR | S3E05 | NS |
-| L-08-24 | 26 | Out of the basket of unleavened bread before the LORD: **one unleavened cake, one cake of oiled bread, one wafer**; places them on the fat and the right thigh | OFFR | S3E05 | NS |
-| L-08-25 | 27 | **Puts all upon the hands of Aaron and his sons; waves them** for a wave offering | OFFR | S3E05 | NS |
-| L-08-26 | 28 | Takes them from their hands; **burns them on the altar upon the burnt offering**; a consecration offering, sweet savor | OFFR | S3E05 | NS |
-| L-08-27 | 29 | **Moses takes the breast; waves it; Moses' portion** of the ram of consecration, as commanded | OFFR | S3E05 | NS |
-| L-08-28 | 30 | Moses takes **the anointing oil and the blood on the altar**, **sprinkles it upon Aaron, his garments, his sons, and their garments**; sanctifies them | OFFR | S3E05 | NS |
-| L-08-29 | 31 | Moses: "**Boil the flesh at the door of the Tent of Meeting; eat it there with the bread in the basket of consecration**, as I commanded: 'Aaron and his sons shall eat it'" | DIAL | S3E05 | NS |
-| L-08-30 | 32 | "**What remains of the flesh and of the bread you shall burn with fire**" | DIAL | S3E05 | NS |
-| L-08-31 | 33 | "**You shall not go out from the door of the Tent of Meeting seven days**, until the days of your consecration are fulfilled; **seven days shall He consecrate you**" | DIAL | S3E05 | NS |
-| L-08-32 | 34 | "**As has been done this day, so the LORD has commanded to do, to make atonement for you**" | DIAL | S3E05 | NS |
-| L-08-33 | 35 | "**At the door of the Tent of Meeting shall you abide day and night seven days; keep the charge of the LORD (*mishmeret Adonai*), that you die not**; for so I am commanded" | DIAL | S3E05 | NS |
-| L-08-34 | 36 | **Aaron and his sons did all the things which the LORD commanded by the hand of Moses** | NARR | S3E05 | NS |
+| L-08-01 | 1–2 | "**Take Aaron and his sons with him, the garments, the anointing oil, the bullock of the sin offering, the two rams, the basket of unleavened bread**" | DIAL | S3E05 | C |
+| L-08-02 | 3–4 | "**Assemble all the congregation at the door of the Tent of Meeting**" **[T]** (miraculously contained in the small space); Moses does so | NARR | S3E05 | C |
+| L-08-03 | 5 | Moses to the congregation: "**This is the thing which the LORD has commanded to be done**" | DIAL | S3E05 | C |
+| L-08-04 | 6 | Moses brings Aaron and his sons; **washes them with water** | OFFR | S3E05 | C |
+| L-08-05 | 7 | **Puts upon him the tunic, girds him with the sash, clothes him with the robe, puts the ephod upon him, girds him with the band of the ephod** | NARR | S3E05 | C |
+| L-08-06 | 8 | **Puts the breastplate upon him; in the breastplate puts the Urim and the Thummim** | NARR | S3E05 | C |
+| L-08-07 | 9 | **Sets the mitre upon his head; upon the mitre, in front, sets the golden plate, the holy crown**, as commanded | NARR | S3E05 | C |
+| L-08-08 | 10 | Moses takes the anointing oil, **anoints the Mishkan and all therein**, sanctifies them | OFFR | S3E05 | C |
+| L-08-09 | 11 | **Sprinkles thereof upon the altar seven times**; anoints the altar and all its vessels, **the laver and its base**, to sanctify them | OFFR | S3E05 | C |
+| L-08-10 | 12 | **Pours of the anointing oil upon Aaron's head; anoints him** to sanctify him | OFFR | S3E05 | C |
+| L-08-11 | 13 | Brings Aaron's sons, **clothes them with tunics, girds them with sashes, binds headdresses upon them** | NARR | S3E05 | C |
+| L-08-12 | 14 | Brings **the bullock of the sin offering**; **Aaron and his sons lay their hands** upon its head | OFFR | S3E05 | C |
+| L-08-13 | 15 | Slaughtered; **Moses takes the blood, puts it on the horns of the altar round about with his finger, purifies (*vayechate*) the altar; pours out the blood at the base; sanctifies it to make atonement** | OFFR | S3E05 | C |
+| L-08-14 | 16 | **The fat on the inwards, the lobe of the liver, the two kidneys and their fat**: burnt on the altar | OFFR | S3E05 | C |
+| L-08-15 | 17 | **The bullock, its skin, flesh and dung burnt outside the camp**, as commanded | OFFR | S3E05 | C |
+| L-08-16 | 18 | Presents **the ram of the burnt offering**; Aaron and his sons lay their hands on its head | OFFR | S3E05 | C |
+| L-08-17 | 19 | Slaughtered; **Moses dashes the blood round about** | OFFR | S3E05 | C |
+| L-08-18 | 20 | **Cut into its pieces; Moses burns the head, the pieces, and the suet** | OFFR | S3E05 | C |
+| L-08-19 | 21 | **Washes the inwards and the legs**; burns **the whole ram**: a burnt offering, sweet savor, fire offering | OFFR | S3E05 | C |
+| L-08-20 | 22 | Presents **the other ram, the ram of consecration**; Aaron and his sons lay their hands | OFFR | S3E05 | C |
+| L-08-21 | 23 | Slaughtered; **Moses puts of its blood upon the tip of Aaron's right ear, the thumb of his right hand, the great toe of his right foot** | OFFR | S3E05 | C |
+| L-08-22 | 24 | Brings Aaron's sons; **blood on the tip of their right ear, their right thumb, their right great toe**; dashes the blood round about | OFFR | S3E05 | C |
+| L-08-23 | 25 | Takes **the fat, the fat tail, all the fat on the inwards, the lobe of the liver, the two kidneys and their fat, and the right thigh** | OFFR | S3E05 | C |
+| L-08-24 | 26 | Out of the basket of unleavened bread before the LORD: **one unleavened cake, one cake of oiled bread, one wafer**; places them on the fat and the right thigh | OFFR | S3E05 | C |
+| L-08-25 | 27 | **Puts all upon the hands of Aaron and his sons; waves them** for a wave offering | OFFR | S3E05 | C |
+| L-08-26 | 28 | Takes them from their hands; **burns them on the altar upon the burnt offering**; a consecration offering, sweet savor | OFFR | S3E05 | C |
+| L-08-27 | 29 | **Moses takes the breast; waves it; Moses' portion** of the ram of consecration, as commanded | OFFR | S3E05 | C |
+| L-08-28 | 30 | Moses takes **the anointing oil and the blood on the altar**, **sprinkles it upon Aaron, his garments, his sons, and their garments**; sanctifies them | OFFR | S3E05 | C |
+| L-08-29 | 31 | Moses: "**Boil the flesh at the door of the Tent of Meeting; eat it there with the bread in the basket of consecration**, as I commanded: 'Aaron and his sons shall eat it'" | DIAL | S3E05 | C |
+| L-08-30 | 32 | "**What remains of the flesh and of the bread you shall burn with fire**" | DIAL | S3E05 | C |
+| L-08-31 | 33 | "**You shall not go out from the door of the Tent of Meeting seven days**, until the days of your consecration are fulfilled; **seven days shall He consecrate you**" | DIAL | S3E05 | C |
+| L-08-32 | 34 | "**As has been done this day, so the LORD has commanded to do, to make atonement for you**" | DIAL | S3E05 | C |
+| L-08-33 | 35 | "**At the door of the Tent of Meeting shall you abide day and night seven days; keep the charge of the LORD (*mishmeret Adonai*), that you die not**; for so I am commanded" | DIAL | S3E05 | C |
+| L-08-34 | 36 | **Aaron and his sons did all the things which the LORD commanded by the hand of Moses** | NARR | S3E05 | C |
 
 ## PARASHAT SHEMINI (9:1–11:47)
 
