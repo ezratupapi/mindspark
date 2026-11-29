@@ -646,45 +646,45 @@
 ### Numbers 19 (1–22): the Red Heifer (*Parah Adumah*)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-19-01 | 1–2a | **To Moses and Aaron**: "**This is the statute of the law (*chukat ha-Torah*)** **[T]** (the paradigmatic *chok*, beyond human reason; Solomon: "I said I will be wise, but it was far from me")" | LAW | S4E16 | NS |
-| N-19-02 | 2b | "**That they bring you a red heifer (*parah adumah*), faultless (*temimah*), wherein is no blemish, and upon which never came yoke**" **[T]** (two black hairs disqualify; nine were made in all history) | LAW | S4E16 | NS |
-| N-19-03 | 3 | "**You shall give her unto Eleazar the priest, and she shall be brought forth without the camp, and she shall be slain before his face**" | OFFR | S4E16 | NS |
-| N-19-04 | 4 | "**Eleazar the priest shall take of her blood with his finger, and sprinkle of her blood toward the front of the Tent of Meeting seven times**" **[T]** (from the Mount of Olives toward the Temple entrance) | OFFR | S4E16 | NS |
-| N-19-05 | 5 | "**The heifer shall be burnt in his sight; her skin, and her flesh, and her blood, with her dung, shall be burnt**" | OFFR | S4E16 | NS |
-| N-19-06 | 6 | "**The priest shall take cedar-wood, and hyssop, and scarlet, and cast it into the midst of the burning of the heifer**" | OFFR | S4E16 | NS |
-| N-19-07 | 7 | "**The priest shall wash his clothes, and bathe his flesh in water, and afterward he may come into the camp; the priest shall be unclean until the even**" (the paradox: purifies the impure, defiles the pure **[T]**) | LAW | S4E16 | NS |
-| N-19-08 | 8 | "**He that burns her shall wash his clothes in water, bathe his flesh in water, and shall be unclean until the even**" | LAW | S4E16 | NS |
-| N-19-09 | 9 | "**A man that is clean shall gather up the ashes of the heifer, and lay them up without the camp in a clean place; it shall be kept for the congregation for a water of sprinkling (*mei niddah*); it is a purification from sin**" **[T]** (ashes divided in three: Mount of Olives, the Rampart, the priestly watches) | LAW | S4E16 | NS |
-| N-19-10 | 10 | "**He that gathers the ashes shall wash his clothes, and be unclean until the even; it shall be unto the children of Israel, and unto the stranger that sojourns among them, for a statute forever**" | LAW | S4E16 | NS |
-| N-19-11 | 11 | **Corpse impurity (*tum'at met*)**: "**He that touches the dead, even any man's dead body, shall be unclean seven days**" | LAW | S4E16 | NS |
-| N-19-12 | 12 | "**The same shall purify himself therewith on the third day and on the seventh day, and he shall be clean; but if he purify not himself the third day and the seventh day, he shall not be clean**" | LAW | S4E16 | NS |
-| N-19-13 | 13 | "**Whoever touches the dead… and purifies not himself, he has defiled the Mishkan of the LORD; that soul shall be cut off from Israel; because the water of sprinkling was not dashed against him, he shall be unclean; his uncleanness is yet upon him**" | LAW | S4E16 | NS |
-| N-19-14 | 14 | **Tent impurity (*tum'at ohel*)**: "**This is the law: when a man dies in a tent, every one that comes into the tent, and every thing that is in the tent, shall be unclean seven days**" **[T]** (Resh Lakish: "Torah endures only in one who 'kills himself' over it in the tent of study") | LAW | S4E16 | NS |
-| N-19-15 | 15 | "**Every open vessel, which has no covering close-bound (*tzamid patil*) upon it, is unclean**" | LAW | S4E16 | NS |
-| N-19-16 | 16 | "**Whoever in the open field touches one that is slain with a sword, or one that dies of himself, or a bone of a man, or a grave, shall be unclean seven days**" | LAW | S4E16 | NS |
-| N-19-17 | 17 | "**For the unclean they shall take of the ashes of the burning of the purification from sin, and running water (*mayim chayim*) shall be put thereto in a vessel**" | LAW | S4E16 | NS |
-| N-19-18 | 18 | "**A clean person shall take hyssop, and dip it in the water, and sprinkle it upon the tent, and upon all the vessels, and upon the persons that were there, and upon him that touched the bone, or the slain, or the dead, or the grave**" | LAW | S4E16 | NS |
-| N-19-19 | 19 | "**The clean person shall sprinkle upon the unclean on the third day, and on the seventh day; on the seventh day he shall purify him; he shall wash his clothes, bathe himself in water, and shall be clean at even**" | LAW | S4E16 | NS |
-| N-19-20 | 20 | "**The man that shall be unclean, and shall not purify himself, that soul shall be cut off from the midst of the assembly, because he has defiled the sanctuary of the LORD**" | LAW | S4E16 | NS |
-| N-19-21 | 21 | "**It shall be a perpetual statute unto them: he that sprinkles the water of sprinkling shall wash his clothes; and he that touches the water of sprinkling shall be unclean until even**" | LAW | S4E16 | NS |
-| N-19-22 | 22 | "**Whatsoever the unclean person touches shall be unclean; and the soul that touches him shall be unclean until even**" | LAW | S4E16 | NS |
+| N-19-01 | 1–2a | **To Moses and Aaron**: "**This is the statute of the law (*chukat ha-Torah*)** **[T]** (the paradigmatic *chok*, beyond human reason; Solomon: "I said I will be wise, but it was far from me")" | LAW | S4E16 | C |
+| N-19-02 | 2b | "**That they bring you a red heifer (*parah adumah*), faultless (*temimah*), wherein is no blemish, and upon which never came yoke**" **[T]** (two black hairs disqualify; nine were made in all history) | LAW | S4E16 | C |
+| N-19-03 | 3 | "**You shall give her unto Eleazar the priest, and she shall be brought forth without the camp, and she shall be slain before his face**" | OFFR | S4E16 | C |
+| N-19-04 | 4 | "**Eleazar the priest shall take of her blood with his finger, and sprinkle of her blood toward the front of the Tent of Meeting seven times**" **[T]** (from the Mount of Olives toward the Temple entrance) | OFFR | S4E16 | C |
+| N-19-05 | 5 | "**The heifer shall be burnt in his sight; her skin, and her flesh, and her blood, with her dung, shall be burnt**" | OFFR | S4E16 | C |
+| N-19-06 | 6 | "**The priest shall take cedar-wood, and hyssop, and scarlet, and cast it into the midst of the burning of the heifer**" | OFFR | S4E16 | C |
+| N-19-07 | 7 | "**The priest shall wash his clothes, and bathe his flesh in water, and afterward he may come into the camp; the priest shall be unclean until the even**" (the paradox: purifies the impure, defiles the pure **[T]**) | LAW | S4E16 | C |
+| N-19-08 | 8 | "**He that burns her shall wash his clothes in water, bathe his flesh in water, and shall be unclean until the even**" | LAW | S4E16 | C |
+| N-19-09 | 9 | "**A man that is clean shall gather up the ashes of the heifer, and lay them up without the camp in a clean place; it shall be kept for the congregation for a water of sprinkling (*mei niddah*); it is a purification from sin**" **[T]** (ashes divided in three: Mount of Olives, the Rampart, the priestly watches) | LAW | S4E16 | C |
+| N-19-10 | 10 | "**He that gathers the ashes shall wash his clothes, and be unclean until the even; it shall be unto the children of Israel, and unto the stranger that sojourns among them, for a statute forever**" | LAW | S4E16 | C |
+| N-19-11 | 11 | **Corpse impurity (*tum'at met*)**: "**He that touches the dead, even any man's dead body, shall be unclean seven days**" | LAW | S4E16 | C |
+| N-19-12 | 12 | "**The same shall purify himself therewith on the third day and on the seventh day, and he shall be clean; but if he purify not himself the third day and the seventh day, he shall not be clean**" | LAW | S4E16 | C |
+| N-19-13 | 13 | "**Whoever touches the dead… and purifies not himself, he has defiled the Mishkan of the LORD; that soul shall be cut off from Israel; because the water of sprinkling was not dashed against him, he shall be unclean; his uncleanness is yet upon him**" | LAW | S4E16 | C |
+| N-19-14 | 14 | **Tent impurity (*tum'at ohel*)**: "**This is the law: when a man dies in a tent, every one that comes into the tent, and every thing that is in the tent, shall be unclean seven days**" **[T]** (Resh Lakish: "Torah endures only in one who 'kills himself' over it in the tent of study") | LAW | S4E16 | C |
+| N-19-15 | 15 | "**Every open vessel, which has no covering close-bound (*tzamid patil*) upon it, is unclean**" | LAW | S4E16 | C |
+| N-19-16 | 16 | "**Whoever in the open field touches one that is slain with a sword, or one that dies of himself, or a bone of a man, or a grave, shall be unclean seven days**" | LAW | S4E16 | C |
+| N-19-17 | 17 | "**For the unclean they shall take of the ashes of the burning of the purification from sin, and running water (*mayim chayim*) shall be put thereto in a vessel**" | LAW | S4E16 | C |
+| N-19-18 | 18 | "**A clean person shall take hyssop, and dip it in the water, and sprinkle it upon the tent, and upon all the vessels, and upon the persons that were there, and upon him that touched the bone, or the slain, or the dead, or the grave**" | LAW | S4E16 | C |
+| N-19-19 | 19 | "**The clean person shall sprinkle upon the unclean on the third day, and on the seventh day; on the seventh day he shall purify him; he shall wash his clothes, bathe himself in water, and shall be clean at even**" | LAW | S4E16 | C |
+| N-19-20 | 20 | "**The man that shall be unclean, and shall not purify himself, that soul shall be cut off from the midst of the assembly, because he has defiled the sanctuary of the LORD**" | LAW | S4E16 | C |
+| N-19-21 | 21 | "**It shall be a perpetual statute unto them: he that sprinkles the water of sprinkling shall wash his clothes; and he that touches the water of sprinkling shall be unclean until even**" | LAW | S4E16 | C |
+| N-19-22 | 22 | "**Whatsoever the unclean person touches shall be unclean; and the soul that touches him shall be unclean until even**" | LAW | S4E16 | C |
 
 ### Numbers 20 (1–29): Miriam's Death; Waters of Meribah; Edom; Aaron's Death
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-20-01 | 1a | **The children of Israel, the whole congregation, came into the wilderness of Zin in the first month** (of the 40th year **[T]**: a 38-year gap since ch. 14); **the people abode in Kadesh** | NARR, ITIN | S4E16 | NS |
-| N-20-02 | 1b | **Miriam died there, and was buried there** **[T]** (by a divine kiss, like Moses and Aaron; aged 126) | DEATH | S4E16 | NS |
-| N-20-03 | 2 | **There was no water for the congregation** **[T]** (Miriam's well, which accompanied them in her merit, disappeared); **they assembled themselves together against Moses and against Aaron** | NARR | S4E16 | NS |
-| N-20-04 | 3 | **The people strove with Moses**: "**Would that we had perished when our brethren perished before the LORD!**" | DIAL | S4E16 | NS |
-| N-20-05 | 4 | "**Why have you brought the assembly of the LORD into this wilderness, to die there, we and our cattle?**" | DIAL | S4E16 | NS |
-| N-20-06 | 5 | "**Wherefore have you made us to come up out of Egypt, to bring us in unto this evil place? It is no place of seed, or of figs, or of vines, or of pomegranates; neither is there any water to drink**" | DIAL | S4E16 | NS |
-| N-20-07 | 6 | **Moses and Aaron went from the presence of the assembly unto the door of the Tent of Meeting, and fell upon their faces; the glory of the LORD appeared unto them** | NARR | S4E16 | NS |
-| N-20-08 | 7–8 | "**Take the rod, and assemble the congregation, you, and Aaron your brother, and speak you unto the rock (*ve-dibartem el ha-sela*) before their eyes, that it give forth its water**; you shall bring forth to them water out of the rock; so you shall give the congregation and their cattle drink" | DIAL | S4E16 | NS |
-| N-20-09 | 9 | **Moses took the rod from before the LORD, as He commanded him** (Aaron's rod **[U][T]**) | NARR | S4E16 | NS |
-| N-20-10 | 10 | **Moses and Aaron gathered the assembly together before the rock**; Moses: "**Hear now, you rebels (*ha-morim*); are we to bring you forth water out of this rock?**" | DIAL | S4E16 | NS |
-| N-20-11 | 11 | **Moses lifted up his hand, and smote the rock with his rod twice; water came forth abundantly; the congregation drank, and their cattle** | NARR | S4E16 | NS |
-| N-20-12 | 12 | To Moses and Aaron: "**Because you believed not in Me, to sanctify Me in the eyes of the children of Israel, therefore you shall not bring this assembly into the land which I have given them**" **[T]** (was the sin striking instead of speaking? anger? calling them "rebels"? saying "*we* bring forth"?) | DIAL | S4E16 | NS |
-| N-20-13 | 13 | **These are the waters of Meribah (strife), where the children of Israel strove with the LORD, and He was sanctified in them** | NARR | S4E16 | NS |
+| N-20-01 | 1a | **The children of Israel, the whole congregation, came into the wilderness of Zin in the first month** (of the 40th year **[T]**: a 38-year gap since ch. 14); **the people abode in Kadesh** | NARR, ITIN | S4E16 | C |
+| N-20-02 | 1b | **Miriam died there, and was buried there** **[T]** (by a divine kiss, like Moses and Aaron; aged 126) | DEATH | S4E16 | C |
+| N-20-03 | 2 | **There was no water for the congregation** **[T]** (Miriam's well, which accompanied them in her merit, disappeared); **they assembled themselves together against Moses and against Aaron** | NARR | S4E16 | C |
+| N-20-04 | 3 | **The people strove with Moses**: "**Would that we had perished when our brethren perished before the LORD!**" | DIAL | S4E16 | C |
+| N-20-05 | 4 | "**Why have you brought the assembly of the LORD into this wilderness, to die there, we and our cattle?**" | DIAL | S4E16 | C |
+| N-20-06 | 5 | "**Wherefore have you made us to come up out of Egypt, to bring us in unto this evil place? It is no place of seed, or of figs, or of vines, or of pomegranates; neither is there any water to drink**" | DIAL | S4E16 | C |
+| N-20-07 | 6 | **Moses and Aaron went from the presence of the assembly unto the door of the Tent of Meeting, and fell upon their faces; the glory of the LORD appeared unto them** | NARR | S4E16 | C |
+| N-20-08 | 7–8 | "**Take the rod, and assemble the congregation, you, and Aaron your brother, and speak you unto the rock (*ve-dibartem el ha-sela*) before their eyes, that it give forth its water**; you shall bring forth to them water out of the rock; so you shall give the congregation and their cattle drink" | DIAL | S4E16 | C |
+| N-20-09 | 9 | **Moses took the rod from before the LORD, as He commanded him** (Aaron's rod **[U][T]**) | NARR | S4E16 | C |
+| N-20-10 | 10 | **Moses and Aaron gathered the assembly together before the rock**; Moses: "**Hear now, you rebels (*ha-morim*); are we to bring you forth water out of this rock?**" | DIAL | S4E16 | C |
+| N-20-11 | 11 | **Moses lifted up his hand, and smote the rock with his rod twice; water came forth abundantly; the congregation drank, and their cattle** | NARR | S4E16 | C |
+| N-20-12 | 12 | To Moses and Aaron: "**Because you believed not in Me, to sanctify Me in the eyes of the children of Israel, therefore you shall not bring this assembly into the land which I have given them**" **[T]** (was the sin striking instead of speaking? anger? calling them "rebels"? saying "*we* bring forth"?) | DIAL | S4E16 | C |
+| N-20-13 | 13 | **These are the waters of Meribah (strife), where the children of Israel strove with the LORD, and He was sanctified in them** | NARR | S4E16 | C |
 | N-20-14 | 14 | **Moses sent messengers from Kadesh unto the king of Edom**: "**Thus says your brother Israel: You know all the travail that has befallen us**" | DIAL | S4E17 | NS |
 | N-20-15 | 15 | "**How our fathers went down into Egypt, and we dwelt in Egypt a long time; and the Egyptians dealt ill with us, and our fathers**" | DIAL | S4E17 | NS |
 | N-20-16 | 16 | "**When we cried unto the LORD, He heard our voice, and sent an angel, and brought us forth out of Egypt; and, behold, we are in Kadesh, a city in the uttermost of your border**" | DIAL | S4E17 | NS |
