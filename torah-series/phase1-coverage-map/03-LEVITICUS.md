@@ -135,66 +135,66 @@
 ### Leviticus 6 (1–23) [Eng 6:8–30]: Priestly Laws of the Offerings
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-06-01 | 1–2 [8–9] | "**Command (*Tzav*) Aaron and his sons: This is the law (*torah*) of the burnt offering**: it shall be **on its firewood upon the altar all night unto the morning**; **the fire of the altar shall be kept burning thereby**" | LAW | S3E04 | NS |
-| L-06-02 | 3 [10] | **Removal of the ashes (*terumat ha-deshen*)**: the priest puts on **his linen garment (*mido vad*)** and **linen breeches upon his flesh**; **takes up the ashes** to which the fire has consumed the burnt offering; **puts them beside the altar** | OFFR, LAW | S3E04 | NS |
-| L-06-03 | 4 [11] | **Puts off his garments, puts on other garments (*begadim acherim*)**, **carries forth the ashes outside the camp to a clean place** **[T]** (lesser garments for the dirty task) | OFFR, LAW | S3E04 | NS |
-| L-06-04 | 5 [12] | "**The fire upon the altar shall be kept burning thereby; it shall not go out**; the priest shall **kindle wood on it every morning**, lay the burnt offering in order, **burn thereon the fat of the peace offerings**" | LAW | S3E04 | NS |
-| L-06-05 | 6 [13] | "**Fire shall be kept burning upon the altar continually (*esh tamid*); it shall not go out**" | LAW | S3E04 | NS |
-| L-06-06 | 7 [14] | "**This is the law of the meal offering**: the sons of Aaron shall offer it before the LORD, **in front of the altar**" | LAW | S3E04 | NS |
-| L-06-07 | 8 [15] | **Takes up a handful of the fine flour and oil, and all the frankincense**; burns the memorial part on the altar; sweet savor | OFFR | S3E04 | NS |
-| L-06-08 | 9 [16] | **The remainder Aaron and his sons eat**: **unleavened (*matzot*) in a holy place**; **in the court of the Tent of Meeting** they eat it | LAW | S3E04 | NS |
-| L-06-09 | 10 [17] | "**It shall not be baked with leaven**; I have given it as their portion of My fire offerings; **it is most holy, as the sin offering and the guilt offering**" | LAW | S3E04 | NS |
-| L-06-10 | 11 [18] | "**Every male among the children of Aaron may eat of it**, a due forever; **whatever touches them shall be holy**" | LAW | S3E04 | NS |
-| L-06-11 | 12–13 [19–20] | **The offering of Aaron and his sons on the day he is anointed (*minchat chinuch*)**: **a tenth of an ephah of fine flour**, a perpetual meal offering, **half in the morning, half in the evening** (the High Priest's daily *minchat chavitin* **[T]**) | OFFR, MEAS | S3E04 | NS |
-| L-06-12 | 14 [21] | "**On a griddle it shall be made with oil; soaked (*murbechet*) you shall bring it in; baked pieces (*tufinei*)** of the meal offering, offered for a sweet savor" | OFFR | S3E04 | NS |
-| L-06-13 | 15 [22] | **The anointed priest who succeeds him** shall offer it; a statute forever; **wholly burnt (*kalil*)** | LAW | S3E04 | NS |
-| L-06-14 | 16 [23] | "**Every meal offering of the priest shall be wholly burnt; it shall not be eaten**" | LAW | S3E04 | NS |
-| L-06-15 | 17–18 [24–25] | "**This is the law of the sin offering**: **in the place where the burnt offering is slaughtered** shall the sin offering be slaughtered; **it is most holy**" | LAW | S3E04 | NS |
-| L-06-16 | 19 [26] | "**The priest who offers it shall eat it**; **in a holy place, in the court of the Tent of Meeting**" | LAW | S3E04 | NS |
-| L-06-17 | 20a [27a] | "**Whatever touches its flesh shall be holy**" | LAW | S3E04 | NS |
-| L-06-18 | 20b [27b] | "**When any of its blood is sprinkled upon a garment, you shall wash that whereon it was sprinkled in a holy place**" | LAW | S3E04 | NS |
-| L-06-19 | 21 [28] | "**The earthen vessel wherein it is boiled shall be broken**; **if boiled in a copper vessel, it shall be scoured (*morak*) and rinsed (*shutaf*) in water**" (source of kashering vessels **[T]**) | LAW | S3E04 | NS |
-| L-06-20 | 22 [29] | "**Every male among the priests may eat thereof; it is most holy**" | LAW | S3E04 | NS |
-| L-06-21 | 23 [30] | "**No sin offering whereof any of the blood is brought into the Tent of Meeting to make atonement in the holy place shall be eaten; it shall be burnt with fire**" | LAW | S3E04 | NS |
+| L-06-01 | 1–2 [8–9] | "**Command (*Tzav*) Aaron and his sons: This is the law (*torah*) of the burnt offering**: it shall be **on its firewood upon the altar all night unto the morning**; **the fire of the altar shall be kept burning thereby**" | LAW | S3E04 | C |
+| L-06-02 | 3 [10] | **Removal of the ashes (*terumat ha-deshen*)**: the priest puts on **his linen garment (*mido vad*)** and **linen breeches upon his flesh**; **takes up the ashes** to which the fire has consumed the burnt offering; **puts them beside the altar** | OFFR, LAW | S3E04 | C |
+| L-06-03 | 4 [11] | **Puts off his garments, puts on other garments (*begadim acherim*)**, **carries forth the ashes outside the camp to a clean place** **[T]** (lesser garments for the dirty task) | OFFR, LAW | S3E04 | C |
+| L-06-04 | 5 [12] | "**The fire upon the altar shall be kept burning thereby; it shall not go out**; the priest shall **kindle wood on it every morning**, lay the burnt offering in order, **burn thereon the fat of the peace offerings**" | LAW | S3E04 | C |
+| L-06-05 | 6 [13] | "**Fire shall be kept burning upon the altar continually (*esh tamid*); it shall not go out**" | LAW | S3E04 | C |
+| L-06-06 | 7 [14] | "**This is the law of the meal offering**: the sons of Aaron shall offer it before the LORD, **in front of the altar**" | LAW | S3E04 | C |
+| L-06-07 | 8 [15] | **Takes up a handful of the fine flour and oil, and all the frankincense**; burns the memorial part on the altar; sweet savor | OFFR | S3E04 | C |
+| L-06-08 | 9 [16] | **The remainder Aaron and his sons eat**: **unleavened (*matzot*) in a holy place**; **in the court of the Tent of Meeting** they eat it | LAW | S3E04 | C |
+| L-06-09 | 10 [17] | "**It shall not be baked with leaven**; I have given it as their portion of My fire offerings; **it is most holy, as the sin offering and the guilt offering**" | LAW | S3E04 | C |
+| L-06-10 | 11 [18] | "**Every male among the children of Aaron may eat of it**, a due forever; **whatever touches them shall be holy**" | LAW | S3E04 | C |
+| L-06-11 | 12–13 [19–20] | **The offering of Aaron and his sons on the day he is anointed (*minchat chinuch*)**: **a tenth of an ephah of fine flour**, a perpetual meal offering, **half in the morning, half in the evening** (the High Priest's daily *minchat chavitin* **[T]**) | OFFR, MEAS | S3E04 | C |
+| L-06-12 | 14 [21] | "**On a griddle it shall be made with oil; soaked (*murbechet*) you shall bring it in; baked pieces (*tufinei*)** of the meal offering, offered for a sweet savor" | OFFR | S3E04 | C |
+| L-06-13 | 15 [22] | **The anointed priest who succeeds him** shall offer it; a statute forever; **wholly burnt (*kalil*)** | LAW | S3E04 | C |
+| L-06-14 | 16 [23] | "**Every meal offering of the priest shall be wholly burnt; it shall not be eaten**" | LAW | S3E04 | C |
+| L-06-15 | 17–18 [24–25] | "**This is the law of the sin offering**: **in the place where the burnt offering is slaughtered** shall the sin offering be slaughtered; **it is most holy**" | LAW | S3E04 | C |
+| L-06-16 | 19 [26] | "**The priest who offers it shall eat it**; **in a holy place, in the court of the Tent of Meeting**" | LAW | S3E04 | C |
+| L-06-17 | 20a [27a] | "**Whatever touches its flesh shall be holy**" | LAW | S3E04 | C |
+| L-06-18 | 20b [27b] | "**When any of its blood is sprinkled upon a garment, you shall wash that whereon it was sprinkled in a holy place**" | LAW | S3E04 | C |
+| L-06-19 | 21 [28] | "**The earthen vessel wherein it is boiled shall be broken**; **if boiled in a copper vessel, it shall be scoured (*morak*) and rinsed (*shutaf*) in water**" (source of kashering vessels **[T]**) | LAW | S3E04 | C |
+| L-06-20 | 22 [29] | "**Every male among the priests may eat thereof; it is most holy**" | LAW | S3E04 | C |
+| L-06-21 | 23 [30] | "**No sin offering whereof any of the blood is brought into the Tent of Meeting to make atonement in the holy place shall be eaten; it shall be burnt with fire**" | LAW | S3E04 | C |
 
 ### Leviticus 7 (1–38)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-07-01 | 1 | "**This is the law of the guilt offering (*asham*); it is most holy**" | LAW | S3E04 | NS |
-| L-07-02 | 2 | **Slaughtered in the place of the burnt offering**; **its blood dashed round about** against the altar | OFFR | S3E04 | NS |
-| L-07-03 | 3–4 | **All its fat offered**: **the fat tail**, the fat covering the inwards, **the two kidneys** and their fat by the loins, **the lobe above the liver** | OFFR | S3E04 | NS |
-| L-07-04 | 5 | The priest **burns them on the altar** for a fire offering; it is a guilt offering | OFFR | S3E04 | NS |
-| L-07-05 | 6 | "**Every male among the priests may eat thereof; in a holy place; most holy**" | LAW | S3E04 | NS |
-| L-07-06 | 7 | "**As the sin offering, so the guilt offering: one law for them**; **the priest who makes atonement therewith shall have it**" | LAW | S3E04 | NS |
-| L-07-07 | 8 | "**The priest who offers any man's burnt offering shall have the skin (*or*) of the burnt offering**" | LAW | S3E04 | NS |
-| L-07-08 | 9 | "**Every meal offering baked in the oven, made in the pan, or on the griddle, shall be the priest's who offers it**" | LAW | S3E04 | NS |
-| L-07-09 | 10 | "**Every meal offering, mixed with oil or dry (*charevah*), shall all the sons of Aaron have, one as well as another**" | LAW | S3E04 | NS |
-| L-07-10 | 11 | "**This is the law of the sacrifice of peace offerings** which one may offer to the LORD" | LAW | S3E04 | NS |
-| L-07-11 | 12 | **The Thanksgiving offering (*todah*)** **[T]** (for one who crossed a sea or desert, recovered from illness, or was released from prison): with it **unleavened cakes mixed with oil, unleavened wafers anointed with oil, and cakes of fine flour soaked (*murbechet*), mixed with oil** | OFFR | S3E04 | NS |
-| L-07-12 | 13 | "**With cakes of leavened bread (*chalot lechem chametz*)** he shall present his offering, with the sacrifice of his peace offerings for thanksgiving" **[T]** (40 loaves: 10 of each kind) | OFFR | S3E04 | NS |
-| L-07-13 | 14 | "**He shall present one out of each offering (each kind) for a gift (*terumah*) to the LORD; it shall be the priest's** who dashes the blood" | LAW | S3E04 | NS |
-| L-07-14 | 15 | "**The flesh of the todah shall be eaten on the day of his offering; he shall not leave any of it until the morning**" **[T]** (hence the meal shared with many, spreading thanks) | LAW | S3E04 | NS |
-| L-07-15 | 16 | **A vow (*neder*) or freewill offering (*nedavah*)**: **eaten on the day he offers it, and on the morrow** what remains may be eaten | LAW | S3E04 | NS |
-| L-07-16 | 17 | "**What remains of the flesh on the third day shall be burnt with fire**" | LAW | S3E04 | NS |
-| L-07-17 | 18 | "**If any of the flesh be eaten on the third day, it shall not be accepted**… **it shall be an abhorred thing (*piggul*)**; the soul that eats of it **shall bear his iniquity**" **[T]** (intention at offering time to eat it beyond its time) | LAW | S3E04 | NS |
-| L-07-18 | 19a | "**The flesh that touches any unclean thing shall not be eaten; it shall be burnt with fire**" | LAW | S3E04 | NS |
-| L-07-19 | 19b | "**As for the flesh, every one that is clean may eat thereof**" | LAW | S3E04 | NS |
-| L-07-20 | 20 | "**The soul that eats of the flesh of peace offerings, having his uncleanness upon him, that soul shall be cut off**" | LAW | S3E04 | NS |
-| L-07-21 | 21 | "When any one touches **any unclean thing, man, beast, or any unclean detestable thing (*shekketz*)**, and eats of the peace offerings, **that soul shall be cut off**" | LAW | S3E04 | NS |
-| L-07-22 | 22–23 | "**You shall eat no fat (*chelev*) of ox, sheep, or goat**" | LAW | S3E04 | NS |
-| L-07-23 | 24 | "**The fat of that which dies of itself (*nevelah*), and the fat of that which is torn (*treifah*), may be used for any other service; but you shall in no wise eat of it**" | LAW | S3E04 | NS |
-| L-07-24 | 25 | "**Whoever eats the fat of the beast of which men offer a fire offering, that soul shall be cut off**" | LAW | S3E04 | NS |
-| L-07-25 | 26 | "**You shall eat no manner of blood, whether of fowl or of beast, in any of your dwellings**" | LAW | S3E04 | NS |
-| L-07-26 | 27 | "**Whoever eats any blood, that soul shall be cut off**" | LAW | S3E04 | NS |
-| L-07-27 | 28–29 | "**He who offers his peace offerings shall bring his offering to the LORD out of his peace offerings**" | LAW | S3E04 | NS |
-| L-07-28 | 30 | "**His own hands shall bring the fire offerings**: **the fat with the breast**, that **the breast may be waved for a wave offering (*tenufah*)**" | OFFR | S3E04 | NS |
-| L-07-29 | 31 | "The priest burns the fat; **the breast shall be Aaron's and his sons'**" | LAW | S3E04 | NS |
-| L-07-30 | 32 | "**The right thigh (*shok ha-yamin*) you shall give to the priest for a heave offering (*terumah*)**" | LAW | S3E04 | NS |
-| L-07-31 | 33 | "**He among the sons of Aaron who offers the blood and the fat** shall have the right thigh for a portion" | LAW | S3E04 | NS |
-| L-07-32 | 34 | "**The breast of waving and the thigh of heaving I have taken from Israel… and given them to Aaron and his sons as a due forever**" | LAW | S3E04 | NS |
-| L-07-33 | 35–36 | "**This is the consecrated portion (*mishchat*) of Aaron and of his sons**, out of the fire offerings, in the day they were presented to minister; **which the LORD commanded to be given them in the day He anointed them**; a due forever" | LAW | S3E04 | NS |
-| L-07-34 | 37 | "**This is the law of the burnt offering, of the meal offering, of the sin offering, of the guilt offering, of the consecration offering (*milu'im*), and of the sacrifice of peace offerings**" | LAW | S3E04 | NS |
-| L-07-35 | 38 | "**Which the LORD commanded Moses in Mount Sinai**, in the day He commanded Israel to present their offerings, **in the wilderness of Sinai**" | NARR | S3E04 | NS |
+| L-07-01 | 1 | "**This is the law of the guilt offering (*asham*); it is most holy**" | LAW | S3E04 | C |
+| L-07-02 | 2 | **Slaughtered in the place of the burnt offering**; **its blood dashed round about** against the altar | OFFR | S3E04 | C |
+| L-07-03 | 3–4 | **All its fat offered**: **the fat tail**, the fat covering the inwards, **the two kidneys** and their fat by the loins, **the lobe above the liver** | OFFR | S3E04 | C |
+| L-07-04 | 5 | The priest **burns them on the altar** for a fire offering; it is a guilt offering | OFFR | S3E04 | C |
+| L-07-05 | 6 | "**Every male among the priests may eat thereof; in a holy place; most holy**" | LAW | S3E04 | C |
+| L-07-06 | 7 | "**As the sin offering, so the guilt offering: one law for them**; **the priest who makes atonement therewith shall have it**" | LAW | S3E04 | C |
+| L-07-07 | 8 | "**The priest who offers any man's burnt offering shall have the skin (*or*) of the burnt offering**" | LAW | S3E04 | C |
+| L-07-08 | 9 | "**Every meal offering baked in the oven, made in the pan, or on the griddle, shall be the priest's who offers it**" | LAW | S3E04 | C |
+| L-07-09 | 10 | "**Every meal offering, mixed with oil or dry (*charevah*), shall all the sons of Aaron have, one as well as another**" | LAW | S3E04 | C |
+| L-07-10 | 11 | "**This is the law of the sacrifice of peace offerings** which one may offer to the LORD" | LAW | S3E04 | C |
+| L-07-11 | 12 | **The Thanksgiving offering (*todah*)** **[T]** (for one who crossed a sea or desert, recovered from illness, or was released from prison): with it **unleavened cakes mixed with oil, unleavened wafers anointed with oil, and cakes of fine flour soaked (*murbechet*), mixed with oil** | OFFR | S3E04 | C |
+| L-07-12 | 13 | "**With cakes of leavened bread (*chalot lechem chametz*)** he shall present his offering, with the sacrifice of his peace offerings for thanksgiving" **[T]** (40 loaves: 10 of each kind) | OFFR | S3E04 | C |
+| L-07-13 | 14 | "**He shall present one out of each offering (each kind) for a gift (*terumah*) to the LORD; it shall be the priest's** who dashes the blood" | LAW | S3E04 | C |
+| L-07-14 | 15 | "**The flesh of the todah shall be eaten on the day of his offering; he shall not leave any of it until the morning**" **[T]** (hence the meal shared with many, spreading thanks) | LAW | S3E04 | C |
+| L-07-15 | 16 | **A vow (*neder*) or freewill offering (*nedavah*)**: **eaten on the day he offers it, and on the morrow** what remains may be eaten | LAW | S3E04 | C |
+| L-07-16 | 17 | "**What remains of the flesh on the third day shall be burnt with fire**" | LAW | S3E04 | C |
+| L-07-17 | 18 | "**If any of the flesh be eaten on the third day, it shall not be accepted**… **it shall be an abhorred thing (*piggul*)**; the soul that eats of it **shall bear his iniquity**" **[T]** (intention at offering time to eat it beyond its time) | LAW | S3E04 | C |
+| L-07-18 | 19a | "**The flesh that touches any unclean thing shall not be eaten; it shall be burnt with fire**" | LAW | S3E04 | C |
+| L-07-19 | 19b | "**As for the flesh, every one that is clean may eat thereof**" | LAW | S3E04 | C |
+| L-07-20 | 20 | "**The soul that eats of the flesh of peace offerings, having his uncleanness upon him, that soul shall be cut off**" | LAW | S3E04 | C |
+| L-07-21 | 21 | "When any one touches **any unclean thing, man, beast, or any unclean detestable thing (*shekketz*)**, and eats of the peace offerings, **that soul shall be cut off**" | LAW | S3E04 | C |
+| L-07-22 | 22–23 | "**You shall eat no fat (*chelev*) of ox, sheep, or goat**" | LAW | S3E04 | C |
+| L-07-23 | 24 | "**The fat of that which dies of itself (*nevelah*), and the fat of that which is torn (*treifah*), may be used for any other service; but you shall in no wise eat of it**" | LAW | S3E04 | C |
+| L-07-24 | 25 | "**Whoever eats the fat of the beast of which men offer a fire offering, that soul shall be cut off**" | LAW | S3E04 | C |
+| L-07-25 | 26 | "**You shall eat no manner of blood, whether of fowl or of beast, in any of your dwellings**" | LAW | S3E04 | C |
+| L-07-26 | 27 | "**Whoever eats any blood, that soul shall be cut off**" | LAW | S3E04 | C |
+| L-07-27 | 28–29 | "**He who offers his peace offerings shall bring his offering to the LORD out of his peace offerings**" | LAW | S3E04 | C |
+| L-07-28 | 30 | "**His own hands shall bring the fire offerings**: **the fat with the breast**, that **the breast may be waved for a wave offering (*tenufah*)**" | OFFR | S3E04 | C |
+| L-07-29 | 31 | "The priest burns the fat; **the breast shall be Aaron's and his sons'**" | LAW | S3E04 | C |
+| L-07-30 | 32 | "**The right thigh (*shok ha-yamin*) you shall give to the priest for a heave offering (*terumah*)**" | LAW | S3E04 | C |
+| L-07-31 | 33 | "**He among the sons of Aaron who offers the blood and the fat** shall have the right thigh for a portion" | LAW | S3E04 | C |
+| L-07-32 | 34 | "**The breast of waving and the thigh of heaving I have taken from Israel… and given them to Aaron and his sons as a due forever**" | LAW | S3E04 | C |
+| L-07-33 | 35–36 | "**This is the consecrated portion (*mishchat*) of Aaron and of his sons**, out of the fire offerings, in the day they were presented to minister; **which the LORD commanded to be given them in the day He anointed them**; a due forever" | LAW | S3E04 | C |
+| L-07-34 | 37 | "**This is the law of the burnt offering, of the meal offering, of the sin offering, of the guilt offering, of the consecration offering (*milu'im*), and of the sacrifice of peace offerings**" | LAW | S3E04 | C |
+| L-07-35 | 38 | "**Which the LORD commanded Moses in Mount Sinai**, in the day He commanded Israel to present their offerings, **in the wilderness of Sinai**" | NARR | S3E04 | C |
 
 ### Leviticus 8 (1–36): the Seven Days of Consecration (*Milu'im*)
 | ID | Vv. | Content | Tags | Ep | St |
