@@ -149,27 +149,27 @@
 | E-07-05 | 10 | Aaron casts down his staff before Pharaoh and his servants; it becomes a *tanin* | NARR | S2E04 | C |
 | E-07-06 | 11–12 | Pharaoh calls the **wise men and sorcerers (*mechashfim*)**; the **magicians (*chartumei mitzrayim*)** do the same with their **secret arts (*lahateihem*)**; each casts down his staff, they become *taninim*; **Aaron's staff swallows up their staffs** **[T]** (Yannes and Yambres) | NARR | S2E04 | C |
 | E-07-07 | 13 | Pharaoh's heart is hardened; he hearkens not, as the LORD said | NARR | S2E04 | C |
-| E-07-08 | 14–16 | **Plague 1 announced (Blood):** "Pharaoh's heart is **heavy (*kaved*)**; go to Pharaoh **in the morning** as he goes out **to the water**; stand by the river's brink; the staff that turned to a serpent in your hand; say: 'The LORD, God of the Hebrews, sent me: Let My people go… you have not hearkened until now'" | DIAL | S2E05 | NS |
-| E-07-09 | 17–18 | "'By this you shall know I am the LORD: I will smite the waters in the river with the staff; they shall turn to **blood**; the **fish shall die**; the river shall **stink**; Egyptians shall **loathe to drink**'" | DIAL | S2E05 | NS |
-| E-07-10 | 19 | "Say to Aaron: 'Stretch out your hand over the waters of Egypt: **rivers, canals (*ye'orim*), ponds, all pools**'; blood throughout Egypt, **in vessels of wood and stone**" **[T]** (Aaron strikes the water because it once protected Moses) | DIAL | S2E05 | NS |
-| E-07-11 | 20–21 | Aaron lifts the staff in sight of Pharaoh and his servants; **all the water turns to blood**; fish die; river stinks; Egyptians cannot drink; blood throughout Egypt | NARR | S2E05 | NS |
-| E-07-12 | 22 | The magicians do so with their secret arts; Pharaoh's heart hardened | NARR | S2E05 | NS |
-| E-07-13 | 23 | Pharaoh turns, goes into his house; does not set his heart to this | NARR | S2E05 | NS |
-| E-07-14 | 24 | All the Egyptians **dig round about the river** for water to drink | NARR | S2E05 | NS |
-| E-07-15 | 25 | **Seven days** fulfilled after the LORD smote the river | NARR | S2E05 | NS |
-| E-07-16 | 26–29 [Eng 8:1–4] | **Plague 2 announced (Frogs):** "Go in to Pharaoh: 'Let My people go… if you refuse, I will smite all your borders with **frogs (*tzefarde'im*)**; the river shall swarm; they shall come into your house, **bedchamber, bed**, servants' houses, people, **ovens and kneading troughs**; upon you, your people and your servants'" | DIAL | S2E05 | NS |
+| E-07-08 | 14–16 | **Plague 1 announced (Blood):** "Pharaoh's heart is **heavy (*kaved*)**; go to Pharaoh **in the morning** as he goes out **to the water**; stand by the river's brink; the staff that turned to a serpent in your hand; say: 'The LORD, God of the Hebrews, sent me: Let My people go… you have not hearkened until now'" | DIAL | S2E05 | C |
+| E-07-09 | 17–18 | "'By this you shall know I am the LORD: I will smite the waters in the river with the staff; they shall turn to **blood**; the **fish shall die**; the river shall **stink**; Egyptians shall **loathe to drink**'" | DIAL | S2E05 | C |
+| E-07-10 | 19 | "Say to Aaron: 'Stretch out your hand over the waters of Egypt: **rivers, canals (*ye'orim*), ponds, all pools**'; blood throughout Egypt, **in vessels of wood and stone**" **[T]** (Aaron strikes the water because it once protected Moses) | DIAL | S2E05 | C |
+| E-07-11 | 20–21 | Aaron lifts the staff in sight of Pharaoh and his servants; **all the water turns to blood**; fish die; river stinks; Egyptians cannot drink; blood throughout Egypt | NARR | S2E05 | C |
+| E-07-12 | 22 | The magicians do so with their secret arts; Pharaoh's heart hardened | NARR | S2E05 | C |
+| E-07-13 | 23 | Pharaoh turns, goes into his house; does not set his heart to this | NARR | S2E05 | C |
+| E-07-14 | 24 | All the Egyptians **dig round about the river** for water to drink | NARR | S2E05 | C |
+| E-07-15 | 25 | **Seven days** fulfilled after the LORD smote the river | NARR | S2E05 | C |
+| E-07-16 | 26–29 [Eng 8:1–4] | **Plague 2 announced (Frogs):** "Go in to Pharaoh: 'Let My people go… if you refuse, I will smite all your borders with **frogs (*tzefarde'im*)**; the river shall swarm; they shall come into your house, **bedchamber, bed**, servants' houses, people, **ovens and kneading troughs**; upon you, your people and your servants'" | DIAL | S2E05 | C |
 
 ### Exodus 8 (1–28) [Eng 8:5–32]
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-08-01 | 1 [5] | "Say to Aaron: 'Stretch forth your hand with your staff over the rivers, canals and pools; bring up frogs upon the land'" | DIAL | S2E05 | NS |
-| E-08-02 | 2 [6] | Aaron stretches out his hand; **the frog** comes up and covers the land **[T]** (one frog that multiplied when struck) | NARR | S2E05 | NS |
-| E-08-03 | 3 [7] | The magicians do so; bring up frogs | NARR | S2E05 | NS |
-| E-08-04 | 4 [8] | Pharaoh calls Moses and Aaron: "**Entreat the LORD** to take away the frogs; I will let the people go to sacrifice" | DIAL | S2E05 | NS |
-| E-08-05 | 5–7 [9–11] | Moses: "**Have this glory over me: for when** shall I entreat… that frogs be destroyed from you and your houses, and remain only in the river?"; "**Tomorrow**"; "As you say, that you may know **there is none like the LORD our God**; frogs shall depart… remain only in the river" | DIAL | S2E05 | NS |
-| E-08-06 | 8–9 [12–13] | Moses and Aaron go out; Moses cries to the LORD concerning the frogs; the frogs die out of houses, courts and fields | NARR | S2E05 | NS |
-| E-08-07 | 10 [14] | They gather them in **heaps (*chomarim chomarim*)**; the land **stinks** | NARR | S2E05 | NS |
-| E-08-08 | 11 [15] | Pharaoh sees there is **respite (*revachah*)**; hardens his heart; hearkens not | NARR | S2E05 | NS |
+| E-08-01 | 1 [5] | "Say to Aaron: 'Stretch forth your hand with your staff over the rivers, canals and pools; bring up frogs upon the land'" | DIAL | S2E05 | C |
+| E-08-02 | 2 [6] | Aaron stretches out his hand; **the frog** comes up and covers the land **[T]** (one frog that multiplied when struck) | NARR | S2E05 | C |
+| E-08-03 | 3 [7] | The magicians do so; bring up frogs | NARR | S2E05 | C |
+| E-08-04 | 4 [8] | Pharaoh calls Moses and Aaron: "**Entreat the LORD** to take away the frogs; I will let the people go to sacrifice" | DIAL | S2E05 | C |
+| E-08-05 | 5–7 [9–11] | Moses: "**Have this glory over me: for when** shall I entreat… that frogs be destroyed from you and your houses, and remain only in the river?"; "**Tomorrow**"; "As you say, that you may know **there is none like the LORD our God**; frogs shall depart… remain only in the river" | DIAL | S2E05 | C |
+| E-08-06 | 8–9 [12–13] | Moses and Aaron go out; Moses cries to the LORD concerning the frogs; the frogs die out of houses, courts and fields | NARR | S2E05 | C |
+| E-08-07 | 10 [14] | They gather them in **heaps (*chomarim chomarim*)**; the land **stinks** | NARR | S2E05 | C |
+| E-08-08 | 11 [15] | Pharaoh sees there is **respite (*revachah*)**; hardens his heart; hearkens not | NARR | S2E05 | C |
 | E-08-09 | 12 [16] | **Plague 3 (Lice, *kinim*)**, no warning: "Say to Aaron: 'Stretch out your staff, smite the **dust of the earth**; it shall become lice throughout Egypt'" **[U]** (lice/gnats) | DIAL | S2E06 | NS |
 | E-08-10 | 13 [17] | They do so; lice on man and beast; **all the dust of the earth became lice** | NARR | S2E06 | NS |
 | E-08-11 | 14 [18] | The magicians try with their secret arts and **cannot**; lice on man and beast | NARR | S2E06 | NS |
