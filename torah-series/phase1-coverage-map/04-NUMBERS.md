@@ -685,61 +685,61 @@
 | N-20-11 | 11 | **Moses lifted up his hand, and smote the rock with his rod twice; water came forth abundantly; the congregation drank, and their cattle** | NARR | S4E16 | C |
 | N-20-12 | 12 | To Moses and Aaron: "**Because you believed not in Me, to sanctify Me in the eyes of the children of Israel, therefore you shall not bring this assembly into the land which I have given them**" **[T]** (was the sin striking instead of speaking? anger? calling them "rebels"? saying "*we* bring forth"?) | DIAL | S4E16 | C |
 | N-20-13 | 13 | **These are the waters of Meribah (strife), where the children of Israel strove with the LORD, and He was sanctified in them** | NARR | S4E16 | C |
-| N-20-14 | 14 | **Moses sent messengers from Kadesh unto the king of Edom**: "**Thus says your brother Israel: You know all the travail that has befallen us**" | DIAL | S4E17 | NS |
-| N-20-15 | 15 | "**How our fathers went down into Egypt, and we dwelt in Egypt a long time; and the Egyptians dealt ill with us, and our fathers**" | DIAL | S4E17 | NS |
-| N-20-16 | 16 | "**When we cried unto the LORD, He heard our voice, and sent an angel, and brought us forth out of Egypt; and, behold, we are in Kadesh, a city in the uttermost of your border**" | DIAL | S4E17 | NS |
-| N-20-17 | 17 | "**Let us pass, I pray you, through your land; we will not pass through field or through vineyard, neither will we drink of the water of the wells; we will go along the King's Highway (*Derech ha-Melech*), we will not turn aside to the right hand nor to the left, until we have passed your border**" | DIAL | S4E17 | NS |
-| N-20-18 | 18 | **Edom**: "**You shall not pass through me, lest I come out with the sword against you**" | DIAL | S4E17 | NS |
-| N-20-19 | 19 | **The children of Israel**: "**We will go up by the highway (*ba-mesilah*); and if we drink of your water, I and my cattle, then will I give the price thereof; let me only pass through on my feet; there is no hurt**" | DIAL | S4E17 | NS |
-| N-20-20 | 20 | **Edom**: "**You shall not pass through**"; **Edom came out against him with much people, and with a strong hand** | DIAL, NARR | S4E17 | NS |
-| N-20-21 | 21 | **Thus Edom refused to give Israel passage through his border; Israel turned away from him** (not to fight a brother **[T]**) | NARR | S4E17 | NS |
-| N-20-22 | 22 | **They journeyed from Kadesh; the children of Israel, even the whole congregation, came unto Mount Hor (*Hor ha-Har*)** | ITIN | S4E17 | NS |
-| N-20-23 | 23–24 | **In Mount Hor, by the border of the land of Edom**: "**Aaron shall be gathered unto his people; for he shall not enter into the land which I have given unto the children of Israel, because you rebelled against My word at the waters of Meribah**" | DIAL | S4E17 | NS |
-| N-20-24 | 25 | "**Take Aaron and Eleazar his son, and bring them up unto Mount Hor**" | DIAL | S4E17 | NS |
-| N-20-25 | 26 | "**Strip Aaron of his garments, and put them upon Eleazar his son; and Aaron shall be gathered unto his people, and shall die there**" **[T]** (a cave; a bed; a lit candle; Aaron lies down, closes his eyes, Moses envies such a death) | DIAL | S4E17 | NS |
-| N-20-26 | 27 | **Moses did as the LORD commanded; they went up into Mount Hor in the sight of all the congregation** | NARR | S4E17 | NS |
-| N-20-27 | 28 | **Moses stripped Aaron of his garments, and put them upon Eleazar his son; Aaron died there in the top of the mount; Moses and Eleazar came down from the mount** | NARR, DEATH | S4E17 | NS |
-| N-20-28 | 29 | **When all the congregation saw that Aaron was dead (*ki gava Aharon*), they wept for Aaron thirty days, even all the house of Israel** (men and women alike: he pursued peace between husband and wife **[T]**; the Clouds of Glory depart) | DEATH | S4E17 | NS |
+| N-20-14 | 14 | **Moses sent messengers from Kadesh unto the king of Edom**: "**Thus says your brother Israel: You know all the travail that has befallen us**" | DIAL | S4E17 | C |
+| N-20-15 | 15 | "**How our fathers went down into Egypt, and we dwelt in Egypt a long time; and the Egyptians dealt ill with us, and our fathers**" | DIAL | S4E17 | C |
+| N-20-16 | 16 | "**When we cried unto the LORD, He heard our voice, and sent an angel, and brought us forth out of Egypt; and, behold, we are in Kadesh, a city in the uttermost of your border**" | DIAL | S4E17 | C |
+| N-20-17 | 17 | "**Let us pass, I pray you, through your land; we will not pass through field or through vineyard, neither will we drink of the water of the wells; we will go along the King's Highway (*Derech ha-Melech*), we will not turn aside to the right hand nor to the left, until we have passed your border**" | DIAL | S4E17 | C |
+| N-20-18 | 18 | **Edom**: "**You shall not pass through me, lest I come out with the sword against you**" | DIAL | S4E17 | C |
+| N-20-19 | 19 | **The children of Israel**: "**We will go up by the highway (*ba-mesilah*); and if we drink of your water, I and my cattle, then will I give the price thereof; let me only pass through on my feet; there is no hurt**" | DIAL | S4E17 | C |
+| N-20-20 | 20 | **Edom**: "**You shall not pass through**"; **Edom came out against him with much people, and with a strong hand** | DIAL, NARR | S4E17 | C |
+| N-20-21 | 21 | **Thus Edom refused to give Israel passage through his border; Israel turned away from him** (not to fight a brother **[T]**) | NARR | S4E17 | C |
+| N-20-22 | 22 | **They journeyed from Kadesh; the children of Israel, even the whole congregation, came unto Mount Hor (*Hor ha-Har*)** | ITIN | S4E17 | C |
+| N-20-23 | 23–24 | **In Mount Hor, by the border of the land of Edom**: "**Aaron shall be gathered unto his people; for he shall not enter into the land which I have given unto the children of Israel, because you rebelled against My word at the waters of Meribah**" | DIAL | S4E17 | C |
+| N-20-24 | 25 | "**Take Aaron and Eleazar his son, and bring them up unto Mount Hor**" | DIAL | S4E17 | C |
+| N-20-25 | 26 | "**Strip Aaron of his garments, and put them upon Eleazar his son; and Aaron shall be gathered unto his people, and shall die there**" **[T]** (a cave; a bed; a lit candle; Aaron lies down, closes his eyes, Moses envies such a death) | DIAL | S4E17 | C |
+| N-20-26 | 27 | **Moses did as the LORD commanded; they went up into Mount Hor in the sight of all the congregation** | NARR | S4E17 | C |
+| N-20-27 | 28 | **Moses stripped Aaron of his garments, and put them upon Eleazar his son; Aaron died there in the top of the mount; Moses and Eleazar came down from the mount** | NARR, DEATH | S4E17 | C |
+| N-20-28 | 29 | **When all the congregation saw that Aaron was dead (*ki gava Aharon*), they wept for Aaron thirty days, even all the house of Israel** (men and women alike: he pursued peace between husband and wife **[T]**; the Clouds of Glory depart) | DEATH | S4E17 | C |
 
 ### Numbers 21 (1–35): Arad; the Copper Serpent; Journeys; Sihon and Og
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-21-01 | 1 | **The Canaanite, the king of Arad, who dwelt in the Negev, heard tell that Israel came by the way of Atharim** **[T]** (Amalekites disguised as Canaanites, hearing Aaron died and the clouds departed); **he fought against Israel, and took some of them captive** | NARR | S4E17 | NS |
-| N-21-02 | 2 | **Israel vowed a vow unto the LORD**: "**If You will indeed deliver this people into my hand, then I will utterly destroy (*ve-hacharamti*) their cities**" | DIAL | S4E17 | NS |
-| N-21-03 | 3 | **The LORD hearkened to the voice of Israel, and delivered up the Canaanites; they utterly destroyed them and their cities; the name of the place was called Hormah** | NARR | S4E17 | NS |
-| N-21-04 | 4 | **They journeyed from Mount Hor by the way to the Reed Sea, to compass the land of Edom; the soul of the people became impatient (*vatiktzar*) because of the way** | NARR, ITIN | S4E17 | NS |
-| N-21-05 | 5 | **The people spoke against God, and against Moses**: "**Wherefore have you brought us up out of Egypt to die in the wilderness? For there is no bread, and there is no water; and our soul loathes this light bread (*ba-lechem ha-kelokel*)**" **[T]** (manna that was absorbed entirely) | DIAL | S4E17 | NS |
-| N-21-06 | 6 | **The LORD sent fiery serpents (*ha-nechashim ha-serafim*) among the people; they bit the people; much people of Israel died** **[T]** (the serpent who slandered at Eden punishes the slanderers; all food tastes as dust to it) | NARR, DEATH | S4E17 | NS |
-| N-21-07 | 7 | **The people came to Moses**: "**We have sinned, because we have spoken against the LORD, and against you; pray unto the LORD, that He take away the serpents from us**"; **Moses prayed for the people** **[T]** (Moses forgives at once) | DIAL | S4E17 | NS |
-| N-21-08 | 8 | "**Make you a fiery serpent (*saraf*), and set it upon a pole (*nes*); and it shall come to pass, that every one that is bitten, when he sees it, shall live**" | DIAL | S4E17 | NS |
-| N-21-09 | 9 | **Moses made a serpent of copper (*nechash nechoshet*), and set it upon the pole; if a serpent had bitten any man, when he looked unto the serpent of copper, he lived** **[T]** ("Does a serpent kill or give life? But when Israel looked upward and subjected their hearts to their Father in heaven"; later destroyed by King Hezekiah) | NARR | S4E17 | NS |
-| N-21-10 | 10 | **The children of Israel journeyed, and pitched in Oboth** | ITIN | S4E17 | NS |
-| N-21-11 | 11 | **They journeyed from Oboth, and pitched at Iye-abarim, in the wilderness which is in front of Moab, toward the sunrising** | ITIN | S4E17 | NS |
-| N-21-12 | 12 | **From there they journeyed, and pitched in the valley (*nachal*) of Zered** | ITIN | S4E17 | NS |
-| N-21-13 | 13 | **From there they journeyed, and pitched on the other side of the Arnon, which is in the wilderness, that comes out of the border of the Amorites**; **for Arnon is the border of Moab, between Moab and the Amorites** | ITIN | S4E17 | NS |
-| N-21-14 | 14 | "**Wherefore it is said in the Book of the Wars of the LORD (*Sefer Milchamot Adonai*)** **[U]**: **Vaheb in Suphah, and the valleys of Arnon**" **[T]** (the miracle of the Arnon gorge: the cliffs closed, crushing the Amorites hidden in caves; their blood revealed by the well) | POEM | S4E17 | NS |
-| N-21-15 | 15 | "**And the slope of the valleys that inclines toward the seat of Ar, and leans upon the border of Moab**" | POEM | S4E17 | NS |
-| N-21-16 | 16 | **From there to Beer (well); that is the well whereof the LORD said unto Moses: "Gather the people together, and I will give them water"** | ITIN, DIAL | S4E17 | NS |
-| N-21-17 | 17 | **Then sang Israel this song (*Az yashir Yisrael*)**: "**Spring up, O well, sing you unto it**" | POEM | S4E17 | NS |
-| N-21-18 | 18a | "**The well, which the princes dug, which the nobles of the people delved, with the scepter, and with their staves**" | POEM | S4E17 | NS |
-| N-21-19 | 18b | **From the wilderness to Mattanah** | ITIN | S4E17 | NS |
-| N-21-20 | 19 | **From Mattanah to Nahaliel; from Nahaliel to Bamoth** | ITIN | S4E17 | NS |
-| N-21-21 | 20 | **From Bamoth to the valley that is in the field of Moab, by the top of Pisgah, which looks down upon the desert (*ha-Yeshimon*)** | ITIN | S4E17 | NS |
-| N-21-22 | 21 | **Israel sent messengers unto Sihon king of the Amorites** | NARR | S4E17 | NS |
-| N-21-23 | 22 | "**Let me pass through your land; we will not turn aside into field, or into vineyard; we will not drink of the water of the wells; we will go by the King's Highway, until we have passed your border**" | DIAL | S4E17 | NS |
-| N-21-24 | 23 | **Sihon would not suffer Israel to pass through his border; Sihon gathered all his people together, went out against Israel into the wilderness, came to Jahaz, and fought against Israel** | NARR | S4E17 | NS |
-| N-21-25 | 24 | **Israel smote him with the edge of the sword, and possessed his land from the Arnon unto the Jabbok, even unto the children of Ammon; for the border of the children of Ammon was strong** | NARR, ITIN | S4E17 | NS |
-| N-21-26 | 25 | **Israel took all these cities; Israel dwelt in all the cities of the Amorites, in Heshbon, and in all the towns thereof (*be-chol benoteha*)** | NARR | S4E17 | NS |
-| N-21-27 | 26 | (Historical note) **Heshbon was the city of Sihon the king of the Amorites, who had fought against the former king of Moab, and taken all his land out of his hand, even unto the Arnon** | NARR | S4E17 | NS |
-| N-21-28 | 27 | **Wherefore they that speak in parables (*ha-moshlim*) say**: "**Come you to Heshbon! Let the city of Sihon be built and established!**" | POEM | S4E17 | NS |
-| N-21-29 | 28 | "**For a fire is gone out of Heshbon, a flame from the city of Sihon; it has devoured Ar of Moab, the lords of the high places of the Arnon**" | POEM | S4E17 | NS |
-| N-21-30 | 29 | "**Woe to you, Moab! You are undone, O people of Chemosh; he has given his sons as fugitives, and his daughters into captivity, unto Sihon king of the Amorites**" | POEM | S4E17 | NS |
-| N-21-31 | 30 | "**We have shot at them; Heshbon is perished even unto Dibon, and we have laid waste even unto Nophah, which reaches unto Medeba**" | POEM | S4E17 | NS |
-| N-21-32 | 31 | **Thus Israel dwelt in the land of the Amorites** | NARR | S4E17 | NS |
-| N-21-33 | 32 | **Moses sent to spy out Jazer; they took the towns thereof, and drove out the Amorites that were there** **[T]** (Moses' spies this time trusted in prayer) | NARR | S4E17 | NS |
-| N-21-34 | 33 | **They turned and went up by the way of Bashan; Og the king of Bashan went out against them, he and all his people, to battle at Edrei** **[T]** (Og: survivor of the Flood, "the fugitive" of Gen 14) | NARR | S4E17 | NS |
-| N-21-35 | 34 | "**Fear him not; for I have delivered him into your hand, and all his people, and his land; and you shall do to him as you did unto Sihon**" **[T]** (Moses feared Og's merit for informing Abraham) | DIAL | S4E17 | NS |
-| N-21-36 | 35 | **They smote him, and his sons, and all his people, until there was none left him remaining; and they possessed his land** | NARR | S4E17 | NS |
+| N-21-01 | 1 | **The Canaanite, the king of Arad, who dwelt in the Negev, heard tell that Israel came by the way of Atharim** **[T]** (Amalekites disguised as Canaanites, hearing Aaron died and the clouds departed); **he fought against Israel, and took some of them captive** | NARR | S4E17 | C |
+| N-21-02 | 2 | **Israel vowed a vow unto the LORD**: "**If You will indeed deliver this people into my hand, then I will utterly destroy (*ve-hacharamti*) their cities**" | DIAL | S4E17 | C |
+| N-21-03 | 3 | **The LORD hearkened to the voice of Israel, and delivered up the Canaanites; they utterly destroyed them and their cities; the name of the place was called Hormah** | NARR | S4E17 | C |
+| N-21-04 | 4 | **They journeyed from Mount Hor by the way to the Reed Sea, to compass the land of Edom; the soul of the people became impatient (*vatiktzar*) because of the way** | NARR, ITIN | S4E17 | C |
+| N-21-05 | 5 | **The people spoke against God, and against Moses**: "**Wherefore have you brought us up out of Egypt to die in the wilderness? For there is no bread, and there is no water; and our soul loathes this light bread (*ba-lechem ha-kelokel*)**" **[T]** (manna that was absorbed entirely) | DIAL | S4E17 | C |
+| N-21-06 | 6 | **The LORD sent fiery serpents (*ha-nechashim ha-serafim*) among the people; they bit the people; much people of Israel died** **[T]** (the serpent who slandered at Eden punishes the slanderers; all food tastes as dust to it) | NARR, DEATH | S4E17 | C |
+| N-21-07 | 7 | **The people came to Moses**: "**We have sinned, because we have spoken against the LORD, and against you; pray unto the LORD, that He take away the serpents from us**"; **Moses prayed for the people** **[T]** (Moses forgives at once) | DIAL | S4E17 | C |
+| N-21-08 | 8 | "**Make you a fiery serpent (*saraf*), and set it upon a pole (*nes*); and it shall come to pass, that every one that is bitten, when he sees it, shall live**" | DIAL | S4E17 | C |
+| N-21-09 | 9 | **Moses made a serpent of copper (*nechash nechoshet*), and set it upon the pole; if a serpent had bitten any man, when he looked unto the serpent of copper, he lived** **[T]** ("Does a serpent kill or give life? But when Israel looked upward and subjected their hearts to their Father in heaven"; later destroyed by King Hezekiah) | NARR | S4E17 | C |
+| N-21-10 | 10 | **The children of Israel journeyed, and pitched in Oboth** | ITIN | S4E17 | C |
+| N-21-11 | 11 | **They journeyed from Oboth, and pitched at Iye-abarim, in the wilderness which is in front of Moab, toward the sunrising** | ITIN | S4E17 | C |
+| N-21-12 | 12 | **From there they journeyed, and pitched in the valley (*nachal*) of Zered** | ITIN | S4E17 | C |
+| N-21-13 | 13 | **From there they journeyed, and pitched on the other side of the Arnon, which is in the wilderness, that comes out of the border of the Amorites**; **for Arnon is the border of Moab, between Moab and the Amorites** | ITIN | S4E17 | C |
+| N-21-14 | 14 | "**Wherefore it is said in the Book of the Wars of the LORD (*Sefer Milchamot Adonai*)** **[U]**: **Vaheb in Suphah, and the valleys of Arnon**" **[T]** (the miracle of the Arnon gorge: the cliffs closed, crushing the Amorites hidden in caves; their blood revealed by the well) | POEM | S4E17 | C |
+| N-21-15 | 15 | "**And the slope of the valleys that inclines toward the seat of Ar, and leans upon the border of Moab**" | POEM | S4E17 | C |
+| N-21-16 | 16 | **From there to Beer (well); that is the well whereof the LORD said unto Moses: "Gather the people together, and I will give them water"** | ITIN, DIAL | S4E17 | C |
+| N-21-17 | 17 | **Then sang Israel this song (*Az yashir Yisrael*)**: "**Spring up, O well, sing you unto it**" | POEM | S4E17 | C |
+| N-21-18 | 18a | "**The well, which the princes dug, which the nobles of the people delved, with the scepter, and with their staves**" | POEM | S4E17 | C |
+| N-21-19 | 18b | **From the wilderness to Mattanah** | ITIN | S4E17 | C |
+| N-21-20 | 19 | **From Mattanah to Nahaliel; from Nahaliel to Bamoth** | ITIN | S4E17 | C |
+| N-21-21 | 20 | **From Bamoth to the valley that is in the field of Moab, by the top of Pisgah, which looks down upon the desert (*ha-Yeshimon*)** | ITIN | S4E17 | C |
+| N-21-22 | 21 | **Israel sent messengers unto Sihon king of the Amorites** | NARR | S4E17 | C |
+| N-21-23 | 22 | "**Let me pass through your land; we will not turn aside into field, or into vineyard; we will not drink of the water of the wells; we will go by the King's Highway, until we have passed your border**" | DIAL | S4E17 | C |
+| N-21-24 | 23 | **Sihon would not suffer Israel to pass through his border; Sihon gathered all his people together, went out against Israel into the wilderness, came to Jahaz, and fought against Israel** | NARR | S4E17 | C |
+| N-21-25 | 24 | **Israel smote him with the edge of the sword, and possessed his land from the Arnon unto the Jabbok, even unto the children of Ammon; for the border of the children of Ammon was strong** | NARR, ITIN | S4E17 | C |
+| N-21-26 | 25 | **Israel took all these cities; Israel dwelt in all the cities of the Amorites, in Heshbon, and in all the towns thereof (*be-chol benoteha*)** | NARR | S4E17 | C |
+| N-21-27 | 26 | (Historical note) **Heshbon was the city of Sihon the king of the Amorites, who had fought against the former king of Moab, and taken all his land out of his hand, even unto the Arnon** | NARR | S4E17 | C |
+| N-21-28 | 27 | **Wherefore they that speak in parables (*ha-moshlim*) say**: "**Come you to Heshbon! Let the city of Sihon be built and established!**" | POEM | S4E17 | C |
+| N-21-29 | 28 | "**For a fire is gone out of Heshbon, a flame from the city of Sihon; it has devoured Ar of Moab, the lords of the high places of the Arnon**" | POEM | S4E17 | C |
+| N-21-30 | 29 | "**Woe to you, Moab! You are undone, O people of Chemosh; he has given his sons as fugitives, and his daughters into captivity, unto Sihon king of the Amorites**" | POEM | S4E17 | C |
+| N-21-31 | 30 | "**We have shot at them; Heshbon is perished even unto Dibon, and we have laid waste even unto Nophah, which reaches unto Medeba**" | POEM | S4E17 | C |
+| N-21-32 | 31 | **Thus Israel dwelt in the land of the Amorites** | NARR | S4E17 | C |
+| N-21-33 | 32 | **Moses sent to spy out Jazer; they took the towns thereof, and drove out the Amorites that were there** **[T]** (Moses' spies this time trusted in prayer) | NARR | S4E17 | C |
+| N-21-34 | 33 | **They turned and went up by the way of Bashan; Og the king of Bashan went out against them, he and all his people, to battle at Edrei** **[T]** (Og: survivor of the Flood, "the fugitive" of Gen 14) | NARR | S4E17 | C |
+| N-21-35 | 34 | "**Fear him not; for I have delivered him into your hand, and all his people, and his land; and you shall do to him as you did unto Sihon**" **[T]** (Moses feared Og's merit for informing Abraham) | DIAL | S4E17 | C |
+| N-21-36 | 35 | **They smote him, and his sons, and all his people, until there was none left him remaining; and they possessed his land** | NARR | S4E17 | C |
 
 ### Numbers 22:1
 | ID | Vv. | Content | Tags | Ep | St |
