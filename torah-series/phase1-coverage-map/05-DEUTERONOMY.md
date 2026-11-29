@@ -56,67 +56,67 @@
 ### Deuteronomy 2 (1–37)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-02-01 | 1 | "**Then we turned, and took our journey into the wilderness by the way to the Reed Sea, as the LORD spoke unto me; and we compassed Mount Seir many days**" | NARR, ITIN | S5E02 | NS |
-| D-02-02 | 2–3 | "**The LORD spoke unto me: You have compassed this mountain long enough; turn you northward**" | DIAL | S5E02 | NS |
-| D-02-03 | 4 | "**Command the people: You are to pass through the border of your brethren the children of Esau, that dwell in Seir; and they will be afraid of you; take you good heed unto yourselves therefore**" | DIAL | S5E02 | NS |
-| D-02-04 | 5 | "**Contend not with them; for I will not give you of their land, no, not so much as for the sole of the foot to tread on; because I have given Mount Seir unto Esau for a possession**" | DIAL | S5E02 | NS |
-| D-02-05 | 6 | "**You shall purchase food of them for money, that you may eat; and you shall also buy water of them for money, that you may drink**" | DIAL | S5E02 | NS |
-| D-02-06 | 7 | "**For the LORD your God has blessed you in all the work of your hand; He has known your walking through this great wilderness; these forty years the LORD your God has been with you; you have lacked nothing**" | DIAL | S5E02 | NS |
-| D-02-07 | 8 | "**So we passed by from our brethren the children of Esau, that dwell in Seir, from the way of the Arabah, from Elath and from Ezion-geber; and we turned and passed by the way of the wilderness of Moab**" | NARR, ITIN | S5E02 | NS |
-| D-02-08 | 9 | "**The LORD said unto me: Be not at enmity with Moab, neither contend with them in battle; for I will not give you of his land for a possession; because I have given Ar unto the children of Lot for a possession**" **[T]** (for the merit of Ruth, his future descendant) | DIAL | S5E02 | NS |
-| D-02-09 | 10 | (Ethnographic note) "**The Emim dwelt therein aforetime, a people great, and many, and tall, as the Anakim**" | NARR | S5E02 | NS |
-| D-02-10 | 11 | "**These also are accounted Rephaim, as the Anakim; but the Moabites call them Emim**" | NARR | S5E02 | NS |
-| D-02-11 | 12 | "**In Seir also dwelt the Horites aforetime, but the children of Esau succeeded them; and they destroyed them from before them, and dwelt in their stead; as Israel did unto the land of his possession, which the LORD gave unto them**" | NARR | S5E02 | NS |
-| D-02-12 | 13 | "**Now rise up, and get you over the brook Zered**"; "**and we went over the brook Zered**" | DIAL, ITIN | S5E02 | NS |
-| D-02-13 | 14 | "**The days in which we came from Kadesh-barnea, until we were come over the brook Zered, were thirty-eight years; until all the generation, even the men of war, were consumed from the midst of the camp, as the LORD swore unto them**" | NARR | S5E02 | NS |
-| D-02-14 | 15 | "**Moreover the hand of the LORD was against them, to discomfit them from the midst of the camp, until they were consumed**" | NARR | S5E02 | NS |
-| D-02-15 | 16–17 | "**So it came to pass, when all the men of war were consumed and dead from among the people, that the LORD spoke unto me, saying**" **[T]** (only now does God speak to Moses with affection again) | NARR | S5E02 | NS |
-| D-02-16 | 18 | "**You are this day to pass over the border of Moab, even Ar**" | DIAL | S5E02 | NS |
-| D-02-17 | 19 | "**When you come nigh over against the children of Ammon, harass them not, nor contend with them; for I will not give you of the land of the children of Ammon for a possession; because I have given it unto the children of Lot for a possession**" | DIAL | S5E02 | NS |
-| D-02-18 | 20 | (Note) "**That also is accounted a land of Rephaim: Rephaim dwelt therein aforetime; but the Ammonites call them Zamzummim**" | NARR | S5E02 | NS |
-| D-02-19 | 21 | "**A people great, and many, and tall, as the Anakim; but the LORD destroyed them before them; and they succeeded them, and dwelt in their stead**" | NARR | S5E02 | NS |
-| D-02-20 | 22 | "**As He did for the children of Esau, that dwell in Seir, when He destroyed the Horites from before them**" | NARR | S5E02 | NS |
-| D-02-21 | 23 | "**The Avvim, that dwelt in villages as far as Gaza, the Caphtorim, that came forth out of Caphtor, destroyed them, and dwelt in their stead**" **[U]** (Philistine origins) | NARR | S5E02 | NS |
-| D-02-22 | 24 | "**Rise up, take your journey, and pass over the valley of Arnon; behold, I have given into your hand Sihon the Amorite, king of Heshbon, and his land; begin to possess it, and contend with him in battle**" | DIAL | S5E02 | NS |
-| D-02-23 | 25 | "**This day will I begin to put the dread of you and the fear of you upon the peoples that are under the whole heaven, who, when they hear the report of you, shall tremble, and be in anguish because of you**" | DIAL | S5E02 | NS |
-| D-02-24 | 26 | "**I sent messengers out of the wilderness of Kedemoth unto Sihon king of Heshbon with words of peace (*divrei shalom*)**" **[T]** (Moses learned from the Torah that existed before Creation; source of offering peace before war, 20:10) | NARR | S5E02 | NS |
-| D-02-25 | 27 | "**Let me pass through your land; I will go along by the highway, I will neither turn unto the right hand nor to the left**" | DIAL | S5E02 | NS |
-| D-02-26 | 28 | "**You shall sell me food for money, that I may eat; and give me water for money, that I may drink; only let me pass through on my feet**" | DIAL | S5E02 | NS |
-| D-02-27 | 29 | "**As the children of Esau that dwell in Seir, and the Moabites that dwell in Ar, did unto me; until I shall pass over the Jordan into the land which the LORD our God gives us**" | DIAL | S5E02 | NS |
-| D-02-28 | 30 | "**But Sihon king of Heshbon would not let us pass by him; for the LORD your God hardened his spirit, and made his heart obstinate, that He might deliver him into your hand, as appears this day**" | NARR | S5E02 | NS |
-| D-02-29 | 31 | "**The LORD said unto me: Behold, I have begun to deliver up Sihon and his land before you; begin to possess his land**" | DIAL | S5E02 | NS |
-| D-02-30 | 32 | "**Then Sihon came out against us, he and all his people, unto battle at Jahaz**" | NARR | S5E02 | NS |
-| D-02-31 | 33 | "**The LORD our God delivered him up before us; and we smote him, and his sons, and all his people**" | NARR | S5E02 | NS |
-| D-02-32 | 34 | "**We took all his cities at that time, and utterly destroyed every city, the men, and the women, and the little ones; we left none remaining**" **[S]** | NARR | S5E02 | NS |
-| D-02-33 | 35 | "**Only the cattle we took for a prey unto ourselves, with the spoil of the cities which we had taken**" | NARR | S5E02 | NS |
-| D-02-34 | 36 | "**From Aroer, which is on the edge of the valley of Arnon, and from the city that is in the valley, even unto Gilead, there was not a city too high for us; the LORD our God delivered up all before us**" | NARR, ITIN | S5E02 | NS |
-| D-02-35 | 37 | "**Only to the land of the children of Ammon you came not near; all the side of the river Jabbok, and the cities of the hill-country, and wheresoever the LORD our God forbade us**" | NARR | S5E02 | NS |
+| D-02-01 | 1 | "**Then we turned, and took our journey into the wilderness by the way to the Reed Sea, as the LORD spoke unto me; and we compassed Mount Seir many days**" | NARR, ITIN | S5E02 | C |
+| D-02-02 | 2–3 | "**The LORD spoke unto me: You have compassed this mountain long enough; turn you northward**" | DIAL | S5E02 | C |
+| D-02-03 | 4 | "**Command the people: You are to pass through the border of your brethren the children of Esau, that dwell in Seir; and they will be afraid of you; take you good heed unto yourselves therefore**" | DIAL | S5E02 | C |
+| D-02-04 | 5 | "**Contend not with them; for I will not give you of their land, no, not so much as for the sole of the foot to tread on; because I have given Mount Seir unto Esau for a possession**" | DIAL | S5E02 | C |
+| D-02-05 | 6 | "**You shall purchase food of them for money, that you may eat; and you shall also buy water of them for money, that you may drink**" | DIAL | S5E02 | C |
+| D-02-06 | 7 | "**For the LORD your God has blessed you in all the work of your hand; He has known your walking through this great wilderness; these forty years the LORD your God has been with you; you have lacked nothing**" | DIAL | S5E02 | C |
+| D-02-07 | 8 | "**So we passed by from our brethren the children of Esau, that dwell in Seir, from the way of the Arabah, from Elath and from Ezion-geber; and we turned and passed by the way of the wilderness of Moab**" | NARR, ITIN | S5E02 | C |
+| D-02-08 | 9 | "**The LORD said unto me: Be not at enmity with Moab, neither contend with them in battle; for I will not give you of his land for a possession; because I have given Ar unto the children of Lot for a possession**" **[T]** (for the merit of Ruth, his future descendant) | DIAL | S5E02 | C |
+| D-02-09 | 10 | (Ethnographic note) "**The Emim dwelt therein aforetime, a people great, and many, and tall, as the Anakim**" | NARR | S5E02 | C |
+| D-02-10 | 11 | "**These also are accounted Rephaim, as the Anakim; but the Moabites call them Emim**" | NARR | S5E02 | C |
+| D-02-11 | 12 | "**In Seir also dwelt the Horites aforetime, but the children of Esau succeeded them; and they destroyed them from before them, and dwelt in their stead; as Israel did unto the land of his possession, which the LORD gave unto them**" | NARR | S5E02 | C |
+| D-02-12 | 13 | "**Now rise up, and get you over the brook Zered**"; "**and we went over the brook Zered**" | DIAL, ITIN | S5E02 | C |
+| D-02-13 | 14 | "**The days in which we came from Kadesh-barnea, until we were come over the brook Zered, were thirty-eight years; until all the generation, even the men of war, were consumed from the midst of the camp, as the LORD swore unto them**" | NARR | S5E02 | C |
+| D-02-14 | 15 | "**Moreover the hand of the LORD was against them, to discomfit them from the midst of the camp, until they were consumed**" | NARR | S5E02 | C |
+| D-02-15 | 16–17 | "**So it came to pass, when all the men of war were consumed and dead from among the people, that the LORD spoke unto me, saying**" **[T]** (only now does God speak to Moses with affection again) | NARR | S5E02 | C |
+| D-02-16 | 18 | "**You are this day to pass over the border of Moab, even Ar**" | DIAL | S5E02 | C |
+| D-02-17 | 19 | "**When you come nigh over against the children of Ammon, harass them not, nor contend with them; for I will not give you of the land of the children of Ammon for a possession; because I have given it unto the children of Lot for a possession**" | DIAL | S5E02 | C |
+| D-02-18 | 20 | (Note) "**That also is accounted a land of Rephaim: Rephaim dwelt therein aforetime; but the Ammonites call them Zamzummim**" | NARR | S5E02 | C |
+| D-02-19 | 21 | "**A people great, and many, and tall, as the Anakim; but the LORD destroyed them before them; and they succeeded them, and dwelt in their stead**" | NARR | S5E02 | C |
+| D-02-20 | 22 | "**As He did for the children of Esau, that dwell in Seir, when He destroyed the Horites from before them**" | NARR | S5E02 | C |
+| D-02-21 | 23 | "**The Avvim, that dwelt in villages as far as Gaza, the Caphtorim, that came forth out of Caphtor, destroyed them, and dwelt in their stead**" **[U]** (Philistine origins) | NARR | S5E02 | C |
+| D-02-22 | 24 | "**Rise up, take your journey, and pass over the valley of Arnon; behold, I have given into your hand Sihon the Amorite, king of Heshbon, and his land; begin to possess it, and contend with him in battle**" | DIAL | S5E02 | C |
+| D-02-23 | 25 | "**This day will I begin to put the dread of you and the fear of you upon the peoples that are under the whole heaven, who, when they hear the report of you, shall tremble, and be in anguish because of you**" | DIAL | S5E02 | C |
+| D-02-24 | 26 | "**I sent messengers out of the wilderness of Kedemoth unto Sihon king of Heshbon with words of peace (*divrei shalom*)**" **[T]** (Moses learned from the Torah that existed before Creation; source of offering peace before war, 20:10) | NARR | S5E02 | C |
+| D-02-25 | 27 | "**Let me pass through your land; I will go along by the highway, I will neither turn unto the right hand nor to the left**" | DIAL | S5E02 | C |
+| D-02-26 | 28 | "**You shall sell me food for money, that I may eat; and give me water for money, that I may drink; only let me pass through on my feet**" | DIAL | S5E02 | C |
+| D-02-27 | 29 | "**As the children of Esau that dwell in Seir, and the Moabites that dwell in Ar, did unto me; until I shall pass over the Jordan into the land which the LORD our God gives us**" | DIAL | S5E02 | C |
+| D-02-28 | 30 | "**But Sihon king of Heshbon would not let us pass by him; for the LORD your God hardened his spirit, and made his heart obstinate, that He might deliver him into your hand, as appears this day**" | NARR | S5E02 | C |
+| D-02-29 | 31 | "**The LORD said unto me: Behold, I have begun to deliver up Sihon and his land before you; begin to possess his land**" | DIAL | S5E02 | C |
+| D-02-30 | 32 | "**Then Sihon came out against us, he and all his people, unto battle at Jahaz**" | NARR | S5E02 | C |
+| D-02-31 | 33 | "**The LORD our God delivered him up before us; and we smote him, and his sons, and all his people**" | NARR | S5E02 | C |
+| D-02-32 | 34 | "**We took all his cities at that time, and utterly destroyed every city, the men, and the women, and the little ones; we left none remaining**" **[S]** | NARR | S5E02 | C |
+| D-02-33 | 35 | "**Only the cattle we took for a prey unto ourselves, with the spoil of the cities which we had taken**" | NARR | S5E02 | C |
+| D-02-34 | 36 | "**From Aroer, which is on the edge of the valley of Arnon, and from the city that is in the valley, even unto Gilead, there was not a city too high for us; the LORD our God delivered up all before us**" | NARR, ITIN | S5E02 | C |
+| D-02-35 | 37 | "**Only to the land of the children of Ammon you came not near; all the side of the river Jabbok, and the cities of the hill-country, and wheresoever the LORD our God forbade us**" | NARR | S5E02 | C |
 
 ### Deuteronomy 3 (1–22)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| D-03-01 | 1 | "**Then we turned, and went up the way to Bashan; and Og the king of Bashan came out against us, he and all his people, unto battle at Edrei**" | NARR | S5E02 | NS |
-| D-03-02 | 2 | "**The LORD said unto me: Fear him not; for I have delivered him, and all his people, and his land, into your hand; and you shall do unto him as you did unto Sihon king of the Amorites, who dwelt at Heshbon**" | DIAL | S5E02 | NS |
-| D-03-03 | 3 | "**So the LORD our God delivered into our hand Og also, the king of Bashan, and all his people; and we smote him until none was left to him remaining**" | NARR | S5E02 | NS |
-| D-03-04 | 4 | "**We took all his cities at that time; there was not a city which we took not from them; threescore cities, all the region of Argob, the kingdom of Og in Bashan**" | NARR, CENS | S5E02 | NS |
-| D-03-05 | 5 | "**All these were fortified cities, with high walls, gates, and bars; beside the unwalled towns a great many**" | NARR | S5E02 | NS |
-| D-03-06 | 6 | "**We utterly destroyed them, as we did unto Sihon king of Heshbon, utterly destroying every city, the men, and the women, and the little ones**" **[S]** | NARR | S5E02 | NS |
-| D-03-07 | 7 | "**But all the cattle, and the spoil of the cities, we took for a prey unto ourselves**" | NARR | S5E02 | NS |
-| D-03-08 | 8 | "**We took the land at that time out of the hand of the two kings of the Amorites that were beyond the Jordan, from the valley of Arnon unto Mount Hermon**" | NARR, ITIN | S5E02 | NS |
-| D-03-09 | 9 | (Note) "**Which Hermon the Sidonians call Sirion, and the Amorites call it Senir**" | NARR | S5E02 | NS |
-| D-03-10 | 10 | "**All the cities of the plain, and all Gilead, and all Bashan, unto Salcah and Edrei, cities of the kingdom of Og in Bashan**" | NARR, ITIN | S5E02 | NS |
-| D-03-11 | 11 | "**For only Og king of Bashan remained of the remnant of the Rephaim; behold, his bedstead was a bedstead of iron; is it not in Rabbah of the children of Ammon? Nine cubits was the length thereof, and four cubits the breadth of it, after the cubit of a man**" | NARR, MEAS | S5E02 | NS |
-| D-03-12 | 12 | "**This land we took in possession at that time; from Aroer, which is by the valley of Arnon, and half the hill-country of Gilead, and the cities thereof, gave I unto the Reubenites and to the Gadites**" | NARR | S5E02 | NS |
-| D-03-13 | 13 | "**The rest of Gilead, and all Bashan, the kingdom of Og, gave I unto the half-tribe of Manasseh; all the region of Argob, even all Bashan; the same is called the land of Rephaim**" | NARR | S5E02 | NS |
-| D-03-14 | 14 | "**Jair the son of Manasseh took all the region of Argob, unto the border of the Geshurites and the Maacathites, and called them, even Bashan, after his own name, Havvoth-jair, unto this day**" | NARR | S5E02 | NS |
-| D-03-15 | 15 | "**I gave Gilead unto Machir**" | NARR | S5E02 | NS |
-| D-03-16 | 16 | "**Unto the Reubenites and unto the Gadites I gave from Gilead even unto the valley of Arnon, the middle of the valley for a border; even unto the river Jabbok, which is the border of the children of Ammon**" | NARR, ITIN | S5E02 | NS |
-| D-03-17 | 17 | "**The Arabah also, the Jordan being the border thereof, from Chinnereth even unto the sea of the Arabah, even the Salt Sea, under the slopes of Pisgah eastward**" | NARR, ITIN | S5E02 | NS |
-| D-03-18 | 18 | "**I commanded you at that time, saying: The LORD your God has given you this land to possess it; you shall pass over armed before your brethren the children of Israel, all the men of valor**" | DIAL | S5E02 | NS |
-| D-03-19 | 19 | "**But your wives, and your little ones, and your cattle (I know that you have much cattle) shall abide in your cities which I have given you**" | DIAL | S5E02 | NS |
-| D-03-20 | 20 | "**Until the LORD give rest unto your brethren, as unto you, and they also possess the land which the LORD your God gives them beyond the Jordan; then shall you return every man unto his possession**" | DIAL | S5E02 | NS |
-| D-03-21 | 21 | "**I commanded Joshua at that time, saying: Your eyes have seen all that the LORD your God has done unto these two kings; so shall the LORD do unto all the kingdoms whither you go over**" | DIAL | S5E02 | NS |
-| D-03-22 | 22 | "**You shall not fear them; for the LORD your God, He it is that fights for you**" | DIAL | S5E02 | NS |
+| D-03-01 | 1 | "**Then we turned, and went up the way to Bashan; and Og the king of Bashan came out against us, he and all his people, unto battle at Edrei**" | NARR | S5E02 | C |
+| D-03-02 | 2 | "**The LORD said unto me: Fear him not; for I have delivered him, and all his people, and his land, into your hand; and you shall do unto him as you did unto Sihon king of the Amorites, who dwelt at Heshbon**" | DIAL | S5E02 | C |
+| D-03-03 | 3 | "**So the LORD our God delivered into our hand Og also, the king of Bashan, and all his people; and we smote him until none was left to him remaining**" | NARR | S5E02 | C |
+| D-03-04 | 4 | "**We took all his cities at that time; there was not a city which we took not from them; threescore cities, all the region of Argob, the kingdom of Og in Bashan**" | NARR, CENS | S5E02 | C |
+| D-03-05 | 5 | "**All these were fortified cities, with high walls, gates, and bars; beside the unwalled towns a great many**" | NARR | S5E02 | C |
+| D-03-06 | 6 | "**We utterly destroyed them, as we did unto Sihon king of Heshbon, utterly destroying every city, the men, and the women, and the little ones**" **[S]** | NARR | S5E02 | C |
+| D-03-07 | 7 | "**But all the cattle, and the spoil of the cities, we took for a prey unto ourselves**" | NARR | S5E02 | C |
+| D-03-08 | 8 | "**We took the land at that time out of the hand of the two kings of the Amorites that were beyond the Jordan, from the valley of Arnon unto Mount Hermon**" | NARR, ITIN | S5E02 | C |
+| D-03-09 | 9 | (Note) "**Which Hermon the Sidonians call Sirion, and the Amorites call it Senir**" | NARR | S5E02 | C |
+| D-03-10 | 10 | "**All the cities of the plain, and all Gilead, and all Bashan, unto Salcah and Edrei, cities of the kingdom of Og in Bashan**" | NARR, ITIN | S5E02 | C |
+| D-03-11 | 11 | "**For only Og king of Bashan remained of the remnant of the Rephaim; behold, his bedstead was a bedstead of iron; is it not in Rabbah of the children of Ammon? Nine cubits was the length thereof, and four cubits the breadth of it, after the cubit of a man**" | NARR, MEAS | S5E02 | C |
+| D-03-12 | 12 | "**This land we took in possession at that time; from Aroer, which is by the valley of Arnon, and half the hill-country of Gilead, and the cities thereof, gave I unto the Reubenites and to the Gadites**" | NARR | S5E02 | C |
+| D-03-13 | 13 | "**The rest of Gilead, and all Bashan, the kingdom of Og, gave I unto the half-tribe of Manasseh; all the region of Argob, even all Bashan; the same is called the land of Rephaim**" | NARR | S5E02 | C |
+| D-03-14 | 14 | "**Jair the son of Manasseh took all the region of Argob, unto the border of the Geshurites and the Maacathites, and called them, even Bashan, after his own name, Havvoth-jair, unto this day**" | NARR | S5E02 | C |
+| D-03-15 | 15 | "**I gave Gilead unto Machir**" | NARR | S5E02 | C |
+| D-03-16 | 16 | "**Unto the Reubenites and unto the Gadites I gave from Gilead even unto the valley of Arnon, the middle of the valley for a border; even unto the river Jabbok, which is the border of the children of Ammon**" | NARR, ITIN | S5E02 | C |
+| D-03-17 | 17 | "**The Arabah also, the Jordan being the border thereof, from Chinnereth even unto the sea of the Arabah, even the Salt Sea, under the slopes of Pisgah eastward**" | NARR, ITIN | S5E02 | C |
+| D-03-18 | 18 | "**I commanded you at that time, saying: The LORD your God has given you this land to possess it; you shall pass over armed before your brethren the children of Israel, all the men of valor**" | DIAL | S5E02 | C |
+| D-03-19 | 19 | "**But your wives, and your little ones, and your cattle (I know that you have much cattle) shall abide in your cities which I have given you**" | DIAL | S5E02 | C |
+| D-03-20 | 20 | "**Until the LORD give rest unto your brethren, as unto you, and they also possess the land which the LORD your God gives them beyond the Jordan; then shall you return every man unto his possession**" | DIAL | S5E02 | C |
+| D-03-21 | 21 | "**I commanded Joshua at that time, saying: Your eyes have seen all that the LORD your God has done unto these two kings; so shall the LORD do unto all the kingdoms whither you go over**" | DIAL | S5E02 | C |
+| D-03-22 | 22 | "**You shall not fear them; for the LORD your God, He it is that fights for you**" | DIAL | S5E02 | C |
 
 ## PARASHAT VA'ETCHANAN (3:23–7:11)
 
