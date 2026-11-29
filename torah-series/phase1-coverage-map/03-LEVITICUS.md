@@ -493,40 +493,40 @@
 ### Leviticus 16 (1–34): Yom Kippur
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-16-01 | 1 | "**After the death of the two sons of Aaron, when they drew near before the LORD, and died**" | NARR | S3E11 | NS |
-| L-16-02 | 2 | "Speak to Aaron your brother, **that he come not at all times into the holy place within the veil, before the ark-cover, that he die not; for I appear in the cloud upon the ark-cover**" | LAW | S3E11 | NS |
-| L-16-03 | 3 | "**Herewith (*be-zot*) shall Aaron come into the holy place: with a young bullock for a sin offering, and a ram for a burnt offering**" | LAW, OFFR | S3E11 | NS |
-| L-16-04 | 4 | "**He shall put on the holy linen tunic, linen breeches upon his flesh, gird with the linen sash, attire with the linen mitre; these are the holy garments**; **he shall bathe his flesh in water** and put them on" **[T]** (white garments: no gold, which recalls the Calf; five immersions and ten washings that day) | LAW | S3E11 | NS |
-| L-16-05 | 5 | "**From the congregation: two he-goats for a sin offering, one ram for a burnt offering**" | OFFR | S3E11 | NS |
-| L-16-06 | 6 | "**Aaron presents the bullock of the sin offering for himself, and makes atonement for himself and for his house**" (first confession **[T]**) | OFFR | S3E11 | NS |
-| L-16-07 | 7 | "**He takes the two goats, sets them before the LORD at the door of the Tent of Meeting**" **[T]** (identical in appearance, height, and value) | OFFR | S3E11 | NS |
-| L-16-08 | 8 | "**Aaron casts lots (*goralot*) upon the two goats: one lot for the LORD, the other lot for Azazel**" **[U][T]** (Azazel: a rugged cliff / the desert) | OFFR | S3E11 | NS |
-| L-16-09 | 9 | "**The goat upon which the lot fell for the LORD, he offers for a sin offering**" | OFFR | S3E11 | NS |
-| L-16-10 | 10 | "**The goat on which the lot fell for Azazel, set alive before the LORD, to make atonement over it, to send it away for Azazel into the wilderness**" | OFFR | S3E11 | NS |
-| L-16-11 | 11 | "**Aaron presents the bullock for himself; slaughters it**" (second confession, for the priestly house **[T]**) | OFFR | S3E11 | NS |
-| L-16-12 | 12 | "**He takes a censer full of coals of fire from off the altar before the LORD, and his hands full of sweet incense beaten small (*dakah*), and brings it within the veil**" | OFFR | S3E11 | NS |
-| L-16-13 | 13 | "**He puts the incense upon the fire before the LORD, that the cloud of the incense may cover the ark-cover that is upon the Testimony, that he die not**" | OFFR | S3E11 | NS |
-| L-16-14 | 14 | "**He takes of the blood of the bullock, sprinkles with his finger upon the ark-cover eastward; before the ark-cover sprinkles seven times**" **[T]** (counting "one, one-and-one, one-and-two…") | OFFR | S3E11 | NS |
-| L-16-15 | 15 | "**Then slaughters the goat of the sin offering for the people; brings its blood within the veil; does with its blood as with the bullock's**, sprinkling upon and before the ark-cover" | OFFR | S3E11 | NS |
-| L-16-16 | 16 | "**He makes atonement for the holy place, because of the uncleannesses of the children of Israel, their transgressions, all their sins**; **so shall he do for the Tent of Meeting that dwells with them in the midst of their uncleannesses**" | OFFR | S3E11 | NS |
-| L-16-17 | 17 | "**There shall be no man in the Tent of Meeting when he goes in to make atonement in the holy place, until he comes out**; atonement for himself, his household, **all the assembly of Israel**" | LAW | S3E11 | NS |
-| L-16-18 | 18 | "**He goes out to the altar before the LORD** (the golden altar **[T]**) **and makes atonement for it; takes of the blood of the bullock and of the goat, puts it on the horns of the altar round about**" | OFFR | S3E11 | NS |
-| L-16-19 | 19 | "**Sprinkles of the blood upon it with his finger seven times; cleanses it and hallows it from the uncleannesses** of Israel" | OFFR | S3E11 | NS |
-| L-16-20 | 20 | "**When he has made an end of atoning for the holy place, the Tent, and the altar, he presents the live goat**" | OFFR | S3E11 | NS |
-| L-16-21 | 21 | "**Aaron lays both his hands upon the head of the live goat, and confesses over it all the iniquities of the children of Israel, all their transgressions, all their sins**; puts them upon the head of the goat; **sends him away by the hand of an appointed man (*ish iti*) into the wilderness**" (third confession **[T]**; the people prostrate when the Name is spoken) | OFFR | S3E11 | NS |
-| L-16-22 | 22 | "**The goat shall bear upon him all their iniquities to a land which is cut off (*eretz gezerah*)**; he lets go the goat in the wilderness" **[T]** (pushed from the cliff; the red thread turning white) | OFFR | S3E11 | NS |
-| L-16-23 | 23 | "**Aaron comes into the Tent of Meeting, puts off the linen garments he put on when he went into the holy place, and leaves them there**" **[T]** (never worn again) | LAW | S3E11 | NS |
-| L-16-24 | 24 | "**He bathes his flesh in water in a holy place, puts on his (golden) garments, comes forth, offers his burnt offering and the burnt offering of the people**; atonement" | OFFR | S3E11 | NS |
-| L-16-25 | 25 | "**The fat of the sin offering he burns upon the altar**" | OFFR | S3E11 | NS |
-| L-16-26 | 26 | "**He who lets go the goat for Azazel washes his clothes, bathes his flesh in water**; afterward comes into the camp" | LAW | S3E11 | NS |
-| L-16-27 | 27 | "**The bullock and the goat of the sin offering, whose blood was brought in to atone in the holy place, carried forth outside the camp; they burn in the fire their skins, flesh, and dung**" | OFFR | S3E11 | NS |
-| L-16-28 | 28 | "**He who burns them washes his clothes, bathes his flesh**; afterward comes into the camp" | LAW | S3E11 | NS |
-| L-16-29 | 29 | "**A statute forever: in the seventh month, on the tenth day of the month, you shall afflict your souls (*te'anu et nafshoteichem*), and do no manner of work, the native and the stranger**" **[T]** (five afflictions: no eating or drinking, washing, anointing, leather shoes, marital relations) | LAW | S3E11 | NS |
-| L-16-30 | 30 | "**For on this day shall atonement be made for you, to cleanse you; from all your sins shall you be clean before the LORD**" **[T]** (sins against fellow man need reconciliation first) | LAW | S3E11 | NS |
-| L-16-31 | 31 | "**It is a Sabbath of solemn rest (*Shabbat Shabbaton*) to you; you shall afflict your souls**; a statute forever" | LAW | S3E11 | NS |
-| L-16-32 | 32 | "**The priest who shall be anointed and consecrated in his father's stead shall make the atonement**, and put on the linen garments, the holy garments" | LAW | S3E11 | NS |
-| L-16-33 | 33 | "**He shall make atonement for the holy sanctuary, the Tent of Meeting, the altar; for the priests and for all the people of the assembly**" | LAW | S3E11 | NS |
-| L-16-34 | 34 | "**This shall be an everlasting statute, to make atonement for the children of Israel because of all their sins once in the year**"; **he did as the LORD commanded Moses** **[T]** (Aaron wore the linen not for glory but to obey) | LAW, NARR | S3E11 | NS |
+| L-16-01 | 1 | "**After the death of the two sons of Aaron, when they drew near before the LORD, and died**" | NARR | S3E11 | C |
+| L-16-02 | 2 | "Speak to Aaron your brother, **that he come not at all times into the holy place within the veil, before the ark-cover, that he die not; for I appear in the cloud upon the ark-cover**" | LAW | S3E11 | C |
+| L-16-03 | 3 | "**Herewith (*be-zot*) shall Aaron come into the holy place: with a young bullock for a sin offering, and a ram for a burnt offering**" | LAW, OFFR | S3E11 | C |
+| L-16-04 | 4 | "**He shall put on the holy linen tunic, linen breeches upon his flesh, gird with the linen sash, attire with the linen mitre; these are the holy garments**; **he shall bathe his flesh in water** and put them on" **[T]** (white garments: no gold, which recalls the Calf; five immersions and ten washings that day) | LAW | S3E11 | C |
+| L-16-05 | 5 | "**From the congregation: two he-goats for a sin offering, one ram for a burnt offering**" | OFFR | S3E11 | C |
+| L-16-06 | 6 | "**Aaron presents the bullock of the sin offering for himself, and makes atonement for himself and for his house**" (first confession **[T]**) | OFFR | S3E11 | C |
+| L-16-07 | 7 | "**He takes the two goats, sets them before the LORD at the door of the Tent of Meeting**" **[T]** (identical in appearance, height, and value) | OFFR | S3E11 | C |
+| L-16-08 | 8 | "**Aaron casts lots (*goralot*) upon the two goats: one lot for the LORD, the other lot for Azazel**" **[U][T]** (Azazel: a rugged cliff / the desert) | OFFR | S3E11 | C |
+| L-16-09 | 9 | "**The goat upon which the lot fell for the LORD, he offers for a sin offering**" | OFFR | S3E11 | C |
+| L-16-10 | 10 | "**The goat on which the lot fell for Azazel, set alive before the LORD, to make atonement over it, to send it away for Azazel into the wilderness**" | OFFR | S3E11 | C |
+| L-16-11 | 11 | "**Aaron presents the bullock for himself; slaughters it**" (second confession, for the priestly house **[T]**) | OFFR | S3E11 | C |
+| L-16-12 | 12 | "**He takes a censer full of coals of fire from off the altar before the LORD, and his hands full of sweet incense beaten small (*dakah*), and brings it within the veil**" | OFFR | S3E11 | C |
+| L-16-13 | 13 | "**He puts the incense upon the fire before the LORD, that the cloud of the incense may cover the ark-cover that is upon the Testimony, that he die not**" | OFFR | S3E11 | C |
+| L-16-14 | 14 | "**He takes of the blood of the bullock, sprinkles with his finger upon the ark-cover eastward; before the ark-cover sprinkles seven times**" **[T]** (counting "one, one-and-one, one-and-two…") | OFFR | S3E11 | C |
+| L-16-15 | 15 | "**Then slaughters the goat of the sin offering for the people; brings its blood within the veil; does with its blood as with the bullock's**, sprinkling upon and before the ark-cover" | OFFR | S3E11 | C |
+| L-16-16 | 16 | "**He makes atonement for the holy place, because of the uncleannesses of the children of Israel, their transgressions, all their sins**; **so shall he do for the Tent of Meeting that dwells with them in the midst of their uncleannesses**" | OFFR | S3E11 | C |
+| L-16-17 | 17 | "**There shall be no man in the Tent of Meeting when he goes in to make atonement in the holy place, until he comes out**; atonement for himself, his household, **all the assembly of Israel**" | LAW | S3E11 | C |
+| L-16-18 | 18 | "**He goes out to the altar before the LORD** (the golden altar **[T]**) **and makes atonement for it; takes of the blood of the bullock and of the goat, puts it on the horns of the altar round about**" | OFFR | S3E11 | C |
+| L-16-19 | 19 | "**Sprinkles of the blood upon it with his finger seven times; cleanses it and hallows it from the uncleannesses** of Israel" | OFFR | S3E11 | C |
+| L-16-20 | 20 | "**When he has made an end of atoning for the holy place, the Tent, and the altar, he presents the live goat**" | OFFR | S3E11 | C |
+| L-16-21 | 21 | "**Aaron lays both his hands upon the head of the live goat, and confesses over it all the iniquities of the children of Israel, all their transgressions, all their sins**; puts them upon the head of the goat; **sends him away by the hand of an appointed man (*ish iti*) into the wilderness**" (third confession **[T]**; the people prostrate when the Name is spoken) | OFFR | S3E11 | C |
+| L-16-22 | 22 | "**The goat shall bear upon him all their iniquities to a land which is cut off (*eretz gezerah*)**; he lets go the goat in the wilderness" **[T]** (pushed from the cliff; the red thread turning white) | OFFR | S3E11 | C |
+| L-16-23 | 23 | "**Aaron comes into the Tent of Meeting, puts off the linen garments he put on when he went into the holy place, and leaves them there**" **[T]** (never worn again) | LAW | S3E11 | C |
+| L-16-24 | 24 | "**He bathes his flesh in water in a holy place, puts on his (golden) garments, comes forth, offers his burnt offering and the burnt offering of the people**; atonement" | OFFR | S3E11 | C |
+| L-16-25 | 25 | "**The fat of the sin offering he burns upon the altar**" | OFFR | S3E11 | C |
+| L-16-26 | 26 | "**He who lets go the goat for Azazel washes his clothes, bathes his flesh in water**; afterward comes into the camp" | LAW | S3E11 | C |
+| L-16-27 | 27 | "**The bullock and the goat of the sin offering, whose blood was brought in to atone in the holy place, carried forth outside the camp; they burn in the fire their skins, flesh, and dung**" | OFFR | S3E11 | C |
+| L-16-28 | 28 | "**He who burns them washes his clothes, bathes his flesh**; afterward comes into the camp" | LAW | S3E11 | C |
+| L-16-29 | 29 | "**A statute forever: in the seventh month, on the tenth day of the month, you shall afflict your souls (*te'anu et nafshoteichem*), and do no manner of work, the native and the stranger**" **[T]** (five afflictions: no eating or drinking, washing, anointing, leather shoes, marital relations) | LAW | S3E11 | C |
+| L-16-30 | 30 | "**For on this day shall atonement be made for you, to cleanse you; from all your sins shall you be clean before the LORD**" **[T]** (sins against fellow man need reconciliation first) | LAW | S3E11 | C |
+| L-16-31 | 31 | "**It is a Sabbath of solemn rest (*Shabbat Shabbaton*) to you; you shall afflict your souls**; a statute forever" | LAW | S3E11 | C |
+| L-16-32 | 32 | "**The priest who shall be anointed and consecrated in his father's stead shall make the atonement**, and put on the linen garments, the holy garments" | LAW | S3E11 | C |
+| L-16-33 | 33 | "**He shall make atonement for the holy sanctuary, the Tent of Meeting, the altar; for the priests and for all the people of the assembly**" | LAW | S3E11 | C |
+| L-16-34 | 34 | "**This shall be an everlasting statute, to make atonement for the children of Israel because of all their sins once in the year**"; **he did as the LORD commanded Moses** **[T]** (Aaron wore the linen not for glory but to obey) | LAW, NARR | S3E11 | C |
 
 ### Leviticus 17 (1–16): Slaughter and Blood
 | ID | Vv. | Content | Tags | Ep | St |
