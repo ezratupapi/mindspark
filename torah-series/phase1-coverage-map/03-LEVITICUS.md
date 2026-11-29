@@ -402,56 +402,56 @@
 ### Leviticus 14 (1–57): Purification of the Metzora; Tzara'at of Houses
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-14-01 | 1–2 | "**This shall be the law of the metzora in the day of his cleansing: he shall be brought to the priest**" | LAW | S3E09 | NS |
-| L-14-02 | 3 | "**The priest shall go forth out of the camp**; the priest looks; **if the plague of tzara'at is healed**" | LAW | S3E09 | NS |
-| L-14-03 | 4 | **Stage 1: the bird rite.** "The priest commands to take **two living clean birds (*tziporim*), cedar wood (*etz erez*), scarlet (*shni tola'at*), and hyssop (*ezov*)**" **[T]** (twittering birds for chatter; the lofty cedar for arrogance; humble hyssop and worm-dye for the cure) | OFFR | S3E09 | NS |
-| L-14-04 | 5 | "**Command to kill one of the birds in an earthen vessel over living (spring) water (*mayim chayim*)**" | OFFR | S3E09 | NS |
-| L-14-05 | 6 | "**The living bird he takes, with the cedar wood, scarlet, and hyssop; dips them and the living bird in the blood of the bird killed over the living water**" | OFFR | S3E09 | NS |
-| L-14-06 | 7 | "**Sprinkles upon him to be cleansed seven times**, pronounces him clean, **and lets go the living bird into the open field**" | OFFR | S3E09 | NS |
-| L-14-07 | 8 | "**He washes his clothes, shaves off all his hair, bathes in water; clean**; afterward he may come into the camp, **but shall dwell outside his tent seven days**" | LAW | S3E09 | NS |
-| L-14-08 | 9 | **Stage 2, seventh day**: "**He shall shave all his hair off his head, his beard, his eyebrows, all his hair**; wash his clothes, bathe his flesh; clean" | LAW | S3E09 | NS |
-| L-14-09 | 10 | **Stage 3, eighth day offerings**: "**Two he-lambs without blemish, one ewe-lamb of the first year without blemish, three tenth parts of an ephah of fine flour mixed with oil, and one *log* of oil**" | OFFR, MEAS | S3E09 | NS |
-| L-14-10 | 11 | The priest **sets the man to be cleansed, and those things, before the LORD at the door of the Tent** | OFFR | S3E09 | NS |
-| L-14-11 | 12 | Takes **one he-lamb for a guilt offering, with the log of oil; waves them** for a wave offering | OFFR | S3E09 | NS |
-| L-14-12 | 13 | **Slaughters the lamb where the sin offering and burnt offering are slaughtered, in the holy place**; as the sin offering, the guilt offering is the priest's; most holy | OFFR | S3E09 | NS |
-| L-14-13 | 14 | **Blood of the guilt offering on the tip of the right ear, the thumb of the right hand, the great toe of the right foot** of the one being cleansed | OFFR | S3E09 | NS |
-| L-14-14 | 15 | Takes of **the log of oil, pours it into the palm of his own left hand** | OFFR | S3E09 | NS |
-| L-14-15 | 16 | **Dips his right finger in the oil; sprinkles of the oil with his finger seven times before the LORD** | OFFR | S3E09 | NS |
-| L-14-16 | 17 | **Of the rest of the oil in his hand: on the right ear, right thumb, right great toe, upon the blood of the guilt offering** | OFFR | S3E09 | NS |
-| L-14-17 | 18 | **The rest of the oil in the priest's hand: upon the head** of the one being cleansed; atonement | OFFR | S3E09 | NS |
-| L-14-18 | 19 | **Offers the sin offering** (the ewe-lamb); atonement; **afterward slaughters the burnt offering** | OFFR | S3E09 | NS |
-| L-14-19 | 20 | **Offers the burnt offering and the meal offering on the altar**; atonement; **clean** | OFFR | S3E09 | NS |
-| L-14-20 | 21 | **The poor metzora**: "**If he is poor, and his means suffice not**: **one he-lamb for a guilt offering to be waved**, **one tenth of fine flour mixed with oil** for a meal offering, **a log of oil**" | OFFR, MEAS | S3E09 | NS |
-| L-14-21 | 22 | "**Two turtledoves or two young pigeons, such as his means suffice for: one a sin offering, the other a burnt offering**" | OFFR | S3E09 | NS |
-| L-14-22 | 23 | Brings them **on the eighth day** to the priest, to the door of the Tent | OFFR | S3E09 | NS |
-| L-14-23 | 24 | **Lamb of the guilt offering and the log of oil, waved** | OFFR | S3E09 | NS |
-| L-14-24 | 25 | **Lamb slaughtered; blood on right ear, right thumb, right great toe** | OFFR | S3E09 | NS |
-| L-14-25 | 26 | **Oil poured into the priest's left palm** | OFFR | S3E09 | NS |
-| L-14-26 | 27 | **Sprinkles with his right finger seven times before the LORD** | OFFR | S3E09 | NS |
-| L-14-27 | 28 | **Oil on right ear, thumb, great toe, upon the place of the blood** | OFFR | S3E09 | NS |
-| L-14-28 | 29 | **The rest of the oil upon his head**; atonement | OFFR | S3E09 | NS |
-| L-14-29 | 30–31 | **Offers one of the turtledoves or pigeons, such as his means suffice for**: one sin offering, one burnt offering, **with the meal offering**; atonement | OFFR | S3E09 | NS |
-| L-14-30 | 32 | "**This is the law of him in whom is the plague of tzara'at, whose means suffice not** for that which pertains to his cleansing" | LAW | S3E09 | NS |
-| L-14-31 | 33–34 | **Tzara'at of houses**: "**When you come into the land of Canaan, which I give you for a possession, and I put the plague of tzara'at in a house** of the land of your possession" **[T]** (a blessing in disguise: Amorites hid gold in their walls) | LAW | S3E09 | NS |
-| L-14-32 | 35 | "**He that owns the house shall come and tell the priest: 'There seems to me to be as it were a plague in the house'**" **[T]** (even a scholar says "as it were") | LAW, DIAL | S3E09 | NS |
-| L-14-33 | 36 | "**The priest commands that they empty the house (*u-finu et ha-bayit*)** before he goes in to see the plague, **that all in the house be not made unclean**" **[T]** (the Torah cares even for earthenware) | LAW | S3E09 | NS |
-| L-14-34 | 37 | The priest looks: **if the plague is in the walls, with hollow streaks (*shekarurot*), greenish or reddish, appearing lower than the wall** | LAW | S3E09 | NS |
-| L-14-35 | 38 | **The priest goes out of the house to the door; shuts up the house seven days** | LAW | S3E09 | NS |
-| L-14-36 | 39 | **Seventh day: comes again and looks: if the plague has spread in the walls** | LAW | S3E09 | NS |
-| L-14-37 | 40 | "**Command that they take out the stones in which the plague is, and cast them into an unclean place outside the city**" | LAW | S3E09 | NS |
-| L-14-38 | 41 | "**Cause the house to be scraped within round about**; **pour out the mortar they scrape off outside the city into an unclean place**" | LAW | S3E09 | NS |
-| L-14-39 | 42 | "**Take other stones, put them in place of those stones; take other mortar, and plaster (*ve-tach*) the house**" | LAW | S3E09 | NS |
-| L-14-40 | 43–44 | **If the plague comes again and breaks out**, after the stones removed, scraped and plastered: the priest looks; if spread: **a malignant tzara'at in the house; it is unclean** | LAW | S3E09 | NS |
-| L-14-41 | 45 | "**He shall break down the house, its stones, its timber, and all the mortar; carry them forth out of the city into an unclean place**" | LAW | S3E09 | NS |
-| L-14-42 | 46 | "**He who goes into the house all the while it is shut up shall be unclean until the evening**" | LAW | S3E09 | NS |
-| L-14-43 | 47 | "**He who lies in the house shall wash his clothes; he who eats in the house shall wash his clothes**" | LAW | S3E09 | NS |
-| L-14-44 | 48 | **If the plague has not spread after plastering: the priest pronounces the house clean, because the plague is healed** | LAW | S3E09 | NS |
-| L-14-45 | 49 | **To cleanse the house: two birds, cedar wood, scarlet, hyssop** | OFFR | S3E09 | NS |
-| L-14-46 | 50 | **Kills one bird in an earthen vessel over living water** | OFFR | S3E09 | NS |
-| L-14-47 | 51 | **Takes the cedar wood, hyssop, scarlet, and the living bird; dips them in the blood and the living water; sprinkles the house seven times** | OFFR | S3E09 | NS |
-| L-14-48 | 52 | **Cleanses the house** with the blood of the bird, living water, living bird, cedar wood, hyssop, scarlet | OFFR | S3E09 | NS |
-| L-14-49 | 53 | "**He shall let go the living bird out of the city into the open field**; atonement for the house; clean" | OFFR | S3E09 | NS |
-| L-14-50 | 54–57 | Summary: "**This is the law for all manner of plague of tzara'at, and for a scall; for the tzara'at of a garment, and for a house; for a rising, a scab, and a bright spot; to teach when it is unclean and when it is clean**" | LAW | S3E09 | NS |
+| L-14-01 | 1–2 | "**This shall be the law of the metzora in the day of his cleansing: he shall be brought to the priest**" | LAW | S3E09 | C |
+| L-14-02 | 3 | "**The priest shall go forth out of the camp**; the priest looks; **if the plague of tzara'at is healed**" | LAW | S3E09 | C |
+| L-14-03 | 4 | **Stage 1: the bird rite.** "The priest commands to take **two living clean birds (*tziporim*), cedar wood (*etz erez*), scarlet (*shni tola'at*), and hyssop (*ezov*)**" **[T]** (twittering birds for chatter; the lofty cedar for arrogance; humble hyssop and worm-dye for the cure) | OFFR | S3E09 | C |
+| L-14-04 | 5 | "**Command to kill one of the birds in an earthen vessel over living (spring) water (*mayim chayim*)**" | OFFR | S3E09 | C |
+| L-14-05 | 6 | "**The living bird he takes, with the cedar wood, scarlet, and hyssop; dips them and the living bird in the blood of the bird killed over the living water**" | OFFR | S3E09 | C |
+| L-14-06 | 7 | "**Sprinkles upon him to be cleansed seven times**, pronounces him clean, **and lets go the living bird into the open field**" | OFFR | S3E09 | C |
+| L-14-07 | 8 | "**He washes his clothes, shaves off all his hair, bathes in water; clean**; afterward he may come into the camp, **but shall dwell outside his tent seven days**" | LAW | S3E09 | C |
+| L-14-08 | 9 | **Stage 2, seventh day**: "**He shall shave all his hair off his head, his beard, his eyebrows, all his hair**; wash his clothes, bathe his flesh; clean" | LAW | S3E09 | C |
+| L-14-09 | 10 | **Stage 3, eighth day offerings**: "**Two he-lambs without blemish, one ewe-lamb of the first year without blemish, three tenth parts of an ephah of fine flour mixed with oil, and one *log* of oil**" | OFFR, MEAS | S3E09 | C |
+| L-14-10 | 11 | The priest **sets the man to be cleansed, and those things, before the LORD at the door of the Tent** | OFFR | S3E09 | C |
+| L-14-11 | 12 | Takes **one he-lamb for a guilt offering, with the log of oil; waves them** for a wave offering | OFFR | S3E09 | C |
+| L-14-12 | 13 | **Slaughters the lamb where the sin offering and burnt offering are slaughtered, in the holy place**; as the sin offering, the guilt offering is the priest's; most holy | OFFR | S3E09 | C |
+| L-14-13 | 14 | **Blood of the guilt offering on the tip of the right ear, the thumb of the right hand, the great toe of the right foot** of the one being cleansed | OFFR | S3E09 | C |
+| L-14-14 | 15 | Takes of **the log of oil, pours it into the palm of his own left hand** | OFFR | S3E09 | C |
+| L-14-15 | 16 | **Dips his right finger in the oil; sprinkles of the oil with his finger seven times before the LORD** | OFFR | S3E09 | C |
+| L-14-16 | 17 | **Of the rest of the oil in his hand: on the right ear, right thumb, right great toe, upon the blood of the guilt offering** | OFFR | S3E09 | C |
+| L-14-17 | 18 | **The rest of the oil in the priest's hand: upon the head** of the one being cleansed; atonement | OFFR | S3E09 | C |
+| L-14-18 | 19 | **Offers the sin offering** (the ewe-lamb); atonement; **afterward slaughters the burnt offering** | OFFR | S3E09 | C |
+| L-14-19 | 20 | **Offers the burnt offering and the meal offering on the altar**; atonement; **clean** | OFFR | S3E09 | C |
+| L-14-20 | 21 | **The poor metzora**: "**If he is poor, and his means suffice not**: **one he-lamb for a guilt offering to be waved**, **one tenth of fine flour mixed with oil** for a meal offering, **a log of oil**" | OFFR, MEAS | S3E09 | C |
+| L-14-21 | 22 | "**Two turtledoves or two young pigeons, such as his means suffice for: one a sin offering, the other a burnt offering**" | OFFR | S3E09 | C |
+| L-14-22 | 23 | Brings them **on the eighth day** to the priest, to the door of the Tent | OFFR | S3E09 | C |
+| L-14-23 | 24 | **Lamb of the guilt offering and the log of oil, waved** | OFFR | S3E09 | C |
+| L-14-24 | 25 | **Lamb slaughtered; blood on right ear, right thumb, right great toe** | OFFR | S3E09 | C |
+| L-14-25 | 26 | **Oil poured into the priest's left palm** | OFFR | S3E09 | C |
+| L-14-26 | 27 | **Sprinkles with his right finger seven times before the LORD** | OFFR | S3E09 | C |
+| L-14-27 | 28 | **Oil on right ear, thumb, great toe, upon the place of the blood** | OFFR | S3E09 | C |
+| L-14-28 | 29 | **The rest of the oil upon his head**; atonement | OFFR | S3E09 | C |
+| L-14-29 | 30–31 | **Offers one of the turtledoves or pigeons, such as his means suffice for**: one sin offering, one burnt offering, **with the meal offering**; atonement | OFFR | S3E09 | C |
+| L-14-30 | 32 | "**This is the law of him in whom is the plague of tzara'at, whose means suffice not** for that which pertains to his cleansing" | LAW | S3E09 | C |
+| L-14-31 | 33–34 | **Tzara'at of houses**: "**When you come into the land of Canaan, which I give you for a possession, and I put the plague of tzara'at in a house** of the land of your possession" **[T]** (a blessing in disguise: Amorites hid gold in their walls) | LAW | S3E09 | C |
+| L-14-32 | 35 | "**He that owns the house shall come and tell the priest: 'There seems to me to be as it were a plague in the house'**" **[T]** (even a scholar says "as it were") | LAW, DIAL | S3E09 | C |
+| L-14-33 | 36 | "**The priest commands that they empty the house (*u-finu et ha-bayit*)** before he goes in to see the plague, **that all in the house be not made unclean**" **[T]** (the Torah cares even for earthenware) | LAW | S3E09 | C |
+| L-14-34 | 37 | The priest looks: **if the plague is in the walls, with hollow streaks (*shekarurot*), greenish or reddish, appearing lower than the wall** | LAW | S3E09 | C |
+| L-14-35 | 38 | **The priest goes out of the house to the door; shuts up the house seven days** | LAW | S3E09 | C |
+| L-14-36 | 39 | **Seventh day: comes again and looks: if the plague has spread in the walls** | LAW | S3E09 | C |
+| L-14-37 | 40 | "**Command that they take out the stones in which the plague is, and cast them into an unclean place outside the city**" | LAW | S3E09 | C |
+| L-14-38 | 41 | "**Cause the house to be scraped within round about**; **pour out the mortar they scrape off outside the city into an unclean place**" | LAW | S3E09 | C |
+| L-14-39 | 42 | "**Take other stones, put them in place of those stones; take other mortar, and plaster (*ve-tach*) the house**" | LAW | S3E09 | C |
+| L-14-40 | 43–44 | **If the plague comes again and breaks out**, after the stones removed, scraped and plastered: the priest looks; if spread: **a malignant tzara'at in the house; it is unclean** | LAW | S3E09 | C |
+| L-14-41 | 45 | "**He shall break down the house, its stones, its timber, and all the mortar; carry them forth out of the city into an unclean place**" | LAW | S3E09 | C |
+| L-14-42 | 46 | "**He who goes into the house all the while it is shut up shall be unclean until the evening**" | LAW | S3E09 | C |
+| L-14-43 | 47 | "**He who lies in the house shall wash his clothes; he who eats in the house shall wash his clothes**" | LAW | S3E09 | C |
+| L-14-44 | 48 | **If the plague has not spread after plastering: the priest pronounces the house clean, because the plague is healed** | LAW | S3E09 | C |
+| L-14-45 | 49 | **To cleanse the house: two birds, cedar wood, scarlet, hyssop** | OFFR | S3E09 | C |
+| L-14-46 | 50 | **Kills one bird in an earthen vessel over living water** | OFFR | S3E09 | C |
+| L-14-47 | 51 | **Takes the cedar wood, hyssop, scarlet, and the living bird; dips them in the blood and the living water; sprinkles the house seven times** | OFFR | S3E09 | C |
+| L-14-48 | 52 | **Cleanses the house** with the blood of the bird, living water, living bird, cedar wood, hyssop, scarlet | OFFR | S3E09 | C |
+| L-14-49 | 53 | "**He shall let go the living bird out of the city into the open field**; atonement for the house; clean" | OFFR | S3E09 | C |
+| L-14-50 | 54–57 | Summary: "**This is the law for all manner of plague of tzara'at, and for a scall; for the tzara'at of a garment, and for a house; for a rising, a scab, and a bright spot; to teach when it is unclean and when it is clean**" | LAW | S3E09 | C |
 
 ### Leviticus 15 (1–33): Bodily Discharges
 | ID | Vv. | Content | Tags | Ep | St |
