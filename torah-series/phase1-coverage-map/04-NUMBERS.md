@@ -500,44 +500,44 @@
 ### Numbers 15 (1–41)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-15-01 | 1–2 | "**When you are come into the land of your habitations, which I give unto you**" (placed right after the decree, as reassurance that they will enter **[T]**) | LAW | S4E13 | NS |
-| N-15-02 | 3 | "**And will make a fire offering unto the LORD, a burnt offering, or a sacrifice, in fulfillment of a vow clearly uttered, or as a freewill offering, or in your appointed seasons, to make a sweet savor, of the herd or of the flock**" | LAW | S4E13 | NS |
-| N-15-03 | 4 | **Accompaniments (*nesachim*), for a lamb**: "**a meal offering of a tenth part of an ephah of fine flour mingled with the fourth part of a hin of oil**" | LAW, MEAS | S4E13 | NS |
-| N-15-04 | 5 | "**Wine for the drink offering, the fourth part of a hin**, for the burnt offering or for the sacrifice, for each lamb" | LAW, MEAS | S4E13 | NS |
-| N-15-05 | 6 | **For a ram**: "**a meal offering of two tenth parts of an ephah of fine flour mingled with the third part of a hin of oil**" | LAW, MEAS | S4E13 | NS |
-| N-15-06 | 7 | "**Wine for the drink offering, the third part of a hin**, of a sweet savor" | LAW, MEAS | S4E13 | NS |
-| N-15-07 | 8 | **For a bullock**: "**When you prepare a bullock for a burnt offering, or for a sacrifice, in fulfillment of a vow, or for peace offerings**" | LAW | S4E13 | NS |
-| N-15-08 | 9 | "**A meal offering of three tenth parts of an ephah of fine flour mingled with half a hin of oil**" | LAW, MEAS | S4E13 | NS |
-| N-15-09 | 10 | "**Wine for the drink offering, half a hin**, a fire offering, of a sweet savor" | LAW, MEAS | S4E13 | NS |
-| N-15-10 | 11 | "**Thus shall it be done for each bullock, for each ram, for each of the he-lambs, or of the kids**" | LAW | S4E13 | NS |
-| N-15-11 | 12 | "**According to the number that you prepare, so shall you do for every one according to their number**" | LAW | S4E13 | NS |
-| N-15-12 | 13 | "**All that are home-born shall do these things after this manner**" | LAW | S4E13 | NS |
-| N-15-13 | 14 | "**If a stranger sojourn with you… and will offer a fire offering… as you do, so he shall do**" | LAW | S4E13 | NS |
-| N-15-14 | 15 | "**As for the congregation, there shall be one statute both for you and for the stranger that sojourns with you, a statute forever throughout your generations; as you are, so shall the stranger be before the LORD**" | LAW | S4E13 | NS |
-| N-15-15 | 16 | "**One law and one ordinance shall be both for you, and for the stranger that sojourns with you**" | LAW | S4E13 | NS |
-| N-15-16 | 17–18 | "**When you come into the land whither I bring you**" | LAW | S4E13 | NS |
-| N-15-17 | 19 | "**Then it shall be, that when you eat of the bread of the land, you shall set apart a portion for a gift (*terumah*) unto the LORD**" | LAW | S4E13 | NS |
-| N-15-18 | 20 | **Challah**: "**Of the first of your dough (*reishit arisotechem*) you shall set apart a cake (*challah*) for a gift; as that which is set apart of the threshing-floor, so shall you set it apart**" **[T]** (1/24 for a household, 1/48 for a baker) | LAW | S4E13 | NS |
-| N-15-19 | 21 | "**Of the first of your dough you shall give unto the LORD a portion for a gift throughout your generations**" | LAW | S4E13 | NS |
-| N-15-20 | 22–23 | **Communal error**: "**When you shall err, and not observe all these commandments, which the LORD has spoken unto Moses, even all that the LORD has commanded you by the hand of Moses, from the day that the LORD gave commandment, and onward throughout your generations**" **[T]** (idolatry, equal to rejecting all the commandments) | LAW | S4E13 | NS |
-| N-15-21 | 24 | "**If it be done in error by the congregation, it being hid from their eyes, all the congregation shall offer one young bullock for a burnt offering, with its meal offering and drink offering, according to the ordinance, and one he-goat for a sin offering**" | OFFR | S4E13 | NS |
-| N-15-22 | 25 | "**The priest shall make atonement for all the congregation, and they shall be forgiven; for it was an error**" | LAW | S4E13 | NS |
-| N-15-23 | 26 | "**All the congregation of the children of Israel shall be forgiven, and the stranger that sojourns among them; for in respect of all the people it was done in error**" (recited at Kol Nidrei **[T]**) | LAW | S4E13 | NS |
-| N-15-24 | 27 | **Individual error**: "**If one person sin through error, then he shall offer a she-goat of the first year for a sin offering**" | OFFR | S4E13 | NS |
-| N-15-25 | 28 | "**The priest shall make atonement for the soul that errs… and he shall be forgiven**" | LAW | S4E13 | NS |
-| N-15-26 | 29 | "**You shall have one law for him that does anything in error, both for him that is home-born among the children of Israel, and for the stranger**" | LAW | S4E13 | NS |
-| N-15-27 | 30 | "**But the soul that does aught with a high hand (*be-yad ramah*), whether he be home-born or a stranger, the same blasphemes the LORD; that soul shall be cut off**" | LAW | S4E13 | NS |
-| N-15-28 | 31 | "**Because he has despised the word of the LORD, and has broken His commandment; that soul shall utterly be cut off (*hikaret tikaret*), his iniquity shall be upon him**" | LAW | S4E13 | NS |
-| N-15-29 | 32 | **The wood-gatherer (*mekoshesh*)**: "**While the children of Israel were in the wilderness, they found a man gathering sticks upon the Sabbath day**" **[T]** (Zelophehad, R. Akiva) | NARR | S4E13 | NS |
-| N-15-30 | 33 | **They that found him gathering sticks brought him unto Moses and Aaron, and unto all the congregation** | NARR | S4E13 | NS |
-| N-15-31 | 34 | **They put him in ward, because it had not been declared what should be done to him** **[T]** (it was known he deserved death, but not which death) | NARR | S4E13 | NS |
-| N-15-32 | 35 | "**The man shall surely be put to death; all the congregation shall stone him with stones without the camp**" | LAW | S4E13 | NS |
-| N-15-33 | 36 | **All the congregation brought him without the camp, and stoned him with stones, and he died**, as the LORD commanded Moses **[S]** (off-screen) | NARR, DEATH | S4E13 | NS |
-| N-15-34 | 37–38 | **Tzitzit**: "**Speak unto the children of Israel, and bid them that they make them fringes (*tzitzit*) in the corners (*kanfei*) of their garments throughout their generations, and that they put with the fringe of each corner a thread of blue (*petil tekhelet*)**" | LAW | S4E13 | NS |
-| N-15-35 | 39a | "**It shall be unto you for a fringe, that you may look upon it, and remember all the commandments of the LORD, and do them**" **[T]** (*tzitzit* = 600; + 8 strings + 5 knots = 613) | LAW | S4E13 | NS |
-| N-15-36 | 39b | "**That you go not about after your own heart and your own eyes, after which you use to go astray (*zonim*)**" | LAW | S4E13 | NS |
-| N-15-37 | 40 | "**That you may remember and do all My commandments, and be holy unto your God**" | LAW | S4E13 | NS |
-| N-15-38 | 41 | "**I am the LORD your God, who brought you out of the land of Egypt, to be your God: I am the LORD your God**" (third paragraph of the Shema **[T]**) | LAW | S4E13 | NS |
+| N-15-01 | 1–2 | "**When you are come into the land of your habitations, which I give unto you**" (placed right after the decree, as reassurance that they will enter **[T]**) | LAW | S4E13 | C |
+| N-15-02 | 3 | "**And will make a fire offering unto the LORD, a burnt offering, or a sacrifice, in fulfillment of a vow clearly uttered, or as a freewill offering, or in your appointed seasons, to make a sweet savor, of the herd or of the flock**" | LAW | S4E13 | C |
+| N-15-03 | 4 | **Accompaniments (*nesachim*), for a lamb**: "**a meal offering of a tenth part of an ephah of fine flour mingled with the fourth part of a hin of oil**" | LAW, MEAS | S4E13 | C |
+| N-15-04 | 5 | "**Wine for the drink offering, the fourth part of a hin**, for the burnt offering or for the sacrifice, for each lamb" | LAW, MEAS | S4E13 | C |
+| N-15-05 | 6 | **For a ram**: "**a meal offering of two tenth parts of an ephah of fine flour mingled with the third part of a hin of oil**" | LAW, MEAS | S4E13 | C |
+| N-15-06 | 7 | "**Wine for the drink offering, the third part of a hin**, of a sweet savor" | LAW, MEAS | S4E13 | C |
+| N-15-07 | 8 | **For a bullock**: "**When you prepare a bullock for a burnt offering, or for a sacrifice, in fulfillment of a vow, or for peace offerings**" | LAW | S4E13 | C |
+| N-15-08 | 9 | "**A meal offering of three tenth parts of an ephah of fine flour mingled with half a hin of oil**" | LAW, MEAS | S4E13 | C |
+| N-15-09 | 10 | "**Wine for the drink offering, half a hin**, a fire offering, of a sweet savor" | LAW, MEAS | S4E13 | C |
+| N-15-10 | 11 | "**Thus shall it be done for each bullock, for each ram, for each of the he-lambs, or of the kids**" | LAW | S4E13 | C |
+| N-15-11 | 12 | "**According to the number that you prepare, so shall you do for every one according to their number**" | LAW | S4E13 | C |
+| N-15-12 | 13 | "**All that are home-born shall do these things after this manner**" | LAW | S4E13 | C |
+| N-15-13 | 14 | "**If a stranger sojourn with you… and will offer a fire offering… as you do, so he shall do**" | LAW | S4E13 | C |
+| N-15-14 | 15 | "**As for the congregation, there shall be one statute both for you and for the stranger that sojourns with you, a statute forever throughout your generations; as you are, so shall the stranger be before the LORD**" | LAW | S4E13 | C |
+| N-15-15 | 16 | "**One law and one ordinance shall be both for you, and for the stranger that sojourns with you**" | LAW | S4E13 | C |
+| N-15-16 | 17–18 | "**When you come into the land whither I bring you**" | LAW | S4E13 | C |
+| N-15-17 | 19 | "**Then it shall be, that when you eat of the bread of the land, you shall set apart a portion for a gift (*terumah*) unto the LORD**" | LAW | S4E13 | C |
+| N-15-18 | 20 | **Challah**: "**Of the first of your dough (*reishit arisotechem*) you shall set apart a cake (*challah*) for a gift; as that which is set apart of the threshing-floor, so shall you set it apart**" **[T]** (1/24 for a household, 1/48 for a baker) | LAW | S4E13 | C |
+| N-15-19 | 21 | "**Of the first of your dough you shall give unto the LORD a portion for a gift throughout your generations**" | LAW | S4E13 | C |
+| N-15-20 | 22–23 | **Communal error**: "**When you shall err, and not observe all these commandments, which the LORD has spoken unto Moses, even all that the LORD has commanded you by the hand of Moses, from the day that the LORD gave commandment, and onward throughout your generations**" **[T]** (idolatry, equal to rejecting all the commandments) | LAW | S4E13 | C |
+| N-15-21 | 24 | "**If it be done in error by the congregation, it being hid from their eyes, all the congregation shall offer one young bullock for a burnt offering, with its meal offering and drink offering, according to the ordinance, and one he-goat for a sin offering**" | OFFR | S4E13 | C |
+| N-15-22 | 25 | "**The priest shall make atonement for all the congregation, and they shall be forgiven; for it was an error**" | LAW | S4E13 | C |
+| N-15-23 | 26 | "**All the congregation of the children of Israel shall be forgiven, and the stranger that sojourns among them; for in respect of all the people it was done in error**" (recited at Kol Nidrei **[T]**) | LAW | S4E13 | C |
+| N-15-24 | 27 | **Individual error**: "**If one person sin through error, then he shall offer a she-goat of the first year for a sin offering**" | OFFR | S4E13 | C |
+| N-15-25 | 28 | "**The priest shall make atonement for the soul that errs… and he shall be forgiven**" | LAW | S4E13 | C |
+| N-15-26 | 29 | "**You shall have one law for him that does anything in error, both for him that is home-born among the children of Israel, and for the stranger**" | LAW | S4E13 | C |
+| N-15-27 | 30 | "**But the soul that does aught with a high hand (*be-yad ramah*), whether he be home-born or a stranger, the same blasphemes the LORD; that soul shall be cut off**" | LAW | S4E13 | C |
+| N-15-28 | 31 | "**Because he has despised the word of the LORD, and has broken His commandment; that soul shall utterly be cut off (*hikaret tikaret*), his iniquity shall be upon him**" | LAW | S4E13 | C |
+| N-15-29 | 32 | **The wood-gatherer (*mekoshesh*)**: "**While the children of Israel were in the wilderness, they found a man gathering sticks upon the Sabbath day**" **[T]** (Zelophehad, R. Akiva) | NARR | S4E13 | C |
+| N-15-30 | 33 | **They that found him gathering sticks brought him unto Moses and Aaron, and unto all the congregation** | NARR | S4E13 | C |
+| N-15-31 | 34 | **They put him in ward, because it had not been declared what should be done to him** **[T]** (it was known he deserved death, but not which death) | NARR | S4E13 | C |
+| N-15-32 | 35 | "**The man shall surely be put to death; all the congregation shall stone him with stones without the camp**" | LAW | S4E13 | C |
+| N-15-33 | 36 | **All the congregation brought him without the camp, and stoned him with stones, and he died**, as the LORD commanded Moses **[S]** (off-screen) | NARR, DEATH | S4E13 | C |
+| N-15-34 | 37–38 | **Tzitzit**: "**Speak unto the children of Israel, and bid them that they make them fringes (*tzitzit*) in the corners (*kanfei*) of their garments throughout their generations, and that they put with the fringe of each corner a thread of blue (*petil tekhelet*)**" | LAW | S4E13 | C |
+| N-15-35 | 39a | "**It shall be unto you for a fringe, that you may look upon it, and remember all the commandments of the LORD, and do them**" **[T]** (*tzitzit* = 600; + 8 strings + 5 knots = 613) | LAW | S4E13 | C |
+| N-15-36 | 39b | "**That you go not about after your own heart and your own eyes, after which you use to go astray (*zonim*)**" | LAW | S4E13 | C |
+| N-15-37 | 40 | "**That you may remember and do all My commandments, and be holy unto your God**" | LAW | S4E13 | C |
+| N-15-38 | 41 | "**I am the LORD your God, who brought you out of the land of Egypt, to be your God: I am the LORD your God**" (third paragraph of the Shema **[T]**) | LAW | S4E13 | C |
 
 ## PARASHAT KORACH (16:1–18:32)
 
