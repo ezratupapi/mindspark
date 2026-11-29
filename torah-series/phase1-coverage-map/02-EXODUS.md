@@ -69,48 +69,48 @@
 ### Exodus 4 (1–31)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-04-01 | 1 | "**They will not believe me**, nor hearken: 'The LORD has not appeared to you'" | DIAL | S2E03 | NS |
-| E-04-02 | 2–5 | "**What is in your hand?**" "**A staff**"; "Cast it on the ground"; it becomes a **serpent (*nachash*)**; Moses flees; "Put out your hand, take it **by the tail**"; it becomes a staff in his hand; "that they may believe" | DIAL, NARR | S2E03 | NS |
-| E-04-03 | 6–7 | "Put your hand into your bosom"; it comes out **leprous (*metzora'at*), white as snow**; "Put it back"; it comes out restored like his flesh | DIAL, NARR | S2E03 | NS |
-| E-04-04 | 8–9 | "If they will not believe the first sign, they will the second; if not, take of the **water of the river**, pour on dry land; it shall become **blood** upon the dry land" | DIAL | S2E03 | NS |
-| E-04-05 | 10 | "O my Lord, **I am not a man of words**… I am **heavy of mouth and heavy of tongue**" | DIAL | S2E03 | NS |
-| E-04-06 | 11–12 | "**Who has made man's mouth?** Who makes mute or deaf, seeing or blind? Is it not I, the LORD? Now go; **I will be with your mouth** and teach you what to speak" | DIAL | S2E03 | NS |
-| E-04-07 | 13 | "O my Lord, **send, I pray, by the hand of whom You will send**" | DIAL | S2E03 | NS |
-| E-04-08 | 14–16 | The LORD's anger burns: "Is there not **Aaron your brother, the Levite**? I know he can speak well; he comes to meet you; when he sees you **he will be glad in his heart**; you shall speak to him, put words in his mouth; I will be with your mouth and his; he shall be your spokesman to the people; **you shall be to him as God**" | DIAL | S2E03 | NS |
-| E-04-09 | 17 | "Take **this staff** in your hand, with which you shall do the signs" | DIAL | S2E03 | NS |
-| E-04-10 | 18 | Moses returns to **Jether (Jethro)**: "Let me go back to my brothers in Egypt and see whether they yet live"; Jethro: "**Go in peace**" | DIAL | S2E03 | NS |
-| E-04-11 | 19 | The LORD in Midian: "Go, return to Egypt; **all the men who sought your life are dead**" | DIAL | S2E03 | NS |
-| E-04-12 | 20 | Moses takes his wife and **sons**, sets them on **a donkey**; returns to Egypt; takes **the staff of God** in his hand | NARR | S2E03 | NS |
-| E-04-13 | 21 | "When you return, do all the **wonders (*moftim*)** before Pharaoh which I put in your hand; but **I will harden his heart**, and he will not let the people go" **[T]** (free will after the first five plagues) | DIAL | S2E03 | NS |
-| E-04-14 | 22–23 | "Say to Pharaoh: 'Thus says the LORD: **Israel is My son, My firstborn**; let My son go, that he may serve Me; if you refuse, **I will slay your son, your firstborn**'" | DIAL | S2E03 | NS |
-| E-04-15 | 24 | On the way, at the **lodging place**, the LORD meets him and **seeks to kill him** **[U][T]** (delayed circumcision) | NARR | S2E03 | NS |
-| E-04-16 | 25–26 | **Zipporah** takes a **flint**, cuts off her son's foreskin, casts it at his feet: "**Surely a bridegroom of blood (*chatan damim*) you are to me**"; He lets him alone; "a bridegroom of blood, because of the circumcision" | NARR, DIAL | S2E03 | NS |
-| E-04-17 | 27 | The LORD to Aaron: "Go into the wilderness to meet Moses"; he meets him **at the mountain of God** and **kisses him** | NARR | S2E03 | NS |
-| E-04-18 | 28 | Moses tells Aaron all the words of the LORD and all the signs | NARR | S2E03 | NS |
-| E-04-19 | 29–30 | Moses and Aaron gather **all the elders**; Aaron speaks all the words; does the signs in the sight of the people | NARR | S2E03 | NS |
-| E-04-20 | 31 | The people **believe**; hear that the LORD remembered them and saw their affliction; **bow and prostrate** | NARR | S2E03 | NS |
+| E-04-01 | 1 | "**They will not believe me**, nor hearken: 'The LORD has not appeared to you'" | DIAL | S2E03 | C |
+| E-04-02 | 2–5 | "**What is in your hand?**" "**A staff**"; "Cast it on the ground"; it becomes a **serpent (*nachash*)**; Moses flees; "Put out your hand, take it **by the tail**"; it becomes a staff in his hand; "that they may believe" | DIAL, NARR | S2E03 | C |
+| E-04-03 | 6–7 | "Put your hand into your bosom"; it comes out **leprous (*metzora'at*), white as snow**; "Put it back"; it comes out restored like his flesh | DIAL, NARR | S2E03 | C |
+| E-04-04 | 8–9 | "If they will not believe the first sign, they will the second; if not, take of the **water of the river**, pour on dry land; it shall become **blood** upon the dry land" | DIAL | S2E03 | C |
+| E-04-05 | 10 | "O my Lord, **I am not a man of words**… I am **heavy of mouth and heavy of tongue**" | DIAL | S2E03 | C |
+| E-04-06 | 11–12 | "**Who has made man's mouth?** Who makes mute or deaf, seeing or blind? Is it not I, the LORD? Now go; **I will be with your mouth** and teach you what to speak" | DIAL | S2E03 | C |
+| E-04-07 | 13 | "O my Lord, **send, I pray, by the hand of whom You will send**" | DIAL | S2E03 | C |
+| E-04-08 | 14–16 | The LORD's anger burns: "Is there not **Aaron your brother, the Levite**? I know he can speak well; he comes to meet you; when he sees you **he will be glad in his heart**; you shall speak to him, put words in his mouth; I will be with your mouth and his; he shall be your spokesman to the people; **you shall be to him as God**" | DIAL | S2E03 | C |
+| E-04-09 | 17 | "Take **this staff** in your hand, with which you shall do the signs" | DIAL | S2E03 | C |
+| E-04-10 | 18 | Moses returns to **Jether (Jethro)**: "Let me go back to my brothers in Egypt and see whether they yet live"; Jethro: "**Go in peace**" | DIAL | S2E03 | C |
+| E-04-11 | 19 | The LORD in Midian: "Go, return to Egypt; **all the men who sought your life are dead**" | DIAL | S2E03 | C |
+| E-04-12 | 20 | Moses takes his wife and **sons**, sets them on **a donkey**; returns to Egypt; takes **the staff of God** in his hand | NARR | S2E03 | C |
+| E-04-13 | 21 | "When you return, do all the **wonders (*moftim*)** before Pharaoh which I put in your hand; but **I will harden his heart**, and he will not let the people go" **[T]** (free will after the first five plagues) | DIAL | S2E03 | C |
+| E-04-14 | 22–23 | "Say to Pharaoh: 'Thus says the LORD: **Israel is My son, My firstborn**; let My son go, that he may serve Me; if you refuse, **I will slay your son, your firstborn**'" | DIAL | S2E03 | C |
+| E-04-15 | 24 | On the way, at the **lodging place**, the LORD meets him and **seeks to kill him** **[U][T]** (delayed circumcision) | NARR | S2E03 | C |
+| E-04-16 | 25–26 | **Zipporah** takes a **flint**, cuts off her son's foreskin, casts it at his feet: "**Surely a bridegroom of blood (*chatan damim*) you are to me**"; He lets him alone; "a bridegroom of blood, because of the circumcision" | NARR, DIAL | S2E03 | C |
+| E-04-17 | 27 | The LORD to Aaron: "Go into the wilderness to meet Moses"; he meets him **at the mountain of God** and **kisses him** | NARR | S2E03 | C |
+| E-04-18 | 28 | Moses tells Aaron all the words of the LORD and all the signs | NARR | S2E03 | C |
+| E-04-19 | 29–30 | Moses and Aaron gather **all the elders**; Aaron speaks all the words; does the signs in the sight of the people | NARR | S2E03 | C |
+| E-04-20 | 31 | The people **believe**; hear that the LORD remembered them and saw their affliction; **bow and prostrate** | NARR | S2E03 | C |
 
 ### Exodus 5 (1–23)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-05-01 | 1 | Moses and Aaron to Pharaoh: "Thus says the LORD, God of Israel: '**Let My people go**, that they may hold a feast to Me in the wilderness'" | DIAL | S2E03 | NS |
-| E-05-02 | 2 | Pharaoh: "**Who is the LORD**, that I should hearken to His voice to let Israel go? **I know not the LORD**, nor will I let Israel go" | DIAL | S2E03 | NS |
-| E-05-03 | 3 | "The God of the Hebrews has met with us; let us go three days' journey… lest He fall upon us with **pestilence or sword**" | DIAL | S2E03 | NS |
-| E-05-04 | 4–5 | "Why do you, Moses and Aaron, loose the people from their work? **Get you to your burdens**"; "the people of the land are now many, and you make them rest from their burdens" **[T]** (the tribe of Levi exempt) | DIAL | S2E03 | NS |
-| E-05-05 | 6–9 | That day Pharaoh commands the **taskmasters (*nogsim*)** and the **officers (*shoterim*)**: "No more give the people **straw (*teven*)** to make brick; let them gather straw themselves; the **same tally of bricks** they made before; diminish nothing; they are **idle (*nirpim*)**; therefore they cry 'let us go sacrifice'; let heavier work be laid on the men… and let them not regard lying words" | DIAL, LAW | S2E03 | NS |
-| E-05-06 | 10–11 | Taskmasters and officers to the people: "Thus says Pharaoh: **I will not give you straw**; go yourselves, get straw where you can find it; not a whit of your work diminished" | DIAL | S2E03 | NS |
-| E-05-07 | 12–13 | The people scatter through all Egypt to gather **stubble (*kash*)** for straw; taskmasters hasten: "Fulfill your work, your daily task, as when there was straw" | NARR, DIAL | S2E03 | NS |
-| E-05-08 | 14 | The **Israelite officers** whom the taskmasters set over them are **beaten**: "Why have you not fulfilled your task… yesterday and today, as before?" **[S][T]** (the officers took the beatings to protect the people) | NARR, DIAL | S2E03 | NS |
-| E-05-09 | 15–16 | The officers cry to Pharaoh: "Why do you deal so with your servants? No straw given, yet they say 'make brick'; your servants are beaten, but **the fault is in your own people**" | DIAL | S2E03 | NS |
-| E-05-10 | 17–18 | "**You are idle, you are idle**; therefore you say 'let us go sacrifice'; go now and work; no straw shall be given, yet you shall deliver the tally of bricks" | DIAL | S2E03 | NS |
-| E-05-11 | 19 | The officers see they are in evil case: "You shall not diminish aught from your bricks" | NARR | S2E03 | NS |
-| E-05-12 | 20–21 | They meet Moses and Aaron standing in the way as they come from Pharaoh: "**The LORD look upon you and judge**, because you have made our savor abhorrent in Pharaoh's eyes… **to put a sword in their hand to slay us**" | DIAL | S2E03 | NS |
-| E-05-13 | 22–23 | Moses returns to the LORD: "**Lord, why have You dealt ill with this people? Why did You send me?** Since I came to Pharaoh to speak in Your name, he has dealt ill with this people; **neither have You delivered Your people at all**" | DIAL | S2E03 | NS |
+| E-05-01 | 1 | Moses and Aaron to Pharaoh: "Thus says the LORD, God of Israel: '**Let My people go**, that they may hold a feast to Me in the wilderness'" | DIAL | S2E03 | C |
+| E-05-02 | 2 | Pharaoh: "**Who is the LORD**, that I should hearken to His voice to let Israel go? **I know not the LORD**, nor will I let Israel go" | DIAL | S2E03 | C |
+| E-05-03 | 3 | "The God of the Hebrews has met with us; let us go three days' journey… lest He fall upon us with **pestilence or sword**" | DIAL | S2E03 | C |
+| E-05-04 | 4–5 | "Why do you, Moses and Aaron, loose the people from their work? **Get you to your burdens**"; "the people of the land are now many, and you make them rest from their burdens" **[T]** (the tribe of Levi exempt) | DIAL | S2E03 | C |
+| E-05-05 | 6–9 | That day Pharaoh commands the **taskmasters (*nogsim*)** and the **officers (*shoterim*)**: "No more give the people **straw (*teven*)** to make brick; let them gather straw themselves; the **same tally of bricks** they made before; diminish nothing; they are **idle (*nirpim*)**; therefore they cry 'let us go sacrifice'; let heavier work be laid on the men… and let them not regard lying words" | DIAL, LAW | S2E03 | C |
+| E-05-06 | 10–11 | Taskmasters and officers to the people: "Thus says Pharaoh: **I will not give you straw**; go yourselves, get straw where you can find it; not a whit of your work diminished" | DIAL | S2E03 | C |
+| E-05-07 | 12–13 | The people scatter through all Egypt to gather **stubble (*kash*)** for straw; taskmasters hasten: "Fulfill your work, your daily task, as when there was straw" | NARR, DIAL | S2E03 | C |
+| E-05-08 | 14 | The **Israelite officers** whom the taskmasters set over them are **beaten**: "Why have you not fulfilled your task… yesterday and today, as before?" **[S][T]** (the officers took the beatings to protect the people) | NARR, DIAL | S2E03 | C |
+| E-05-09 | 15–16 | The officers cry to Pharaoh: "Why do you deal so with your servants? No straw given, yet they say 'make brick'; your servants are beaten, but **the fault is in your own people**" | DIAL | S2E03 | C |
+| E-05-10 | 17–18 | "**You are idle, you are idle**; therefore you say 'let us go sacrifice'; go now and work; no straw shall be given, yet you shall deliver the tally of bricks" | DIAL | S2E03 | C |
+| E-05-11 | 19 | The officers see they are in evil case: "You shall not diminish aught from your bricks" | NARR | S2E03 | C |
+| E-05-12 | 20–21 | They meet Moses and Aaron standing in the way as they come from Pharaoh: "**The LORD look upon you and judge**, because you have made our savor abhorrent in Pharaoh's eyes… **to put a sword in their hand to slay us**" | DIAL | S2E03 | C |
+| E-05-13 | 22–23 | Moses returns to the LORD: "**Lord, why have You dealt ill with this people? Why did You send me?** Since I came to Pharaoh to speak in Your name, he has dealt ill with this people; **neither have You delivered Your people at all**" | DIAL | S2E03 | C |
 
 ### Exodus 6:1
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-06-01 | 1 | "**Now you shall see what I will do to Pharaoh**; by a strong hand he shall let them go, by a strong hand he shall drive them out of his land" | DIAL | S2E03 | NS |
+| E-06-01 | 1 | "**Now you shall see what I will do to Pharaoh**; by a strong hand he shall let them go, by a strong hand he shall drive them out of his land" | DIAL | S2E03 | C |
 
 ## PARASHAT VA'ERA (6:2–9:35)
 
