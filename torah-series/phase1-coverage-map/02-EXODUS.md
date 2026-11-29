@@ -450,27 +450,27 @@
 ### Exodus 19 (1–25): Arrival at Sinai
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-19-01 | 1 | **In the third month** after leaving Egypt, **the same day (*ba-yom ha-zeh*)** they come into the **wilderness of Sinai** | ITIN | S2E14 | NS |
-| E-19-02 | 2 | They depart from Rephidim; come to the wilderness of Sinai; encamp in the wilderness; **there Israel encamped (*vayichan*, singular) before the mountain** **[T]** ("as one man with one heart") | ITIN | S2E14 | NS |
-| E-19-03 | 3 | Moses goes up to God; the LORD calls from the mountain: "Thus shall you say to the **house of Jacob** **[T]** (the women) and tell the **children of Israel** (the men)" | DIAL | S2E14 | NS |
-| E-19-04 | 4 | "**You have seen what I did to the Egyptians, and how I bore you on eagles' wings** and brought you to Myself" | DIAL | S2E14 | NS |
-| E-19-05 | 5–6 | "Now if you will **hearken to My voice indeed** and keep My covenant, **you shall be My own treasure (*segulah*) from among all peoples**, for all the earth is Mine; **you shall be to Me a kingdom of priests and a holy nation**; these are the words you shall speak" | DIAL | S2E14 | NS |
-| E-19-06 | 7 | Moses calls the **elders of the people**; sets before them all these words | NARR | S2E14 | NS |
-| E-19-07 | 8 | **All the people answer together**: "**All that the LORD has spoken we will do**"; Moses reports the words of the people to the LORD | DIAL | S2E14 | NS |
-| E-19-08 | 9 | "**I come to you in a thick cloud (*av he-anan*)**, that the people may hear when I speak with you, and **believe you forever**"; Moses tells the words of the people | DIAL | S2E14 | NS |
-| E-19-09 | 10–11 | "Go to the people, **sanctify them today and tomorrow**; let them **wash their garments**; be ready **against the third day**, for on the third day the LORD will come down **in the sight of all the people** upon Mount Sinai" | DIAL, LAW | S2E14 | NS |
-| E-19-10 | 12–13 | "**Set bounds (*ve-higbalta*) for the people round about**: 'Take heed not to go up into the mount, or touch its border; **whoever touches the mount shall surely be put to death**; no hand shall touch him, but he shall surely be **stoned or shot through**; beast or man, it shall not live'; **when the ram's horn (*yovel*) sounds long, they shall come up to the mount**" | DIAL, LAW | S2E14 | NS |
-| E-19-11 | 14 | Moses goes down from the mount to the people; sanctifies the people; they wash their garments | NARR | S2E14 | NS |
-| E-19-12 | 15 | "**Be ready against the third day; come not near a woman**" | DIAL, LAW | S2E14 | NS |
-| E-19-13 | 16 | **Third day, in the morning**: **thunders (*kolot*) and lightnings**, **a thick cloud upon the mount**, the **voice of a shofar exceedingly loud**; **all the people in the camp tremble** | NARR | S2E14 | NS |
-| E-19-14 | 17 | Moses brings the people out of the camp **to meet God**; they stand **at the nether part of the mount** (*be-tachtit ha-har* **[T]**: the mountain held over them like a vat) | NARR | S2E14 | NS |
-| E-19-15 | 18 | Mount Sinai **altogether on smoke**, because the LORD descended upon it **in fire**; the smoke goes up **as the smoke of a furnace**; **the whole mount quakes greatly** | NARR | S2E14 | NS |
-| E-19-16 | 19 | The voice of the shofar **waxes louder and louder**; **Moses speaks, and God answers him by a voice** | NARR | S2E14 | NS |
-| E-19-17 | 20 | The LORD comes down upon Mount Sinai, **to the top of the mount**; calls Moses up; Moses goes up | NARR | S2E14 | NS |
-| E-19-18 | 21–22 | "Go down, **charge the people, lest they break through to the LORD to gaze**, and many of them perish; let **the priests also** **[T]** (the firstborn) that come near sanctify themselves, lest the LORD **break forth upon them**" | DIAL | S2E14 | NS |
-| E-19-19 | 23 | Moses: "The people cannot come up to Mount Sinai, for **You charged us: 'Set bounds about the mount and sanctify it'**" | DIAL | S2E14 | NS |
-| E-19-20 | 24 | "Go, get down; **come up, you and Aaron with you**; but let not the priests and the people break through to come up, lest He break forth upon them" | DIAL | S2E14 | NS |
-| E-19-21 | 25 | Moses goes down to the people and tells them | NARR | S2E14 | NS |
+| E-19-01 | 1 | **In the third month** after leaving Egypt, **the same day (*ba-yom ha-zeh*)** they come into the **wilderness of Sinai** | ITIN | S2E14 | C |
+| E-19-02 | 2 | They depart from Rephidim; come to the wilderness of Sinai; encamp in the wilderness; **there Israel encamped (*vayichan*, singular) before the mountain** **[T]** ("as one man with one heart") | ITIN | S2E14 | C |
+| E-19-03 | 3 | Moses goes up to God; the LORD calls from the mountain: "Thus shall you say to the **house of Jacob** **[T]** (the women) and tell the **children of Israel** (the men)" | DIAL | S2E14 | C |
+| E-19-04 | 4 | "**You have seen what I did to the Egyptians, and how I bore you on eagles' wings** and brought you to Myself" | DIAL | S2E14 | C |
+| E-19-05 | 5–6 | "Now if you will **hearken to My voice indeed** and keep My covenant, **you shall be My own treasure (*segulah*) from among all peoples**, for all the earth is Mine; **you shall be to Me a kingdom of priests and a holy nation**; these are the words you shall speak" | DIAL | S2E14 | C |
+| E-19-06 | 7 | Moses calls the **elders of the people**; sets before them all these words | NARR | S2E14 | C |
+| E-19-07 | 8 | **All the people answer together**: "**All that the LORD has spoken we will do**"; Moses reports the words of the people to the LORD | DIAL | S2E14 | C |
+| E-19-08 | 9 | "**I come to you in a thick cloud (*av he-anan*)**, that the people may hear when I speak with you, and **believe you forever**"; Moses tells the words of the people | DIAL | S2E14 | C |
+| E-19-09 | 10–11 | "Go to the people, **sanctify them today and tomorrow**; let them **wash their garments**; be ready **against the third day**, for on the third day the LORD will come down **in the sight of all the people** upon Mount Sinai" | DIAL, LAW | S2E14 | C |
+| E-19-10 | 12–13 | "**Set bounds (*ve-higbalta*) for the people round about**: 'Take heed not to go up into the mount, or touch its border; **whoever touches the mount shall surely be put to death**; no hand shall touch him, but he shall surely be **stoned or shot through**; beast or man, it shall not live'; **when the ram's horn (*yovel*) sounds long, they shall come up to the mount**" | DIAL, LAW | S2E14 | C |
+| E-19-11 | 14 | Moses goes down from the mount to the people; sanctifies the people; they wash their garments | NARR | S2E14 | C |
+| E-19-12 | 15 | "**Be ready against the third day; come not near a woman**" | DIAL, LAW | S2E14 | C |
+| E-19-13 | 16 | **Third day, in the morning**: **thunders (*kolot*) and lightnings**, **a thick cloud upon the mount**, the **voice of a shofar exceedingly loud**; **all the people in the camp tremble** | NARR | S2E14 | C |
+| E-19-14 | 17 | Moses brings the people out of the camp **to meet God**; they stand **at the nether part of the mount** (*be-tachtit ha-har* **[T]**: the mountain held over them like a vat) | NARR | S2E14 | C |
+| E-19-15 | 18 | Mount Sinai **altogether on smoke**, because the LORD descended upon it **in fire**; the smoke goes up **as the smoke of a furnace**; **the whole mount quakes greatly** | NARR | S2E14 | C |
+| E-19-16 | 19 | The voice of the shofar **waxes louder and louder**; **Moses speaks, and God answers him by a voice** | NARR | S2E14 | C |
+| E-19-17 | 20 | The LORD comes down upon Mount Sinai, **to the top of the mount**; calls Moses up; Moses goes up | NARR | S2E14 | C |
+| E-19-18 | 21–22 | "Go down, **charge the people, lest they break through to the LORD to gaze**, and many of them perish; let **the priests also** **[T]** (the firstborn) that come near sanctify themselves, lest the LORD **break forth upon them**" | DIAL | S2E14 | C |
+| E-19-19 | 23 | Moses: "The people cannot come up to Mount Sinai, for **You charged us: 'Set bounds about the mount and sanctify it'**" | DIAL | S2E14 | C |
+| E-19-20 | 24 | "Go, get down; **come up, you and Aaron with you**; but let not the priests and the people break through to come up, lest He break forth upon them" | DIAL | S2E14 | C |
+| E-19-21 | 25 | Moses goes down to the people and tells them | NARR | S2E14 | C |
 
 ### Exodus 20 (1–23) [Eng 1–26]: the Ten Commandments
 | ID | Vv. | Content | Tags | Ep | St |
