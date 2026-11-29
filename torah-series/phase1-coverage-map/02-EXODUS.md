@@ -33,38 +33,38 @@
 | E-02-07 | 7–8 | His sister: "Shall I go call you a **nurse of the Hebrew women**?" "**Go**"; the maiden calls the child's mother | DIAL | S2E01 | C |
 | E-02-08 | 9 | "Take this child and nurse him for me; **I will give you your wages**"; the woman nurses him | DIAL | S2E01 | C |
 | E-02-09 | 10 | The child grows; brought to Pharaoh's daughter; becomes her son; named **Moses (*Moshe*)**: "**Because I drew him out (*meshitihu*) of the water**" | DIAL | S2E01 | C |
-| E-02-10 | 11 | In those days Moses grows; goes out to **his brothers**; sees their burdens; sees an **Egyptian smiting a Hebrew**, one of his brothers | NARR | S2E02 | NS |
-| E-02-11 | 12 | Looks this way and that, sees **no man (*ein ish*)**; smites the Egyptian; **hides him in the sand** **[S]** | NARR | S2E02 | NS |
-| E-02-12 | 13 | Next day two Hebrew men striving **[T]** (Dathan and Abiram); to the wicked one: "**Why do you strike your fellow?**" | DIAL | S2E02 | NS |
-| E-02-13 | 14 | "**Who made you a prince and a judge over us?** Do you mean to kill me as you killed the Egyptian?"; Moses afraid: "**Surely the thing is known**" | DIAL | S2E02 | NS |
-| E-02-14 | 15 | Pharaoh hears; seeks to slay Moses; Moses **flees to the land of Midian**; sits down **by a well** | NARR, ITIN | S2E02 | NS |
-| E-02-15 | 16–17 | The **priest of Midian has seven daughters**; they come to draw water and fill troughs for their father's flock; **shepherds drive them away**; Moses stands up, **saves them**, waters their flock | NARR | S2E02 | NS |
-| E-02-16 | 18–19 | They come to **Reuel** (Jethro) their father: "**How is it you have come so soon today?**"; "**An Egyptian man** delivered us from the shepherds, and also drew water for us and watered the flock" | DIAL | S2E02 | NS |
-| E-02-17 | 20 | "Where is he? Why have you left the man? **Call him, that he may eat bread**" | DIAL | S2E02 | NS |
-| E-02-18 | 21 | Moses content to dwell with the man; he gives Moses **Zipporah** his daughter | NARR | S2E02 | NS |
-| E-02-19 | 22 | She bears a son; named **Gershom**: "**I have been a stranger (*ger*) in a strange land**" | GEN, DIAL | S2E02 | NS |
-| E-02-20 | 23 | In those many days **the king of Egypt dies**; Israel **sighs** by reason of the bondage, cries; their cry goes up to God | NARR | S2E02 | NS |
-| E-02-21 | 24–25 | God **hears** their groaning, **remembers** His covenant with Abraham, Isaac and Jacob; God **sees** the children of Israel; God **knows** | NARR | S2E02 | NS |
+| E-02-10 | 11 | In those days Moses grows; goes out to **his brothers**; sees their burdens; sees an **Egyptian smiting a Hebrew**, one of his brothers | NARR | S2E02 | C |
+| E-02-11 | 12 | Looks this way and that, sees **no man (*ein ish*)**; smites the Egyptian; **hides him in the sand** **[S]** | NARR | S2E02 | C |
+| E-02-12 | 13 | Next day two Hebrew men striving **[T]** (Dathan and Abiram); to the wicked one: "**Why do you strike your fellow?**" | DIAL | S2E02 | C |
+| E-02-13 | 14 | "**Who made you a prince and a judge over us?** Do you mean to kill me as you killed the Egyptian?"; Moses afraid: "**Surely the thing is known**" | DIAL | S2E02 | C |
+| E-02-14 | 15 | Pharaoh hears; seeks to slay Moses; Moses **flees to the land of Midian**; sits down **by a well** | NARR, ITIN | S2E02 | C |
+| E-02-15 | 16–17 | The **priest of Midian has seven daughters**; they come to draw water and fill troughs for their father's flock; **shepherds drive them away**; Moses stands up, **saves them**, waters their flock | NARR | S2E02 | C |
+| E-02-16 | 18–19 | They come to **Reuel** (Jethro) their father: "**How is it you have come so soon today?**"; "**An Egyptian man** delivered us from the shepherds, and also drew water for us and watered the flock" | DIAL | S2E02 | C |
+| E-02-17 | 20 | "Where is he? Why have you left the man? **Call him, that he may eat bread**" | DIAL | S2E02 | C |
+| E-02-18 | 21 | Moses content to dwell with the man; he gives Moses **Zipporah** his daughter | NARR | S2E02 | C |
+| E-02-19 | 22 | She bears a son; named **Gershom**: "**I have been a stranger (*ger*) in a strange land**" | GEN, DIAL | S2E02 | C |
+| E-02-20 | 23 | In those many days **the king of Egypt dies**; Israel **sighs** by reason of the bondage, cries; their cry goes up to God | NARR | S2E02 | C |
+| E-02-21 | 24–25 | God **hears** their groaning, **remembers** His covenant with Abraham, Isaac and Jacob; God **sees** the children of Israel; God **knows** | NARR | S2E02 | C |
 
 ### Exodus 3 (1–22): the Burning Bush
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-03-01 | 1 | Moses shepherding the flock of **Jethro** his father-in-law, priest of Midian; leads the flock **far into the wilderness** **[T]** (to avoid grazing on others' land); comes to the mountain of God, **Horeb** | NARR, ITIN | S2E02 | NS |
-| E-03-02 | 2–3 | The angel of the LORD appears **in a flame of fire out of the midst of a thornbush (*sneh*)**; the bush burns and is **not consumed**; "I will turn aside and see this great sight, why the bush is not burnt" | NARR, DIAL | S2E02 | NS |
-| E-03-03 | 4 | The LORD sees he turned aside; God calls from the bush: "**Moses, Moses**" "**Here I am**" | DIAL | S2E02 | NS |
-| E-03-04 | 5 | "Draw not near; **put off your shoes from your feet**, for the place you stand on is **holy ground**" | DIAL | S2E02 | NS |
-| E-03-05 | 6 | "**I am the God of your father, the God of Abraham, the God of Isaac, the God of Jacob**"; Moses **hides his face**, afraid to look upon God | DIAL | S2E02 | NS |
-| E-03-06 | 7–8 | "I have surely seen the affliction of My people… heard their cry because of their taskmasters; I know their pains; I have come down to deliver them… bring them up to a good and broad land, **a land flowing with milk and honey**, to the place of the **Canaanite, Hittite, Amorite, Perizzite, Hivite, Jebusite**" | DIAL | S2E02 | NS |
-| E-03-07 | 9–10 | "The cry has come to Me; I have seen the oppression; **now come, I will send you to Pharaoh**, that you bring forth My people out of Egypt" | DIAL | S2E02 | NS |
-| E-03-08 | 11 | "**Who am I** that I should go to Pharaoh, and bring forth the children of Israel?" | DIAL | S2E02 | NS |
-| E-03-09 | 12 | "**I will be with you**; this the sign that I sent you: when you have brought the people out, **you shall serve God upon this mountain**" | DIAL | S2E02 | NS |
-| E-03-10 | 13 | "When they say to me, '**What is His name?**', what shall I say?" | DIAL | S2E02 | NS |
-| E-03-11 | 14 | "**Ehyeh asher Ehyeh** (I will be what I will be); say: **Ehyeh** has sent me to you" **[T]** | DIAL | S2E02 | NS |
-| E-03-12 | 15 | "Say: **YHWH**, God of your fathers… has sent me; **this is My name forever, My memorial to all generations**" (the Name not pronounced on screen; rendered "the LORD" / *Adonai* **[T]**) | DIAL | S2E02 | NS |
-| E-03-13 | 16–17 | "Gather the **elders of Israel**: '**I have surely remembered you (*pakod pakadeti*)**… I will bring you up out of the affliction of Egypt to the land of the Canaanite…'" | DIAL | S2E02 | NS |
-| E-03-14 | 18 | "They will hearken; you and the elders go to the king: 'The LORD, **God of the Hebrews**, has met with us; let us go **three days' journey** into the wilderness to sacrifice'" | DIAL | S2E02 | NS |
-| E-03-15 | 19–20 | "I know the king of Egypt will not let you go, **except by a mighty hand**; I will stretch out My hand, smite Egypt with all My wonders; afterward he will let you go" | DIAL, PROPH | S2E02 | NS |
-| E-03-16 | 21–22 | "I will give this people favor in the Egyptians' sight; when you go you shall **not go empty**; every woman shall **ask** of her neighbor and of her who sojourns in her house **jewels of silver, gold, and garments**; put them on your sons and daughters; you shall **despoil Egypt**" | DIAL | S2E02 | NS |
+| E-03-01 | 1 | Moses shepherding the flock of **Jethro** his father-in-law, priest of Midian; leads the flock **far into the wilderness** **[T]** (to avoid grazing on others' land); comes to the mountain of God, **Horeb** | NARR, ITIN | S2E02 | C |
+| E-03-02 | 2–3 | The angel of the LORD appears **in a flame of fire out of the midst of a thornbush (*sneh*)**; the bush burns and is **not consumed**; "I will turn aside and see this great sight, why the bush is not burnt" | NARR, DIAL | S2E02 | C |
+| E-03-03 | 4 | The LORD sees he turned aside; God calls from the bush: "**Moses, Moses**" "**Here I am**" | DIAL | S2E02 | C |
+| E-03-04 | 5 | "Draw not near; **put off your shoes from your feet**, for the place you stand on is **holy ground**" | DIAL | S2E02 | C |
+| E-03-05 | 6 | "**I am the God of your father, the God of Abraham, the God of Isaac, the God of Jacob**"; Moses **hides his face**, afraid to look upon God | DIAL | S2E02 | C |
+| E-03-06 | 7–8 | "I have surely seen the affliction of My people… heard their cry because of their taskmasters; I know their pains; I have come down to deliver them… bring them up to a good and broad land, **a land flowing with milk and honey**, to the place of the **Canaanite, Hittite, Amorite, Perizzite, Hivite, Jebusite**" | DIAL | S2E02 | C |
+| E-03-07 | 9–10 | "The cry has come to Me; I have seen the oppression; **now come, I will send you to Pharaoh**, that you bring forth My people out of Egypt" | DIAL | S2E02 | C |
+| E-03-08 | 11 | "**Who am I** that I should go to Pharaoh, and bring forth the children of Israel?" | DIAL | S2E02 | C |
+| E-03-09 | 12 | "**I will be with you**; this the sign that I sent you: when you have brought the people out, **you shall serve God upon this mountain**" | DIAL | S2E02 | C |
+| E-03-10 | 13 | "When they say to me, '**What is His name?**', what shall I say?" | DIAL | S2E02 | C |
+| E-03-11 | 14 | "**Ehyeh asher Ehyeh** (I will be what I will be); say: **Ehyeh** has sent me to you" **[T]** | DIAL | S2E02 | C |
+| E-03-12 | 15 | "Say: **YHWH**, God of your fathers… has sent me; **this is My name forever, My memorial to all generations**" (the Name not pronounced on screen; rendered "the LORD" / *Adonai* **[T]**) | DIAL | S2E02 | C |
+| E-03-13 | 16–17 | "Gather the **elders of Israel**: '**I have surely remembered you (*pakod pakadeti*)**… I will bring you up out of the affliction of Egypt to the land of the Canaanite…'" | DIAL | S2E02 | C |
+| E-03-14 | 18 | "They will hearken; you and the elders go to the king: 'The LORD, **God of the Hebrews**, has met with us; let us go **three days' journey** into the wilderness to sacrifice'" | DIAL | S2E02 | C |
+| E-03-15 | 19–20 | "I know the king of Egypt will not let you go, **except by a mighty hand**; I will stretch out My hand, smite Egypt with all My wonders; afterward he will let you go" | DIAL, PROPH | S2E02 | C |
+| E-03-16 | 21–22 | "I will give this people favor in the Egyptians' sight; when you go you shall **not go empty**; every woman shall **ask** of her neighbor and of her who sojourns in her house **jewels of silver, gold, and garments**; put them on your sons and daughters; you shall **despoil Egypt**" | DIAL | S2E02 | C |
 
 ### Exodus 4 (1–31)
 | ID | Vv. | Content | Tags | Ep | St |
