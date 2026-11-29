@@ -8,31 +8,31 @@
 ### Exodus 1 (1–22)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-01-01 | 1–5 | "These are the names of the sons of Israel who came into Egypt with Jacob, each with his household": Reuben, Simeon, Levi, Judah, Issachar, Zebulun, Benjamin, Dan, Naphtali, Gad, Asher; **70 souls**; Joseph already in Egypt | GEN, CENS | S2E01 | NS |
-| E-01-02 | 6 | Joseph dies, and all his brothers, and all that generation | DEATH | S2E01 | NS |
-| E-01-03 | 7 | Israel fruitful, swarming, multiplying, exceedingly mighty; the land filled with them **[T]** (six at a birth) | NARR | S2E01 | NS |
-| E-01-04 | 8–10 | A **new king arises who did not know Joseph**; "The people of Israel are more and mightier than we; come, let us deal wisely with them, lest they multiply and, in war, join our enemies and go up from the land" | DIAL | S2E01 | NS |
-| E-01-05 | 11 | **Taskmasters (*sarei missim*)** set over them to afflict them with burdens; they build **store cities (*arei miskenot*)** for Pharaoh: **Pithom and Raamses** | NARR | S2E01 | NS |
-| E-01-06 | 12 | "The more they afflicted them, the more they multiplied and spread"; Egyptians **dread** them | NARR | S2E01 | NS |
-| E-01-07 | 13–14 | Egyptians make them serve with **rigor (*parech*)**; lives embittered with hard service in **mortar and brick** and all field work | NARR | S2E01 | NS |
-| E-01-08 | 15–16 | King to the Hebrew midwives **Shiphrah** and **Puah** **[T]** (Jochebed and Miriam): "When you deliver the Hebrew women, look upon the **birthstool (*ovnayim*)** **[U]**: if a son, kill him; if a daughter, she lives" | DIAL | S2E01 | NS |
-| E-01-09 | 17 | The midwives **fear God**; do not do as the king commanded; let the boys live | NARR | S2E01 | NS |
-| E-01-10 | 18–19 | "Why have you done this?"; "The Hebrew women are not like the Egyptian women; they are **lively (*chayot*)** and deliver before the midwife comes" | DIAL | S2E01 | NS |
-| E-01-11 | 20–21 | God deals well with the midwives; the people multiply; because they feared God, **He made them houses** **[T]** (priestly and royal dynasties) | NARR | S2E01 | NS |
-| E-01-12 | 22 | Pharaoh commands all his people: "**Every son born, cast into the Nile; every daughter let live**" | DIAL, LAW | S2E01 | NS |
+| E-01-01 | 1–5 | "These are the names of the sons of Israel who came into Egypt with Jacob, each with his household": Reuben, Simeon, Levi, Judah, Issachar, Zebulun, Benjamin, Dan, Naphtali, Gad, Asher; **70 souls**; Joseph already in Egypt | GEN, CENS | S2E01 | C |
+| E-01-02 | 6 | Joseph dies, and all his brothers, and all that generation | DEATH | S2E01 | C |
+| E-01-03 | 7 | Israel fruitful, swarming, multiplying, exceedingly mighty; the land filled with them **[T]** (six at a birth) | NARR | S2E01 | C |
+| E-01-04 | 8–10 | A **new king arises who did not know Joseph**; "The people of Israel are more and mightier than we; come, let us deal wisely with them, lest they multiply and, in war, join our enemies and go up from the land" | DIAL | S2E01 | C |
+| E-01-05 | 11 | **Taskmasters (*sarei missim*)** set over them to afflict them with burdens; they build **store cities (*arei miskenot*)** for Pharaoh: **Pithom and Raamses** | NARR | S2E01 | C |
+| E-01-06 | 12 | "The more they afflicted them, the more they multiplied and spread"; Egyptians **dread** them | NARR | S2E01 | C |
+| E-01-07 | 13–14 | Egyptians make them serve with **rigor (*parech*)**; lives embittered with hard service in **mortar and brick** and all field work | NARR | S2E01 | C |
+| E-01-08 | 15–16 | King to the Hebrew midwives **Shiphrah** and **Puah** **[T]** (Jochebed and Miriam): "When you deliver the Hebrew women, look upon the **birthstool (*ovnayim*)** **[U]**: if a son, kill him; if a daughter, she lives" | DIAL | S2E01 | C |
+| E-01-09 | 17 | The midwives **fear God**; do not do as the king commanded; let the boys live | NARR | S2E01 | C |
+| E-01-10 | 18–19 | "Why have you done this?"; "The Hebrew women are not like the Egyptian women; they are **lively (*chayot*)** and deliver before the midwife comes" | DIAL | S2E01 | C |
+| E-01-11 | 20–21 | God deals well with the midwives; the people multiply; because they feared God, **He made them houses** **[T]** (priestly and royal dynasties) | NARR | S2E01 | C |
+| E-01-12 | 22 | Pharaoh commands all his people: "**Every son born, cast into the Nile; every daughter let live**" | DIAL, LAW | S2E01 | C |
 
 ### Exodus 2 (1–25)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-02-01 | 1 | **A man of the house of Levi** (Amram, named in 6:20) takes **a daughter of Levi** (Jochebed) | NARR | S2E01 | NS |
-| E-02-02 | 2 | She conceives, bears a son; sees he is **good (*tov*)**; hides him **three months** | NARR | S2E01 | NS |
-| E-02-03 | 3 | Cannot hide him longer; an **ark (*tevah*) of bulrushes (*gome*)**, daubed with **bitumen and pitch**; puts the child in it; lays it in the **reeds (*suf*)** by the river's bank | NARR | S2E01 | NS |
-| E-02-04 | 4 | **His sister** (Miriam) stands far off to know what will be done to him | NARR | S2E01 | NS |
-| E-02-05 | 5 | **Pharaoh's daughter** **[T]** (Bityah) comes down to bathe at the river; her maidens walk along the riverside; sees the ark among the reeds; sends her maid (or "stretches out her arm" **[T]**) to fetch it | NARR | S2E01 | NS |
-| E-02-06 | 6 | Opens it, sees the child: "a boy, **weeping**"; has compassion: "**This is one of the Hebrews' children**" | DIAL | S2E01 | NS |
-| E-02-07 | 7–8 | His sister: "Shall I go call you a **nurse of the Hebrew women**?" "**Go**"; the maiden calls the child's mother | DIAL | S2E01 | NS |
-| E-02-08 | 9 | "Take this child and nurse him for me; **I will give you your wages**"; the woman nurses him | DIAL | S2E01 | NS |
-| E-02-09 | 10 | The child grows; brought to Pharaoh's daughter; becomes her son; named **Moses (*Moshe*)**: "**Because I drew him out (*meshitihu*) of the water**" | DIAL | S2E01 | NS |
+| E-02-01 | 1 | **A man of the house of Levi** (Amram, named in 6:20) takes **a daughter of Levi** (Jochebed) | NARR | S2E01 | C |
+| E-02-02 | 2 | She conceives, bears a son; sees he is **good (*tov*)**; hides him **three months** | NARR | S2E01 | C |
+| E-02-03 | 3 | Cannot hide him longer; an **ark (*tevah*) of bulrushes (*gome*)**, daubed with **bitumen and pitch**; puts the child in it; lays it in the **reeds (*suf*)** by the river's bank | NARR | S2E01 | C |
+| E-02-04 | 4 | **His sister** (Miriam) stands far off to know what will be done to him | NARR | S2E01 | C |
+| E-02-05 | 5 | **Pharaoh's daughter** **[T]** (Bityah) comes down to bathe at the river; her maidens walk along the riverside; sees the ark among the reeds; sends her maid (or "stretches out her arm" **[T]**) to fetch it | NARR | S2E01 | C |
+| E-02-06 | 6 | Opens it, sees the child: "a boy, **weeping**"; has compassion: "**This is one of the Hebrews' children**" | DIAL | S2E01 | C |
+| E-02-07 | 7–8 | His sister: "Shall I go call you a **nurse of the Hebrew women**?" "**Go**"; the maiden calls the child's mother | DIAL | S2E01 | C |
+| E-02-08 | 9 | "Take this child and nurse him for me; **I will give you your wages**"; the woman nurses him | DIAL | S2E01 | C |
+| E-02-09 | 10 | The child grows; brought to Pharaoh's daughter; becomes her son; named **Moses (*Moshe*)**: "**Because I drew him out (*meshitihu*) of the water**" | DIAL | S2E01 | C |
 | E-02-10 | 11 | In those days Moses grows; goes out to **his brothers**; sees their burdens; sees an **Egyptian smiting a Hebrew**, one of his brothers | NARR | S2E02 | NS |
 | E-02-11 | 12 | Looks this way and that, sees **no man (*ein ish*)**; smites the Egyptian; **hides him in the sand** **[S]** | NARR | S2E02 | NS |
 | E-02-12 | 13 | Next day two Hebrew men striving **[T]** (Dathan and Abiram); to the wicked one: "**Why do you strike your fellow?**" | DIAL | S2E02 | NS |

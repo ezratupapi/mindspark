@@ -7,6 +7,6 @@
 | 3. Season structures and episode list (140 episodes, ~126 h; every item assigned) | COMPLETE | `phase3-seasons-and-episodes/` |
 | 4. Screenplay: Season 1, Episode 1 | COMPLETE (S1E01) | `screenplays/season-1-genesis/` |
 | 5. Screenplays: rest of Genesis | COMPLETE | `screenplays/season-1-genesis/` |
-| 6. Screenplays: Exodus → Deuteronomy | Not started | `screenplays/` |
+| 6. Screenplays: Exodus → Deuteronomy | IN PROGRESS | `screenplays/` |
 
-Coverage tracker: 3,887 NOT STARTED · 0 IN PROGRESS · **739 COMPLETED** (screenplays through S1E38).
+Coverage tracker: 3,866 NOT STARTED · 0 IN PROGRESS · **760 COMPLETED** (screenplays through S2E01).
