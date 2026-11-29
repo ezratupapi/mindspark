@@ -635,31 +635,31 @@
 ### Leviticus 20 (1–27): Penalties **[S]**
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-20-01 | 1–2 | "**Whoever of the children of Israel, or of the strangers, gives of his seed to Molech, he shall surely be put to death; the people of the land shall stone him with stones**" | LAW | S3E14 | NS |
-| L-20-02 | 3 | "**I will set My face against that man, and cut him off**, because he gave of his seed to Molech, **to defile My sanctuary and profane My holy name**" | LAW | S3E14 | NS |
-| L-20-03 | 4–5 | "**If the people of the land hide their eyes from that man** when he gives his seed to Molech and put him not to death, **then I will set My face against that man and his family**, and cut off him and all who go astray after him to Molech" | LAW | S3E14 | NS |
-| L-20-04 | 6 | "**The soul that turns to the ghosts and familiar spirits**… I will set My face against that soul and cut him off" | LAW | S3E14 | NS |
-| L-20-05 | 7 | "**Sanctify yourselves, and be holy (*ve-hitkadishtem*)**; for I am the LORD your God" | LAW | S3E14 | NS |
-| L-20-06 | 8 | "**Keep My statutes and do them; I am the LORD who sanctifies you**" | LAW | S3E14 | NS |
-| L-20-07 | 9 | "**Whoever curses his father or his mother shall surely be put to death**; his blood shall be upon him" | LAW | S3E14 | NS |
-| L-20-08 | 10 | **Adultery**: "the man who commits adultery with another man's wife… **both the adulterer and the adulteress shall surely be put to death**" **[T]** (requires two witnesses and prior warning; capital courts rarely executed) | LAW | S3E14 | NS |
-| L-20-09 | 11 | **Father's wife**: both put to death; their blood upon them | LAW | S3E14 | NS |
-| L-20-10 | 12 | **Daughter-in-law**: both put to death; "they have wrought perversion (*tevel*)" | LAW | S3E14 | NS |
-| L-20-11 | 13 | **Male with male**: both put to death; abomination | LAW | S3E14 | NS |
-| L-20-12 | 14 | **A wife and her mother**: "**they shall be burnt with fire, both he and they; that there be no lewdness among you**" | LAW | S3E14 | NS |
-| L-20-13 | 15 | **A man with a beast**: put to death; **slay the beast** | LAW | S3E14 | NS |
-| L-20-14 | 16 | **A woman with a beast**: kill the woman and the beast | LAW | S3E14 | NS |
-| L-20-15 | 17 | **Sister** (father's or mother's daughter): "**it is a shameful thing (*chesed*, a disgrace **[T]**); they shall be cut off in the sight of the children of their people**" **[T]** (Cain's wife: early kindness for the world's sake) | LAW | S3E14 | NS |
-| L-20-16 | 18 | **A woman in her impurity**: **both cut off** | LAW | S3E14 | NS |
-| L-20-17 | 19 | **Mother's sister, father's sister**: "**they shall bear their iniquity**" | LAW | S3E14 | NS |
-| L-20-18 | 20 | **Uncle's wife**: "**they shall bear their sin; they shall die childless (*ariri*)**" | LAW | S3E14 | NS |
-| L-20-19 | 21 | **Brother's wife**: "**it is impurity (*niddah*); they shall be childless**" | LAW | S3E14 | NS |
-| L-20-20 | 22 | "**You shall keep all My statutes and ordinances and do them, that the land whither I bring you to dwell therein vomit you not out**" | LAW | S3E14 | NS |
-| L-20-21 | 23 | "**You shall not walk in the customs of the nation which I am casting out before you; for they did all these things, and therefore I abhorred them**" | LAW | S3E14 | NS |
-| L-20-22 | 24 | "**I have said to you: you shall inherit their land, and I will give it to you to possess it, a land flowing with milk and honey**; I am the LORD your God, **who has set you apart from the peoples**" | LAW | S3E14 | NS |
-| L-20-23 | 25 | "**You shall therefore separate between the clean beast and the unclean, between the unclean fowl and the clean**; you shall not make your souls detestable by beast, fowl, or anything that creeps on the ground" | LAW | S3E14 | NS |
-| L-20-24 | 26 | "**You shall be holy to Me; for I the LORD am holy, and have set you apart from the peoples, that you should be Mine**" **[T]** ("Do not say 'I loathe pork' but 'I would, but my Father in heaven decreed'") | LAW | S3E14 | NS |
-| L-20-25 | 27 | "**A man or a woman that divines by a ghost (*ov*) or a familiar spirit (*yidoni*) shall surely be put to death; they shall stone them with stones**; their blood shall be upon them" | LAW | S3E14 | NS |
+| L-20-01 | 1–2 | "**Whoever of the children of Israel, or of the strangers, gives of his seed to Molech, he shall surely be put to death; the people of the land shall stone him with stones**" | LAW | S3E14 | C |
+| L-20-02 | 3 | "**I will set My face against that man, and cut him off**, because he gave of his seed to Molech, **to defile My sanctuary and profane My holy name**" | LAW | S3E14 | C |
+| L-20-03 | 4–5 | "**If the people of the land hide their eyes from that man** when he gives his seed to Molech and put him not to death, **then I will set My face against that man and his family**, and cut off him and all who go astray after him to Molech" | LAW | S3E14 | C |
+| L-20-04 | 6 | "**The soul that turns to the ghosts and familiar spirits**… I will set My face against that soul and cut him off" | LAW | S3E14 | C |
+| L-20-05 | 7 | "**Sanctify yourselves, and be holy (*ve-hitkadishtem*)**; for I am the LORD your God" | LAW | S3E14 | C |
+| L-20-06 | 8 | "**Keep My statutes and do them; I am the LORD who sanctifies you**" | LAW | S3E14 | C |
+| L-20-07 | 9 | "**Whoever curses his father or his mother shall surely be put to death**; his blood shall be upon him" | LAW | S3E14 | C |
+| L-20-08 | 10 | **Adultery**: "the man who commits adultery with another man's wife… **both the adulterer and the adulteress shall surely be put to death**" **[T]** (requires two witnesses and prior warning; capital courts rarely executed) | LAW | S3E14 | C |
+| L-20-09 | 11 | **Father's wife**: both put to death; their blood upon them | LAW | S3E14 | C |
+| L-20-10 | 12 | **Daughter-in-law**: both put to death; "they have wrought perversion (*tevel*)" | LAW | S3E14 | C |
+| L-20-11 | 13 | **Male with male**: both put to death; abomination | LAW | S3E14 | C |
+| L-20-12 | 14 | **A wife and her mother**: "**they shall be burnt with fire, both he and they; that there be no lewdness among you**" | LAW | S3E14 | C |
+| L-20-13 | 15 | **A man with a beast**: put to death; **slay the beast** | LAW | S3E14 | C |
+| L-20-14 | 16 | **A woman with a beast**: kill the woman and the beast | LAW | S3E14 | C |
+| L-20-15 | 17 | **Sister** (father's or mother's daughter): "**it is a shameful thing (*chesed*, a disgrace **[T]**); they shall be cut off in the sight of the children of their people**" **[T]** (Cain's wife: early kindness for the world's sake) | LAW | S3E14 | C |
+| L-20-16 | 18 | **A woman in her impurity**: **both cut off** | LAW | S3E14 | C |
+| L-20-17 | 19 | **Mother's sister, father's sister**: "**they shall bear their iniquity**" | LAW | S3E14 | C |
+| L-20-18 | 20 | **Uncle's wife**: "**they shall bear their sin; they shall die childless (*ariri*)**" | LAW | S3E14 | C |
+| L-20-19 | 21 | **Brother's wife**: "**it is impurity (*niddah*); they shall be childless**" | LAW | S3E14 | C |
+| L-20-20 | 22 | "**You shall keep all My statutes and ordinances and do them, that the land whither I bring you to dwell therein vomit you not out**" | LAW | S3E14 | C |
+| L-20-21 | 23 | "**You shall not walk in the customs of the nation which I am casting out before you; for they did all these things, and therefore I abhorred them**" | LAW | S3E14 | C |
+| L-20-22 | 24 | "**I have said to you: you shall inherit their land, and I will give it to you to possess it, a land flowing with milk and honey**; I am the LORD your God, **who has set you apart from the peoples**" | LAW | S3E14 | C |
+| L-20-23 | 25 | "**You shall therefore separate between the clean beast and the unclean, between the unclean fowl and the clean**; you shall not make your souls detestable by beast, fowl, or anything that creeps on the ground" | LAW | S3E14 | C |
+| L-20-24 | 26 | "**You shall be holy to Me; for I the LORD am holy, and have set you apart from the peoples, that you should be Mine**" **[T]** ("Do not say 'I loathe pork' but 'I would, but my Father in heaven decreed'") | LAW | S3E14 | C |
+| L-20-25 | 27 | "**A man or a woman that divines by a ghost (*ov*) or a familiar spirit (*yidoni*) shall surely be put to death; they shall stone them with stones**; their blood shall be upon them" | LAW | S3E14 | C |
 
 ## PARASHAT EMOR (21:1–24:23)
 
