@@ -601,24 +601,24 @@
 ### Genesis 35 (1–29)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| G-35-01 | 1 | God: "Arise, go up to **Bethel**, dwell there, make an altar to God who appeared to you when you fled from Esau" | DIAL | S1E26 | NS |
-| G-35-02 | 2–3 | Jacob to his household: "**Put away the foreign gods** among you; purify yourselves; change your garments; let us go up to Bethel; I will make an altar to God who answered me in my day of distress" | DIAL | S1E26 | NS |
-| G-35-03 | 4 | They give him all the foreign gods and the **rings in their ears**; Jacob **buries them under the terebinth by Shechem** | NARR | S1E26 | NS |
-| G-35-04 | 5 | They journey; a **terror of God** upon the surrounding cities; no one pursues | NARR | S1E26 | NS |
-| G-35-05 | 6–7 | Jacob comes to **Luz** (Bethel) with all the people; builds an altar; calls it **El-Bethel**, for there God was revealed to him | NARR | S1E26 | NS |
-| G-35-06 | 8 | **Deborah, Rebekah's nurse, dies**; buried below Bethel under the oak; named **Allon-bacuth** (oak of weeping) **[T]** (news of Rebekah's own death) | DEATH | S1E26 | NS |
-| G-35-07 | 9–10 | God appears again on his return from Paddan-aram; blesses him: "Your name is Jacob; no longer Jacob but **Israel** shall be your name" | DIAL | S1E26 | NS |
-| G-35-08 | 11–12 | "I am **El Shaddai**; be fruitful and multiply; a nation and an assembly of nations from you; **kings shall come from your loins**; the land given to Abraham and Isaac to you and your seed" | DIAL, BLESS | S1E26 | NS |
-| G-35-09 | 13 | God goes up from him in the place where He spoke | NARR | S1E26 | NS |
-| G-35-10 | 14–15 | Jacob sets up a pillar of stone; pours a **drink offering (*nesech*)** and oil on it; names the place **Bethel** | NARR, OFFR | S1E26 | NS |
-| G-35-11 | 16–17 | They journey from Bethel; a stretch (*kivrat eretz*) from **Ephrath**; Rachel in hard labor; the midwife: "Fear not, for this too is a son for you" | NARR, DIAL | S1E26 | NS |
-| G-35-12 | 18 | As her soul departs (for she died) she names him **Ben-oni** (son of my sorrow); his father calls him **Benjamin** (son of the right hand) | DIAL, DEATH | S1E26 | NS |
-| G-35-13 | 19–20 | **Rachel dies**; buried on the way to Ephrath (**Bethlehem**); Jacob sets a pillar on her grave, "the pillar of Rachel's grave to this day" **[T]** (buried by the road so she can weep for her exiled children) | DEATH | S1E26 | NS |
-| G-35-14 | 21 | Israel journeys; tent beyond **Migdal-eder** | ITIN | S1E26 | NS |
-| G-35-15 | 22a | Reuben goes and lies with **Bilhah**, his father's concubine; "and Israel heard" **[S][T]** (Rashi: he moved Jacob's bed in protest) | NARR | S1E26 | NS |
-| G-35-16 | 22b–26 | "The sons of Jacob were twelve": Leah: **Reuben** (firstborn), **Simeon, Levi, Judah, Issachar, Zebulun**; Rachel: **Joseph, Benjamin**; Bilhah: **Dan, Naphtali**; Zilpah: **Gad, Asher**; born in Paddan-aram | GEN | S1E26 | NS |
-| G-35-17 | 27 | Jacob comes to **Isaac his father** at Mamre, Kiriath-arba (Hebron), where Abraham and Isaac sojourned | NARR | S1E26 | NS |
-| G-35-18 | 28–29 | Isaac's days **180 years**; breathes his last; gathered to his people, old and full of days; **Esau and Jacob** bury him | DEATH | S1E26 | NS |
+| G-35-01 | 1 | God: "Arise, go up to **Bethel**, dwell there, make an altar to God who appeared to you when you fled from Esau" | DIAL | S1E26 | C |
+| G-35-02 | 2–3 | Jacob to his household: "**Put away the foreign gods** among you; purify yourselves; change your garments; let us go up to Bethel; I will make an altar to God who answered me in my day of distress" | DIAL | S1E26 | C |
+| G-35-03 | 4 | They give him all the foreign gods and the **rings in their ears**; Jacob **buries them under the terebinth by Shechem** | NARR | S1E26 | C |
+| G-35-04 | 5 | They journey; a **terror of God** upon the surrounding cities; no one pursues | NARR | S1E26 | C |
+| G-35-05 | 6–7 | Jacob comes to **Luz** (Bethel) with all the people; builds an altar; calls it **El-Bethel**, for there God was revealed to him | NARR | S1E26 | C |
+| G-35-06 | 8 | **Deborah, Rebekah's nurse, dies**; buried below Bethel under the oak; named **Allon-bacuth** (oak of weeping) **[T]** (news of Rebekah's own death) | DEATH | S1E26 | C |
+| G-35-07 | 9–10 | God appears again on his return from Paddan-aram; blesses him: "Your name is Jacob; no longer Jacob but **Israel** shall be your name" | DIAL | S1E26 | C |
+| G-35-08 | 11–12 | "I am **El Shaddai**; be fruitful and multiply; a nation and an assembly of nations from you; **kings shall come from your loins**; the land given to Abraham and Isaac to you and your seed" | DIAL, BLESS | S1E26 | C |
+| G-35-09 | 13 | God goes up from him in the place where He spoke | NARR | S1E26 | C |
+| G-35-10 | 14–15 | Jacob sets up a pillar of stone; pours a **drink offering (*nesech*)** and oil on it; names the place **Bethel** | NARR, OFFR | S1E26 | C |
+| G-35-11 | 16–17 | They journey from Bethel; a stretch (*kivrat eretz*) from **Ephrath**; Rachel in hard labor; the midwife: "Fear not, for this too is a son for you" | NARR, DIAL | S1E26 | C |
+| G-35-12 | 18 | As her soul departs (for she died) she names him **Ben-oni** (son of my sorrow); his father calls him **Benjamin** (son of the right hand) | DIAL, DEATH | S1E26 | C |
+| G-35-13 | 19–20 | **Rachel dies**; buried on the way to Ephrath (**Bethlehem**); Jacob sets a pillar on her grave, "the pillar of Rachel's grave to this day" **[T]** (buried by the road so she can weep for her exiled children) | DEATH | S1E26 | C |
+| G-35-14 | 21 | Israel journeys; tent beyond **Migdal-eder** | ITIN | S1E26 | C |
+| G-35-15 | 22a | Reuben goes and lies with **Bilhah**, his father's concubine; "and Israel heard" **[S][T]** (Rashi: he moved Jacob's bed in protest) | NARR | S1E26 | C |
+| G-35-16 | 22b–26 | "The sons of Jacob were twelve": Leah: **Reuben** (firstborn), **Simeon, Levi, Judah, Issachar, Zebulun**; Rachel: **Joseph, Benjamin**; Bilhah: **Dan, Naphtali**; Zilpah: **Gad, Asher**; born in Paddan-aram | GEN | S1E26 | C |
+| G-35-17 | 27 | Jacob comes to **Isaac his father** at Mamre, Kiriath-arba (Hebron), where Abraham and Isaac sojourned | NARR | S1E26 | C |
+| G-35-18 | 28–29 | Isaac's days **180 years**; breathes his last; gathered to his people, old and full of days; **Esau and Jacob** bury him | DEATH | S1E26 | C |
 
 ### Genesis 36 (1–43): Esau / Edom
 | ID | Vv. | Content | Tags | Ep | St |
