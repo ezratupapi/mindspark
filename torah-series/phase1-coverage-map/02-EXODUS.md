@@ -117,38 +117,38 @@
 ### Exodus 6:2–30
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-06-02 | 2–3 | "**I am the LORD**; I appeared to Abraham, Isaac and Jacob as **El Shaddai**, but by My name **YHWH** I was not made known to them" **[T]** | DIAL | S2E04 | NS |
-| E-06-03 | 4–5 | "I established My covenant to give them Canaan, the land of their sojournings; I have heard the groaning… remembered My covenant" | DIAL | S2E04 | NS |
-| E-06-04 | 6–7 | The **four expressions of redemption** **[T]** (the four cups of the Seder): "**I will bring you out** from under the burdens; **I will deliver you** from their bondage; **I will redeem you** with an outstretched arm and great judgments; **I will take you** to Me for a people, and I will be your God; you shall know I am the LORD" | DIAL | S2E04 | NS |
-| E-06-05 | 8 | The fifth: "**I will bring you in** to the land I lifted My hand to give… **a heritage (*morashah*)**; I am the LORD" **[T]** (Elijah's cup) | DIAL | S2E04 | NS |
-| E-06-06 | 9 | Moses speaks so to Israel; they do not hearken **for shortness of spirit (*kotzer ruach*) and cruel bondage** | NARR | S2E04 | NS |
-| E-06-07 | 10–12 | "Go speak to Pharaoh"; Moses: "Israel has not hearkened to me; how then shall Pharaoh hear me, **I who am of uncircumcised lips (*aral sefatayim*)**?" | DIAL | S2E04 | NS |
-| E-06-08 | 13 | The LORD speaks to Moses and Aaron, gives them a **charge** to Israel and to Pharaoh, to bring Israel out | NARR | S2E04 | NS |
-| E-06-09 | 14 | Heads of fathers' houses: **Reuben**, firstborn of Israel: **Hanoch, Pallu, Hezron, Carmi** | GEN | S2E04 | NS |
-| E-06-10 | 15 | **Simeon**: **Jemuel, Jamin, Ohad, Jachin, Zohar, Shaul son of a Canaanite woman** | GEN | S2E04 | NS |
-| E-06-11 | 16 | **Levi**: **Gershon, Kohath, Merari**; Levi's life **137 years** | GEN | S2E04 | NS |
-| E-06-12 | 17 | **Gershon**: **Libni, Shimei** | GEN | S2E04 | NS |
-| E-06-13 | 18 | **Kohath**: **Amram, Izhar, Hebron, Uzziel**; Kohath's life **133 years** | GEN | S2E04 | NS |
-| E-06-14 | 19 | **Merari**: **Mahli, Mushi**; these are the families of Levi | GEN | S2E04 | NS |
-| E-06-15 | 20 | **Amram** takes **Jochebed**, his father's sister; she bears **Aaron and Moses**; Amram's life **137 years** | GEN | S2E04 | NS |
-| E-06-16 | 21 | **Izhar**: **Korah, Nepheg, Zichri** | GEN | S2E04 | NS |
-| E-06-17 | 22 | **Uzziel**: **Mishael, Elzaphan, Sithri** | GEN | S2E04 | NS |
-| E-06-18 | 23 | **Aaron** takes **Elisheba** daughter of **Amminadab**, sister of **Nahshon**; she bears **Nadab, Abihu, Eleazar, Ithamar** | GEN | S2E04 | NS |
-| E-06-19 | 24 | **Korah**: **Assir, Elkanah, Abiasaph**; families of the Korahites | GEN | S2E04 | NS |
-| E-06-20 | 25 | **Eleazar** son of Aaron takes one of the daughters of **Putiel** **[T]**; she bears **Phinehas** | GEN | S2E04 | NS |
-| E-06-21 | 26–27 | "These are that **Aaron and Moses** to whom the LORD said: 'Bring out the children of Israel by their hosts'; these are they who spoke to Pharaoh; these are that **Moses and Aaron**" | NARR | S2E04 | NS |
-| E-06-22 | 28–30 | On the day the LORD spoke in Egypt: "I am the LORD; speak to Pharaoh all I speak to you"; Moses: "Behold, **I am of uncircumcised lips**; how shall Pharaoh hearken to me?" | DIAL | S2E04 | NS |
+| E-06-02 | 2–3 | "**I am the LORD**; I appeared to Abraham, Isaac and Jacob as **El Shaddai**, but by My name **YHWH** I was not made known to them" **[T]** | DIAL | S2E04 | C |
+| E-06-03 | 4–5 | "I established My covenant to give them Canaan, the land of their sojournings; I have heard the groaning… remembered My covenant" | DIAL | S2E04 | C |
+| E-06-04 | 6–7 | The **four expressions of redemption** **[T]** (the four cups of the Seder): "**I will bring you out** from under the burdens; **I will deliver you** from their bondage; **I will redeem you** with an outstretched arm and great judgments; **I will take you** to Me for a people, and I will be your God; you shall know I am the LORD" | DIAL | S2E04 | C |
+| E-06-05 | 8 | The fifth: "**I will bring you in** to the land I lifted My hand to give… **a heritage (*morashah*)**; I am the LORD" **[T]** (Elijah's cup) | DIAL | S2E04 | C |
+| E-06-06 | 9 | Moses speaks so to Israel; they do not hearken **for shortness of spirit (*kotzer ruach*) and cruel bondage** | NARR | S2E04 | C |
+| E-06-07 | 10–12 | "Go speak to Pharaoh"; Moses: "Israel has not hearkened to me; how then shall Pharaoh hear me, **I who am of uncircumcised lips (*aral sefatayim*)**?" | DIAL | S2E04 | C |
+| E-06-08 | 13 | The LORD speaks to Moses and Aaron, gives them a **charge** to Israel and to Pharaoh, to bring Israel out | NARR | S2E04 | C |
+| E-06-09 | 14 | Heads of fathers' houses: **Reuben**, firstborn of Israel: **Hanoch, Pallu, Hezron, Carmi** | GEN | S2E04 | C |
+| E-06-10 | 15 | **Simeon**: **Jemuel, Jamin, Ohad, Jachin, Zohar, Shaul son of a Canaanite woman** | GEN | S2E04 | C |
+| E-06-11 | 16 | **Levi**: **Gershon, Kohath, Merari**; Levi's life **137 years** | GEN | S2E04 | C |
+| E-06-12 | 17 | **Gershon**: **Libni, Shimei** | GEN | S2E04 | C |
+| E-06-13 | 18 | **Kohath**: **Amram, Izhar, Hebron, Uzziel**; Kohath's life **133 years** | GEN | S2E04 | C |
+| E-06-14 | 19 | **Merari**: **Mahli, Mushi**; these are the families of Levi | GEN | S2E04 | C |
+| E-06-15 | 20 | **Amram** takes **Jochebed**, his father's sister; she bears **Aaron and Moses**; Amram's life **137 years** | GEN | S2E04 | C |
+| E-06-16 | 21 | **Izhar**: **Korah, Nepheg, Zichri** | GEN | S2E04 | C |
+| E-06-17 | 22 | **Uzziel**: **Mishael, Elzaphan, Sithri** | GEN | S2E04 | C |
+| E-06-18 | 23 | **Aaron** takes **Elisheba** daughter of **Amminadab**, sister of **Nahshon**; she bears **Nadab, Abihu, Eleazar, Ithamar** | GEN | S2E04 | C |
+| E-06-19 | 24 | **Korah**: **Assir, Elkanah, Abiasaph**; families of the Korahites | GEN | S2E04 | C |
+| E-06-20 | 25 | **Eleazar** son of Aaron takes one of the daughters of **Putiel** **[T]**; she bears **Phinehas** | GEN | S2E04 | C |
+| E-06-21 | 26–27 | "These are that **Aaron and Moses** to whom the LORD said: 'Bring out the children of Israel by their hosts'; these are they who spoke to Pharaoh; these are that **Moses and Aaron**" | NARR | S2E04 | C |
+| E-06-22 | 28–30 | On the day the LORD spoke in Egypt: "I am the LORD; speak to Pharaoh all I speak to you"; Moses: "Behold, **I am of uncircumcised lips**; how shall Pharaoh hearken to me?" | DIAL | S2E04 | C |
 
 ### Exodus 7 (1–29) [Eng 7:1–25, 8:1–4]
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-07-01 | 1–2 | "See, **I have made you as God (*Elohim*) to Pharaoh**; Aaron your brother shall be **your prophet**; you speak all I command; Aaron speaks to Pharaoh" | DIAL | S2E04 | NS |
-| E-07-02 | 3–5 | "**I will harden Pharaoh's heart**, multiply My signs and wonders; Pharaoh will not hearken; I will lay My hand on Egypt… by **great judgments**; **Egypt shall know that I am the LORD**" | DIAL | S2E04 | NS |
-| E-07-03 | 6–7 | Moses and Aaron do so; **Moses 80, Aaron 83** when they speak to Pharaoh | NARR | S2E04 | NS |
-| E-07-04 | 8–9 | "When Pharaoh says, '**Show a wonder for yourselves**', say to Aaron: 'Take your staff, cast it before Pharaoh'; it becomes a ***tanin*** **[U]** (serpent/crocodile)" | DIAL | S2E04 | NS |
-| E-07-05 | 10 | Aaron casts down his staff before Pharaoh and his servants; it becomes a *tanin* | NARR | S2E04 | NS |
-| E-07-06 | 11–12 | Pharaoh calls the **wise men and sorcerers (*mechashfim*)**; the **magicians (*chartumei mitzrayim*)** do the same with their **secret arts (*lahateihem*)**; each casts down his staff, they become *taninim*; **Aaron's staff swallows up their staffs** **[T]** (Yannes and Yambres) | NARR | S2E04 | NS |
-| E-07-07 | 13 | Pharaoh's heart is hardened; he hearkens not, as the LORD said | NARR | S2E04 | NS |
+| E-07-01 | 1–2 | "See, **I have made you as God (*Elohim*) to Pharaoh**; Aaron your brother shall be **your prophet**; you speak all I command; Aaron speaks to Pharaoh" | DIAL | S2E04 | C |
+| E-07-02 | 3–5 | "**I will harden Pharaoh's heart**, multiply My signs and wonders; Pharaoh will not hearken; I will lay My hand on Egypt… by **great judgments**; **Egypt shall know that I am the LORD**" | DIAL | S2E04 | C |
+| E-07-03 | 6–7 | Moses and Aaron do so; **Moses 80, Aaron 83** when they speak to Pharaoh | NARR | S2E04 | C |
+| E-07-04 | 8–9 | "When Pharaoh says, '**Show a wonder for yourselves**', say to Aaron: 'Take your staff, cast it before Pharaoh'; it becomes a ***tanin*** **[U]** (serpent/crocodile)" | DIAL | S2E04 | C |
+| E-07-05 | 10 | Aaron casts down his staff before Pharaoh and his servants; it becomes a *tanin* | NARR | S2E04 | C |
+| E-07-06 | 11–12 | Pharaoh calls the **wise men and sorcerers (*mechashfim*)**; the **magicians (*chartumei mitzrayim*)** do the same with their **secret arts (*lahateihem*)**; each casts down his staff, they become *taninim*; **Aaron's staff swallows up their staffs** **[T]** (Yannes and Yambres) | NARR | S2E04 | C |
+| E-07-07 | 13 | Pharaoh's heart is hardened; he hearkens not, as the LORD said | NARR | S2E04 | C |
 | E-07-08 | 14–16 | **Plague 1 announced (Blood):** "Pharaoh's heart is **heavy (*kaved*)**; go to Pharaoh **in the morning** as he goes out **to the water**; stand by the river's brink; the staff that turned to a serpent in your hand; say: 'The LORD, God of the Hebrews, sent me: Let My people go… you have not hearkened until now'" | DIAL | S2E05 | NS |
 | E-07-09 | 17–18 | "'By this you shall know I am the LORD: I will smite the waters in the river with the staff; they shall turn to **blood**; the **fish shall die**; the river shall **stink**; Egyptians shall **loathe to drink**'" | DIAL | S2E05 | NS |
 | E-07-10 | 19 | "Say to Aaron: 'Stretch out your hand over the waters of Egypt: **rivers, canals (*ye'orim*), ponds, all pools**'; blood throughout Egypt, **in vessels of wood and stone**" **[T]** (Aaron strikes the water because it once protected Moses) | DIAL | S2E05 | NS |
