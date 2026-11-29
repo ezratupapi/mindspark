@@ -505,45 +505,45 @@
 ### Exodus 21 (1–37) [Eng 21:1–36, 22:1]
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-21-01 | 1 | "**These are the ordinances (*mishpatim*) which you shall set before them**" | LAW | S2E16 | NS |
-| E-21-02 | 2 | **Hebrew servant (*eved ivri*)**: "If you buy a Hebrew servant, **six years he shall serve; in the seventh he shall go out free for nothing**" **[T]** (sold for theft or self-sold in poverty) | LAW | S2E16 | NS |
-| E-21-03 | 3 | "If he came in **by himself**, he goes out by himself; if **married**, his wife goes out with him" | LAW | S2E16 | NS |
-| E-21-04 | 4 | "If **his master gave him a wife** **[T]** (a Canaanite maidservant) and she bore sons or daughters, **the wife and her children shall be her master's**; he goes out by himself" | LAW | S2E16 | NS |
-| E-21-05 | 5–6 | "If the servant plainly says: '**I love my master, my wife and my children; I will not go out free**', his master brings him **to the judges (*elohim*)**, to **the door or the doorpost**, and **bores his ear through with an awl**; he serves him **forever (*le-olam*)**" **[T]** (until the Jubilee; the ear that heard "you are My servants") | LAW | S2E16 | NS |
-| E-21-06 | 7 | **Hebrew maidservant (*amah ivriyah*)**: "If a man sells his daughter to be a maidservant, she shall **not go out as the menservants do**" **[T]** (she goes out at puberty, 6 years or Jubilee) | LAW | S2E16 | NS |
-| E-21-07 | 8 | "If she please not her master **who has designated her (*ye'adah*) for himself**, he shall **let her be redeemed**; **to sell her to a foreign people he shall have no power**, seeing he has dealt deceitfully with her" | LAW | S2E16 | NS |
-| E-21-08 | 9 | "If he designates her **for his son**, he shall deal with her **after the manner of daughters**" | LAW | S2E16 | NS |
-| E-21-09 | 10 | "If he takes him another wife, **her food (*she'er*), her clothing (*kesut*), and her conjugal rights (*onah*)** he shall not diminish" | LAW | S2E16 | NS |
-| E-21-10 | 11 | "If he does not these three to her, **she shall go out for nothing, without money**" | LAW | S2E16 | NS |
-| E-21-11 | 12 | **Homicide**: "**He who smites a man so that he dies shall surely be put to death**" | LAW | S2E16 | NS |
-| E-21-12 | 13 | "If he **lay not in wait**, but **God caused it to come to his hand**, **I will appoint you a place to which he shall flee**" (anticipates the cities of refuge) | LAW | S2E16 | NS |
-| E-21-13 | 14 | "If a man comes **presumptuously (*yazid*)** upon his neighbor to slay him **with guile**, **you shall take him from My altar** that he may die" | LAW | S2E16 | NS |
-| E-21-14 | 15 | "He who **smites his father or his mother** shall surely be put to death" **[T]** (only with a wound) | LAW | S2E16 | NS |
-| E-21-15 | 16 | **Kidnapping**: "He who **steals a man** and sells him, or if he be found in his hand, shall surely be put to death" | LAW | S2E16 | NS |
-| E-21-16 | 17 | "He who **curses his father or his mother** shall surely be put to death" | LAW | S2E16 | NS |
-| E-21-17 | 18–19 | **Injury in a quarrel**: men contend, one smites the other **with a stone or with his fist**, he does not die but **keeps his bed**; if he rises and **walks abroad upon his staff**, the smiter is quit; only he shall **pay for the loss of his time (*shivto*)** and **cause him to be thoroughly healed (*ve-rapo yerape*)** **[T]** (permission for physicians to heal) | LAW | S2E16 | NS |
-| E-21-18 | 20 | **Killing a servant**: "If a man smites his servant or maid **with a rod**, and he dies under his hand, **he shall surely be avenged (*nakom yinakem*)**" **[T]** (Canaanite servant; capital) | LAW | S2E16 | NS |
-| E-21-19 | 21 | "If he **continues a day or two**, he shall not be avenged, **for he is his money**" | LAW | S2E16 | NS |
-| E-21-20 | 22 | **Injury to a pregnant woman**: men strive and hurt a woman with child so that **her fruit departs**, and **no harm (*ason*) follows**: he shall be **fined** as the woman's husband lays upon him, and pay **as the judges determine** | LAW | S2E16 | NS |
-| E-21-21 | 23–25 | "If **harm follows**, you shall give **life for life, eye for eye, tooth for tooth, hand for hand, foot for foot, burning for burning, wound for wound, stripe for stripe**" **[T]** (Talmud: monetary compensation for injuries; the five payments of damage, pain, healing, lost time and shame) | LAW | S2E16 | NS |
-| E-21-22 | 26 | "If a man smites **the eye of his servant or maid** and destroys it, he shall let him **go free for his eye's sake**" | LAW | S2E16 | NS |
-| E-21-23 | 27 | "If he smites out **his servant's tooth**, he shall let him go free **for his tooth's sake**" **[T]** (all 24 limbs/extremities) | LAW | S2E16 | NS |
-| E-21-24 | 28 | **Goring ox (*shor nagach*)**: "If an ox gores a man or woman to death, **the ox shall surely be stoned**, its **flesh not eaten**; the owner **quit (*naki*)**" | LAW | S2E16 | NS |
-| E-21-25 | 29 | "If the ox **was wont to gore in time past (*mu'ad*)**, and it was testified to its owner, and he **kept it not in**, and it kills: the ox stoned, **its owner also put to death**" **[T]** (death by heaven; ransom instead) | LAW | S2E16 | NS |
-| E-21-26 | 30 | "If **ransom (*kofer*)** be laid on him, he shall give **for the redemption of his life whatever is laid upon him**" | LAW | S2E16 | NS |
-| E-21-27 | 31 | "Whether it has gored **a son or a daughter**, according to this judgment shall it be done to him" | LAW | S2E16 | NS |
-| E-21-28 | 32 | "If the ox gores **a manservant or maidservant**, he shall give to their master **thirty shekels of silver**; the ox shall be stoned" | LAW, MEAS | S2E16 | NS |
-| E-21-29 | 33–34 | **The open pit (*bor*)**: "If a man **opens a pit, or digs a pit and does not cover it**, and an ox or donkey falls therein, **the owner of the pit shall make it good**; pay money to the owner; **the dead beast shall be his**" | LAW | S2E16 | NS |
-| E-21-30 | 35 | **Ox gores ox (*tam*)**: "If one man's ox hurts another's and it dies, they shall **sell the live ox and divide its price**; **the dead also they shall divide**" | LAW | S2E16 | NS |
-| E-21-31 | 36 | "If it be known the ox was **wont to gore** and its owner kept it not in, **he shall surely pay ox for ox**; the dead beast shall be his own" | LAW | S2E16 | NS |
-| E-21-32 | 37 [Eng 22:1] | **Theft of livestock**: "If a man steals **an ox or a sheep**, and **slaughters it or sells it**, he shall pay **five oxen for an ox, four sheep for a sheep**" **[T]** (the ox's lost labor; the shame of carrying the lamb) | LAW, MEAS | S2E16 | NS |
+| E-21-01 | 1 | "**These are the ordinances (*mishpatim*) which you shall set before them**" | LAW | S2E16 | C |
+| E-21-02 | 2 | **Hebrew servant (*eved ivri*)**: "If you buy a Hebrew servant, **six years he shall serve; in the seventh he shall go out free for nothing**" **[T]** (sold for theft or self-sold in poverty) | LAW | S2E16 | C |
+| E-21-03 | 3 | "If he came in **by himself**, he goes out by himself; if **married**, his wife goes out with him" | LAW | S2E16 | C |
+| E-21-04 | 4 | "If **his master gave him a wife** **[T]** (a Canaanite maidservant) and she bore sons or daughters, **the wife and her children shall be her master's**; he goes out by himself" | LAW | S2E16 | C |
+| E-21-05 | 5–6 | "If the servant plainly says: '**I love my master, my wife and my children; I will not go out free**', his master brings him **to the judges (*elohim*)**, to **the door or the doorpost**, and **bores his ear through with an awl**; he serves him **forever (*le-olam*)**" **[T]** (until the Jubilee; the ear that heard "you are My servants") | LAW | S2E16 | C |
+| E-21-06 | 7 | **Hebrew maidservant (*amah ivriyah*)**: "If a man sells his daughter to be a maidservant, she shall **not go out as the menservants do**" **[T]** (she goes out at puberty, 6 years or Jubilee) | LAW | S2E16 | C |
+| E-21-07 | 8 | "If she please not her master **who has designated her (*ye'adah*) for himself**, he shall **let her be redeemed**; **to sell her to a foreign people he shall have no power**, seeing he has dealt deceitfully with her" | LAW | S2E16 | C |
+| E-21-08 | 9 | "If he designates her **for his son**, he shall deal with her **after the manner of daughters**" | LAW | S2E16 | C |
+| E-21-09 | 10 | "If he takes him another wife, **her food (*she'er*), her clothing (*kesut*), and her conjugal rights (*onah*)** he shall not diminish" | LAW | S2E16 | C |
+| E-21-10 | 11 | "If he does not these three to her, **she shall go out for nothing, without money**" | LAW | S2E16 | C |
+| E-21-11 | 12 | **Homicide**: "**He who smites a man so that he dies shall surely be put to death**" | LAW | S2E16 | C |
+| E-21-12 | 13 | "If he **lay not in wait**, but **God caused it to come to his hand**, **I will appoint you a place to which he shall flee**" (anticipates the cities of refuge) | LAW | S2E16 | C |
+| E-21-13 | 14 | "If a man comes **presumptuously (*yazid*)** upon his neighbor to slay him **with guile**, **you shall take him from My altar** that he may die" | LAW | S2E16 | C |
+| E-21-14 | 15 | "He who **smites his father or his mother** shall surely be put to death" **[T]** (only with a wound) | LAW | S2E16 | C |
+| E-21-15 | 16 | **Kidnapping**: "He who **steals a man** and sells him, or if he be found in his hand, shall surely be put to death" | LAW | S2E16 | C |
+| E-21-16 | 17 | "He who **curses his father or his mother** shall surely be put to death" | LAW | S2E16 | C |
+| E-21-17 | 18–19 | **Injury in a quarrel**: men contend, one smites the other **with a stone or with his fist**, he does not die but **keeps his bed**; if he rises and **walks abroad upon his staff**, the smiter is quit; only he shall **pay for the loss of his time (*shivto*)** and **cause him to be thoroughly healed (*ve-rapo yerape*)** **[T]** (permission for physicians to heal) | LAW | S2E16 | C |
+| E-21-18 | 20 | **Killing a servant**: "If a man smites his servant or maid **with a rod**, and he dies under his hand, **he shall surely be avenged (*nakom yinakem*)**" **[T]** (Canaanite servant; capital) | LAW | S2E16 | C |
+| E-21-19 | 21 | "If he **continues a day or two**, he shall not be avenged, **for he is his money**" | LAW | S2E16 | C |
+| E-21-20 | 22 | **Injury to a pregnant woman**: men strive and hurt a woman with child so that **her fruit departs**, and **no harm (*ason*) follows**: he shall be **fined** as the woman's husband lays upon him, and pay **as the judges determine** | LAW | S2E16 | C |
+| E-21-21 | 23–25 | "If **harm follows**, you shall give **life for life, eye for eye, tooth for tooth, hand for hand, foot for foot, burning for burning, wound for wound, stripe for stripe**" **[T]** (Talmud: monetary compensation for injuries; the five payments of damage, pain, healing, lost time and shame) | LAW | S2E16 | C |
+| E-21-22 | 26 | "If a man smites **the eye of his servant or maid** and destroys it, he shall let him **go free for his eye's sake**" | LAW | S2E16 | C |
+| E-21-23 | 27 | "If he smites out **his servant's tooth**, he shall let him go free **for his tooth's sake**" **[T]** (all 24 limbs/extremities) | LAW | S2E16 | C |
+| E-21-24 | 28 | **Goring ox (*shor nagach*)**: "If an ox gores a man or woman to death, **the ox shall surely be stoned**, its **flesh not eaten**; the owner **quit (*naki*)**" | LAW | S2E16 | C |
+| E-21-25 | 29 | "If the ox **was wont to gore in time past (*mu'ad*)**, and it was testified to its owner, and he **kept it not in**, and it kills: the ox stoned, **its owner also put to death**" **[T]** (death by heaven; ransom instead) | LAW | S2E16 | C |
+| E-21-26 | 30 | "If **ransom (*kofer*)** be laid on him, he shall give **for the redemption of his life whatever is laid upon him**" | LAW | S2E16 | C |
+| E-21-27 | 31 | "Whether it has gored **a son or a daughter**, according to this judgment shall it be done to him" | LAW | S2E16 | C |
+| E-21-28 | 32 | "If the ox gores **a manservant or maidservant**, he shall give to their master **thirty shekels of silver**; the ox shall be stoned" | LAW, MEAS | S2E16 | C |
+| E-21-29 | 33–34 | **The open pit (*bor*)**: "If a man **opens a pit, or digs a pit and does not cover it**, and an ox or donkey falls therein, **the owner of the pit shall make it good**; pay money to the owner; **the dead beast shall be his**" | LAW | S2E16 | C |
+| E-21-30 | 35 | **Ox gores ox (*tam*)**: "If one man's ox hurts another's and it dies, they shall **sell the live ox and divide its price**; **the dead also they shall divide**" | LAW | S2E16 | C |
+| E-21-31 | 36 | "If it be known the ox was **wont to gore** and its owner kept it not in, **he shall surely pay ox for ox**; the dead beast shall be his own" | LAW | S2E16 | C |
+| E-21-32 | 37 [Eng 22:1] | **Theft of livestock**: "If a man steals **an ox or a sheep**, and **slaughters it or sells it**, he shall pay **five oxen for an ox, four sheep for a sheep**" **[T]** (the ox's lost labor; the shame of carrying the lamb) | LAW, MEAS | S2E16 | C |
 
 ### Exodus 22 (1–30) [Eng 22:2–31]
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-22-01 | 1 [2] | **The burglar (*ha-ganav ba-machteret*)**: "If a thief be found **breaking in** and be smitten so that he dies, **there shall be no bloodguilt** for him" | LAW | S2E16 | NS |
-| E-22-02 | 2a [3a] | "**If the sun be risen upon him**, there shall be bloodguilt for him" **[T]** (clear it is not a threat to life) | LAW | S2E16 | NS |
-| E-22-03 | 2b [3b] | "He shall **make restitution**; if he has nothing, **he shall be sold for his theft**" | LAW | S2E16 | NS |
+| E-22-01 | 1 [2] | **The burglar (*ha-ganav ba-machteret*)**: "If a thief be found **breaking in** and be smitten so that he dies, **there shall be no bloodguilt** for him" | LAW | S2E16 | C |
+| E-22-02 | 2a [3a] | "**If the sun be risen upon him**, there shall be bloodguilt for him" **[T]** (clear it is not a threat to life) | LAW | S2E16 | C |
+| E-22-03 | 2b [3b] | "He shall **make restitution**; if he has nothing, **he shall be sold for his theft**" | LAW | S2E16 | C |
 | E-22-04 | 3 [4] | "If the theft be **found in his hand alive**, ox, donkey or sheep, **he shall pay double (*shnayim yeshalem*)**" | LAW | S2E17 | NS |
 | E-22-05 | 4 [5] | **Grazing damage (*be'ir*)**: "If a man causes a field or vineyard to be eaten, **lets his beast loose** and it feeds in another's field: **of the best of his own field and the best of his own vineyard** shall he make restitution" | LAW | S2E17 | NS |
 | E-22-06 | 5 [6] | **Fire damage (*eish*)**: "If **fire breaks out and catches in thorns**, so that the **stacked grain, or standing grain, or the field** is consumed, **he who kindled the fire shall surely make restitution**" | LAW | S2E17 | NS |
