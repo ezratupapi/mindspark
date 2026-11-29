@@ -196,31 +196,31 @@
 ### Numbers 6 (1–27): the Nazirite; the Priestly Blessing
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| N-06-01 | 1–2 | "**When either man or woman shall clearly utter a vow (*yafli lindor*), the vow of a Nazirite (*nazir*), to consecrate himself unto the LORD**" **[T]** (placed after the Sotah: one who sees her disgrace should abstain from wine) | LAW | S4E06 | NS |
-| N-06-02 | 3a | "**He shall abstain from wine and strong drink; he shall drink no vinegar of wine, or vinegar of strong drink**" | LAW | S4E06 | NS |
-| N-06-03 | 3b | "**Neither shall he drink any liquor of grapes, nor eat fresh grapes or dried (*anavim lachim vi-yeveishim*)**" | LAW | S4E06 | NS |
-| N-06-04 | 4 | "**All the days of his naziriteship shall he eat nothing that is made of the grapevine, from the pressed grapes (*chartzanim*, seeds **[U]**) even to the grapestone (*zag*, skins **[U]**)**" | LAW | S4E06 | NS |
-| N-06-05 | 5 | "**All the days of his vow of naziriteship there shall no razor come upon his head**, until the days be fulfilled; **he shall be holy; he shall let the locks of the hair of his head grow long**" (minimum 30 days **[T]**) | LAW | S4E06 | NS |
-| N-06-06 | 6 | "**All the days that he consecrates himself unto the LORD he shall not come near to a dead body**" | LAW | S4E06 | NS |
-| N-06-07 | 7 | "**He shall not make himself unclean for his father, or for his mother, for his brother, or for his sister, when they die; because his consecration unto God (*nezer Elohav*) is upon his head**" | LAW | S4E06 | NS |
-| N-06-08 | 8 | "**All the days of his naziriteship he is holy unto the LORD**" | LAW | S4E06 | NS |
-| N-06-09 | 9 | **Accidental defilement**: "**If any man die very suddenly beside him, and he defile his consecrated head; he shall shave his head in the day of his cleansing, on the seventh day**" | LAW | S4E06 | NS |
-| N-06-10 | 10 | "**On the eighth day he shall bring two turtledoves or two young pigeons to the priest, to the door of the Tent**" | OFFR | S4E06 | NS |
-| N-06-11 | 11 | "**One for a sin offering, the other for a burnt offering**, atonement for him, for he sinned by reason of the dead **[T]** (he sinned by abstaining from wine, R. Elazar HaKappar); **he shall hallow his head that same day**" | OFFR | S4E06 | NS |
-| N-06-12 | 12 | "**He shall consecrate unto the LORD the days of his naziriteship, and bring a he-lamb of the first year for a guilt offering; the former days shall be void (*yiplu*)**, because his consecration was defiled" | OFFR, LAW | S4E06 | NS |
-| N-06-13 | 13 | **Completion**: "**When the days of his consecration are fulfilled, he shall be brought unto the door of the Tent of Meeting**" | LAW | S4E06 | NS |
-| N-06-14 | 14 | "**He shall present his offering: one he-lamb of the first year without blemish for a burnt offering, one ewe-lamb of the first year without blemish for a sin offering, one ram without blemish for peace offerings**" | OFFR | S4E06 | NS |
-| N-06-15 | 15 | "**A basket of unleavened bread: cakes of fine flour mingled with oil, unleavened wafers spread with oil; their meal offering and their drink offerings**" | OFFR | S4E06 | NS |
-| N-06-16 | 16–17 | "**The priest shall bring them before the LORD, offer his sin offering and his burnt offering; offer the ram for a sacrifice of peace offerings, with the basket of unleavened bread**; also its meal offering and drink offering" | OFFR | S4E06 | NS |
-| N-06-17 | 18 | "**The Nazirite shall shave his consecrated head at the door of the Tent, take the hair of his consecrated head, and put it on the fire which is under the sacrifice of peace offerings**" | OFFR | S4E06 | NS |
-| N-06-18 | 19 | "**The priest shall take the boiled shoulder (*ha-zero'a bshelah*) of the ram, one unleavened cake out of the basket, one unleavened wafer, and put them upon the hands of the Nazirite**, after he has shaven" | OFFR | S4E06 | NS |
-| N-06-19 | 20 | "**The priest shall wave them for a wave offering before the LORD; holy for the priest, together with the breast of waving and the thigh of heaving; after that the Nazirite may drink wine**" | OFFR, LAW | S4E06 | NS |
-| N-06-20 | 21 | "**This is the law of the Nazirite who vows, and of his offering… beside that which his hand shall get; according to his vow which he vows, so he must do**" | LAW | S4E06 | NS |
-| N-06-21 | 22–23 | **The Priestly Blessing (*Birkat Kohanim*)**: "**Speak unto Aaron and unto his sons, saying: On this wise (*koh*) you shall bless the children of Israel; you shall say unto them**" **[T]** (in Hebrew, standing, with raised hands, face to face, aloud, with love) | LAW | S4E06 | NS |
-| N-06-22 | 24 | "**The LORD bless you, and keep you (*Yevarechecha Adonai ve-yishmerecha*)**" (3 words / 15 letters) | BLESS, POEM | S4E06 | NS |
-| N-06-23 | 25 | "**The LORD make His face to shine upon you, and be gracious unto you (*Ya'er Adonai panav eilecha vi-chuneka*)**" (5 words / 20 letters) | BLESS, POEM | S4E06 | NS |
-| N-06-24 | 26 | "**The LORD lift up His countenance upon you, and give you peace (*Yisa Adonai panav eilecha ve-yasem lecha shalom*)**" (7 words / 25 letters) | BLESS, POEM | S4E06 | NS |
-| N-06-25 | 27 | "**So shall they put My name upon the children of Israel, and I will bless them**" **[T]** (the priests are conduits; God blesses) | LAW | S4E06 | NS |
+| N-06-01 | 1–2 | "**When either man or woman shall clearly utter a vow (*yafli lindor*), the vow of a Nazirite (*nazir*), to consecrate himself unto the LORD**" **[T]** (placed after the Sotah: one who sees her disgrace should abstain from wine) | LAW | S4E06 | C |
+| N-06-02 | 3a | "**He shall abstain from wine and strong drink; he shall drink no vinegar of wine, or vinegar of strong drink**" | LAW | S4E06 | C |
+| N-06-03 | 3b | "**Neither shall he drink any liquor of grapes, nor eat fresh grapes or dried (*anavim lachim vi-yeveishim*)**" | LAW | S4E06 | C |
+| N-06-04 | 4 | "**All the days of his naziriteship shall he eat nothing that is made of the grapevine, from the pressed grapes (*chartzanim*, seeds **[U]**) even to the grapestone (*zag*, skins **[U]**)**" | LAW | S4E06 | C |
+| N-06-05 | 5 | "**All the days of his vow of naziriteship there shall no razor come upon his head**, until the days be fulfilled; **he shall be holy; he shall let the locks of the hair of his head grow long**" (minimum 30 days **[T]**) | LAW | S4E06 | C |
+| N-06-06 | 6 | "**All the days that he consecrates himself unto the LORD he shall not come near to a dead body**" | LAW | S4E06 | C |
+| N-06-07 | 7 | "**He shall not make himself unclean for his father, or for his mother, for his brother, or for his sister, when they die; because his consecration unto God (*nezer Elohav*) is upon his head**" | LAW | S4E06 | C |
+| N-06-08 | 8 | "**All the days of his naziriteship he is holy unto the LORD**" | LAW | S4E06 | C |
+| N-06-09 | 9 | **Accidental defilement**: "**If any man die very suddenly beside him, and he defile his consecrated head; he shall shave his head in the day of his cleansing, on the seventh day**" | LAW | S4E06 | C |
+| N-06-10 | 10 | "**On the eighth day he shall bring two turtledoves or two young pigeons to the priest, to the door of the Tent**" | OFFR | S4E06 | C |
+| N-06-11 | 11 | "**One for a sin offering, the other for a burnt offering**, atonement for him, for he sinned by reason of the dead **[T]** (he sinned by abstaining from wine, R. Elazar HaKappar); **he shall hallow his head that same day**" | OFFR | S4E06 | C |
+| N-06-12 | 12 | "**He shall consecrate unto the LORD the days of his naziriteship, and bring a he-lamb of the first year for a guilt offering; the former days shall be void (*yiplu*)**, because his consecration was defiled" | OFFR, LAW | S4E06 | C |
+| N-06-13 | 13 | **Completion**: "**When the days of his consecration are fulfilled, he shall be brought unto the door of the Tent of Meeting**" | LAW | S4E06 | C |
+| N-06-14 | 14 | "**He shall present his offering: one he-lamb of the first year without blemish for a burnt offering, one ewe-lamb of the first year without blemish for a sin offering, one ram without blemish for peace offerings**" | OFFR | S4E06 | C |
+| N-06-15 | 15 | "**A basket of unleavened bread: cakes of fine flour mingled with oil, unleavened wafers spread with oil; their meal offering and their drink offerings**" | OFFR | S4E06 | C |
+| N-06-16 | 16–17 | "**The priest shall bring them before the LORD, offer his sin offering and his burnt offering; offer the ram for a sacrifice of peace offerings, with the basket of unleavened bread**; also its meal offering and drink offering" | OFFR | S4E06 | C |
+| N-06-17 | 18 | "**The Nazirite shall shave his consecrated head at the door of the Tent, take the hair of his consecrated head, and put it on the fire which is under the sacrifice of peace offerings**" | OFFR | S4E06 | C |
+| N-06-18 | 19 | "**The priest shall take the boiled shoulder (*ha-zero'a bshelah*) of the ram, one unleavened cake out of the basket, one unleavened wafer, and put them upon the hands of the Nazirite**, after he has shaven" | OFFR | S4E06 | C |
+| N-06-19 | 20 | "**The priest shall wave them for a wave offering before the LORD; holy for the priest, together with the breast of waving and the thigh of heaving; after that the Nazirite may drink wine**" | OFFR, LAW | S4E06 | C |
+| N-06-20 | 21 | "**This is the law of the Nazirite who vows, and of his offering… beside that which his hand shall get; according to his vow which he vows, so he must do**" | LAW | S4E06 | C |
+| N-06-21 | 22–23 | **The Priestly Blessing (*Birkat Kohanim*)**: "**Speak unto Aaron and unto his sons, saying: On this wise (*koh*) you shall bless the children of Israel; you shall say unto them**" **[T]** (in Hebrew, standing, with raised hands, face to face, aloud, with love) | LAW | S4E06 | C |
+| N-06-22 | 24 | "**The LORD bless you, and keep you (*Yevarechecha Adonai ve-yishmerecha*)**" (3 words / 15 letters) | BLESS, POEM | S4E06 | C |
+| N-06-23 | 25 | "**The LORD make His face to shine upon you, and be gracious unto you (*Ya'er Adonai panav eilecha vi-chuneka*)**" (5 words / 20 letters) | BLESS, POEM | S4E06 | C |
+| N-06-24 | 26 | "**The LORD lift up His countenance upon you, and give you peace (*Yisa Adonai panav eilecha ve-yasem lecha shalom*)**" (7 words / 25 letters) | BLESS, POEM | S4E06 | C |
+| N-06-25 | 27 | "**So shall they put My name upon the children of Israel, and I will bless them**" **[T]** (the priests are conduits; God blesses) | LAW | S4E06 | C |
 
 ### Numbers 7 (1–89): Dedication Gifts of the Princes
 | ID | Vv. | Content | Tags | Ep | St |
