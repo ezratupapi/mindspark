@@ -273,42 +273,42 @@
 | E-12-20 | 24–25 | "Observe this thing as an ordinance for you and your sons forever; when you come to the land… **keep this service**" | LAW | S2E08 | C |
 | E-12-21 | 26–27a | "When your children say, '**What do you mean by this service?**' say: 'It is the sacrifice of the LORD's Passover, who passed over the houses of Israel in Egypt when He smote the Egyptians and **delivered our houses**'" | LAW, DIAL | S2E08 | C |
 | E-12-22 | 27b–28 | The people **bow and prostrate**; Israel goes and does as commanded | NARR | S2E08 | C |
-| E-12-23 | 29 | **Plague 10 (Death of the Firstborn):** **at midnight** the LORD smites all the firstborn in Egypt, from Pharaoh's firstborn on his throne to the firstborn of the **captive in the dungeon**, and all the firstborn of cattle **[S]** (no graphic imagery; shown through sound, dread and grief) | NARR, DEATH | S2E09 | NS |
-| E-12-24 | 30 | Pharaoh **rises up in the night**, he and all his servants and all Egypt; **a great cry**; **not a house where there was not one dead** | NARR | S2E09 | NS |
-| E-12-25 | 31–32 | Pharaoh calls Moses and Aaron **by night** **[T]** (searching the streets himself): "**Rise up, get out from among my people**, you and the children of Israel; go, serve the LORD as you said; take your flocks and herds as you said, and be gone; **and bless me also**" | DIAL | S2E09 | NS |
-| E-12-26 | 33 | The Egyptians are **urgent** upon the people to send them out **in haste**: "**We are all dead men**" | DIAL | S2E09 | NS |
-| E-12-27 | 34 | The people take their **dough before it was leavened**, their **kneading troughs (*mishartam*)** bound in their clothes **upon their shoulders** | NARR | S2E09 | NS |
-| E-12-28 | 35–36 | They had done as Moses said: **asked** of the Egyptians jewels of silver, gold and garments; the LORD gave favor; they let them have what they asked; **they despoiled Egypt** | NARR | S2E09 | NS |
-| E-12-29 | 37 | Israel journeys from **Rameses to Succoth**, about **600,000 men on foot**, besides children | NARR, ITIN, CENS | S2E09 | NS |
-| E-12-30 | 38 | A **mixed multitude (*erev rav*)** goes up with them; flocks and herds, very much cattle | NARR | S2E09 | NS |
-| E-12-31 | 39 | They bake **unleavened cakes (*ugot matzot*)** of the dough from Egypt, for it was not leavened, because they were **thrust out** and could not tarry, nor had they prepared provisions | NARR | S2E09 | NS |
-| E-12-32 | 40–41 | The sojourning of Israel who dwelt in Egypt (*moshav*) was **430 years** **[T]** (counted from the Covenant Between the Pieces / Isaac's birth; actual Egypt stay 210); at the end of 430 years, **on that selfsame day**, all the hosts of the LORD go out | NARR | S2E09 | NS |
-| E-12-33 | 42 | "It is a **night of watching (*leil shimurim*)** to the LORD for bringing them out; this same night is a night of watching for all Israel throughout their generations" | NARR, LAW | S2E09 | NS |
-| E-12-34 | 43 | "This is the ordinance of the Passover: **no foreigner (*ben nechar*)** shall eat of it" **[T]** (an apostate Israelite) | LAW | S2E09 | NS |
-| E-12-35 | 44 | "Every man's **servant bought for money**, when you have **circumcised** him, then he may eat of it" | LAW | S2E09 | NS |
-| E-12-36 | 45 | "A **sojourner (*toshav*) and a hired servant (*sachir*)** shall not eat of it" | LAW | S2E09 | NS |
-| E-12-37 | 46 | "In **one house** it shall be eaten; carry not of the flesh **out of the house**; **neither shall you break a bone of it**" | LAW | S2E09 | NS |
-| E-12-38 | 47 | "**All the congregation of Israel** shall keep it" | LAW | S2E09 | NS |
-| E-12-39 | 48 | "When a **stranger (*ger*)** sojourns with you and would keep the Passover, **let all his males be circumcised**, then let him draw near; he shall be as one born in the land; **no uncircumcised person** shall eat of it" | LAW | S2E09 | NS |
-| E-12-40 | 49 | "**One law (*torah achat*)** shall be to the native and to the stranger who sojourns among you" | LAW | S2E09 | NS |
-| E-12-41 | 50–51 | All Israel do as the LORD commanded; that selfsame day the LORD brings Israel out of Egypt **by their hosts** | NARR | S2E09 | NS |
+| E-12-23 | 29 | **Plague 10 (Death of the Firstborn):** **at midnight** the LORD smites all the firstborn in Egypt, from Pharaoh's firstborn on his throne to the firstborn of the **captive in the dungeon**, and all the firstborn of cattle **[S]** (no graphic imagery; shown through sound, dread and grief) | NARR, DEATH | S2E09 | C |
+| E-12-24 | 30 | Pharaoh **rises up in the night**, he and all his servants and all Egypt; **a great cry**; **not a house where there was not one dead** | NARR | S2E09 | C |
+| E-12-25 | 31–32 | Pharaoh calls Moses and Aaron **by night** **[T]** (searching the streets himself): "**Rise up, get out from among my people**, you and the children of Israel; go, serve the LORD as you said; take your flocks and herds as you said, and be gone; **and bless me also**" | DIAL | S2E09 | C |
+| E-12-26 | 33 | The Egyptians are **urgent** upon the people to send them out **in haste**: "**We are all dead men**" | DIAL | S2E09 | C |
+| E-12-27 | 34 | The people take their **dough before it was leavened**, their **kneading troughs (*mishartam*)** bound in their clothes **upon their shoulders** | NARR | S2E09 | C |
+| E-12-28 | 35–36 | They had done as Moses said: **asked** of the Egyptians jewels of silver, gold and garments; the LORD gave favor; they let them have what they asked; **they despoiled Egypt** | NARR | S2E09 | C |
+| E-12-29 | 37 | Israel journeys from **Rameses to Succoth**, about **600,000 men on foot**, besides children | NARR, ITIN, CENS | S2E09 | C |
+| E-12-30 | 38 | A **mixed multitude (*erev rav*)** goes up with them; flocks and herds, very much cattle | NARR | S2E09 | C |
+| E-12-31 | 39 | They bake **unleavened cakes (*ugot matzot*)** of the dough from Egypt, for it was not leavened, because they were **thrust out** and could not tarry, nor had they prepared provisions | NARR | S2E09 | C |
+| E-12-32 | 40–41 | The sojourning of Israel who dwelt in Egypt (*moshav*) was **430 years** **[T]** (counted from the Covenant Between the Pieces / Isaac's birth; actual Egypt stay 210); at the end of 430 years, **on that selfsame day**, all the hosts of the LORD go out | NARR | S2E09 | C |
+| E-12-33 | 42 | "It is a **night of watching (*leil shimurim*)** to the LORD for bringing them out; this same night is a night of watching for all Israel throughout their generations" | NARR, LAW | S2E09 | C |
+| E-12-34 | 43 | "This is the ordinance of the Passover: **no foreigner (*ben nechar*)** shall eat of it" **[T]** (an apostate Israelite) | LAW | S2E09 | C |
+| E-12-35 | 44 | "Every man's **servant bought for money**, when you have **circumcised** him, then he may eat of it" | LAW | S2E09 | C |
+| E-12-36 | 45 | "A **sojourner (*toshav*) and a hired servant (*sachir*)** shall not eat of it" | LAW | S2E09 | C |
+| E-12-37 | 46 | "In **one house** it shall be eaten; carry not of the flesh **out of the house**; **neither shall you break a bone of it**" | LAW | S2E09 | C |
+| E-12-38 | 47 | "**All the congregation of Israel** shall keep it" | LAW | S2E09 | C |
+| E-12-39 | 48 | "When a **stranger (*ger*)** sojourns with you and would keep the Passover, **let all his males be circumcised**, then let him draw near; he shall be as one born in the land; **no uncircumcised person** shall eat of it" | LAW | S2E09 | C |
+| E-12-40 | 49 | "**One law (*torah achat*)** shall be to the native and to the stranger who sojourns among you" | LAW | S2E09 | C |
+| E-12-41 | 50–51 | All Israel do as the LORD commanded; that selfsame day the LORD brings Israel out of Egypt **by their hosts** | NARR | S2E09 | C |
 
 ### Exodus 13:1–16
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| E-13-01 | 1–2 | "**Sanctify to Me every firstborn**, whatever opens the womb among Israel, of man and beast; **it is Mine**" | LAW | S2E09 | NS |
-| E-13-02 | 3 | Moses: "**Remember this day**, in which you came out from Egypt, from the house of bondage; by strength of hand the LORD brought you out; **no leavened bread shall be eaten**" | DIAL, LAW | S2E09 | NS |
-| E-13-03 | 4 | "This day you go out, in the **month of Aviv** (spring)" | NARR | S2E09 | NS |
-| E-13-04 | 5 | "When the LORD brings you into the land of the **Canaanite, Hittite, Amorite, Hivite, Jebusite**… flowing with milk and honey, **keep this service in this month**" | LAW | S2E09 | NS |
-| E-13-05 | 6–7 | "Seven days eat matzot; on the seventh day a feast to the LORD; matzot eaten throughout the seven days; **no leaven seen with you, nor leaven seen in all your borders**" (*bal yera'eh* **[T]**) | LAW | S2E09 | NS |
-| E-13-06 | 8 | "**You shall tell your son (*ve-higadeta le-vincha*)** in that day: '**It is because of what the LORD did for me** when I came forth out of Egypt'" (source of the Haggadah **[T]**) | LAW | S2E09 | NS |
-| E-13-07 | 9 | "It shall be **for a sign upon your hand** and **a memorial between your eyes**, that the LORD's Torah be in your mouth" (**tefillin**, passage 1 **[T]**) | LAW | S2E09 | NS |
-| E-13-08 | 10 | "Keep this ordinance **in its season from year to year** (*mi-yamim yamimah*)" | LAW | S2E09 | NS |
-| E-13-09 | 11–12 | "When the LORD brings you into the land of the Canaanite… set apart to the LORD all that opens the womb; every firstling of your beasts, **the males are the LORD's**" | LAW | S2E09 | NS |
-| E-13-10 | 13a | "Every **firstling of a donkey** you shall **redeem with a lamb (*seh*)**; if you will not redeem it, **break its neck (*va-araftov*)**" (*peter chamor* **[T]**) | LAW | S2E09 | NS |
-| E-13-11 | 13b | "**Every firstborn of man among your sons you shall redeem**" (*pidyon ha-ben* **[T]**) | LAW | S2E09 | NS |
-| E-13-12 | 14–15 | "When your son asks in time to come, '**What is this?**' say: 'By strength of hand the LORD brought us out… when Pharaoh would hardly let us go, the LORD slew all the firstborn… therefore I sacrifice to the LORD all that opens the womb, being males; **all the firstborn of my sons I redeem**'" | LAW, DIAL | S2E09 | NS |
-| E-13-13 | 16 | "It shall be for a sign upon your hand and for **frontlets (*totafot*)** between your eyes" (**tefillin**, passage 2 **[T]**) | LAW | S2E09 | NS |
+| E-13-01 | 1–2 | "**Sanctify to Me every firstborn**, whatever opens the womb among Israel, of man and beast; **it is Mine**" | LAW | S2E09 | C |
+| E-13-02 | 3 | Moses: "**Remember this day**, in which you came out from Egypt, from the house of bondage; by strength of hand the LORD brought you out; **no leavened bread shall be eaten**" | DIAL, LAW | S2E09 | C |
+| E-13-03 | 4 | "This day you go out, in the **month of Aviv** (spring)" | NARR | S2E09 | C |
+| E-13-04 | 5 | "When the LORD brings you into the land of the **Canaanite, Hittite, Amorite, Hivite, Jebusite**… flowing with milk and honey, **keep this service in this month**" | LAW | S2E09 | C |
+| E-13-05 | 6–7 | "Seven days eat matzot; on the seventh day a feast to the LORD; matzot eaten throughout the seven days; **no leaven seen with you, nor leaven seen in all your borders**" (*bal yera'eh* **[T]**) | LAW | S2E09 | C |
+| E-13-06 | 8 | "**You shall tell your son (*ve-higadeta le-vincha*)** in that day: '**It is because of what the LORD did for me** when I came forth out of Egypt'" (source of the Haggadah **[T]**) | LAW | S2E09 | C |
+| E-13-07 | 9 | "It shall be **for a sign upon your hand** and **a memorial between your eyes**, that the LORD's Torah be in your mouth" (**tefillin**, passage 1 **[T]**) | LAW | S2E09 | C |
+| E-13-08 | 10 | "Keep this ordinance **in its season from year to year** (*mi-yamim yamimah*)" | LAW | S2E09 | C |
+| E-13-09 | 11–12 | "When the LORD brings you into the land of the Canaanite… set apart to the LORD all that opens the womb; every firstling of your beasts, **the males are the LORD's**" | LAW | S2E09 | C |
+| E-13-10 | 13a | "Every **firstling of a donkey** you shall **redeem with a lamb (*seh*)**; if you will not redeem it, **break its neck (*va-araftov*)**" (*peter chamor* **[T]**) | LAW | S2E09 | C |
+| E-13-11 | 13b | "**Every firstborn of man among your sons you shall redeem**" (*pidyon ha-ben* **[T]**) | LAW | S2E09 | C |
+| E-13-12 | 14–15 | "When your son asks in time to come, '**What is this?**' say: 'By strength of hand the LORD brought us out… when Pharaoh would hardly let us go, the LORD slew all the firstborn… therefore I sacrifice to the LORD all that opens the womb, being males; **all the firstborn of my sons I redeem**'" | LAW, DIAL | S2E09 | C |
+| E-13-13 | 16 | "It shall be for a sign upon your hand and for **frontlets (*totafot*)** between your eyes" (**tefillin**, passage 2 **[T]**) | LAW | S2E09 | C |
 
 ## PARASHAT BESHALACH (13:17–17:16)
 
