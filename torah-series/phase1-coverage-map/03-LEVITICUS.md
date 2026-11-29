@@ -770,28 +770,28 @@
 ### Leviticus 24 (1–23)
 | ID | Vv. | Content | Tags | Ep | St |
 |---|---|---|---|---|---|
-| L-24-01 | 1–2 | "**Command the children of Israel that they bring to you pure olive oil beaten for the light, to cause a lamp to burn continually**" | LAW | S3E17 | NS |
-| L-24-02 | 3 | "**Outside the veil of the Testimony, in the Tent of Meeting, Aaron shall order it from evening to morning** before the LORD continually" | LAW | S3E17 | NS |
-| L-24-03 | 4 | "**He shall order the lamps upon the pure Menorah before the LORD continually**" | LAW | S3E17 | NS |
-| L-24-04 | 5 | **The Showbread (*Lechem ha-Panim*)**: "**Take fine flour, bake twelve cakes (*chalot*); two tenth parts of an ephah shall be in one cake**" | LAW, MEAS | S3E17 | NS |
-| L-24-05 | 6 | "**Set them in two rows (*ma'arachot*), six in a row, upon the pure table** before the LORD" | LAW, MEAS | S3E17 | NS |
-| L-24-06 | 7 | "**Put pure frankincense upon each row**, that it may be to the bread for a memorial part" (two spoons/*bazichim* **[T]**) | LAW | S3E17 | NS |
-| L-24-07 | 8 | "**Every Shabbat day he shall set it in order before the LORD continually**; it is from the children of Israel, an everlasting covenant" **[T]** (warm a week later when removed) | LAW | S3E17 | NS |
-| L-24-08 | 9 | "**It shall be for Aaron and his sons; they shall eat it in a holy place**; most holy of the fire offerings, a perpetual due" | LAW | S3E17 | NS |
-| L-24-09 | 10 | **The Blasphemer**: "**The son of an Israelite woman, whose father was an Egyptian, went out among the children of Israel**" **[T]** (son of the Egyptian slain by Moses; denied a tent among Dan); **he and a man of Israel strove together in the camp** | NARR | S3E17 | NS |
-| L-24-10 | 11a | "**The son of the Israelite woman blasphemed the Name (*vayikov et ha-Shem*), and cursed (*vayekalel*)**" | NARR | S3E17 | NS |
-| L-24-11 | 11b | They brought him to Moses; **his mother's name was Shelomith, daughter of Dibri, of the tribe of Dan** **[T]** (the only named woman of Egypt's sinners; talkative, *dibri*) | NARR | S3E17 | NS |
-| L-24-12 | 12 | "**They put him in ward (*mishmar*), that it might be declared to them at the mouth of the LORD**" | NARR | S3E17 | NS |
-| L-24-13 | 13–14 | "**Bring forth him who cursed outside the camp; let all who heard him lay their hands upon his head (*semichah*), and let all the congregation stone him**" | DIAL, LAW | S3E17 | NS |
-| L-24-14 | 15 | "**Whoever curses his God shall bear his sin**" | LAW | S3E17 | NS |
-| L-24-15 | 16 | "**He who blasphemes the name of the LORD shall surely be put to death; all the congregation shall stone him; the stranger as well as the home-born**, when he blasphemes the Name" | LAW | S3E17 | NS |
-| L-24-16 | 17 | "**He who smites any man mortally shall surely be put to death**" | LAW | S3E17 | NS |
-| L-24-17 | 18 | "**He who smites a beast mortally shall make it good: life for life (*nefesh tachat nafesh*)**" | LAW | S3E17 | NS |
-| L-24-18 | 19 | "**If a man maim his neighbor, as he has done, so shall it be done to him**" | LAW | S3E17 | NS |
-| L-24-19 | 20 | "**Breach for breach, eye for eye, tooth for tooth; as he has maimed a man, so shall it be rendered to him**" **[T]** (monetary compensation: "Shall a blind man who blinds another go free?") | LAW | S3E17 | NS |
-| L-24-20 | 21 | "**He who kills a beast shall make it good; he who kills a man shall be put to death**" | LAW | S3E17 | NS |
-| L-24-21 | 22 | "**You shall have one manner of law, as well for the stranger as for the home-born**; for I am the LORD your God" | LAW | S3E17 | NS |
-| L-24-22 | 23 | **Moses spoke to Israel; they brought forth him who had cursed outside the camp, and stoned him with stones**; **the children of Israel did as the LORD commanded Moses** **[S]** (off-screen) | NARR, DEATH | S3E17 | NS |
+| L-24-01 | 1–2 | "**Command the children of Israel that they bring to you pure olive oil beaten for the light, to cause a lamp to burn continually**" | LAW | S3E17 | C |
+| L-24-02 | 3 | "**Outside the veil of the Testimony, in the Tent of Meeting, Aaron shall order it from evening to morning** before the LORD continually" | LAW | S3E17 | C |
+| L-24-03 | 4 | "**He shall order the lamps upon the pure Menorah before the LORD continually**" | LAW | S3E17 | C |
+| L-24-04 | 5 | **The Showbread (*Lechem ha-Panim*)**: "**Take fine flour, bake twelve cakes (*chalot*); two tenth parts of an ephah shall be in one cake**" | LAW, MEAS | S3E17 | C |
+| L-24-05 | 6 | "**Set them in two rows (*ma'arachot*), six in a row, upon the pure table** before the LORD" | LAW, MEAS | S3E17 | C |
+| L-24-06 | 7 | "**Put pure frankincense upon each row**, that it may be to the bread for a memorial part" (two spoons/*bazichim* **[T]**) | LAW | S3E17 | C |
+| L-24-07 | 8 | "**Every Shabbat day he shall set it in order before the LORD continually**; it is from the children of Israel, an everlasting covenant" **[T]** (warm a week later when removed) | LAW | S3E17 | C |
+| L-24-08 | 9 | "**It shall be for Aaron and his sons; they shall eat it in a holy place**; most holy of the fire offerings, a perpetual due" | LAW | S3E17 | C |
+| L-24-09 | 10 | **The Blasphemer**: "**The son of an Israelite woman, whose father was an Egyptian, went out among the children of Israel**" **[T]** (son of the Egyptian slain by Moses; denied a tent among Dan); **he and a man of Israel strove together in the camp** | NARR | S3E17 | C |
+| L-24-10 | 11a | "**The son of the Israelite woman blasphemed the Name (*vayikov et ha-Shem*), and cursed (*vayekalel*)**" | NARR | S3E17 | C |
+| L-24-11 | 11b | They brought him to Moses; **his mother's name was Shelomith, daughter of Dibri, of the tribe of Dan** **[T]** (the only named woman of Egypt's sinners; talkative, *dibri*) | NARR | S3E17 | C |
+| L-24-12 | 12 | "**They put him in ward (*mishmar*), that it might be declared to them at the mouth of the LORD**" | NARR | S3E17 | C |
+| L-24-13 | 13–14 | "**Bring forth him who cursed outside the camp; let all who heard him lay their hands upon his head (*semichah*), and let all the congregation stone him**" | DIAL, LAW | S3E17 | C |
+| L-24-14 | 15 | "**Whoever curses his God shall bear his sin**" | LAW | S3E17 | C |
+| L-24-15 | 16 | "**He who blasphemes the name of the LORD shall surely be put to death; all the congregation shall stone him; the stranger as well as the home-born**, when he blasphemes the Name" | LAW | S3E17 | C |
+| L-24-16 | 17 | "**He who smites any man mortally shall surely be put to death**" | LAW | S3E17 | C |
+| L-24-17 | 18 | "**He who smites a beast mortally shall make it good: life for life (*nefesh tachat nafesh*)**" | LAW | S3E17 | C |
+| L-24-18 | 19 | "**If a man maim his neighbor, as he has done, so shall it be done to him**" | LAW | S3E17 | C |
+| L-24-19 | 20 | "**Breach for breach, eye for eye, tooth for tooth; as he has maimed a man, so shall it be rendered to him**" **[T]** (monetary compensation: "Shall a blind man who blinds another go free?") | LAW | S3E17 | C |
+| L-24-20 | 21 | "**He who kills a beast shall make it good; he who kills a man shall be put to death**" | LAW | S3E17 | C |
+| L-24-21 | 22 | "**You shall have one manner of law, as well for the stranger as for the home-born**; for I am the LORD your God" | LAW | S3E17 | C |
+| L-24-22 | 23 | **Moses spoke to Israel; they brought forth him who had cursed outside the camp, and stoned him with stones**; **the children of Israel did as the LORD commanded Moses** **[S]** (off-screen) | NARR, DEATH | S3E17 | C |
 
 ## PARASHAT BEHAR (25:1–26:2)
 
