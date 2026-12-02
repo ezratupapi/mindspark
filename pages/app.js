@@ -1,7 +1,7 @@
 import Head from 'next/head';
 import { useEffect, useState } from 'react';
 
-const EMPTY = { businessName: '', customerName: '', phone: '', email: '', job: '', amount: '', quoteSentAt: '' };
+const EMPTY = { businessName: '', businessEmail: '', customerName: '', phone: '', email: '', job: '', amount: '', quoteSentAt: '' };
 
 function fmtDate(iso) {
   return iso ? new Date(iso).toLocaleDateString(undefined, { month: 'short', day: 'numeric' }) : '—';
@@ -32,7 +32,7 @@ export default function Dashboard() {
     });
     const data = await res.json();
     if (!res.ok) return setError(data.error);
-    setForm({ ...EMPTY, businessName: form.businessName });
+    setForm({ ...EMPTY, businessName: form.businessName, businessEmail: form.businessEmail });
     load();
   }
 
@@ -77,9 +77,10 @@ export default function Dashboard() {
         <form onSubmit={add} className="rounded-xl border border-slate-800 p-5 mb-8 grid sm:grid-cols-2 gap-3">
           <h2 className="sm:col-span-2 font-semibold">Add a quote</h2>
           {field('businessName', "Business (e.g. Mike's Roofing)")}
+          {field('businessEmail', 'Business email (customer replies go here)', 'email')}
           {field('customerName', 'Customer first name')}
-          {field('phone', 'Customer phone (+15551234567)')}
-          {field('email', 'Customer email (if no phone)', 'email')}
+          {field('email', 'Customer email', 'email')}
+          {field('phone', 'Customer phone (optional, for texts later)')}
           {field('job', 'Job (e.g. roof repair)')}
           {field('amount', 'Quote amount ($)', 'number')}
           <label className="text-sm text-slate-400 sm:col-span-2">

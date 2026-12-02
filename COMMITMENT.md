@@ -10,7 +10,7 @@ I am building **QuoteChaser**. I picked it myself, from 5 options, on Dec 2. No 
 
 ## The business (one sentence)
 
-Contractors send quotes and never follow up, so they lose jobs they already did the work for. QuoteChaser texts their customers on day 2, 5 and 10 until they answer.
+Contractors send quotes and never follow up, so they lose jobs they already did the work for. QuoteChaser follows up with their customers on day 2, 5 and 10 until they answer. Email now, texts once I have a US company.
 
 - **Who pays:** roofers, plumbers, HVAC, electricians, painters, landscapers, fence and deck builders. Anyone who sends quotes worth $500 or more.
 - **Price:** $149/month after a 14-day free trial.
@@ -19,7 +19,7 @@ Contractors send quotes and never follow up, so they lose jobs they already did 
 
 ### How it works at the start (on purpose)
 
-For the first clients, **the contractor does nothing**. They text or email me each quote (customer, phone, job, price) and I enter it in the dashboard. That's how I beat the problem that killed the websites idea: interested people ghosted because closing needed homework from them. Here there's no homework.
+For the first clients, **the contractor does nothing**. They CC me on each quote email they already send, and I enter it in the dashboard. That's how I beat the problem that killed the websites idea: interested people ghosted because closing needed homework from them. Here there's no homework.
 
 ---
 
@@ -51,7 +51,9 @@ If I miss Day 30, I keep going to Day 90. I only quit at Day 90, and only by rea
 ### Week 1 (Dec 2–8): Set up and start pitching
 - [ ] Sign this file.
 - [ ] Run the app locally (see `README.md`) and add a fake quote to see it work.
-- [ ] Create a Twilio account and **start the A2P 10DLC texting registration now**. It can take days to weeks. Until it's approved, send the follow-ups from your own phone, using the dashboard as your schedule.
+- [ ] Buy a domain (~$10) and set up email sending with Resend (see `README.md`, "Running it from Panama").
+- [ ] Create a payment link at $149/month with a 14-day trial on Polar, Lemon Squeezy or PayPal. Confirm it pays out to Panama **before** you sign up.
+- [ ] Look into a US LLC (Stripe Atlas or doola). It unlocks Stripe and US texting later. Ask an accountant about Panama taxes first. Don't let this block selling: email works now.
 - [ ] Build a list of 100 local contractors (Google Maps: "roofer near me", "plumber near me" …).
 - [ ] **50 pitches** using `PITCH.md`.
 
@@ -68,7 +70,7 @@ If I miss Day 30, I keep going to Day 90. I only quit at Day 90, and only by rea
 
 ### Week 4 (Dec 23–31): Convert
 - [ ] As trials end, call each contractor: "It followed up on X quotes and you won Y. Want to keep it on?"
-- [ ] Switch Stripe to live mode for the first paying client.
+- [ ] Make sure the payment link is live (not test mode) for the first paying client.
 - [ ] Dec 31: fill in the review below. Honestly.
 
 ---

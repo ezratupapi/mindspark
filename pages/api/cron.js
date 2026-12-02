@@ -1,8 +1,8 @@
-// Sends every follow-up that is due. Call this once an hour or once a day
-// (vercel.json, a server cron, or cron-job.org) with ?secret=CRON_SECRET.
+// Sends every follow-up that is due. Call this once a day (cron-job.org or a
+// server cron) with ?secret=CRON_SECRET.
 import { listQuotes, updateQuote } from '../../lib/store';
-import { nextStep, STEPS } from '../../lib/followups';
-import { sendSms, sendEmail } from '../../lib/send';
+import { nextStep, STEPS, emailText } from '../../lib/followups';
+import { pickChannel, sendSms, sendEmail } from '../../lib/send';
 
 export default async function handler(req, res) {
   const secret = process.env.CRON_SECRET;
@@ -11,21 +11,34 @@ export default async function handler(req, res) {
 
   const now = new Date();
   const results = [];
+  const skipped = [];
 
   for (const q of listQuotes()) {
     const n = nextStep(q);
     if (!n || n.dueAt > now) continue;
 
-    const body = n.step.text(q);
-    const r = q.phone
-      ? await sendSms(q.phone, body)
-      : await sendEmail(q.email, `Your quote from ${q.businessName}`, body);
+    const channel = pickChannel(q);
+    if (!channel) {
+      skipped.push({ id: q.id, customer: q.customerName, reason: 'Phone only and SMS is not set up. Add an email.' });
+      continue;
+    }
 
-    const sent = [...q.sent, { step: n.index, at: now.toISOString(), channel: q.phone ? 'sms' : 'email', ok: r.ok, error: r.error }];
+    const r =
+      channel === 'sms'
+        ? await sendSms(q.phone, n.step.text(q))
+        : await sendEmail({
+            to: q.email,
+            fromName: q.businessName,
+            replyTo: q.businessEmail,
+            subject: `Your ${q.job} quote from ${q.businessName}`,
+            text: emailText(n.step, q),
+          });
+
+    const sent = [...q.sent, { step: n.index, at: now.toISOString(), channel, ok: r.ok, error: r.error }];
     const done = r.ok && n.index === STEPS.length - 1;
     updateQuote(q.id, { sent, ...(done ? { status: 'done' } : {}) });
-    results.push({ id: q.id, customer: q.customerName, step: n.index + 1, ...r });
+    results.push({ id: q.id, customer: q.customerName, step: n.index + 1, channel, ...r });
   }
 
-  res.json({ ranAt: now.toISOString(), sent: results.length, results });
+  res.json({ ranAt: now.toISOString(), sent: results.length, results, skipped });
 }

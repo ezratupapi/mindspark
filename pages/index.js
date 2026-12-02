@@ -3,8 +3,8 @@ import { useState } from 'react';
 
 const STEPS = [
   ['1', 'Forward your quote', "Send us the customer, the job and the price. That's it."],
-  ['2', 'We follow up', 'Friendly texts go out on day 2, 5 and 10, from your business name.'],
-  ['3', 'They reply to you', 'Customers answer you directly. When you win the job, the texts stop.'],
+  ['2', 'We follow up', 'Friendly follow-ups go out on day 2, 5 and 10, from your business name.'],
+  ['3', 'They reply to you', 'Replies land in your own inbox. When you win the job, the follow-ups stop.'],
 ];
 
 export default function Home() {
@@ -38,8 +38,8 @@ export default function Home() {
         </h1>
         <p className="text-lg text-slate-300 mb-8">
           You did the site visit. You wrote the estimate. Then the customer went quiet and you
-          were too busy to chase them. QuoteChaser follows up for you by text on day 2, 5 and 10,
-          until they answer.
+          were too busy to chase them. QuoteChaser follows up for you on day 2, 5 and 10, until
+          they answer.
         </p>
 
         <button

@@ -11,12 +11,13 @@ export default function handler(req, res) {
   }
 
   if (req.method === 'POST') {
-    const { businessName, customerName, phone, email, job, amount, quoteSentAt } = req.body || {};
+    const { businessName, businessEmail, customerName, phone, email, job, amount, quoteSentAt } = req.body || {};
     if (!businessName || !customerName || !job || (!phone && !email)) {
       return res.status(400).json({ error: 'Need business, customer, job, and a phone or email.' });
     }
     const quote = createQuote({
       businessName: businessName.trim(),
+      businessEmail: businessEmail?.trim() || '',
       customerName: customerName.trim(),
       phone: phone?.trim() || '',
       email: email?.trim() || '',
