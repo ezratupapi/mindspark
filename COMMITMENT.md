@@ -54,7 +54,7 @@ If I miss Day 30, I keep going to Day 90. I only quit at Day 90, and only by rea
 - [ ] Buy a domain (~$10) and set up email sending with Resend (see `README.md`, "Running it from Panama").
 - [ ] Create a payment link at $149/month with a 14-day trial on Polar, Lemon Squeezy or PayPal. Confirm it pays out to Panama **before** you sign up.
 - [ ] Look into a US LLC (Stripe Atlas or doola). It unlocks Stripe and US texting later. Ask an accountant about Panama taxes first. Don't let this block selling: email works now.
-- [ ] Build a list of 100 local contractors (Google Maps: "roofer near me", "plumber near me" …).
+- [ ] Pick one US city and one trade to start (e.g. roofers in Houston). Build a list of 100 from Google Maps with their emails, websites and Facebook pages.
 - [ ] **50 pitches** using `PITCH.md`.
 
 ### Week 2 (Dec 9–15): Start trials
@@ -65,7 +65,7 @@ If I miss Day 30, I keep going to Day 90. I only quit at Day 90, and only by rea
 
 ### Week 3 (Dec 16–22): Prove it works
 - [ ] **8 trials started by Dec 17.**
-- [ ] Text each trial contractor a weekly result: "QuoteChaser followed up on 6 quotes. 2 customers replied."
+- [ ] Email each trial contractor a weekly result: "QuoteChaser followed up on 6 quotes. 2 customers replied."
 - [ ] Keep pitching. Holiday slowdown is coming, so get trials in before Christmas.
 
 ### Week 4 (Dec 23–31): Convert
