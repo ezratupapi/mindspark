@@ -1,24 +1,25 @@
-# The MindSpark Commitment
+# The QuoteChaser Commitment
 
 **Start:** Wed Dec 2, 2026
 **Day 30 checkpoint:** Thu Dec 31, 2026
 **Day 90 finish line:** Mon Mar 1, 2027
 
-I am building **MindSpark**. Not a better idea. This one.
+I am building **QuoteChaser**. I picked it myself, from 5 options, on Dec 2. No swaps until March 1.
 
 ---
 
-## The idea (one sentence)
+## The business (one sentence)
 
-An AI study partner for Gen Z students. You tell it what you're studying, and it runs a 10-minute session: a quick quiz on the material plus one short mindset push to keep you going.
+Contractors send quotes and never follow up, so they lose jobs they already did the work for. QuoteChaser texts their customers on day 2, 5 and 10 until they answer.
 
-### v1: the only feature (locked on Day 3)
+- **Who pays:** roofers, plumbers, HVAC, electricians, painters, landscapers, fence and deck builders. Anyone who sends quotes worth $500 or more.
+- **Price:** $149/month after a 14-day free trial.
+- **Why they pay:** one saved $2,000 job pays for a year.
+- **Six figures:** 56 clients × $149 = **$8,344/month ≈ $100k/year.**
 
-1. Student types or pastes a topic or their notes.
-2. MindSpark returns **5 quiz questions** on it, plus **one mindset prompt** (a short line to keep them going).
-3. Free: 1 session a day. **Premium ($7):** unlimited sessions.
+### How it works at the start (on purpose)
 
-That's it. No accounts system, no streaks, no social features, no mobile app. Those wait until people are paying.
+For the first clients, **the contractor does nothing**. They text or email me each quote (customer, phone, job, price) and I enter it in the dashboard. That's how I beat the problem that killed the websites idea: interested people ghosted because closing needed homework from them. Here there's no homework.
 
 ---
 
@@ -26,56 +27,57 @@ That's it. No accounts system, no streaks, no social features, no mobile app. Th
 
 | Checkpoint | WIN | FAIL |
 |---|---|---|
-| **Day 30** (Dec 31) | **10 people I don't personally know have paid $7** | Fewer than 10 strangers paid |
-| **Day 90** (Mar 1)  | **100 paying users** (≈ $700 earned) | Fewer than 100 |
+| **Day 30** (Dec 31) | **3 contractors paying** $149/month | Fewer than 3 paying |
+| **Day 90** (Mar 1)  | **20 contractors paying** (≈ $3,000/month) | Fewer than 20 |
 
-Friends and family don't count. Paying strangers are the only proof.
+Trials last 14 days, so to have 3 paying by Dec 31, I need about **8 trials started by Dec 17**.
 
-If I miss Day 30, I **keep going to Day 90** and write down what I learned. I only quit at Day 90, and only by reading this table, not because of a mood.
+If I miss Day 30, I keep going to Day 90. I only quit at Day 90, and only by reading this table.
 
 ---
 
 ## The rules
 
-1. **No new ideas until Day 90.** A new idea goes in `IDEAS-PARKED.md` with one line, then I close the file. Writing it down is allowed. Acting on it is not.
-2. **Ship something every day.** Code, a post, a message to a student. It counts if someone other than me could see it.
-3. **Log every day** in `LOG.md`: what I did, one number, and how I feel from 1 to 10. Takes 2 minutes.
-4. **Bad days count.** Missing a day is fine. Missing two in a row is the failure mode. Never miss two.
-5. **Users over features.** When stuck, talk to a student instead of writing code.
+1. **No new ideas until March 1.** They go in `IDEAS-PARKED.md` as one line, and I close the file.
+2. **10 pitches a day, 5 days a week.** I already proved I can do 100. Now it's 50 a week.
+3. **Every interested contractor gets followed up 3 times** (day 2, 5 and 10), just like the product does. Last time interested people went quiet and I let them go. Never again.
+4. **Log every day** in `LOG.md`. Two missed days in a row is the only real failure.
+5. **Sell before building more.** The app works. Don't add features until 3 people pay.
 
 ---
 
 ## The 30-day plan
 
-### Week 1 (Dec 2–8): Make it real
-- [ ] Day 1: Read this file. Sign it at the bottom. Set up `.env.local` with a Stripe **test** key and run `npm run dev`.
-- [ ] Day 2: Write down 10 students I could talk to (classmates, Discord, Reddit, TikTok comments).
-- [ ] Day 3: **Lock v1.** Message 5 students: "If an app quizzed you on your notes in 10 min, would you use it?"
-- [ ] Day 4–6: Build the one feature: a topic box, then an AI call, then 5 questions and 1 mindset prompt.
-- [ ] Day 7: Deploy to Vercel (free). Get a real URL.
+### Week 1 (Dec 2–8): Set up and start pitching
+- [ ] Sign this file.
+- [ ] Run the app locally (see `README.md`) and add a fake quote to see it work.
+- [ ] Create a Twilio account and **start the A2P 10DLC texting registration now**. It can take days to weeks. Until it's approved, send the follow-ups from your own phone, using the dashboard as your schedule.
+- [ ] Build a list of 100 local contractors (Google Maps: "roofer near me", "plumber near me" …).
+- [ ] **50 pitches** using `PITCH.md`.
 
-### Week 2 (Dec 9–15): Put it in front of people
-- [ ] Get 10 people to use it for free. Watch at least 3 of them use it, live or on a call.
-- [ ] Fix the single most annoying thing they hit.
-- [ ] Add the free limit (1 session a day) and the $7 upgrade.
-- [ ] Switch Stripe to **live** mode.
+### Week 2 (Dec 9–15): Start trials
+- [ ] 50 more pitches.
+- [ ] Follow up with everyone who seemed interested in week 1.
+- [ ] Goal: **5 free trials running.**
+- [ ] Deploy to Railway or Render so it runs 24/7 (see `README.md`).
 
-### Week 3 (Dec 16–22): Ask for money
-- [ ] Post daily where students are: TikTok, Reddit (r/GetStudying, r/college), Discord study servers.
-- [ ] Ask every free user directly: "Would you pay $7 for unlimited?"
-- [ ] Goal: **first paying stranger.**
+### Week 3 (Dec 16–22): Prove it works
+- [ ] **8 trials started by Dec 17.**
+- [ ] Text each trial contractor a weekly result: "QuoteChaser followed up on 6 quotes. 2 customers replied."
+- [ ] Keep pitching. Holiday slowdown is coming, so get trials in before Christmas.
 
-### Week 4 (Dec 23–31): Push to 10
-- [ ] Double down on whichever channel brought the first payer.
-- [ ] Note that exams in January mean students will be studying. Use it.
-- [ ] Dec 31: fill in the Day 30 review below. Honestly.
+### Week 4 (Dec 23–31): Convert
+- [ ] As trials end, call each contractor: "It followed up on X quotes and you won Y. Want to keep it on?"
+- [ ] Switch Stripe to live mode for the first paying client.
+- [ ] Dec 31: fill in the review below. Honestly.
 
 ---
 
 ## Day 30 review (fill in Dec 31)
 
-- Paying strangers: ___
-- Free users: ___
+- Pitches made: ___
+- Trials started: ___
+- Paying contractors: ___
 - What worked:
 - What didn't:
 - WIN or FAIL (from the table, not from feelings): ___
@@ -85,6 +87,6 @@ If I miss Day 30, I **keep going to Day 90** and write down what I learned. I on
 
 ## Signed
 
-I commit to MindSpark for 90 days. If I fail, I fail. If I win, I win. Either way I stop running.
+I commit to QuoteChaser for 90 days. If I fail, I fail. If I win, I win. Either way I stop running.
 
 Signature: ________________  Date: ________

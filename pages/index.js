@@ -1,11 +1,17 @@
 import Head from 'next/head';
 import { useState } from 'react';
 
+const STEPS = [
+  ['1', 'Forward your quote', "Send us the customer, the job and the price. That's it."],
+  ['2', 'We follow up', 'Friendly texts go out on day 2, 5 and 10, from your business name.'],
+  ['3', 'They reply to you', 'Customers answer you directly. When you win the job, the texts stop.'],
+];
+
 export default function Home() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState('');
 
-  async function startCheckout() {
+  async function startTrial() {
     setLoading(true);
     setError('');
     try {
@@ -20,22 +26,47 @@ export default function Home() {
   }
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-black text-white">
+    <div className="min-h-screen bg-slate-950 text-white">
       <Head>
-        <title>MindSpark</title>
+        <title>QuoteChaser</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
       </Head>
-      <div className="max-w-xl text-center p-6">
-        <h1 className="text-4xl font-bold mb-4">MindSpark</h1>
-        <p className="mb-6 text-lg">AI-powered study &amp; mindset booster for Gen Z.</p>
+      <main className="max-w-2xl mx-auto px-4 py-16">
+        <p className="text-emerald-400 font-semibold mb-3">For contractors</p>
+        <h1 className="text-4xl sm:text-5xl font-bold leading-tight mb-5">
+          Stop losing jobs you already quoted.
+        </h1>
+        <p className="text-lg text-slate-300 mb-8">
+          You did the site visit. You wrote the estimate. Then the customer went quiet and you
+          were too busy to chase them. QuoteChaser follows up for you by text on day 2, 5 and 10,
+          until they answer.
+        </p>
+
         <button
-          onClick={startCheckout}
+          onClick={startTrial}
           disabled={loading}
-          className="px-6 py-3 rounded-xl bg-purple-600 hover:bg-purple-700 disabled:opacity-50 transition"
+          className="w-full sm:w-auto px-6 py-3 rounded-xl bg-emerald-500 text-slate-950 font-semibold hover:bg-emerald-400 disabled:opacity-50 transition"
         >
-          {loading ? 'Loading…' : 'Get Started'}
+          {loading ? 'Loading…' : 'Start 14-day free trial'}
         </button>
+        <p className="text-sm text-slate-400 mt-3">$149/month after the trial. Cancel anytime.</p>
         {error && <p className="mt-4 text-red-400 text-sm">{error}</p>}
-      </div>
+
+        <div className="grid sm:grid-cols-3 gap-4 mt-14">
+          {STEPS.map(([n, title, body]) => (
+            <div key={n} className="rounded-xl border border-slate-800 p-5">
+              <div className="text-emerald-400 font-bold mb-2">{n}</div>
+              <div className="font-semibold mb-1">{title}</div>
+              <div className="text-sm text-slate-400">{body}</div>
+            </div>
+          ))}
+        </div>
+
+        <p className="mt-14 text-slate-300">
+          <span className="font-semibold text-white">The math:</span> win back one $2,000 job and
+          QuoteChaser has paid for itself for a year.
+        </p>
+      </main>
     </div>
   );
 }
