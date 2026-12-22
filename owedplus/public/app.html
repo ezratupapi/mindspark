@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OwedPlus invoice tracker</title>
+<meta name="claude:search" content="Track overdue UK invoices, see the interest and fixed charges you can claim today, and create the right letter for each one. Data stays in the browser.">
+<meta name="description" content="Track overdue UK invoices, see the interest and fixed charges you can claim today, and create the right letter for each one. Data stays in the browser.">
+<link rel="canonical" href="{{SITE_URL}}/app.html">
+<meta property="og:title" content="OwedPlus invoice tracker">
+<meta property="og:description" content="Track overdue UK invoices, see the interest and fixed charges you can claim today, and create the right letter for each one. Data stays in the browser.">
+<meta property="og:image" content="{{SITE_URL}}/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<nav><a class="logo" href="index.html">Owed<b>Plus</b></a><a href="index.html#calculator">Calculator</a><a href="index.html#pricing">Pricing</a><a href="late-payment-interest-rates.html">Rates</a><a class="btn yellow" href="app.html">Open the app</a></nav>
+
+<main class="band"><div class="wrap">
+<div class="row" style="justify-content:space-between;margin-bottom:24px"><h1 style="margin:0">What you are owed</h1><div class="row"><button id="add">Add invoice</button><button class="ghost" id="details">Your details</button></div></div>
+<p id="notice" role="status" class="soft" style="padding:12px 16px;max-width:none" hidden></p>
+<section class="stats" id="stats"></section>
+<section id="list" style="margin-top:28px"></section>
+<div class="row" style="margin-top:28px"><button class="ghost" id="backup">Download backup</button><button class="ghost" id="restore">Restore backup</button><button class="ghost" id="csv">Export spreadsheet</button><button class="ghost" id="pro">Pro licence</button><input type="file" id="file" accept=".json,application/json" hidden></div>
+<p class="small" style="margin-top:14px">Your invoices are saved only in this browser. Download a backup now and then.</p>
+</div></main>
+<dialog id="d-inv" aria-labelledby="inv-h"><form id="f-inv"><h2 id="inv-h">Invoice</h2><div class="grid">
+<label>Client<input id="i-client" required maxlength="120"></label>
+<label>The client is a<select id="i-type"><option value="company">Limited company or LLP</option><option value="soletrader">Sole trader or partnership</option><option value="public">Public body</option><option value="consumer">Private individual (consumer)</option></select></label>
+<label>Contact name (optional)<input id="i-contact" maxlength="80"></label>
+<label>Client email (optional)<input id="i-email" type="email"></label>
+<label>Invoice number<input id="i-number" required maxlength="40"></label>
+<label>Total, with VAT (£)<input id="i-amount" inputmode="decimal" required></label>
+<label>Payment due by<input id="i-due" type="date" required></label>
+<label>Late rate in your contract, % a year<input id="i-rate" inputmode="decimal" placeholder="Leave blank if none"></label>
+</div><p class="small" style="margin-top:12px">No agreed due date? Use 30 days after they got the invoice or the work, whichever was later.</p>
+<div class="grid"><label>What it was for<input id="i-work" maxlength="200" placeholder="Website design, September"></label><label>Client address (optional)<textarea id="i-address" rows="3"></textarea></label></div>
+<p class="err" id="inv-err" role="alert"></p><div class="row"><button>Save invoice</button><button type="button" class="ghost" data-close>Cancel</button><button type="button" class="ghost" id="del" style="margin-left:auto">Delete</button></div></form></dialog>
+<dialog id="d-pay" aria-labelledby="pay-h"><form id="f-pay"><h2 id="pay-h">Payments</h2><div id="pays"></div><div class="grid"><label>Amount (£)<input id="p-amount" inputmode="decimal" required></label><label>Date received<input id="p-date" type="date" required></label></div><p class="err" id="pay-err" role="alert"></p><div class="row"><button>Add payment</button><button type="button" class="ghost" data-close>Done</button></div></form></dialog>
+<dialog id="d-me" aria-labelledby="me-h"><form id="f-me"><h2 id="me-h">Your details</h2><p>These go on your letters.</p><div class="grid"><label>Name or business<input id="m-name" required maxlength="120"></label><label>Address<textarea id="m-address" rows="3"></textarea></label><label>How to pay you<textarea id="m-bank" rows="3" placeholder="Account name, sort code, account number"></textarea></label></div><div class="row" style="margin-top:18px"><button>Save details</button><button type="button" class="ghost" data-close>Cancel</button></div></form></dialog>
+<dialog id="d-letter" aria-labelledby="let-h"><h2 id="let-h">Letter</h2><div class="stages" id="stages"></div><p id="let-note"></p><div id="editor"><label>You can edit this before sending<textarea id="text"></textarea></label><p class="small" id="let-tip" style="margin-top:10px"></p></div><div id="gate" hidden><p><b>This letter is part of Pro.</b> Pay £29 once to unlock every letter and unlimited invoices.</p><button data-buy>Buy Pro for £29</button></div><p class="err" id="let-err" role="alert"></p><div class="row" style="margin-top:14px"><span class="row" id="sendrow"><button id="copy">Copy letter</button><button class="ghost" id="mail">Open in email</button><button class="ghost" id="printb">Print or save as PDF</button><button class="ghost" id="sent">Mark as sent</button></span><button class="ghost" data-close>Close</button></div></dialog>
+<dialog id="d-pro" aria-labelledby="pro-h"><h2 id="pro-h">OwedPlus Pro</h2><div id="pro-off"><p id="pro-why">Unlimited invoices, all five letters and spreadsheet export. £29, once.</p><button data-buy>Buy Pro for £29</button><form id="f-key" style="margin-top:24px"><label>Already bought it? Enter your licence key<input id="key" autocomplete="off" placeholder="cs_live_..."></label><p></p><button class="ghost">Unlock</button></form></div><div id="pro-on"><p>Pro is active in this browser. Keep this licence key to unlock another device:</p><p style="overflow-wrap:anywhere"><code id="mykey"></code></p><button class="ghost" id="copykey">Copy key</button></div><p class="err" id="pro-err" role="alert"></p><p><button class="ghost" data-close>Close</button></p></dialog>
+<pre id="print"></pre>
+<footer><div class="wrap">
+<p><b>OwedPlus</b> does the late payment maths and paperwork for UK freelancers and small businesses. It is not a law firm and this is not legal advice.</p>
+<p><a href="late-payment-interest-rates.html">Late payment interest rates</a> &nbsp; <a href="late-payment-compensation.html">£40, £70 or £100 fixed sum</a> &nbsp; <a href="letter-before-action.html">Letter before action</a> &nbsp; <a href="terms.html">Terms</a> &nbsp; <a href="privacy.html">Privacy</a></p>
+<p>Run by {{OWNER_NAME}}, {{OWNER_ADDRESS}}. <a href="mailto:{{OWNER_EMAIL}}">{{OWNER_EMAIL}}</a></p>
+</div></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

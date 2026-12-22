@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OwedPlus late payment calculator</title>
+<meta name="claude:search" content="Work out the interest and fixed charge a UK business client owes you on a late invoice, then send the right letter. Free calculator, no sign-up.">
+<meta name="description" content="Work out the interest and fixed charge a UK business client owes you on a late invoice, then send the right letter. Free calculator, no sign-up.">
+<link rel="canonical" href="{{SITE_URL}}/">
+<meta property="og:title" content="OwedPlus late payment calculator">
+<meta property="og:description" content="Work out the interest and fixed charge a UK business client owes you on a late invoice, then send the right letter. Free calculator, no sign-up.">
+<meta property="og:image" content="{{SITE_URL}}/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700;800;900&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OwedPlus", "applicationCategory": "BusinessApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "29", "priceCurrency": "GBP"}}</script>
+</head>
+<body>
+<nav><a class="logo" href="index.html">Owed<b>Plus</b></a><a href="index.html#calculator">Calculator</a><a href="index.html#pricing">Pricing</a><a href="late-payment-interest-rates.html">Rates</a><a class="btn yellow" href="app.html">Open the app</a></nav>
+
+<header class="red band" id="calculator"><div class="wrap hero">
+<div>
+<h1>Your late client owes you more than the invoice</h1>
+<p>UK law lets you add interest and a fixed charge of up to £100 to every overdue business invoice. It applies even if your contract never mentioned it.</p>
+<p>Put in your numbers to see what you can claim, then get the letter that asks for it.</p>
+<div class="row"><a class="btn yellow" href="app.html" id="use">Write the letter</a><a href="#how">See how it works</a></div>
+</div>
+<section class="paper" aria-label="Late payment calculator">
+<header><h2 style="margin:0">Invoice</h2><span class="stamp" id="stamp">Overdue</span></header>
+<div class="grid">
+<label>Unpaid amount, with VAT<input id="amount" inputmode="decimal" value="2,400"></label>
+<label>Payment was due<input id="due" type="date"></label>
+</div>
+<dl aria-live="polite">
+<div><dt>Unpaid invoice</dt><dd id="o-amount"></dd></div>
+<div><dt>Interest <span class="small" id="o-basis"></span></dt><dd id="o-interest"></dd></div>
+<div><dt>Fixed recovery sum</dt><dd id="o-fixed"></dd></div>
+<div class="tot"><dt>You can claim</dt><dd><mark id="o-total"></mark></dd></div>
+</dl>
+<p class="small" id="o-note" style="margin:12px 0 0"></p>
+</section>
+</div></header>
+
+<section class="band" id="how"><div class="wrap">
+<h2>Five letters, from polite to final</h2>
+<p>OwedPlus picks the right one for how late the invoice is and fills in the figures and deadlines.</p>
+<ol class="steps">
+<li><b>Due date</b><div><h3>Friendly nudge</h3>Checks that the invoice is in their next payment run. No charges mentioned.</div></li>
+<li><b>1 week late</b><div><h3>Overdue notice</h3>Sets a date, and tells them you can add charges if it passes.</div></li>
+<li><b>2 weeks late</b><div><h3>Formal claim</h3>Adds the interest and fixed sum, with the calculation set out line by line.</div></li>
+<li><b>1 month late</b><div><h3>Letter before action</h3>The last step before court. It gives a company 14 days, or a sole trader 30 days with the forms you must enclose.</div></li>
+<li><b>Paid late</b><div><h3>Paid late claim</h3>Asks for the charges on invoices they have already paid, but paid late.</div></li>
+</ol>
+</div></section>
+
+<section class="band soft" id="pricing"><div class="wrap grid" style="align-items:start;gap:40px 64px">
+<div><h2>One payment. Less than one fixed charge.</h2><p>The smallest fixed sum you can claim is £40. OwedPlus Pro costs £29, once. There is no subscription and no cut of what you recover.</p><p>If it is not useful, ask for your money back within 14 days.</p></div>
+<div><h3>Free</h3><p class="price">£0</p><ul><li>The full calculator</li><li>Track one invoice</li><li>Friendly nudge and overdue notice</li></ul><a class="btn ghost" href="app.html">Start free</a></div>
+<div><h3>Pro</h3><p class="price"><mark>£29</mark></p><ul><li>Unlimited invoices and part payments</li><li>Formal claim, letter before action and paid late claim</li><li>Spreadsheet export</li></ul><button id="buy">Buy Pro for £29</button><p class="err" id="buy-err" role="alert"></p></div>
+</div></section>
+
+<section class="band"><div class="wrap"><h2>Questions</h2><details><summary>Can I really charge a client extra for paying late?</summary><p>Yes, if you are both acting as businesses. The Late Payment of Commercial Debts (Interest) Act 1998 gives you interest at 8% above Bank Rate plus a fixed sum, even if your contract never mentioned it. If your contract sets its own late payment rate, that rate applies instead.</p></details><details><summary>What if the client has already paid, but late?</summary><p>You can still claim. The charges are owed because the payment was late, and paying the invoice does not cancel them unless you agreed otherwise. OwedPlus has a letter for this.</p></details><details><summary>Will it damage the relationship?</summary><p>The first two letters are polite and add no charges. You decide if and when to go further, and you can waive the charges at any point.</p></details><details><summary>Does it work for private customers?</summary><p>Not for the charges. Consumers are not covered by the Act. You can still track those invoices and send the two reminders.</p></details><details><summary>Where is my client data kept?</summary><p>In your own browser. We have no database and never see your invoices. Download a backup file from the app to move to another device.</p></details><details><summary>Does OwedPlus send the letters?</summary><p>No. You copy the letter, open it in your email, or print it. It comes from you, so your client replies to you.</p></details></div></section>
+<footer><div class="wrap">
+<p><b>OwedPlus</b> does the late payment maths and paperwork for UK freelancers and small businesses. It is not a law firm and this is not legal advice.</p>
+<p><a href="late-payment-interest-rates.html">Late payment interest rates</a> &nbsp; <a href="late-payment-compensation.html">£40, £70 or £100 fixed sum</a> &nbsp; <a href="letter-before-action.html">Letter before action</a> &nbsp; <a href="terms.html">Terms</a> &nbsp; <a href="privacy.html">Privacy</a></p>
+<p>Run by {{OWNER_NAME}}, {{OWNER_ADDRESS}}. <a href="mailto:{{OWNER_EMAIL}}">{{OWNER_EMAIL}}</a></p>
+</div></footer>
+<script type="module">
+import { addDays, claim, isDate, money, parseMoney, today } from './calc.js';
+import { buy } from './buy.js';
+const $ = id => document.getElementById(id);
+const store = { get: k => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
+let saved = {};
+try { saved = JSON.parse(store.get('owedplus-calc')) || {}; } catch {}
+$('amount').value = saved.amount || '2,400';
+$('due').value = isDate(saved.due) ? saved.due : addDays(today(), -45);
+function draw() {
+  const amount = parseMoney($('amount').value), due = $('due').value;
+  const ok = amount > 0 && isDate(due);
+  const c = ok ? claim({ amount, due, type: 'company' }, today()) : null;
+  const show = c && !c.rateMissing;
+  $('o-amount').textContent = ok ? money(amount) : '–';
+  $('o-interest').textContent = show ? money(c.interest) : '–';
+  $('o-fixed').textContent = show ? money(c.compensation) : '–';
+  $('o-total').textContent = show ? money(c.total) : '–';
+  $('o-basis').textContent = show && c.daysLate ? `${c.daysLate} days at ${c.rate}%` : '';
+  $('stamp').hidden = !(show && c.daysLate);
+  $('o-note').textContent = !ok ? 'Enter an amount such as 2,400 and a due date.'
+    : c.rateMissing && due < '2020' ? 'This calculator covers invoices due from 2020.'
+    : !c.daysLate ? 'Not overdue yet, so there is nothing to add.'
+    : c.rateMissing ? 'The Bank Rate for this due date is not held yet.'
+    : `That is ${money(c.extra)} more than the invoice${c.daily >= 0.5 ? `, growing by ${money(Math.round(c.daily))} a day` : ''}. For business clients, where your contract has no late payment rate of its own.`;
+  store.set('owedplus-calc', JSON.stringify({ amount: $('amount').value, due }));
+}
+$('amount').addEventListener('input', draw); $('due').addEventListener('input', draw); draw();
+$('buy').addEventListener('click', () => buy($('buy'), $('buy-err')));
+</script>
+</body>
+</html>
