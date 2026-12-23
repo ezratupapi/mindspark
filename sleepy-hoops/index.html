@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Sleepy Hoops</title>
+<meta name="claude:search" content="A bedtime basketball game for children aged 5 and up. Tap to help a bear shoot baskets; every three baskets light one of ten stars while the sky darkens and the game slows, then the bear falls asleep to a lullaby with slow breathing. Night sky look, one-button play. Wind-down game, calming sports game.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;height:100vh;height:100dvh;overflow:hidden;background:#17122e;color:#fff3dc;font:500 18px/1.3 Fredoka,"Comic Sans MS",sans-serif;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+svg{position:fixed;inset:0;width:100%;height:100%;display:block}
+#say{position:fixed;inset:18px 16px auto;margin:0;text-align:center;font-size:clamp(24px,5vw,34px);font-weight:600;pointer-events:none;transition:opacity 2s}
+#dark{position:fixed;inset:0;background:#050309;opacity:0;pointer-events:none}
+button{font:inherit;border:0;cursor:pointer}
+button:focus-visible{outline:4px solid #fff;outline-offset:3px}
+#start{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;background:#2a1a45d9;text-align:center;padding:20px}
+#start[hidden],#again[hidden]{display:none}
+h1{margin:0;font-size:clamp(40px,10vw,52px);line-height:1.05}
+#start p{margin:0;font-size:20px;max-width:24em}
+#go{padding:18px 56px;border-radius:44px;background:#ff9a3d;color:#3a1a2c;font-size:36px;font-weight:600}
+#again{position:fixed;right:12px;bottom:12px;min-height:44px;padding:0 16px;border-radius:22px;background:#241c3d;color:#aaa0c4;font-size:14px}
+</style></head><body>
+<svg id="v" role="img" aria-label="A bear shooting a basketball at a hoop under the night sky">
+<defs><clipPath id="e1"><circle cx="-24" cy="472" r="11"/></clipPath><clipPath id="e2"><circle cx="24" cy="472" r="11"/></clipPath>
+<g id="ball"><circle r="25" fill="#ff8a30"/><path d="M-25 0H25M0-25V25M-17-18Q-3 0-17 18M17-18Q3 0 17 18" fill="none" stroke="#6b2d14" stroke-width="2.500"/></g></defs>
+<rect id="sky" x="-3000" y="-3000" width="6000" height="4000"/>
+<g id="stars"></g>
+<g id="moon"><circle r="34" fill="#ffe9b0"/><circle cx="-10" cy="-8" r="6" fill="#f0d490"/><circle cx="12" cy="9" r="8" fill="#f0d490"/></g>
+<path d="M-3000 540H-900Q-500 430-250 520T300 510T900 530H3000V1000H-3000Z" fill="#1d1838" opacity=".6"/>
+<rect x="-3000" y="556" width="6000" height="500" fill="#3c2a55"/>
+<ellipse cx="0" cy="592" rx="190" ry="26" fill="none" stroke="#6d5488" stroke-width="4"/>
+<g id="hb"><rect x="-62" y="92" width="124" height="88" rx="10" fill="#fff3dc"/><rect x="-25" y="122" width="50" height="38" rx="3" fill="none" stroke="#e0563f" stroke-width="5"/><path d="M-40 184a40 9 0 0 1 80 0" fill="none" stroke="#a33a2a" stroke-width="6"/></g>
+<use id="b1" href="#ball"/>
+<g id="hf"><path id="net" d="M-38 188L-24 238M-20 192L-8 240M0 193V240M20 192L8 240M38 188L24 238M-34 204Q0 214 34 204M-29 222Q0 231 29 222" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/><path id="rim" d="M-40 184a40 9 0 0 0 80 0" fill="none" stroke="#e0563f" stroke-width="7" stroke-linecap="round"/></g>
+<g id="bear">
+<g id="arms" stroke="#a8683f" stroke-width="22" stroke-linecap="round"><path d="M-40 540Q-74 490-27 412M40 540Q74 490 27 412" fill="none"/></g>
+<rect x="-48" y="510" width="96" height="100" rx="40" fill="#a8683f"/><path d="M-46 548Q0 566 46 548V600H-46Z" fill="#3fa7a0"/><text y="592" text-anchor="middle" font-size="28" font-weight="600" fill="#fff">5</text>
+<circle cx="-40" cy="438" r="17" fill="#a8683f"/><circle cx="40" cy="438" r="17" fill="#a8683f"/><circle cx="-40" cy="438" r="8" fill="#e8b48a"/><circle cx="40" cy="438" r="8" fill="#e8b48a"/>
+<ellipse cy="480" rx="60" ry="52" fill="#b87548"/><ellipse cy="500" rx="28" ry="21" fill="#f0c9a0"/><ellipse cy="490" rx="9" ry="6" fill="#3a1a2c"/>
+<path d="M-10 503Q0 512 10 503" fill="none" stroke="#3a1a2c" stroke-width="3.500" stroke-linecap="round"/>
+<g fill="#3a1a2c"><circle cx="-24" cy="472" r="9"/><circle cx="24" cy="472" r="9"/></g><circle cx="-21" cy="468" r="3" fill="#fff"/><circle cx="27" cy="468" r="3" fill="#fff"/>
+<rect id="l1" x="-36" y="460" width="24" fill="#b87548" clip-path="url(#e1)"/><rect id="l2" x="12" y="460" width="24" fill="#b87548" clip-path="url(#e2)"/>
+<path id="shut" d="M-33 473Q-24 481-15 473M15 473Q24 481 33 473" fill="none" stroke="#3a1a2c" stroke-width="4" stroke-linecap="round" visibility="hidden"/>
+</g>
+<g id="quilt" transform="translate(0 200)"><path d="M-130 640V560Q-125 528-90 530H90Q125 528 130 560V640Z" fill="#5a6fc0"/><path d="M-130 562Q-125 528-90 530H90Q125 528 130 562Z" fill="#dfe4ff"/></g>
+<use id="b2" href="#ball"/>
+</svg>
+<div id="dark"></div>
+<p id="say" aria-live="polite"></p>
+<button id="again" hidden>Hold to play again</button>
+<div id="start"><h1>Sleepy Hoops</h1><p>Tap when the hoop glows. Three baskets light a star. Ten stars, and Bear goes to sleep.</p><button id="go">Play</button></div>
+<script>{
+const $=i=>document.getElementById(i),N=30,mix=(a,b,t)=>a+(b-a)*t,cl=x=>Math.max(0,Math.min(1,x));
+const sky=[[176,72,104],[86,48,122],[24,20,54]];
+const spots=[[-150,60],[-105,20],[-60,62],[-20,30],[30,64],[70,22],[150,95],[-160,130],[-120,190],[145,200]];
+let ac,out,score=0,shown=0,miss=0,mode='wait',t0=0,ph=0,hx=110,from=0,hit=false,last=0,timer;
+$('stars').innerHTML=spots.map(([x,y])=>`<path transform="translate(${x} ${y})" d="M0-12L3.500-4 12-3.500 5.500 2 7.500 10.500 0 6-7.500 10.500-5.500 2-12-3.500-3.500-4Z" fill="#fff" opacity=".18"/>`).join('');
+function size(){const r=innerWidth/innerHeight,h=Math.max(710,350/r),w=h*r;$('v').setAttribute('viewBox',`${-w/2} ${620-h} ${w} ${h}`);$('moon').setAttribute('transform',`translate(${Math.min(w/2-50,250)} ${w>500?70:45})`)}
+addEventListener('resize',size);size();
+function wake(){try{if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();out=ac.createGain();out.gain.value=.7;out.connect(ac.destination)}if(ac.state!=='running')ac.resume().catch(()=>{})}catch{}}
+function note(f,at=0,len=.9,vol=.22){if(!ac)return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+at;o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(vol,t+.03);g.gain.exponentialRampToValueAtTime(.0001,t+len);o.connect(g).connect(out);o.start(t);o.stop(t+len)}
+function swish(){if(!ac)return;const n=ac.sampleRate*.35|0,b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.sin(Math.PI*i/n);const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;f.type='lowpass';f.frequency.value=1800;g.gain.value=.25*(1-score/42);s.connect(f).connect(g).connect(out);s.start()}
+// Brahms' lullaby: [frequency, beats]
+const E=330,G=392,C=523,B=494,A=440,D=294,F=349,song=[[E,.5],[E,.5],[G,2],[E,.5],[E,.5],[G,2],[E,.5],[G,.5],[C,1],[B,1],[A,1],[A,1],[G,1],[D,.5],[E,.5],[F,1],[D,1],[D,.5],[E,.5],[F,2],[D,.5],[F,.5],[B,.5],[A,.5],[G,1],[B,1],[C,3]];
+function lullaby(){if(!ac)return;let t=1.5;for(let r=0;r<3;r++){const beat=.72+r*.12;for(const [f,b] of song){note(f/2,t,b*beat+.8,.2);note(f,t,b*beat+.5,.07);t+=b*beat}t+=2}
+ const n=ac.currentTime;out.gain.setValueAtTime(.7,n);out.gain.linearRampToValueAtTime(.5,n+t*.5);out.gain.linearRampToValueAtTime(0,n+t)}
+const say=s=>{if($('say').textContent!==s)$('say').textContent=s};
+const ready=()=>Math.abs(hx)<48||miss>1;
+function ball(x,y,front,rot=0){const a=$(front?'b2':'b1'),b=$(front?'b1':'b2');a.setAttribute('transform',`translate(${x} ${y}) rotate(${rot})`);a.style.display='';b.style.display='none'}
+function shoot(){wake();if(mode!=='aim')return;hit=ready();from=hx;mode='fly';t0=last;note(262,0,.3,.12)}
+function made(){score++;miss=0;swish();const s=[784,659,587,523,440,392,330,294,262,196][(score-1)/3|0];note(s,.05,1.2);note(s*.75,.2,1.4,.12);
+ const left=score%3;if(left){say(left===1?'Swish! 2 more for a star':'Swish! 1 more for a star');return}
+ const star=$('stars').children[score/3-1];star.setAttribute('opacity',1);star.setAttribute('fill','#ffe27a');
+ say(['Your first star!','Nice shot!','What a star!','Great shot, Bear!','Halfway to bed','Soft and slow','Bear is yawning','So sleepy','One more star','Good night, Bear'][score/3-1])}
+function frame(ms){const now=ms/1000,dt=Math.min(.05,now-last);last=now;
+ const p=score/N;shown+=(p-shown)*dt*.8;
+ const k=shown*2,i=k<1?0:1,c=sky[i].map((v,j)=>mix(v,sky[i+1][j],cl(k-i))|0);$('sky').setAttribute('fill',`rgb(${c})`);
+ if(mode==='aim'||mode==='wait'){ph+=dt*mix(1.25,.5,p);hx=Math.cos(ph)*mix(110,0,cl(p*1.15));ball(0,392,true)}
+ if(mode==='fly'){const d=mix(1.05,2.1,p),t=(now-t0)/d;
+  if(hit){if(t<.55){const u=t/.55;ball(from*u,mix(392,95,1-(1-u)**2),true,u*200)}
+   else if(t<1){const u=(t-.55)/.45;ball(from,mix(95,262,u*u),false,200+u*60)}
+   else{made();mode='back';t0=now}}
+  else if(t<1){ball(0,mix(392,215,4*t*(1-t)),true,t*180)}
+  else{miss++;say(miss>1?'Any time now, tap!':'Almost! Wait for the glow');note(220,0,.4,.1);mode='aim'}}
+ if(mode==='back'){const t=(now-t0)/mix(.6,1.7,p);if(t<1)ball(from*(1-t),mix(262,392,t*t),true,t*90);else if(score<N)mode='aim';else{mode='end';t0=now;lullaby()}}
+ for(const h of['hb','hf'])$(h).setAttribute('transform',`translate(${hx} 0)`);
+ $('rim').setAttribute('stroke',mode==='aim'&&ready()?'#ffe27a':'#e0563f');$('rim').setAttribute('stroke-width',mode==='aim'&&ready()?12:7);
+ $('net').setAttribute('transform',mode==='back'?`translate(0 ${-37*Math.max(0,.2-(now-t0))}) scale(1 ${1+Math.max(0,.2-(now-t0))})`:'');
+ const lid=mode==='end'?24:mix(0,17,shown);$('l1').setAttribute('height',lid);$('l2').setAttribute('height',lid);
+ if(mode==='end'){const t=now-t0,q=cl(t/3),br=(1-Math.cos(t/8*2*Math.PI))/2;
+  $('shut').setAttribute('visibility','visible');$('arms').style.display='none';
+  $('quilt').setAttribute('transform',`translate(0 ${200*(1-q)**2-br*4})`);$('bear').setAttribute('transform',`translate(0 ${-br*5})`);
+  ball(mix(0,100,cl(t/1.5)),mix(392,505,cl(t/1.5)**2),true,cl(t/1.5)*120);
+  $('hb').style.opacity=$('hf').style.opacity=1-q;
+  $('dark').style.opacity=cl((t-10)/80)*.9;
+  if(t<4)say('Good night, Bear');else if(t<48)say(t%8<4?'Breathe in slowly':'Breathe out slowly');else{say('Good night');if(t>56)$('say').style.opacity=0}
+  if(t>20)$('again').hidden=false}
+ requestAnimationFrame(frame)}
+$('go').onclick=()=>{wake();$('start').hidden=true;$('go').blur();mode='aim';say('Tap when the hoop glows');note(392,0,.8);note(523,.15,1)};
+addEventListener('pointerdown',e=>{if(!e.target.closest('button,#start'))shoot()});
+addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||e.key==='Tab'||e.target.closest?.('button'))return;if(!$('start').hidden){if(/^( |Enter)$/.test(e.key)){e.preventDefault();$('go').click()}return}e.preventDefault();shoot()});
+function restart(){ac?.close();ac=null;score=miss=0;ph=0;shown=0;mode='aim';for(const s of $('stars').children){s.setAttribute('opacity',.18);s.setAttribute('fill','#fff')}
+ $('shut').setAttribute('visibility','hidden');$('arms').style.display='';$('quilt').setAttribute('transform','translate(0 200)');$('bear').setAttribute('transform','');$('hb').style.opacity=$('hf').style.opacity=1;$('dark').style.opacity=0;$('say').style.opacity=1;$('again').hidden=true;$('again').blur();say('Tap when the hoop glows');wake()}
+const hold=()=>{clearTimeout(timer);timer=setTimeout(restart,1500)},drop=()=>clearTimeout(timer),a=$('again');
+a.onpointerdown=hold;a.onpointerup=a.onpointerleave=a.onpointercancel=a.onkeyup=a.onblur=drop;a.onkeydown=e=>{if(!e.repeat&&/^( |Enter)$/.test(e.key))hold()};a.oncontextmenu=e=>e.preventDefault();
+requestAnimationFrame(frame);
+}</script></body></html>
