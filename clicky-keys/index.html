@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Clicky Keys</title>
+<meta name="claude:search" content="A keyboard game for children aged 5 and up. Every key press makes a clicking sound and feeds a friendly monster; matching the glowing key earns a star, and ten stars start a party. Bright yellow screen with a big toy keyboard. Works with a real keyboard, mouse or touch. Typing game, letter learning.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffd02e;--ink:#3a1a4d;--desk:#ff6b4a;--key:#fff;--lip:#d9c9e2}
+:root[data-theme=dark]{--bg:#3b1d59;--ink:#fff4d6;--desk:#c9452b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#3b1d59;--ink:#fff4d6;--desk:#c9452b}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:500 18px/1.3 Fredoka,"Comic Sans MS",sans-serif;overflow-x:clip;user-select:none;-webkit-user-select:none}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px}
+h1{margin:0;font-size:clamp(26px,5vw,40px);line-height:1.05}
+button{font:inherit;border:0;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:4px solid #1689e8;outline-offset:2px}
+#mute{min-height:44px;padding:0 18px;border-radius:22px;background:var(--ink);color:var(--bg)}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:0 16px 12px}
+#say{margin:0;font-size:clamp(24px,5vw,36px);font-weight:700;text-align:center}
+#mon{width:min(300px,62vw);height:auto;max-height:38vh;overflow:visible}
+#mon.hop{animation:hop .3s}
+#mon.party{animation:hop .4s 5}
+@keyframes hop{40%{transform:translateY(-22px) scale(1.06,.96)}}
+#body{transition:fill .3s}
+#stars{display:flex;gap:4px}
+#stars svg{width:clamp(22px,6vw,36px);fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round}
+#stars .on{fill:#fff;stroke:#e8367f;fill:#ff4f97}
+#board{background:var(--desk);padding:18px 10px 24px;display:grid;gap:8px;justify-items:center}
+.row{display:flex;gap:clamp(3px,.8vw,8px);width:100%;max-width:820px;justify-content:center}
+.k{flex:0 1 72px;height:clamp(48px,8.5vh,66px);padding:0;border-radius:12px;background:var(--key);color:#3a1a4d;font-weight:700;font-size:clamp(19px,4vw,30px);box-shadow:0 6px 0 var(--lip)}
+.k.space{flex:0 1 420px;font-size:20px}
+.k.want{background:#35e0c2;box-shadow:0 6px 0 #0f9d86;animation:glow .8s infinite alternate}
+.k.down{transform:translateY(6px);box-shadow:none}
+@keyframes glow{to{outline:6px solid #fff}}
+.fly{position:fixed;pointer-events:none;font-weight:700;font-size:54px;animation:fly .9s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),-240px) rotate(var(--r));opacity:0}}
+#start{position:fixed;inset:0;display:grid;place-items:center;background:color-mix(in srgb,var(--bg) 72%,transparent)}
+#start[hidden]{display:none}
+#go{padding:22px 60px;border-radius:50px;background:#e0216f;color:#fff;font-size:44px;font-weight:700;box-shadow:0 9px 0 #96104a}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.fly{display:none}.k.want{outline:5px solid #fff}}
+</style></head><body>
+<header><h1>Clicky Keys</h1><button id="mute" aria-pressed="false">Sound on</button></header>
+<main>
+<p id="say" aria-live="polite">Press the glowing key!</p>
+<svg id="mon" viewBox="0 0 300 250" role="img" aria-label="A friendly monster holding a letter">
+<g fill="none" stroke="#3a1a4d" stroke-width="7" stroke-linecap="round"><path d="M112 48Q100 20 82 18M188 48Q200 20 218 18"/></g>
+<circle cx="80" cy="18" r="12" fill="#ff4f97"/><circle cx="220" cy="18" r="12" fill="#ff4f97"/>
+<path id="body" fill="#8b5cf0" d="M45 230Q30 40 150 38Q270 40 255 230Q237 250 220 230Q202 250 185 230Q168 250 150 230Q132 250 115 230Q98 250 80 230Q63 250 45 230Z"/>
+<circle cx="112" cy="92" r="27" fill="#fff"/><circle cx="188" cy="92" r="27" fill="#fff"/>
+<circle cx="116" cy="97" r="13" fill="#3a1a4d"/><circle cx="184" cy="97" r="13" fill="#3a1a4d"/>
+<circle cx="121" cy="91" r="4" fill="#fff"/><circle cx="189" cy="91" r="4" fill="#fff"/>
+<path d="M82 132H218Q220 222 150 222Q80 222 82 132Z" fill="#3a1a4d"/>
+<path d="M98 132h22l-11 15zM180 132h22l-11 15z" fill="#fff"/>
+<text id="big" x="150" y="202" text-anchor="middle" font-size="66" font-weight="700" fill="#ffd02e">A</text>
+</svg>
+<div id="stars" role="img" aria-label="0 of 10 stars"></div>
+</main>
+<div id="board"></div>
+<div id="start"><button id="go">Play</button></div>
+<script>{
+const $=i=>document.getElementById(i),colors=['#8b5cf0','#1689e8','#e8367f','#12a68e','#e0501f'];
+let ac,muted=false,stars=0,color=0,want='A',busy=false;
+$('board').innerHTML=['1234567890','QWERTYUIOP','ASDFGHJKL','ZXCVBNM'].map(r=>'<div class="row">'+[...r].map(c=>`<button class="k" tabindex="-1" data-k="${c}">${c}</button>`).join('')+'</div>').join('')+'<div class="row"><button class="k space" tabindex="-1" data-k=" ">Space</button></div>';
+const key=k=>document.querySelector(`.k[data-k="${k}"]`);
+function wake(){try{ac??=new (window.AudioContext||window.webkitAudioContext)();if(ac.state!=='running')ac.resume().catch(()=>{})}catch{}}
+function tone(f,at,len,vol,type){const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+at;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.001,t+len);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+len)}
+function click(code){if(muted||!ac)return;
+ const n=ac.sampleRate*.03|0,b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);
+ for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(1-i/n)**6;
+ const s=ac.createBufferSource(),g=ac.createGain();s.buffer=b;g.gain.value=.6;s.connect(g).connect(ac.destination);s.start();
+ tone(500+code%26*45,0,.05,.25,'triangle')}
+function tune(notes){if(!muted&&ac)notes.forEach((f,i)=>tone(f,.06+i*.11,.22,.18,'triangle'))}
+function draw(){$('stars').innerHTML=Array.from({length:10},(_,i)=>`<svg viewBox="0 0 24 24" class="${i<stars?'on':''}"><path d="M12 2l3 7 7 .6-5.400 4.700 1.700 7.200L12 17.600 5.700 21.500l1.700-7.200L2 9.600 9 9z"/></svg>`).join('');
+ $('stars').setAttribute('aria-label',stars+' of 10 stars');$('body').setAttribute('fill',colors[color%5]);
+ document.querySelector('.want')?.classList.remove('want');key(want).classList.add('want');$('big').textContent=want}
+function next(){const a='ABCDEFGHIJKLMNOPQRSTUVWXYZ'.replace(want,'');want=a[Math.random()*a.length|0]}
+function hop(c){const m=$('mon');m.classList.remove('hop','party');m.getBoundingClientRect();m.classList.add(c)}
+function fly(ch,x,y){const e=document.createElement('span');e.className='fly';e.textContent=ch;e.style.cssText=`left:${x-18}px;top:${y-50}px;--x:${Math.random()*160-80}px;--r:${Math.random()*90-45}deg`;document.body.append(e);setTimeout(()=>e.remove(),900)}
+function press(k){wake();click(k.charCodeAt(0));const b=key(k);
+ if(b){b.classList.add('down');setTimeout(()=>b.classList.remove('down'),120);const r=b.getBoundingClientRect();fly(k===' '?'★':k,r.x+r.width/2,r.y)}
+ if(busy)return;
+ if(k!==want){$('say').textContent='Click! Now find '+want;return}
+ stars++;
+ if(stars<10){tune([660,880]);$('say').textContent=['Yum!','Great!','You did it!','Wow!'][stars%4];next();draw();hop('hop');return}
+ busy=true;draw();$('say').textContent='10 stars! Party time!';tune([523,659,784,1047,784,1047]);hop('party');
+ for(let i=0;i<24;i++)setTimeout(()=>fly('★',Math.random()*innerWidth,innerHeight*(.4+Math.random()*.5)),i*70);
+ setTimeout(()=>{busy=false;stars=0;color++;next();draw();$('say').textContent='Press the glowing key!'},2600)}
+function begin(){wake();$('start').hidden=true;$('go').blur();window.focus()}
+$('go').onclick=()=>{begin();tune([523,784])};
+$('mute').onclick=e=>{muted=!muted;e.currentTarget.textContent=muted?'Sound off':'Sound on';e.currentTarget.setAttribute('aria-pressed',muted);e.currentTarget.blur()};
+$('board').addEventListener('pointerdown',e=>{const b=e.target.closest('.k');if(b){e.preventDefault();press(b.dataset.k)}});
+addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||/^(Tab|Escape|F\d+)$/.test(e.key))return;
+ if(document.activeElement===$('mute')&&/^( |Enter)$/.test(e.key))return;
+ e.preventDefault();if(e.repeat)return;
+ if(!$('start').hidden){begin();click(0);return}
+ press(e.key.length===1?e.key.toUpperCase():e.key)});
+draw();
+}</script></body></html>
